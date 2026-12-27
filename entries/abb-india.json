@@ -1,0 +1,90 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "abb-india",
+  "name": "ABB India Limited",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [3, 3, 3, 3]
+    },
+    "naming": {
+      "default": "cy",
+      "schemes": {
+        "cy": {
+          "year_number": "start",
+          "templates": {
+            "year": "CY {yyyy}",
+            "quarter": "Q{q} CY{yyyy}"
+          }
+        },
+        "fy": {
+          "year_number": "start",
+          "templates": {
+            "year": "Financial Year {yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "The report names four quarters but prints no quarter end and no month structure.",
+    "naming.default": "The report also writes \"Financial Year 2025\"; which name comes first is a choice.",
+    "naming.schemes.cy.year_number": "For a calendar year, start, end and majority give the same number.",
+    "naming.schemes.fy": "No quote in this entry supports this second style."
+  },
+  "sources": [
+    {
+      "document": "ABB India Limited Integrated Annual Report 2025",
+      "url": "https://library.e.abb.com/public/93c9bda6800643c789fc96fbb964ae1b/ABB%20India%20Limited%20Integrated%20Annual%20Report%202025.pdf",
+      "retrieved": "2026-11-03",
+      "sha256": "f33064f1169d5cde931e8a39a63dcc8e6f8b28785ab216d40ea020736c70090b",
+      "quotes": [
+        {
+          "text": "Company’s financial year is January – December.",
+          "where": "p. 126 (PDF p. 128)"
+        },
+        {
+          "text": "During CY 2025, ABB India delivered another solid year, surpassing its already strong CY 2024 performance.",
+          "where": "p. 96 (PDF p. 98)"
+        },
+        {
+          "text": "Q4 CY2025 alone saw a 52% surge in orders",
+          "where": "p. 96 (PDF p. 98)"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "label": "CY 2025",
+      "source": 0,
+      "where": "PDF p. 7"
+    },
+    {
+      "level": "year",
+      "end": "2026-12-31",
+      "source": 0,
+      "where": "p. 86 (PDF p. 88)"
+    }
+  ],
+  "validity": null,
+  "independently_reviewed_by": null
+}

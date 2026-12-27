@@ -1,0 +1,15 @@
+# Licence information in the REUSE format (https://reuse.software/spec-3.3/).
+# When several annotations match a file, the last one applies.
+version = 1
+
+# Scripts, schema, forms and documentation.
+[[annotations]]
+path = "**"
+SPDX-FileCopyrightText = "The fiscalclock contributors"
+SPDX-License-Identifier = "MIT OR Apache-2.0"
+
+# The entries. The quotations in them belong to their publishers (README.md).
+[[annotations]]
+path = "entries/**"
+SPDX-FileCopyrightText = "The fiscalclock contributors"
+SPDX-License-Identifier = "CC0-1.0"

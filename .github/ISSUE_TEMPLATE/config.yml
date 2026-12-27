@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A calendar that the definition format cannot express
+    url: https://github.com/Karthik-beta/fiscalclock/issues/new?template=new_calendar_shape.yml
+    about: The format belongs to fiscalclock, so report a missing shape there.

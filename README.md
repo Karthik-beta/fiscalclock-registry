@@ -1,0 +1,62 @@
+# fiscalclock registry
+
+Fiscal calendars of companies and governments as data. Each entry holds a calendar definition for [fiscalclock](https://github.com/Karthik-beta/fiscalclock), the source text that states the calendar, and period dates that the source prints. A check confirms that the definition gives those dates.
+
+## What it is not
+
+- It is not part of any fiscalclock package. fiscalclock has no built-in calendars and does not read this repository.
+- It is not affiliated with, or endorsed by, any organisation named in it. Names only identify whose published calendar an entry describes.
+- It is not a statement of an organisation's future dates. An entry says what its sources said on the day they were read.
+
+## Use an entry
+
+Copy `definition` from a file in [`entries/`](entries/) into your project and pass it to fiscalclock:
+
+```python
+import json
+import fiscalclock
+
+entry = json.load(open("costco.json", encoding="utf-8"))
+calendar = fiscalclock.FiscalCalendar(entry["definition"])
+print(calendar.locate("2017-09-03").year.last_day)  # 2017-09-03
+```
+
+Before you rely on it, read three fields:
+
+- `illustrative` lists the parts of the definition that no source states, by path, with the reason. The format requires a value there, so one was chosen. Set those parts to what you need.
+- `independently_reviewed_by` is null when nobody but the author has compared the entry with its source.
+- `validity` is set when the organisation changed its calendar. It gives the days for which the sources support the definition.
+
+Record the commit you copied from. A correction changes the file, and `calendar_id` shows whether two definitions are the same calendar.
+
+## Entries that changed calendar
+
+An organisation has one entry, and a change of year is written inside its definition as `exceptions.history`. One definition then covers the years on both sides and the transition period between them, which two separate definitions would leave out. If the format cannot express a change, use one entry for each calendar, with `validity` set in both.
+
+## Check the entries
+
+```sh
+python -m venv .venv
+.venv/bin/python -m pip install --require-hashes -r requirements.txt
+.venv/bin/python validate.py
+.venv/bin/python validate.py --self-test
+```
+
+On Windows the interpreter is `.venv\Scripts\python`. The check needs no network. For each entry it confirms that:
+
+1. The file has the shape in [`schema/entry.schema.json`](schema/entry.schema.json), with at least one source and one quote in each source.
+2. fiscalclock accepts the definition, and every path in `illustrative` exists in it.
+3. Every date and label in `reported` is what the definition gives.
+4. fiscalclock's `infer`, given the reported year and quarter ends, returns the definition. `infer` returns every definition it covers that fits the dates, and they are tied: dates alone cannot rank them. An entry passes when one of them equals its definition in every field that `infer` does not mark as undetermined. For a calendar that `infer` does not cover, the check prints the reason instead.
+
+It cannot confirm that a quote or date is in the source. A person does that.
+
+`--self-test` breaks a good entry in several ways and confirms that each one fails.
+
+## Contribute
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). To report a mistake in an entry, open an issue with the source and page.
+
+## Licence
+
+The entries are dedicated to the public domain under [CC0 1.0](LICENSES/CC0-1.0.txt), so a definition can be copied without a notice. This covers what the contributors wrote. The short quotations remain their publishers' text and are included only as evidence. The rest of the repository is under [MIT](LICENSES/MIT.txt) or [Apache-2.0](LICENSES/Apache-2.0.txt), at your choice.

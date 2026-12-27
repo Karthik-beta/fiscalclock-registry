@@ -1,0 +1,122 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "linde-india",
+  "name": "Linde India Limited",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [3, 3, 3, 3]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "start",
+          "templates": {
+            "year": "{yyyy}-{yy_end}"
+          }
+        },
+        "cy": {
+          "year_number": "start",
+          "templates": {
+            "year": "FY {yyyy}"
+          }
+        }
+      }
+    },
+    "exceptions": {
+      "history": [
+        {
+          "from": "2023-04-01",
+          "transition": {
+            "start": "2022-01-01",
+            "subdivision": {
+              "type": "calendar_months",
+              "month_start_day": 1,
+              "quarters": [3, 3, 3, 3, 3]
+            }
+          },
+          "year": {
+            "type": "fixed_date",
+            "start": {
+              "month": 4,
+              "day": 1
+            }
+          },
+          "subdivision": {
+            "type": "calendar_months",
+            "month_start_day": 1,
+            "quarters": [3, 3, 3, 3]
+          }
+        }
+      ]
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No source prints a quarter end or a month structure for the years before the change.",
+    "exceptions.history[0].transition.subdivision": "No source prints a quarter end or a month structure for the fifteen months.",
+    "exceptions.history[0].subdivision": "No source prints a quarter end or a month structure for the years after the change.",
+    "naming.default": "Which style comes first is a choice.",
+    "naming.schemes.fy": "Inferred from the report's title and a heading; no sentence ties 2022-23 or 2023-24 to dates.",
+    "naming.schemes.cy.year_number": "For a calendar year, start, end and majority give the same number."
+  },
+  "sources": [
+    {
+      "document": "Linde India Limited Annual Report 2022-23",
+      "url": "https://assets.linde.com/-/media/global/apac/linde-india-limited/cp/linde-india_annual-report-2022-23_tcm526-678037.pdf",
+      "retrieved": "2026-11-03",
+      "sha256": "9de475a15d2b826f084a68e6fd4602ed3aa975ec4b18f288e7b53b00f03ecb5e",
+      "quotes": [
+        {
+          "text": "approved the change in Financial Year of the Company from existing “1 January to 31 December” to “1 April to 31 March”",
+          "where": "p. 14"
+        },
+        {
+          "text": "Consequently, the current Financial Year of the Company comprised of 15 months period from 1 January 2022 to 31 March 2023 and thereafter from 1 April every year to 31 March of the subsequent year.",
+          "where": "p. 14"
+        },
+        {
+          "text": "the previous financial year ended 31 December 2021 (FY 2021)",
+          "where": "p. 13"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2021-01-01",
+      "end": "2021-12-31",
+      "label": "FY 2021",
+      "source": 0,
+      "where": "pp. 13 and 84"
+    },
+    {
+      "level": "year",
+      "start": "2022-01-01",
+      "end": "2023-03-31",
+      "source": 0,
+      "where": "p. 14"
+    }
+  ],
+  "validity": {
+    "from": "2021-01-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

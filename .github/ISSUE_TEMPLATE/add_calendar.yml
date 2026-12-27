@@ -1,0 +1,89 @@
+name: Add a calendar
+description: One organisation's fiscal calendar, with the source that states it.
+title: "Add: "
+labels: ["new calendar"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Each field becomes the field of the same name in the entry file, as [CONTRIBUTING.md](https://github.com/Karthik-beta/fiscalclock-registry/blob/main/CONTRIBUTING.md) describes. Copy quotes and dates from the source yourself. `$schema` and `entry_version` are the same in every entry, and `independently_reviewed_by` is filled in by a reviewer.
+  - type: input
+    id: id
+    attributes:
+      label: id
+      description: A short lower-case name for the file, with hyphens.
+      placeholder: example-company
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: name
+      description: The organisation's name as the source writes it.
+    validations:
+      required: true
+  - type: textarea
+    id: definition
+    attributes:
+      label: definition
+      description: The calendar in the fiscalclock definition format, spec version 1.
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: illustrative
+    attributes:
+      label: illustrative
+      description: Every part of the definition that the source does not state, one per line, as path and reason. Write "none" if the source states everything.
+      placeholder: "week.numbering: the report does not number weeks"
+    validations:
+      required: true
+  - type: input
+    id: document
+    attributes:
+      label: sources[0].document
+      description: Title of the filing, law or official page. Put further sources in a comment.
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: sources[0].url
+      description: A link to the document itself, not to a summary of it.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: retrieved
+    attributes:
+      label: sources[0].retrieved
+      description: The day you read it.
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: input
+    id: sha256
+    attributes:
+      label: sources[0].sha256
+      description: SHA-256 of the file you read, if you have it.
+  - type: textarea
+    id: quotes
+    attributes:
+      label: sources[0].quotes
+      description: The exact sentence that states the rule, character for character, and its page. Only the text needed.
+    validations:
+      required: true
+  - type: textarea
+    id: reported
+    attributes:
+      label: reported
+      description: Periods whose dates the source prints, one per line. Leave out a date or label that it does not print. Give at least one year end.
+      placeholder: "year | start 2024-04-01 | end 2025-03-31 | label FY 2024-25 | p. 76"
+    validations:
+      required: true
+  - type: textarea
+    id: validity
+    attributes:
+      label: validity
+      description: Only if the organisation changed its calendar. The first and last day for which the sources support this definition.
+      placeholder: "from 2023-07-01, to null (still in use)"
