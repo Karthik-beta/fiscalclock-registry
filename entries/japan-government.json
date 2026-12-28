@@ -72,7 +72,9 @@
   "illustrative": {
     "week": "No source describes weeks; the format requires the block.",
     "subdivision": "No source states a month or quarter structure.",
-    "naming.default": "Both names of the 2019 fiscal year were in use; which scheme comes first is a choice."
+    "naming.default": "Both names of the 2019 fiscal year were in use; which scheme comes first is a choice.",
+    "naming.schemes.reiwa.eras.list[0].first_year": "No source in this entry says from which fiscal year 平成 was used.",
+    "naming.schemes.heisei.eras.list[0].first_year": "No source in this entry says from which fiscal year 平成 was used."
   },
   "sources": [
     {
