@@ -2,6 +2,8 @@
 
 Fiscal calendars of companies and governments as data. Each entry holds a calendar definition for [fiscalclock](https://github.com/Karthik-beta/fiscalclock), the source text that states the calendar, and period dates that the source prints. A check confirms that the definition gives those dates.
 
+**No entry has had a second reviewer.** Each was written by one author, and nobody else has compared its quotes and dates with the sources. Check them yourself before you rely on an entry.
+
 ## What it is not
 
 - It is not part of any fiscalclock package. fiscalclock has no built-in calendars and does not read this repository.
@@ -10,13 +12,13 @@ Fiscal calendars of companies and governments as data. Each entry holds a calend
 
 ## Use an entry
 
-Copy `definition` from a file in [`entries/`](entries/) into your project and pass it to fiscalclock:
+Copy `definition` from a file in [`entries/`](entries/) into your project and pass it to fiscalclock (`pip install fiscalclock`). From the root of this repository:
 
 ```python
 import json
 import fiscalclock
 
-entry = json.load(open("costco.json", encoding="utf-8"))
+entry = json.load(open("entries/costco.json", encoding="utf-8"))
 calendar = fiscalclock.FiscalCalendar(entry["definition"])
 print(calendar.locate("2017-09-03").year.last_day)  # 2017-09-03
 ```
@@ -34,6 +36,8 @@ Record the commit you copied from. A correction changes the file, and `calendar_
 An organisation has one entry, and a change of year is written inside its definition as `exceptions.history`. One definition then covers the years on both sides and the transition period between them, which two separate definitions would leave out. If the format cannot express a change, use one entry for each calendar, with `validity` set in both.
 
 ## Check the entries
+
+With Python 3.11 or later:
 
 ```sh
 python -m venv .venv
