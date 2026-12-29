@@ -2,7 +2,9 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 """Tests of pipeline.py's logic. No network: python -m unittest test_pipeline"""
 
+import json
 import unittest
+from unittest import mock
 from datetime import date
 
 import pipeline as p
@@ -90,6 +92,15 @@ class Reading(unittest.TestCase):
         self.assertEqual(p.annual_periods(facts(half, old_half), "2022-06-30"), [])
         self.assertEqual(p.annual_periods(facts(half, old_half, year), "2022-06-30"), [])
         self.assertEqual(p.annual_periods(facts(year, half), "2022-06-30"), [year, half])  # a six-month year
+
+
+class Fetching(unittest.TestCase):
+    def test_a_file_name_with_spaces_or_accents_becomes_a_valid_url(self):
+        filing = {"fxo_id": "x", "json_url": "/L/FS Kon\u010dar.json", "period_end": "2022-12-31"}
+        listing = json.dumps({"included": [{"attributes": filing}]})
+        with mock.patch.object(p, "get", return_value=listing), mock.patch.object(p, "saved", side_effect=p.Reject) as saved:
+            self.assertRaises(p.Reject, p.fetch_esef, "L", None)
+        saved.assert_called_once_with("https://filings.xbrl.org/L/FS%20Kon%C4%8Dar.json")
 
 
 class Building(unittest.TestCase):
