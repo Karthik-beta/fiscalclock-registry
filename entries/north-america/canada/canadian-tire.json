@@ -1,0 +1,103 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "canadian-tire",
+  "name": "Canadian Tire",
+  "evidence": "rule_quoted",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "week_based",
+      "anchor": {
+        "edge": "end",
+        "month": 12,
+        "day": "last",
+        "rule": "nearest"
+      }
+    },
+    "week": {
+      "starts_on": "sunday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "week_pattern",
+      "periods": [
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        5
+      ],
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "extra_week": {
+        "period": 12
+      }
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "majority",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week.numbering": "No recorded source text numbers weeks.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Canadian Tire Corporation 2025 Annual Report to Shareholders",
+      "url": "https://s201.q4cdn.com/326551073/files/doc_financials/2025/ar/2025-Annual-Report-to-Shareholders-ENG-AODA-File_FINAL.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "36811cfcd0bc744f2211f5e9b2690fda2973c441dea8732c4937c18efc7c8848",
+      "quotes": [
+        {
+          "text": "The fiscal year of the Company consists of a 52 or 53-week period ending on the Saturday closest to December 31",
+          "where": "PDF p. 99"
+        },
+        {
+          "text": "53 weeks ended January 3, 2026",
+          "where": "PDF p. 15"
+        },
+        {
+          "text": "52 weeks ended December 28, 2024",
+          "where": "PDF p. 15"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-01-03",
+      "source": 0,
+      "where": "PDF p. 15"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-28",
+      "source": 0,
+      "where": "PDF p. 15"
+    }
+  ],
+  "validity": null,
+  "independently_reviewed_by": null
+}

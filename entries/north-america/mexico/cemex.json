@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "cemex",
+  "name": "Cemex",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Cemex Form 20-F 2024",
+      "url": "https://www.cemex.com/documents/d/cemex/cemex-20-f-2024-eng",
+      "retrieved": "2026-12-29",
+      "sha256": "ac1bf1c9b34c47b0d736bed2c00998c57fb532b69515175f5e486462297081b4",
+      "quotes": [
+        {
+          "text": "year ended December 31, 2024",
+          "where": "PDF p. 1"
+        },
+        {
+          "text": "years ended December 31, 2023",
+          "where": "PDF p. 4"
+        },
+        {
+          "text": "years ended December 31, 2022",
+          "where": "PDF p. 4"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 1"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 4"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "PDF p. 4"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Target Corporation",
+  "documents": [
+    {
+      "document": "Target Corporation 2024 Annual Report",
+      "url": "https://corporate.target.com/getmedia/c23bca62-1790-47bd-ad0e-6971aee4f78d/2024-Annual-Report-Target-Corporation.pdf",
+      "rule": "Fiscal year - Our fiscal year ends on the Saturday nearest January 31",
+      "years": [
+        "year ended February 1, 2025",
+        "year ended February 3, 2024"
+      ]
+    }
+  ]
+}

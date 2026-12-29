@@ -1,0 +1,103 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "dollarama",
+  "name": "Dollarama",
+  "evidence": "rule_quoted",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "week_based",
+      "anchor": {
+        "edge": "end",
+        "month": 1,
+        "day": "last",
+        "rule": "nearest"
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "week_pattern",
+      "periods": [
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        5
+      ],
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "extra_week": {
+        "period": 12
+      }
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week.numbering": "No recorded source text numbers weeks.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Dollarama Consolidated Financial Statements fiscal 2025",
+      "url": "https://www.dollarama.com/en-CA/corp/wp-content/uploads/2024/06/Q4FY25-DOL-FS-EN.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "ed06a8f024d0da0d6216681f128b9693271a6b42265537391800996320e45713",
+      "quotes": [
+        {
+          "text": "The Corporation’s fiscal year ends on the Sunday closest to January 31 of each year and usually has 52 weeks",
+          "where": "PDF p. 11"
+        },
+        {
+          "text": "year ended February 2, 2025",
+          "where": "PDF p. 2"
+        },
+        {
+          "text": "year ended January 28, 2024",
+          "where": "PDF p. 11"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-02-02",
+      "source": 0,
+      "where": "PDF p. 2"
+    },
+    {
+      "level": "year",
+      "end": "2024-01-28",
+      "source": 0,
+      "where": "PDF p. 11"
+    }
+  ],
+  "validity": null,
+  "independently_reviewed_by": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": "canadian-tire",
+  "country": "CA",
+  "adapter": "document",
+  "key": "",
+  "name": "Canadian Tire",
+  "sources": [
+    {
+      "document": "Canadian Tire Corporation 2025 Annual Report to Shareholders",
+      "url": "https://s201.q4cdn.com/326551073/files/doc_financials/2025/ar/2025-Annual-Report-to-Shareholders-ENG-AODA-File_FINAL.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "36811cfcd0bc744f2211f5e9b2690fda2973c441dea8732c4937c18efc7c8848"
+    }
+  ],
+  "years": [
+    {
+      "text": "53 weeks ended January 3, 2026",
+      "where": "PDF p. 15",
+      "source": 0
+    },
+    {
+      "text": "52 weeks ended December 28, 2024",
+      "where": "PDF p. 15",
+      "source": 0
+    }
+  ],
+  "rule": {
+    "text": "The fiscal year of the Company consists of a 52 or 53-week period ending on the Saturday closest to December 31",
+    "where": "PDF p. 99",
+    "source": 0
+  }
+}

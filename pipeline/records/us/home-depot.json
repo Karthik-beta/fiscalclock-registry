@@ -1,0 +1,32 @@
+{
+  "id": "home-depot",
+  "country": "US",
+  "adapter": "document",
+  "key": "",
+  "name": "The Home Depot",
+  "sources": [
+    {
+      "document": "The Home Depot Annual Report 2024",
+      "url": "https://ir.homedepot.com/~/media/Files/H/HomeDepot-IR/2025/HD_2024_AR_IRsite_v2.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "a291decad3543d1a6ce98939f1972a0228e493e657005787f4cd9f18619f2f95"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended February 2, 2025",
+      "where": "PDF p. 4",
+      "source": 0
+    },
+    {
+      "text": "year ended January 28, 2024",
+      "where": "PDF p. 6",
+      "source": 0
+    }
+  ],
+  "rule": {
+    "text": "Our fiscal year is a 52- or 53-week period ending on the Sunday nearest to January 31",
+    "where": "PDF p. 51",
+    "source": 0
+  }
+}

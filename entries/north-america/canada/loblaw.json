@@ -1,0 +1,103 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "loblaw",
+  "name": "Loblaw Companies Limited",
+  "evidence": "rule_quoted",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "week_based",
+      "anchor": {
+        "edge": "end",
+        "month": 12,
+        "day": "last",
+        "rule": "nearest"
+      }
+    },
+    "week": {
+      "starts_on": "sunday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "week_pattern",
+      "periods": [
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        5
+      ],
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "extra_week": {
+        "period": 12
+      }
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "majority",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week.numbering": "No recorded source text numbers weeks.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Loblaw Companies Limited 2024 Annual Report",
+      "url": "https://dis-prod.assetful.loblaw.ca/content/dam/loblaw-companies-limited/creative-assets/loblaw-ca/investor-relations-reports/annual/2024/LCL_2024_AR.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "be5b4a710680d87ac313d229bf1c662f227744046803e2b18fedb6fcd8b6bcf7",
+      "quotes": [
+        {
+          "text": "Fiscal Year The fiscal year of the Company ends on the Saturday closest to December 31",
+          "where": "PDF p. 99"
+        },
+        {
+          "text": "years ended December 28, 2024",
+          "where": "PDF p. 21"
+        },
+        {
+          "text": "year ended December 30, 2023",
+          "where": "PDF p. 21"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-28",
+      "source": 0,
+      "where": "PDF p. 21"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-30",
+      "source": 0,
+      "where": "PDF p. 21"
+    }
+  ],
+  "validity": null,
+  "independently_reviewed_by": null
+}

@@ -1,0 +1,103 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "cisco",
+  "name": "Cisco",
+  "evidence": "rule_quoted",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "week_based",
+      "anchor": {
+        "edge": "end",
+        "month": 7,
+        "day": "last",
+        "rule": "last"
+      }
+    },
+    "week": {
+      "starts_on": "sunday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "week_pattern",
+      "periods": [
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        5
+      ],
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "extra_week": {
+        "period": 12
+      }
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week.numbering": "No recorded source text numbers weeks.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Cisco 2025 Annual Report",
+      "url": "https://investor.cisco.com/files/doc_financials/2025/ar/2025-Cisco-Full-Annual-Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "00a143fec74af7187a53e2e2dd492d9bddfb8fb3a2aafd376eb2b547b843d701",
+      "quotes": [
+        {
+          "text": "is the 52 or 53 weeks ending on the last Saturday in July",
+          "where": "PDF p. 79"
+        },
+        {
+          "text": "year ending July 26, 2025",
+          "where": "PDF p. 7"
+        },
+        {
+          "text": "year ended July 27, 2024",
+          "where": "PDF p. 54"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-07-26",
+      "source": 0,
+      "where": "PDF p. 7"
+    },
+    {
+      "level": "year",
+      "end": "2024-07-27",
+      "source": 0,
+      "where": "PDF p. 54"
+    }
+  ],
+  "validity": null,
+  "independently_reviewed_by": null
+}

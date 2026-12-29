@@ -1,0 +1,32 @@
+{
+  "id": "nvidia",
+  "country": "US",
+  "adapter": "document",
+  "key": "",
+  "name": "NVIDIA Corporation",
+  "sources": [
+    {
+      "document": "NVIDIA Fiscal 2025 Form 10-K",
+      "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2025/q4/177440d5-3b32-4185-8cc8-95500a9dc783.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "b67bd67a64488a54886de001c788bc5059a965fc6ef5b4d8b71624951e13df8e"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended January 26, 2025",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "Year Ended Jan 28, 2024",
+      "where": "PDF p. 38",
+      "source": 0
+    }
+  ],
+  "rule": {
+    "text": "Fiscal Year We operate on a 52- or 53-week year, ending on the last Sunday in January",
+    "where": "PDF p. 57",
+    "source": 0
+  }
+}

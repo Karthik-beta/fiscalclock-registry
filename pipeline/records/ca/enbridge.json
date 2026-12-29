@@ -1,0 +1,32 @@
+{
+  "id": "enbridge",
+  "country": "CA",
+  "adapter": "document",
+  "key": "",
+  "name": "Enbridge",
+  "sources": [
+    {
+      "document": "Enbridge 2024 Annual Report",
+      "url": "https://www.enbridge.com/~/media/Enb/Documents/Investor-Relations/NoticeAndAccess/2025/ENB_2024_Annual_Report_EN.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "bf1f3ab32df39ea71d341cef6a6a5317f0fdc0793b790537843a26d3ae35861c"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 2",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 68",
+      "source": 0
+    },
+    {
+      "text": "Year ended December 31, 2022",
+      "where": "PDF p. 130",
+      "source": 0
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "nike",
+  "country": "US",
+  "adapter": "document",
+  "key": "",
+  "name": "NIKE, Inc.",
+  "sources": [
+    {
+      "document": "NIKE, Inc. Form 10-K for fiscal 2025",
+      "url": "https://investors.nike.com/_assets/_2bc84a37499d61bfe3b55afa96e601f5/nike/db/950/9330/annual_report/Nike-Inc-2025_10K+.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "c4c0033de41768a30fb845168287e03bf5d4b79dd7c787dde0d77ed60b5d72f7"
+    }
+  ],
+  "years": [
+    {
+      "text": "YEAR ENDED MAY 31, 2025",
+      "where": "PDF p. 2",
+      "source": 0
+    },
+    {
+      "text": "year ended May 31, 2024",
+      "where": "PDF p. 75",
+      "source": 0
+    }
+  ],
+  "rule": {
+    "text": "Any references to other fiscal years refer to a fiscal year ending on May 31 of that year",
+    "where": "PDF p. 4",
+    "source": 0
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "rbc",
+  "country": "CA",
+  "adapter": "document",
+  "key": "",
+  "name": "Royal Bank of Canada",
+  "sources": [
+    {
+      "document": "Royal Bank of Canada Annual Report 2025",
+      "url": "https://www.rbc.com/investor-relations/_assets-custom/pdf/ar_2025_e.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "a0e79381aea04b357ced6ed112c524ef102516631f62fe8860e2e6d0fbcfaecc"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended October 31, 2025",
+      "where": "PDF p. 24",
+      "source": 0
+    },
+    {
+      "text": "year ended October 31, 2024",
+      "where": "PDF p. 82",
+      "source": 0
+    },
+    {
+      "text": "year ended October 31, 2023",
+      "where": "PDF p. 244",
+      "source": 0
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "ANSA McAL",
+  "documents": [
+    {
+      "document": "ANSA McAL Year End 2024 Press Release",
+      "url": "https://ansamcal.com/wp-content/uploads/2025/03/ANSA-McAL-Press-Release-YE-2024-signed.pdf",
+      "years": [
+        "YEAR ENDED 31 DECEMBER 2024"
+      ]
+    },
+    {
+      "document": "ANSA McAL Annual Report 2023",
+      "url": "https://www.ansamcal.com/wp-content/uploads/ar/ANSA_McAL_-_Annual_Report_2023_Spreads.pdf",
+      "years": [
+        "year ended December 31, 2023",
+        "year ended 31 December 2022"
+      ]
+    }
+  ]
+}

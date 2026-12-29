@@ -1,0 +1,32 @@
+{
+  "id": "loblaw",
+  "country": "CA",
+  "adapter": "document",
+  "key": "",
+  "name": "Loblaw Companies Limited",
+  "sources": [
+    {
+      "document": "Loblaw Companies Limited 2024 Annual Report",
+      "url": "https://dis-prod.assetful.loblaw.ca/content/dam/loblaw-companies-limited/creative-assets/loblaw-ca/investor-relations-reports/annual/2024/LCL_2024_AR.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "be5b4a710680d87ac313d229bf1c662f227744046803e2b18fedb6fcd8b6bcf7"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 28, 2024",
+      "where": "PDF p. 21",
+      "source": 0
+    },
+    {
+      "text": "year ended December 30, 2023",
+      "where": "PDF p. 21",
+      "source": 0
+    }
+  ],
+  "rule": {
+    "text": "Fiscal Year The fiscal year of the Company ends on the Saturday closest to December 31",
+    "where": "PDF p. 99",
+    "source": 0
+  }
+}

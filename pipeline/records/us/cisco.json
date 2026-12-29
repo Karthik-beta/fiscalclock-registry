@@ -1,0 +1,32 @@
+{
+  "id": "cisco",
+  "country": "US",
+  "adapter": "document",
+  "key": "",
+  "name": "Cisco",
+  "sources": [
+    {
+      "document": "Cisco 2025 Annual Report",
+      "url": "https://investor.cisco.com/files/doc_financials/2025/ar/2025-Cisco-Full-Annual-Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "00a143fec74af7187a53e2e2dd492d9bddfb8fb3a2aafd376eb2b547b843d701"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ending July 26, 2025",
+      "where": "PDF p. 7",
+      "source": 0
+    },
+    {
+      "text": "year ended July 27, 2024",
+      "where": "PDF p. 54",
+      "source": 0
+    }
+  ],
+  "rule": {
+    "text": "is the 52 or 53 weeks ending on the last Saturday in July",
+    "where": "PDF p. 79",
+    "source": 0
+  }
+}

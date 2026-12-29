@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "walmart",
+  "name": "Walmart Inc.",
+  "evidence": "rule_quoted",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 2,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Walmart 2025 Annual Report",
+      "url": "https://stock.walmart.com/_assets/_cd0ce4e53d14436b9cf8ed15e0eb1c62/walmart/db/950/9949/annual_report/Walmart+2025+Annual+Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "c730ff07b5b06c59551ac77eaef76ddc3d78f7e469332fa1dc9f53eb5bc2dbc0",
+      "quotes": [
+        {
+          "text": "Our fiscal year ends on January 31",
+          "where": "PDF p. 8"
+        },
+        {
+          "text": "year ended January 31, 2025",
+          "where": "PDF p. 3"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-01-31",
+      "source": 0,
+      "where": "PDF p. 3"
+    }
+  ],
+  "validity": null,
+  "independently_reviewed_by": null
+}

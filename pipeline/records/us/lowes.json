@@ -1,0 +1,32 @@
+{
+  "id": "lowes",
+  "country": "US",
+  "adapter": "document",
+  "key": "",
+  "name": "Lowe’s Companies, Inc.",
+  "sources": [
+    {
+      "document": "Lowe's 2024 Annual Report",
+      "url": "https://corporate.lowes.com/sites/lowes-corp/files/2025-04/Lowes_2024_Annual_Report_Website.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "cab85ba70148f30925f4ef01a7fdd77f1ea51394d4774ef3821e28b259fdc94a"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended January 31, 2025",
+      "where": "PDF p. 12",
+      "source": 0
+    },
+    {
+      "text": "years ended February 2, 2024",
+      "where": "PDF p. 40",
+      "source": 0
+    }
+  ],
+  "rule": {
+    "text": "Fiscal Year - The Company’s fiscal year ends on the Friday nearest the end of January",
+    "where": "PDF p. 56",
+    "source": 0
+  }
+}

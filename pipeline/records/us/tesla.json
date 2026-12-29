@@ -1,0 +1,32 @@
+{
+  "id": "tesla",
+  "country": "US",
+  "adapter": "document",
+  "key": "",
+  "name": "Tesla, Inc.",
+  "sources": [
+    {
+      "document": "Tesla 2024 Form 10-K",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828025003063/tsla-20241231-gen.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "2957d89daa2066035df5cf56f3586dd3c25a20a8e366fcf4da866e7e48c1a504"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 40",
+      "source": 0
+    },
+    {
+      "text": "Year Ended December 31, 2022",
+      "where": "PDF p. 52",
+      "source": 0
+    }
+  ]
+}

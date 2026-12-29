@@ -1,0 +1,32 @@
+{
+  "id": "cemex",
+  "country": "MX",
+  "adapter": "document",
+  "key": "",
+  "name": "Cemex",
+  "sources": [
+    {
+      "document": "Cemex Form 20-F 2024",
+      "url": "https://www.cemex.com/documents/d/cemex/cemex-20-f-2024-eng",
+      "retrieved": "2026-12-29",
+      "sha256": "ac1bf1c9b34c47b0d736bed2c00998c57fb532b69515175f5e486462297081b4"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023",
+      "where": "PDF p. 4",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2022",
+      "where": "PDF p. 4",
+      "source": 0
+    }
+  ]
+}

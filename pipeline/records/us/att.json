@@ -1,0 +1,32 @@
+{
+  "id": "att",
+  "country": "US",
+  "adapter": "document",
+  "key": "",
+  "name": "AT&T Inc.",
+  "sources": [
+    {
+      "document": "AT&T 2024 Form 10-K",
+      "url": "https://investors.att.com/~/media/Files/A/ATT-IR-V2/financial-reports/t-2024-12-31-10k-final.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "f4cbe50ee4fdcc5e5480310378fc3600c98c27a4988a2b727023a665d6f361c6"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 22",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2022",
+      "where": "PDF p. 56",
+      "source": 0
+    }
+  ]
+}

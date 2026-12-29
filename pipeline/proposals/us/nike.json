@@ -1,0 +1,14 @@
+{
+  "name": "NIKE, Inc.",
+  "documents": [
+    {
+      "document": "NIKE, Inc. Form 10-K for fiscal 2025",
+      "url": "https://investors.nike.com/_assets/_2bc84a37499d61bfe3b55afa96e601f5/nike/db/950/9330/annual_report/Nike-Inc-2025_10K+.pdf",
+      "rule": "Any references to other fiscal years refer to a fiscal year ending on May 31 of that year",
+      "years": [
+        "YEAR ENDED MAY 31, 2025",
+        "year ended May 31, 2024"
+      ]
+    }
+  ]
+}

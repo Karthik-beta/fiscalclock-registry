@@ -1,0 +1,32 @@
+{
+  "id": "oracle",
+  "country": "US",
+  "adapter": "document",
+  "key": "",
+  "name": "Oracle Corporation",
+  "sources": [
+    {
+      "document": "Oracle Fiscal Year 2025 Form 10-K",
+      "url": "https://s23.q4cdn.com/440135859/files/doc_downloads/proxy-voting-material/2025/09/Oracle-2025-10-K-PDF-Final-9-26-25.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "ba355951a779c6f1335e598b68ce9929616d8f5738477287ca5a85c5b190c772"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended May 31, 2025",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended May 31, 2024",
+      "where": "PDF p. 38",
+      "source": 0
+    },
+    {
+      "text": "Year Ended May 31, 2023",
+      "where": "PDF p. 66",
+      "source": 0
+    }
+  ]
+}

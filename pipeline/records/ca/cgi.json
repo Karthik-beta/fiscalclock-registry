@@ -1,0 +1,32 @@
+{
+  "id": "cgi",
+  "country": "CA",
+  "adapter": "document",
+  "key": "",
+  "name": "CGI Inc.",
+  "sources": [
+    {
+      "document": "CGI Consolidated Financial Statements fiscal 2025",
+      "url": "https://www.cgi.com/sites/default/files/2025-12/cgi-q4-2025-fs-en.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "e8128520b903c1f2696116388839ca925d6c33db86110c8f1637a30bac33f24c"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended September 30, 2025",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended September 30, 2024",
+      "where": "PDF p. 39",
+      "source": 0
+    },
+    {
+      "text": "year ended September 30, 2023",
+      "where": "PDF p. 50",
+      "source": 0
+    }
+  ]
+}

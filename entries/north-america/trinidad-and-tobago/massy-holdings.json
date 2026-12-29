@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "massy-holdings",
+  "name": "Massy Holdings Ltd.",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 10,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Massy Annual Report 2025",
+      "url": "https://massygroup.com/download/2556",
+      "retrieved": "2026-12-29",
+      "sha256": "9153ab41255204df9c82255f4e80cadb7cb26e12435a100edd36d6ff00dffbf4",
+      "quotes": [
+        {
+          "text": "year ended September 30, 2025",
+          "where": "PDF p. 4"
+        },
+        {
+          "text": "year ended September 30, 2024",
+          "where": "PDF p. 130"
+        }
+      ]
+    },
+    {
+      "document": "Massy Annual Report 2024",
+      "url": "https://massygroup.com/download/2307",
+      "retrieved": "2026-12-29",
+      "sha256": "13528f5b9fc62649c3dd4692328d85122e7a2b4681e17e7e1c0e2f506859cb95",
+      "quotes": [
+        {
+          "text": "year ended September 30, 2024",
+          "where": "PDF p. 3"
+        },
+        {
+          "text": "year ended September 30, 2023",
+          "where": "PDF p. 139"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-09-30",
+      "source": 0,
+      "where": "PDF p. 4"
+    },
+    {
+      "level": "year",
+      "end": "2024-09-30",
+      "source": 0,
+      "where": "PDF p. 130"
+    },
+    {
+      "level": "year",
+      "end": "2023-09-30",
+      "source": 1,
+      "where": "PDF p. 139"
+    }
+  ],
+  "validity": {
+    "from": "2023-09-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

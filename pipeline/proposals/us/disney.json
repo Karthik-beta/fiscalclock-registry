@@ -1,0 +1,14 @@
+{
+  "name": "The Walt Disney Company",
+  "documents": [
+    {
+      "document": "The Walt Disney Company Fiscal Year 2024 Annual Financial Report",
+      "url": "https://thewaltdisneycompany.com/app/uploads/2025/01/2024-Annual-Report.pdf",
+      "rule": "The Company’s fiscal year ends on the Saturday closest to September 30",
+      "years": [
+        "year ended September 28, 2024",
+        "year ended September 30, 2023"
+      ]
+    }
+  ]
+}

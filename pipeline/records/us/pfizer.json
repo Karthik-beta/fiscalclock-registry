@@ -1,0 +1,32 @@
+{
+  "id": "pfizer",
+  "country": "US",
+  "adapter": "document",
+  "key": "",
+  "name": "Pfizer Inc.",
+  "sources": [
+    {
+      "document": "Pfizer Inc. 2024 Form 10-K",
+      "url": "https://s206.q4cdn.com/795948973/files/doc_financials/2024/q4/10K_Final.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "152c8fe1e5a40805949e1519abb979b086c0268d85cd1c3ed05b64d78acc75bc"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 3",
+      "source": 0
+    },
+    {
+      "text": "Year Ended December 31, 2022",
+      "where": "PDF p. 51",
+      "source": 0
+    }
+  ]
+}

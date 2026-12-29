@@ -1,0 +1,32 @@
+{
+  "id": "fedex",
+  "country": "US",
+  "adapter": "document",
+  "key": "",
+  "name": "FedEx",
+  "sources": [
+    {
+      "document": "FedEx Annual Report 2025",
+      "url": "https://s21.q4cdn.com/665674268/files/doc_financials/2025/ar/Annual-Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "a03f5903fef846cdb9c5914b2fa1c8536b26fcc9f3d843e2e78c55104baee626"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended May 31, 2025",
+      "where": "PDF p. 5",
+      "source": 0
+    },
+    {
+      "text": "year ended May 31, 2024",
+      "where": "PDF p. 51",
+      "source": 0
+    },
+    {
+      "text": "Years ended May 31, 2023",
+      "where": "PDF p. 85",
+      "source": 0
+    }
+  ]
+}

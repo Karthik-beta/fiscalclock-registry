@@ -1,0 +1,14 @@
+{
+  "name": "Cisco",
+  "documents": [
+    {
+      "document": "Cisco 2025 Annual Report",
+      "url": "https://investor.cisco.com/files/doc_financials/2025/ar/2025-Cisco-Full-Annual-Report.pdf",
+      "rule": "is the 52 or 53 weeks ending on the last Saturday in July",
+      "years": [
+        "year ending July 26, 2025",
+        "year ended July 27, 2024"
+      ]
+    }
+  ]
+}

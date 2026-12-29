@@ -1,0 +1,32 @@
+{
+  "id": "tc-energy",
+  "country": "CA",
+  "adapter": "document",
+  "key": "",
+  "name": "TC Energy",
+  "sources": [
+    {
+      "document": "TC Energy 2024 Annual Report",
+      "url": "https://www.tcenergy.com/siteassets/pdfs/investors/reports-and-filings/annual-and-quarterly-reports/2024/tce-2024-annual-report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "c2f23d327c6881d7382e09eb43c308db560596a794eb0c414378fec272dd5192"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 11",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 100",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2024, 2023 and 2022",
+      "where": "PDF p. 179",
+      "source": 0
+    }
+  ]
+}
