@@ -1,0 +1,43 @@
+{
+  "id": "mol-group",
+  "country": "HU",
+  "adapter": "esef",
+  "key": "213800R83KX5FQFGXS67",
+  "name": "MOL MAGYAR OLAJ- ÉS GÁZIPARI NYILVÁNOSAN MŰKÖDŐ RÉSZVÉNYTÁRSASÁG",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800R83KX5FQFGXS67-2025-12-31-ESEF-HU-0",
+      "url": "https://filings.xbrl.org/213800R83KX5FQFGXS67/2025-12-31/ESEF/HU/0/213800R83KX5FQFGXS67-2025-12-31-1-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "ec4e967b5011742a501fdb5e35035af8439b2e1809278c20828e2878efe04832"
+    },
+    {
+      "document": "Annual report in ESEF format, 213800R83KX5FQFGXS67-2024-12-31-ESEF-HU-0",
+      "url": "https://filings.xbrl.org/213800R83KX5FQFGXS67/2024-12-31/ESEF/HU/0/213800R83KX5FQFGXS67-2024-12-31-0-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "606bd0c985e34e007e40bd8883824738436b5455de992d6ea8880dc28e5bd44b"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "leonardo",
+  "name": "LEONARDO - SOCIETA' PER AZIONI",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900X4EEX1U9LN3U39-2024-12-31-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/529900X4EEX1U9LN3U39/2024-12-31/ESEF/IT/0/529900X4EEX1U9LN3U39-2024-12-31-0-it.json",
+      "retrieved": "2026-12-29",
+      "sha256": "37a5a3e892160d71b1d17f634449f24cea9a3d020c605cecee373a959a92cc34",
+      "quotes": [
+        {
+          "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    },
+    {
+      "document": "Annual report in ESEF format, 529900X4EEX1U9LN3U39-2023-12-31-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/529900X4EEX1U9LN3U39/2023-12-31/ESEF/IT/0/529900X4EEX1U9LN3U39-2023-12-31-it.json",
+      "retrieved": "2026-12-29",
+      "sha256": "b878bedc8a787fa8d309f0a71168cd3e93edc5efe946e9b41d089524b55ee43d",
+      "quotes": [
+        {
+          "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2023-01-01",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2022-01-01",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    }
+  ],
+  "validity": {
+    "from": "2022-01-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

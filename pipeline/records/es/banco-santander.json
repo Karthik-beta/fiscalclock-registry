@@ -1,0 +1,32 @@
+{
+  "id": "banco-santander",
+  "country": "ES",
+  "adapter": "esef",
+  "key": "5493006QMFDDMYWIAM13",
+  "name": "BANCO SANTANDER S.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5493006QMFDDMYWIAM13-2025-12-31-ESEF-ES-0",
+      "url": "https://filings.xbrl.org/5493006QMFDDMYWIAM13/2025-12-31/ESEF/ES/0/5493006QMFDDMYWIAM13-2025-12-31-1-es.json",
+      "retrieved": "2026-12-29",
+      "sha256": "8b221b598d32daca5c2a191ceeb399c30ebe4f3f8b597c4bdc3d850f859ef4b2"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

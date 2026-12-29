@@ -1,0 +1,43 @@
+{
+  "id": "go",
+  "country": "MT",
+  "adapter": "esef",
+  "key": "213800V8BKIBDZ1U5X47",
+  "name": "GO P.L.C.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800V8BKIBDZ1U5X47-2025-12-31-ESEF-MT-0",
+      "url": "https://filings.xbrl.org/213800V8BKIBDZ1U5X47/2025-12-31/ESEF/MT/0/213800V8BKIBDZ1U5X47-2025-12-31-1-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "07fa919f667990dd818bd4e8082332076b7fbd3da18e3190133bb5d96192e49f"
+    },
+    {
+      "document": "Annual report in ESEF format, 213800V8BKIBDZ1U5X47-2024-12-31-ESEF-MT-0",
+      "url": "https://filings.xbrl.org/213800V8BKIBDZ1U5X47/2024-12-31/ESEF/MT/0/GPLC_20241231_CON_AFR_213800V8BKIBDZ1U5X47.json",
+      "retrieved": "2026-12-29",
+      "sha256": "51e3851ad9a75fb268cf809e2a27ed4584c91f77e1ac311362b80a259ce7ecd9"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "iberdrola",
+  "country": "ES",
+  "adapter": "esef",
+  "key": "5QK37QC7NWOJ8D7WVQ45",
+  "name": "IBERDROLA SA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5QK37QC7NWOJ8D7WVQ45-2025-12-31-ESEF-ES-0",
+      "url": "https://filings.xbrl.org/5QK37QC7NWOJ8D7WVQ45/2025-12-31/ESEF/ES/0/5QK37QC7NWOJ8D7WVQ45-2025-12-31-1-es.json",
+      "retrieved": "2026-12-29",
+      "sha256": "d03b977b5cf44ff92c784bb4f4469b2842e92bb6764dd04e5d1837853a3a3900"
+    },
+    {
+      "document": "Annual report in ESEF format, 5QK37QC7NWOJ8D7WVQ45-2024-12-31-ESEF-ES-0",
+      "url": "https://filings.xbrl.org/5QK37QC7NWOJ8D7WVQ45/2024-12-31/ESEF/ES/0/5QK37QC7NWOJ8D7WVQ45-20241231-es.json",
+      "retrieved": "2026-12-29",
+      "sha256": "1501dc81c0b991a831d4eed377aca34e93ebb7ef0e6a166cf8968a6e143e48c8"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

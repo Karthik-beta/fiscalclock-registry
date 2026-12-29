@@ -1,0 +1,43 @@
+{
+  "id": "slovenska-sporitelna",
+  "country": "SK",
+  "adapter": "esef",
+  "key": "549300S2T3FWVVXWJI89",
+  "name": "Slovenská sporiteľňa, a.s.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300S2T3FWVVXWJI89-2025-12-31-ESEF-SK-0",
+      "url": "https://filings.xbrl.org/549300S2T3FWVVXWJI89/2025-12-31/ESEF/SK/0/slsp-2025-12-31-1-sk.json",
+      "retrieved": "2026-12-29",
+      "sha256": "5efb193b933b12d76e4a220f5daea64f8128f09ec0cef433e251a52afe4224c3"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300S2T3FWVVXWJI89-2024-12-31-ESEF-SK-0",
+      "url": "https://filings.xbrl.org/549300S2T3FWVVXWJI89/2024-12-31/ESEF/SK/0/549300S2T3FWVVXWJI89-2024-12-31-0-sk.json",
+      "retrieved": "2026-12-29",
+      "sha256": "0ff6bb5dbb7f64fd3d8a4e0b5827c54329052a66e6e5fd7de06dbc17a9b34c8b"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

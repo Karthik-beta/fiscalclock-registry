@@ -1,0 +1,43 @@
+{
+  "id": "jumbo-greece",
+  "country": "GR",
+  "adapter": "esef",
+  "key": "549300TGIVUUMY40MZ05",
+  "name": "JUMBO ΑΝΩΝΥΜΗ ΕΜΠΟΡΙΚΗ ΕΤΑΙΡΕΙΑ",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300TGIVUUMY40MZ05-2025-12-31-ESEF-GR-0",
+      "url": "https://filings.xbrl.org/549300TGIVUUMY40MZ05/2025-12-31/ESEF/GR/0/549300TGIVUUMY40MZ05-2025-12-31-1-el.json",
+      "retrieved": "2026-12-29",
+      "sha256": "f4def903446855f66df3fdccc644ed02236d76b5c954504829fc89609a0ec3a3"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300TGIVUUMY40MZ05-2024-12-31-ESEF-GR-0",
+      "url": "https://filings.xbrl.org/549300TGIVUUMY40MZ05/2024-12-31/ESEF/GR/0/549300TGIVUUMY40MZ05-2024-12-31-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "302be422505b0cfa6f7414ea751561dadfa7439fdde6f34a40d2a8b744c0560b"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

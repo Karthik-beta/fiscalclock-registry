@@ -1,0 +1,43 @@
+{
+  "id": "podravka",
+  "country": "HR",
+  "adapter": "esef",
+  "key": "549300TMC6BYESPQ7W85",
+  "name": "PODRAVKA prehrambena industrija, d.d.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300TMC6BYESPQ7W85-2024-12-31-ESEF-HR-0",
+      "url": "https://filings.xbrl.org/549300TMC6BYESPQ7W85/2024-12-31/ESEF/HR/0/PodravkaGroup-2024-12-31-0-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "3ddf4d1c4ca00b9bc7a9d13a9bc9a02db3acefecfa99da1212a85c629dad814d"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300TMC6BYESPQ7W85-2022-12-31-ESEF-HR-0",
+      "url": "https://filings.xbrl.org/549300TMC6BYESPQ7W85/2022-12-31/ESEF/HR/0/FS-101%20FS%20Podravka%20d.d.%2031.12.2022_%20HRV_with%20GI_v10.json",
+      "retrieved": "2026-12-29",
+      "sha256": "494b481b5dfa5f1774aefbd76a50777e02bfd93043a1d298760a0a53a40b45d1"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

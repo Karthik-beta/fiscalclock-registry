@@ -1,0 +1,63 @@
+{
+  "id": "jeronimo-martins",
+  "country": "PT",
+  "adapter": "esef",
+  "key": "259400A8SZP10GB5IB19",
+  "name": "JERÓNIMO MARTINS SGPS SA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 259400A8SZP10GB5IB19-2025-12-31-ESEF-PT-0",
+      "url": "https://filings.xbrl.org/259400A8SZP10GB5IB19/2025-12-31/ESEF/PT/0/000320-2025-12-31.json",
+      "retrieved": "2026-12-29",
+      "sha256": "c06b10ce62475cbdf39eb6a56701fb756a0821c8994ae684b573dffe8831694f"
+    },
+    {
+      "document": "Annual report in ESEF format, 259400A8SZP10GB5IB19-2024-12-31-ESEF-PT-0",
+      "url": "https://filings.xbrl.org/259400A8SZP10GB5IB19/2024-12-31/ESEF/PT/0/000320-2024-12-31.json",
+      "retrieved": "2026-12-29",
+      "sha256": "fd8ee258f39a954278ab8004ed14885a94be533e6ab05f9486d74e6ffb233ca7"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-10-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-10-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-10-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-10-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

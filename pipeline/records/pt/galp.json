@@ -1,0 +1,43 @@
+{
+  "id": "galp",
+  "country": "PT",
+  "adapter": "esef",
+  "key": "2138003319Y7NM75FG53",
+  "name": "Galp Energia, SGPS, S.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 2138003319Y7NM75FG53-2025-12-31-ESEF-PT-0",
+      "url": "https://filings.xbrl.org/2138003319Y7NM75FG53/2025-12-31/ESEF/PT/0/023179-2025-12-31.json",
+      "retrieved": "2026-12-29",
+      "sha256": "95f17b9cac014d8d5e26b81806088dd07494fe92b322f033f6154793ddb25149"
+    },
+    {
+      "document": "Annual report in ESEF format, 2138003319Y7NM75FG53-2024-12-31-ESEF-PT-0",
+      "url": "https://filings.xbrl.org/2138003319Y7NM75FG53/2024-12-31/ESEF/PT/0/023179-2024-12-31.json",
+      "retrieved": "2026-12-29",
+      "sha256": "722353e306d1665e75b4d72feefecf36e368420fe13f1023c74353b4b5e205b7"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

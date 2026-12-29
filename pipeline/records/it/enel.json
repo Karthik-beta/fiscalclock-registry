@@ -1,0 +1,43 @@
+{
+  "id": "enel",
+  "country": "IT",
+  "adapter": "esef",
+  "key": "WOCMU6HCI0OJWNPRZS33",
+  "name": "ENEL - SPA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, WOCMU6HCI0OJWNPRZS33-2024-12-31-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/WOCMU6HCI0OJWNPRZS33/2024-12-31/ESEF/IT/0/WOCMU6HCI0OJWNPRZS33-2024-12-31-0-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "da1dcf9f200cd0c003c9806bbbf4411f3574b2a40ba86713e2a2bfb219d89641"
+    },
+    {
+      "document": "Annual report in ESEF format, WOCMU6HCI0OJWNPRZS33-2023-12-31-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/WOCMU6HCI0OJWNPRZS33/2023-12-31/ESEF/IT/0/WOCMU6HCI0OJWNPRZS33-2023-12-31-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "a335ac1f31fa81afa87dfe26bd84d985795f094344200c34bbab151f59c11c6c"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

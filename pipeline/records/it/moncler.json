@@ -1,0 +1,43 @@
+{
+  "id": "moncler",
+  "country": "IT",
+  "adapter": "esef",
+  "key": "815600EBD7FB00525B20",
+  "name": "MONCLER S.P.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 815600EBD7FB00525B20-2025-12-31-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/815600EBD7FB00525B20/2025-12-31/ESEF/IT/0/moncler-2025-12-31-0-IT.json",
+      "retrieved": "2026-12-29",
+      "sha256": "406cf33db15de0430dc8647e385fd8b0e92192a99d61ce3349a023a0c42ab23f"
+    },
+    {
+      "document": "Annual report in ESEF format, 815600EBD7FB00525B20-2024-12-31-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/815600EBD7FB00525B20/2024-12-31/ESEF/IT/0/moncler-2024-12-31-0-IT.json",
+      "retrieved": "2026-12-29",
+      "sha256": "68912fe4a92391aa2959999260a520229e00a076a3516be467f721b8aee44ea9"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

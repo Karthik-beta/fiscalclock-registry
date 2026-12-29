@@ -1,0 +1,43 @@
+{
+  "id": "orlen",
+  "country": "PL",
+  "adapter": "esef",
+  "key": "259400VVMM70CQREJT74",
+  "name": "ORLEN SPÓŁKA AKCYJNA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 259400VVMM70CQREJT74-2023-12-31-ESEF-PL-0",
+      "url": "https://filings.xbrl.org/259400VVMM70CQREJT74/2023-12-31/ESEF/PL/0/orlen-2023-12-31-pl.json",
+      "retrieved": "2026-12-29",
+      "sha256": "4696cc319145594cc34d939e71908bbde49c77e17ef40cd8c16ed76b60c6dc2e"
+    },
+    {
+      "document": "Annual report in ESEF format, 259400VVMM70CQREJT74-2022-12-31-ESEF-PL-0",
+      "url": "https://filings.xbrl.org/259400VVMM70CQREJT74/2022-12-31/ESEF/PL/0/259400VVMM70CQREJT74-2022-12-31-pl.json",
+      "retrieved": "2026-12-29",
+      "sha256": "7fd7397215902e5e8c7376dea3a77e2e411f2aa572dcac40f3fc62869ff73a82"
+    }
+  ],
+  "years": [
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}
