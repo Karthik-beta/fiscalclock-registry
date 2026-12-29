@@ -84,11 +84,25 @@ def numeric_date(text, year_end):
 
 def parse_quoted_year(text):
     """Every dated year in a quoted sentence, as (start, end, weeks); start and weeks may be None."""
-    day = rf"(?:(\d{{1,2}})(?:st|nd|rd|th)? {MONTH}|{MONTH} (\d{{1,2}})),? (\d{{4}})"
+    day_month = rf"(?:(\d{{1,2}})(?:st|nd|rd|th)? {MONTH}|{MONTH} (\d{{1,2}}))"
+    day = rf"{day_month},? (\d{{4}})"
     found = []
-    for m in re.finditer(rf"(?:(5[23])[- ]weeks? (?:period )?|years? )(?:and )?(?:ended|ending|to) (?:on )?{day}", text, re.I):
-        weeks, d1, m1, m2, d2, year = m.groups()
-        found.append((None, date(int(year), month_number(m1 or m2), int(d1 or d2)), weeks and int(weeks)))
+    for m in re.finditer(rf"(?:(5[23])[- ]weeks? (?:period )?|years? )(?:and )?(?:ended|ending|to) (?:on )?{day}((?:,? (?:and )?\d{{4}}\b)*)", text, re.I):
+        weeks, d1, m1, m2, d2, year, more = m.groups()
+        end = date(int(year), month_number(m1 or m2), int(d1 or d2))
+        found.append((None, end, weeks and int(weeks)))
+        for other in map(int, re.findall(r"\d{4}", more)):  # "years ended December 31, 2024, 2023 and 2022"
+            if m[0][:5].lower() != "years" or end.year - other != 1 or (end.month, end.day) == (2, 29):
+                break
+            end = end.replace(year=other)
+            found.append((None, end, None))
+    for m in re.finditer(rf"\byear from {day_month}(?:,? (\d{{4}}))? to {day}", text, re.I):
+        d1, m1, m2, d2, y1, d3, m3, m4, d4, y2 = m.groups()
+        start = date(int(y1 or y2), month_number(m1 or m2), int(d1 or d2))
+        end = date(int(y2), month_number(m3 or m4), int(d3 or d4))
+        if not twelve_months(start, end):
+            raise Reject(f"not_a_year: {text!r}")
+        found.append((start, end, None))
     number = r"\d{2}[-/.]\d{2}[-/.]\d{4}"
     for m in re.finditer(rf"\byear .*?\b({number})(?: (?:to |[-–] )?({number}))?", text, re.I):
         end = numeric_date(m[2] or m[1], True)
@@ -488,8 +502,8 @@ def print_quotes(url):
     for _, text in pages[:2]:
         print(f"     {text[:200]!r}")
     patterns = {
-        "rule": (parse_rule, rf"[^.;:\n]{{0,80}}(?:\blast {WEEKDAY} (?:in|of) {MONTH}|{WEEKDAY} (?:that is )?(?:nearest|closest)|\byear (?:ends|ending) (?:on )?(?:\d+ {MONTH}|{MONTH} \d+))[^.;:\n]{{0,60}}"),
-        "years": (parse_quoted_year, rf"(?:5[23][- ]weeks? (?:period )?|\byears? )(?:ended|ending) (?:on )?(?:\d{{1,2}}(?:st|nd|rd|th)? {MONTH}|{MONTH} \d{{1,2}}),? \d{{4}}"),
+        "rule": (parse_rule, rf"[^.;:\n]{{0,80}}(?:\blast {WEEKDAY} (?:in|of) {MONTH}|{WEEKDAY} (?:that is )?(?:nearest|closest)|\byear from \w+ \w+ to|\byear (?:ends|ending) (?:on )?(?:\d+ {MONTH}|{MONTH} \d+))[^.;:\n]{{0,60}}"),
+        "years": (parse_quoted_year, rf"(?:5[23][- ]weeks? (?:period )?|\byears? )(?:ended|ending) (?:on )?(?:\d{{1,2}}(?:st|nd|rd|th)? {MONTH}|{MONTH} \d{{1,2}}),? \d{{4}}(?:,? (?:and )?\d{{4}}\b)*|\byear from [\w, ]{{5,20}} to [\w, ]{{5,20}}\d{{4}}"),
     }
     for kind, (read, pattern) in patterns.items():
         seen = {}
