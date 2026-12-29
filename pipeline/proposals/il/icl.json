@@ -1,0 +1,21 @@
+{
+  "name": "ICL Group",
+  "documents": [
+    {
+      "document": "ICL fourth quarter and full year 2024 results",
+      "url": "https://s205.q4cdn.com/697440571/files/doc_events/2025/4Q-24-Earnings-Release-and-6K-FINAL-1.pdf",
+      "years": [
+        "year ended December 31, 2024",
+        "year ended December 31, 2023"
+      ]
+    },
+    {
+      "document": "ICL fourth quarter and full year 2023 results",
+      "url": "https://s205.q4cdn.com/697440571/files/doc_financials/2023/q4/ICL-4Q-23-6K-FINAL.pdf",
+      "years": [
+        "year ended December 31, 2023",
+        "year ended December 31, 2022"
+      ]
+    }
+  ]
+}

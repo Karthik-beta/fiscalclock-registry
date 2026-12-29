@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "fatima-fertilizer",
+  "name": "Fatima Fertilizer Company Limited",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual Report 2025",
+      "url": "https://www.fatima-group.com/wp-content/uploads/2026/03/Annual-Report-2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "96aec578476319361877cd5f116d60a117ee61eee8cbab6f64f2accbfef9fd37",
+      "quotes": [
+        {
+          "text": "year ended December 31, 2025",
+          "where": "PDF p. 40"
+        },
+        {
+          "text": "year ended December 31, 2024",
+          "where": "PDF p. 200"
+        },
+        {
+          "text": "year ended December 31, 2023",
+          "where": "PDF p. 200"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 40"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 200"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 200"
+    }
+  ],
+  "validity": {
+    "from": "2023-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

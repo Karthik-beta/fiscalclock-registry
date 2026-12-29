@@ -1,0 +1,32 @@
+{
+  "id": "fatima-fertilizer",
+  "country": "PK",
+  "adapter": "document",
+  "key": "",
+  "name": "Fatima Fertilizer Company Limited",
+  "sources": [
+    {
+      "document": "Annual Report 2025",
+      "url": "https://www.fatima-group.com/wp-content/uploads/2026/03/Annual-Report-2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "96aec578476319361877cd5f116d60a117ee61eee8cbab6f64f2accbfef9fd37"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2025",
+      "where": "PDF p. 40",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 200",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 200",
+      "source": 0
+    }
+  ]
+}

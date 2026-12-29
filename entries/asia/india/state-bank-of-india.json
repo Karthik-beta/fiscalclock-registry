@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "state-bank-of-india",
+  "name": "State Bank of India",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual Report 2024-25, Directors' Report",
+      "url": "https://bank.sbi/corporate/SBIAR2425/pdf/SBI-AR-2025-Director%20Report-.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "dc9da6861d2d168d07dcd39ce68e91214155812808a91b765f66168577176cda",
+      "quotes": [
+        {
+          "text": "year ended March 31, 2025",
+          "where": "PDF p. 4"
+        }
+      ]
+    },
+    {
+      "document": "Standalone Financial Statements 2023-24",
+      "url": "https://sbi.co.in/corporate/SBIAR2324/pdf/standalone.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "5c641a29f6931af0ab3e08b148364cbc7b492e82f1b4a19f3917eabb87c093a2",
+      "quotes": [
+        {
+          "text": "year ended 31st March 2024",
+          "where": "PDF p. 9"
+        },
+        {
+          "text": "Year ended on 31st March 2023",
+          "where": "PDF p. 41"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-03-31",
+      "source": 0,
+      "where": "PDF p. 4"
+    },
+    {
+      "level": "year",
+      "end": "2024-03-31",
+      "source": 1,
+      "where": "PDF p. 9"
+    },
+    {
+      "level": "year",
+      "end": "2023-03-31",
+      "source": 1,
+      "where": "PDF p. 41"
+    }
+  ],
+  "validity": {
+    "from": "2023-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

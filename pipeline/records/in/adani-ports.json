@@ -1,0 +1,32 @@
+{
+  "id": "adani-ports",
+  "country": "IN",
+  "adapter": "document",
+  "key": "",
+  "name": "Adani Ports and Special Economic Zone Limited",
+  "sources": [
+    {
+      "document": "Financial Statements 2024-25",
+      "url": "https://connect.adani.com/annual_report/2025/apsez/pdf/Financial-Statements.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "e307bd6dfc2239e6d26e665d1bfbca9cb4226352fd020c551c4310f1d656ffc0"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended March 31, 2025",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2024",
+      "where": "PDF p. 39",
+      "source": 0
+    },
+    {
+      "text": "year ended on March 31, 2023",
+      "where": "PDF p. 52",
+      "source": 0
+    }
+  ]
+}

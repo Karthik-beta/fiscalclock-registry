@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "titan",
+  "name": "Titan Company Limited",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual Report 2025-26",
+      "url": "https://www.titancompany.in/sites/default/files/2026-07/Titan%20AR%202026.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "b570dc2e35f4ea42a31fe441722186fcdf81ff4ab9cf61b90be0fd22e7691c79",
+      "quotes": [
+        {
+          "text": "Year ended 31st March 2026",
+          "where": "PDF p. 108"
+        },
+        {
+          "text": "Year Ended 31st March 2025",
+          "where": "PDF p. 171"
+        }
+      ]
+    },
+    {
+      "document": "Notice of 40th AGM",
+      "url": "https://www.titancompany.in/sites/default/files/2024-06/Noticeof40AGM.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "53e131d40361fa575354ac25000c411b0b7c16f9910367feff3b01a5a5cc8749",
+      "quotes": [
+        {
+          "text": "Year ended 31st March 2024",
+          "where": "PDF p. 2"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-03-31",
+      "source": 0,
+      "where": "PDF p. 108"
+    },
+    {
+      "level": "year",
+      "end": "2025-03-31",
+      "source": 0,
+      "where": "PDF p. 171"
+    },
+    {
+      "level": "year",
+      "end": "2024-03-31",
+      "source": 1,
+      "where": "PDF p. 2"
+    }
+  ],
+  "validity": {
+    "from": "2024-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

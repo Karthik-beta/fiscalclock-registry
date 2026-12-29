@@ -1,0 +1,32 @@
+{
+  "id": "wipro",
+  "country": "IN",
+  "adapter": "document",
+  "key": "",
+  "name": "Wipro Limited",
+  "sources": [
+    {
+      "document": "Form 20-F 2024-25",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/annual-reports/2024-2025/20-f-fy24-25.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "4471d55315c2d4b04ba8aac8f73bc804ce6186be5d44ed7bad8fd604ff2d9630"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended March 31, 2025",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "years ended March 31, 2024",
+      "where": "PDF p. 32",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2023",
+      "where": "PDF p. 32",
+      "source": 0
+    }
+  ]
+}

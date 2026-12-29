@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "kuwait-finance-house",
+  "name": "Kuwait Finance House",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "KFH consolidated financial statements 2024",
+      "url": "https://www.kfh.com/en/reports/kuwait/Financial-Reports/Year-end-financial-statements-2024/document_en/KFH%20Consolidated%20FS%2031%20Dec%202024%20(EN).pdf.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "eedaad8d1917ca36e3f3e30fd61a959a0e098779560581d3d4e749e5c89c6706",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2024",
+          "where": "PDF p. 9"
+        },
+        {
+          "text": "year ended 31 December 2023",
+          "where": "PDF p. 55"
+        }
+      ]
+    },
+    {
+      "document": "KFH Annual Report 2023",
+      "url": "https://www.kfh.com/dam/jcr:42b9d3bd-d33b-4639-ad6a-e18ff0d254d9/KFH%20Annual%20Report%20En%202023.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "8f6f6c0315936268828be7f92a2eca736c8f6920527ed6133be47c205ace681b",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2023",
+          "where": "pp. 96 and 97, PDF p. 50"
+        },
+        {
+          "text": "year ended 31 December 2022",
+          "where": "pp. 96 and 97, PDF p. 50"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 9"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 55"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "pp. 96 and 97, PDF p. 50"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

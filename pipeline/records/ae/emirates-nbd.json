@@ -1,0 +1,27 @@
+{
+  "id": "emirates-nbd",
+  "country": "AE",
+  "adapter": "document",
+  "key": "",
+  "name": "Emirates NBD",
+  "sources": [
+    {
+      "document": "Emirates NBD integrated report financial statements 2024",
+      "url": "https://cdn.emiratesnbd.com/assets/pdf/2024/integrated_report_financial_statements_2024.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "4ca52123beb606ecd9ef71bb73b2cfddd231c3bad2987abff6b058716622e382"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2024",
+      "where": "pp. 6 and 7, PDF p. 5",
+      "source": 0
+    }
+  ],
+  "rule": {
+    "text": "the Group’s accounting year ends on 31 December",
+    "where": "pp. 42 and 43, PDF p. 23",
+    "source": 0
+  }
+}

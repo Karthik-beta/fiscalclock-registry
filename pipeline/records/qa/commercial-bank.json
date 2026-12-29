@@ -1,0 +1,33 @@
+{
+  "id": "commercial-bank",
+  "country": "QA",
+  "adapter": "document",
+  "key": "",
+  "name": "The Commercial Bank (P.S.Q.C.)",
+  "sources": [
+    {
+      "document": "Commercial Bank Annual Report 2025",
+      "url": "https://www.cbq.qa/-/media/project/cbq/cbqwebsite/documents/corporate-affairs/annual-reports-en/cbq-annual-report-2025--en.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "2d8a5e4b6b893eeb33d388c4fedaaab73c1482571427500fd41cf72f4ed1e405"
+    },
+    {
+      "document": "Commercial Bank Annual Report 2023",
+      "url": "https://www.cbq.qa/-/media/project/cbq/cbqwebsite/documents/corporate-affairs/annual-reports-en/cbq-annual-report-2023---en.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "d77e1b1e7edd8708f1a17c0893772c7e28bfd07c1b9f528549e91970ae88707d"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 31 December 2025 and 2024",
+      "where": "PDF p. 146",
+      "source": 0
+    },
+    {
+      "text": "years ended 31 December 2023 and 2022",
+      "where": "PDF p. 180",
+      "source": 1
+    }
+  ]
+}

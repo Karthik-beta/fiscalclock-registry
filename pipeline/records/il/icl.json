@@ -1,0 +1,43 @@
+{
+  "id": "icl",
+  "country": "IL",
+  "adapter": "document",
+  "key": "",
+  "name": "ICL Group",
+  "sources": [
+    {
+      "document": "ICL fourth quarter and full year 2024 results",
+      "url": "https://s205.q4cdn.com/697440571/files/doc_events/2025/4Q-24-Earnings-Release-and-6K-FINAL-1.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "fd2e6b4af9792c63b125f169dc1aa9e6c1212e311e9d21925d4498726a8771a7"
+    },
+    {
+      "document": "ICL fourth quarter and full year 2023 results",
+      "url": "https://s205.q4cdn.com/697440571/files/doc_financials/2023/q4/ICL-4Q-23-6K-FINAL.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "547c13c5251b810df7d18d1d420089d890a7bef20fcd67f23178ac0fba0ea244"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 2",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 22",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 3",
+      "source": 1
+    },
+    {
+      "text": "year ended December 31, 2022",
+      "where": "PDF p. 22",
+      "source": 1
+    }
+  ]
+}

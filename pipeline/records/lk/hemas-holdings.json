@@ -1,0 +1,43 @@
+{
+  "id": "hemas-holdings",
+  "country": "LK",
+  "adapter": "document",
+  "key": "",
+  "name": "Hemas Holdings PLC",
+  "sources": [
+    {
+      "document": "Annual Report 2024-25",
+      "url": "https://hemas.com/assets/downloads/financial-reports/annual-report-2024-2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "63f0242dc91975b6383dfaa3e16ab6fa0f654412147468815b1b77226887dbb9"
+    },
+    {
+      "document": "Annual Report 2025-26",
+      "url": "https://hemas.com/assets/downloads/financial-reports/annual-report-2025-2026.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "49b04021b112f446bf29a82f367c811e88a03f4047ab7c82065881ba88799d78"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ending March 31, 2025",
+      "where": "PDF p. 8",
+      "source": 0
+    },
+    {
+      "text": "year ending March 31, 2024",
+      "where": "PDF p. 8",
+      "source": 0
+    },
+    {
+      "text": "year ending 31st March 2026",
+      "where": "PDF p. 5",
+      "source": 1
+    },
+    {
+      "text": "year ending 31st March 2025",
+      "where": "PDF p. 5",
+      "source": 1
+    }
+  ]
+}

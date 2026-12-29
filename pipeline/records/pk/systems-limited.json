@@ -1,0 +1,32 @@
+{
+  "id": "systems-limited",
+  "country": "PK",
+  "adapter": "document",
+  "key": "",
+  "name": "Systems Limited",
+  "sources": [
+    {
+      "document": "Annual Report 2024",
+      "url": "https://www.systemsltd.com/sites/default/files/2025-04/Annual%20Report-%202024%20-%20Systems%20Limited..pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "3eb598a816f75665bbaa83533060e6406935453a478f01983cac72c9f115b650"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2024",
+      "where": "PDF p. 17",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 21",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2022",
+      "where": "PDF p. 120",
+      "source": 0
+    }
+  ]
+}

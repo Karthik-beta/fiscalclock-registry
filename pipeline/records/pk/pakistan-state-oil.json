@@ -1,0 +1,32 @@
+{
+  "id": "pakistan-state-oil",
+  "country": "PK",
+  "adapter": "document",
+  "key": "",
+  "name": "Pakistan State Oil",
+  "sources": [
+    {
+      "document": "Annual Report 2025",
+      "url": "https://psopk.com/files/financial-reports/annual/2025/PSO-Annual-Report-2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "23b5f3b97afd76122da17dd26a53401106461e2f7eed2738d9b0e61a3738669c"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended June 30, 2025",
+      "where": "PDF p. 11",
+      "source": 0
+    },
+    {
+      "text": "year ending June 30, 2024",
+      "where": "PDF p. 6",
+      "source": 0
+    },
+    {
+      "text": "year ended June 30, 2023",
+      "where": "PDF p. 201",
+      "source": 0
+    }
+  ]
+}

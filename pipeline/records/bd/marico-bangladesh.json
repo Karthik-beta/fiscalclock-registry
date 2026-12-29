@@ -1,0 +1,32 @@
+{
+  "id": "marico-bangladesh",
+  "country": "BD",
+  "adapter": "document",
+  "key": "",
+  "name": "Marico Bangladesh Limited",
+  "sources": [
+    {
+      "document": "Annual Report 2024-25",
+      "url": "https://marico.com/investorspdf/Annual_Report_2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "0c5138bc47f61127515600e4951330a3502e5aec78879feb3901d22b1d25a63b"
+    }
+  ],
+  "years": [
+    {
+      "text": "YEAR ENDED 31 MARCH 2025",
+      "where": "PDF p. 154",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 March 2024",
+      "where": "PDF p. 176",
+      "source": 0
+    }
+  ],
+  "rule": {
+    "text": "The financial period of the Company covers one year from 01 April to 31 March and is followed consistently",
+    "where": "PDF p. 216",
+    "source": 0
+  }
+}

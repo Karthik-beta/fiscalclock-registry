@@ -1,0 +1,32 @@
+{
+  "id": "jsw-steel",
+  "country": "IN",
+  "adapter": "document",
+  "key": "",
+  "name": "JSW Steel Limited",
+  "sources": [
+    {
+      "document": "Standalone Financial Statements 2024-25",
+      "url": "https://www.jswsteel.in/jsw-steel-annual-report-2024-25/pdf/JSW-Steel-Standalone-FS.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "cce271c5934c1ce65a0b509b91ccfcfcb5614f36cd812bb4381094b35d687814"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended March 31, 2025",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 March 2024",
+      "where": "PDF p. 7",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 March 2023",
+      "where": "PDF p. 17",
+      "source": 0
+    }
+  ]
+}

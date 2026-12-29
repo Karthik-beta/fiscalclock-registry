@@ -1,0 +1,32 @@
+{
+  "id": "bajaj-finance",
+  "country": "IN",
+  "adapter": "document",
+  "key": "",
+  "name": "Bajaj Finance Limited",
+  "sources": [
+    {
+      "document": "Standalone Financial Statements 2024-25",
+      "url": "https://www.bajajfinserv.in/finance-digital-annual-report-fy25/bajaj-finance-ltd-ar-2024-25-assets/pdf/standalone-financial-statements.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "2185bc6a6886c2a53c81b40a5e77dc19bf7c635a5db1b763f797c9d392ae51d2"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 March 2025",
+      "where": "PDF p. 7",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 March 2024",
+      "where": "PDF p. 5",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 March 2023",
+      "where": "PDF p. 133",
+      "source": 0
+    }
+  ]
+}

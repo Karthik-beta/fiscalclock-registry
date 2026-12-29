@@ -1,0 +1,38 @@
+{
+  "id": "tata-motors",
+  "country": "IN",
+  "adapter": "document",
+  "key": "",
+  "name": "Tata Motors",
+  "sources": [
+    {
+      "document": "80th Integrated Annual Report 2024-25",
+      "url": "https://www.tatamotors.com/wp-content/uploads/2024/05/tata-motor-IAR-2024-25.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "5e90978857f304a9f08b5eade121e14256756d4c8db0f87cf964f54d512ce360"
+    },
+    {
+      "document": "Financial Statements 2022-23",
+      "url": "https://tatamotors.com/financials/78-ar-html/pdf/Tata-Motors-IR-2022-23-Financial-statements.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "f8ec7ea67cdd68efe4e654b825f65d7eecf02696f2ab872fae6f7da720bb26e5"
+    }
+  ],
+  "years": [
+    {
+      "text": "YEAR ENDED MARCH 31, 2025",
+      "where": "PDF p. 180",
+      "source": 0
+    },
+    {
+      "text": "Year ended Mar 31, 2024",
+      "where": "PDF p. 260",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 March 2023",
+      "where": "PDF p. 5",
+      "source": 1
+    }
+  ]
+}

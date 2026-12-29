@@ -1,0 +1,32 @@
+{
+  "id": "e-and",
+  "country": "AE",
+  "adapter": "document",
+  "key": "",
+  "name": "Emirates Telecommunications Group",
+  "sources": [
+    {
+      "document": "Emirates Telecommunications Group Company consolidated financial statements 2024",
+      "url": "https://www.eand.com/content/dam/eand/assets/docs/financial-quarterly-reports/2024/etisalat-group-financial-report-q4-2024.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "f51940816797a9409e959e259e2df27163f2545700e695894d81bc90e8a3affd"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2024",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 8",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "PDF p. 72",
+      "source": 0
+    }
+  ]
+}

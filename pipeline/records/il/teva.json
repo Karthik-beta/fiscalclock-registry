@@ -1,0 +1,32 @@
+{
+  "id": "teva",
+  "country": "IL",
+  "adapter": "document",
+  "key": "",
+  "name": "Teva Pharmaceutical Industries",
+  "sources": [
+    {
+      "document": "Teva Form 10-K 2025",
+      "url": "https://s24.q4cdn.com/720828402/files/doc_financials/2025/q4/2025-Form-10-K-Bannerless.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "b2eff11153e7adbd7a5364aadbb8ed74ed33bf91c84b3d8695d3301e18d58a29"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2025",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 76",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 124",
+      "source": 0
+    }
+  ]
+}

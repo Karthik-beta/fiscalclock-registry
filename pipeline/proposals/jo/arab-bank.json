@@ -1,0 +1,21 @@
+{
+  "name": "Arab Bank",
+  "documents": [
+    {
+      "document": "Arab Bank Group consolidated financial statements 2024",
+      "url": "https://www.arabbank.jo/docs/default-source/annual-reports-sorted/arab-bank-group-financial-statements-2024.pdf",
+      "years": [
+        "YEAR ENDED DECEMBER 31, 2024",
+        "year ended 31 December 2023"
+      ]
+    },
+    {
+      "document": "Arab Bank Group consolidated financial statements 2023",
+      "url": "https://www.arabbank.jo/docs/default-source/annual-reports-sorted/arab-bank-group-financial-statements-2023.pdf",
+      "years": [
+        "year ended 31 December 2023",
+        "year ended December 31, 2022"
+      ]
+    }
+  ]
+}

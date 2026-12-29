@@ -1,0 +1,43 @@
+{
+  "id": "melstacorp",
+  "country": "LK",
+  "adapter": "document",
+  "key": "",
+  "name": "Melstacorp PLC",
+  "sources": [
+    {
+      "document": "Annual Report 2024-25",
+      "url": "https://www.melstacorp.com/assets/pdf/Melstacrop-AR-2024-25.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "1d4d478781b3ad7473da10fb9a862102f5edc271b8a3a531592426330d66e934"
+    },
+    {
+      "document": "Annual Report 2023-24",
+      "url": "https://melstacorp.com/assets/pdf/Melstacrop-AR-2023-24.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "95aee3786ba5b339bab080aded5215aef7b133cecc01c93990fee8293e61c596"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ending 31 March 2025",
+      "where": "PDF p. 9",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 March 2024",
+      "where": "PDF p. 9",
+      "source": 0
+    },
+    {
+      "text": "year ending 31st March 2024",
+      "where": "PDF p. 7",
+      "source": 1
+    },
+    {
+      "text": "year ended 31st March 2023",
+      "where": "PDF p. 7",
+      "source": 1
+    }
+  ]
+}

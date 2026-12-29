@@ -1,0 +1,124 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "asian-paints",
+  "name": "Asian Paints Limited",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Standalone Financial Statements 2024-25",
+      "url": "https://www.asianpaints.com/content/dam/annual-folder-2425/pdf/Standalone.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "d08a2e4796337a8c46667d4fbf5d4f4bcd1ac8a44f53aa62eccefd923f79b6e2",
+      "quotes": [
+        {
+          "text": "year ended 31st March 2025",
+          "where": "PDF p. 2"
+        }
+      ]
+    },
+    {
+      "document": "Financial Statements 2023-24",
+      "url": "https://www.asianpaints.com/content/dam/annual-report-2024/pdf/financial-statements.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "527ea4511ac2b08a169286ed660913f17963de5f106770c7e3147b0549705328",
+      "quotes": [
+        {
+          "text": "year ended 31st March, 2024",
+          "where": "PDF p. 4"
+        },
+        {
+          "text": "year ended 31st March, 2023",
+          "where": "PDF p. 131"
+        }
+      ]
+    },
+    {
+      "document": "Financial Statements 2022-23",
+      "url": "https://www.asianpaints.com/content/dam/annual-report-2023/pdf/Asian%20Paints%2022-23_Financial%20Statements.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "d53ee079ada0e8234dc16efa05c3ff64db350bdc525f8302908e12bd3f08d93a",
+      "quotes": [
+        {
+          "text": "year ended 31st March, 2023",
+          "where": "PDF p. 2"
+        },
+        {
+          "text": "year ended 31st March, 2022",
+          "where": "PDF p. 32"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-03-31",
+      "source": 0,
+      "where": "PDF p. 2"
+    },
+    {
+      "level": "year",
+      "end": "2024-03-31",
+      "source": 1,
+      "where": "PDF p. 4"
+    },
+    {
+      "level": "year",
+      "end": "2023-03-31",
+      "source": 1,
+      "where": "PDF p. 131"
+    },
+    {
+      "level": "year",
+      "end": "2022-03-31",
+      "source": 2,
+      "where": "PDF p. 32"
+    }
+  ],
+  "validity": {
+    "from": "2022-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

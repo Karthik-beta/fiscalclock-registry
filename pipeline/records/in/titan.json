@@ -1,0 +1,38 @@
+{
+  "id": "titan",
+  "country": "IN",
+  "adapter": "document",
+  "key": "",
+  "name": "Titan Company Limited",
+  "sources": [
+    {
+      "document": "Annual Report 2025-26",
+      "url": "https://www.titancompany.in/sites/default/files/2026-07/Titan%20AR%202026.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "b570dc2e35f4ea42a31fe441722186fcdf81ff4ab9cf61b90be0fd22e7691c79"
+    },
+    {
+      "document": "Notice of 40th AGM",
+      "url": "https://www.titancompany.in/sites/default/files/2024-06/Noticeof40AGM.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "53e131d40361fa575354ac25000c411b0b7c16f9910367feff3b01a5a5cc8749"
+    }
+  ],
+  "years": [
+    {
+      "text": "Year ended 31st March 2026",
+      "where": "PDF p. 108",
+      "source": 0
+    },
+    {
+      "text": "Year Ended 31st March 2025",
+      "where": "PDF p. 171",
+      "source": 0
+    },
+    {
+      "text": "Year ended 31st March 2024",
+      "where": "PDF p. 2",
+      "source": 1
+    }
+  ]
+}

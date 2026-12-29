@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "dabur",
+  "name": "Dabur India Limited",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Standalone Financial Statements 2024-25",
+      "url": "https://www.dabur.com/digital-annual-reports/reports/dabur-standalone-financials.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "06948c5f753f432964908c647fa2ffba8141372bcc649bc3e1ed644c354c7cc2",
+      "quotes": [
+        {
+          "text": "year ended 31 March 2025",
+          "where": "PDF p. 5"
+        },
+        {
+          "text": "year ended 31 March 2024",
+          "where": "PDF p. 31"
+        }
+      ]
+    },
+    {
+      "document": "Standalone Financial Statements 2023-24",
+      "url": "https://www.dabur.com/digital-annual-report/reports/dabur-standalone-financials.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "51ba2a2d01147b0ca276eec1caaf0ee3af58d20726a2729a7d4b9b9cf200c772",
+      "quotes": [
+        {
+          "text": "year ended 31 March 2024",
+          "where": "PDF p. 5"
+        },
+        {
+          "text": "year ended 31 March 2023",
+          "where": "PDF p. 31"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-03-31",
+      "source": 0,
+      "where": "PDF p. 5"
+    },
+    {
+      "level": "year",
+      "end": "2024-03-31",
+      "source": 0,
+      "where": "PDF p. 31"
+    },
+    {
+      "level": "year",
+      "end": "2023-03-31",
+      "source": 1,
+      "where": "PDF p. 31"
+    }
+  ],
+  "validity": {
+    "from": "2023-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

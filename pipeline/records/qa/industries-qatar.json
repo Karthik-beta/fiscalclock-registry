@@ -1,0 +1,43 @@
+{
+  "id": "industries-qatar",
+  "country": "QA",
+  "adapter": "document",
+  "key": "",
+  "name": "Industries Qatar",
+  "sources": [
+    {
+      "document": "Industries Qatar consolidated financial statements 2024",
+      "url": "https://iq.com.qa/media/eremwecp/iqcd-financial-statements-dec-24-english.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "689c584142c5760d0d41affc54e0961636ab781ae8b4fa587ff80788197612c3"
+    },
+    {
+      "document": "Industries Qatar consolidated financial statements 2023",
+      "url": "https://www.iq.com.qa/media/zdxfd0nd/iq-consolidated-financial-statements-december-23-english.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "6dc03a9a6dd265c31e25e5e5f6db6c9640db7e9d146496fb330c6ac6f07c2d54"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2024",
+      "where": "PDF p. 2",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 5",
+      "source": 0
+    },
+    {
+      "text": "YEAR ENDED DECEMBER 31, 2023",
+      "where": "PDF p. 1",
+      "source": 1
+    },
+    {
+      "text": "Year ended December 31, 2022",
+      "where": "PDF p. 64",
+      "source": 1
+    }
+  ]
+}
