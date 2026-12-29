@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "krka",
+  "name": "KRKA, tovarna zdravil, d.d., Novo mesto",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300H9RLRTRTLRUZ73-2024-12-31-ESEF-SI-0",
+      "url": "https://filings.xbrl.org/549300H9RLRTRTLRUZ73/2024-12-31/ESEF/SI/0/549300H9RLRTRTLRUZ73-2024-12-31-2-sl.json",
+      "retrieved": "2026-12-29",
+      "sha256": "6dbe4686e6f3ecb8412d2b7a73e8d9cc950da718ff891e97a2bcd24d4c4f6580",
+      "quotes": [
+        {
+          "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    },
+    {
+      "document": "Annual report in ESEF format, 549300H9RLRTRTLRUZ73-2023-12-31-ESEF-SI-0",
+      "url": "https://filings.xbrl.org/549300H9RLRTRTLRUZ73/2023-12-31/ESEF/SI/0/549300H9RLRTRTLRUZ73-2023-12-31-sl.json",
+      "retrieved": "2026-12-29",
+      "sha256": "4a4e41fa1eb730d2bf36384ad71e02f1773b489fa2107338673a30762d0eda05",
+      "quotes": [
+        {
+          "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2023-01-01",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2022-01-01",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    }
+  ],
+  "validity": {
+    "from": "2022-01-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

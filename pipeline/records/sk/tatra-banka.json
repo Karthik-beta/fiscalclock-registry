@@ -1,0 +1,43 @@
+{
+  "id": "tatra-banka",
+  "country": "SK",
+  "adapter": "esef",
+  "key": "3157002JBFAI478MD587",
+  "name": "Tatra banka, a.s.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 3157002JBFAI478MD587-2025-12-31-ESEF-SK-0",
+      "url": "https://filings.xbrl.org/3157002JBFAI478MD587/2025-12-31/ESEF/SK/0/3157002JBFAI478MD587-2025-12-31-1-sk.json",
+      "retrieved": "2026-12-29",
+      "sha256": "e0484c2eec537c4f3d7ddbceadc6bd053551674fba67629df6f04cd47af8986c"
+    },
+    {
+      "document": "Annual report in ESEF format, 3157002JBFAI478MD587-2024-12-31-ESEF-SK-0",
+      "url": "https://filings.xbrl.org/3157002JBFAI478MD587/2024-12-31/ESEF/SK/0/3157002JBFAI478MD587-2024-12-31-sk.json",
+      "retrieved": "2026-12-29",
+      "sha256": "83feded617d81f189a10efa909bfe2a765ab5a72e07febcc5404445af5265e63"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

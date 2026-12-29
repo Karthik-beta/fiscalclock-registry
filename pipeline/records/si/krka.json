@@ -1,0 +1,43 @@
+{
+  "id": "krka",
+  "country": "SI",
+  "adapter": "esef",
+  "key": "549300H9RLRTRTLRUZ73",
+  "name": "KRKA, tovarna zdravil, d.d., Novo mesto",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300H9RLRTRTLRUZ73-2024-12-31-ESEF-SI-0",
+      "url": "https://filings.xbrl.org/549300H9RLRTRTLRUZ73/2024-12-31/ESEF/SI/0/549300H9RLRTRTLRUZ73-2024-12-31-2-sl.json",
+      "retrieved": "2026-12-29",
+      "sha256": "6dbe4686e6f3ecb8412d2b7a73e8d9cc950da718ff891e97a2bcd24d4c4f6580"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300H9RLRTRTLRUZ73-2023-12-31-ESEF-SI-0",
+      "url": "https://filings.xbrl.org/549300H9RLRTRTLRUZ73/2023-12-31/ESEF/SI/0/549300H9RLRTRTLRUZ73-2023-12-31-sl.json",
+      "retrieved": "2026-12-29",
+      "sha256": "4a4e41fa1eb730d2bf36384ad71e02f1773b489fa2107338673a30762d0eda05"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

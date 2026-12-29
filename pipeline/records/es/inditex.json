@@ -1,0 +1,43 @@
+{
+  "id": "inditex",
+  "country": "ES",
+  "adapter": "esef",
+  "key": "549300TTCXZOGZM2EY83",
+  "name": "INDUSTRIA DE DISEÑO TEXTIL, S.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300TTCXZOGZM2EY83-2026-01-31-ESEF-ES-0",
+      "url": "https://filings.xbrl.org/549300TTCXZOGZM2EY83/2026-01-31/ESEF/ES/0/549300TTCXZOGZM2EY83-2026-01-31-1-es.json",
+      "retrieved": "2026-12-29",
+      "sha256": "00e10cbac83a2994d791838f6d93dd601f55df6c37021f3286338d4b1ab00f5e"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0",
+      "url": "https://filings.xbrl.org/549300TTCXZOGZM2EY83/2025-01-31/ESEF/ES/0/549300TTCXZOGZM2EY83-20250131-0-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "d9b77ac4a9347b8c62d4bc8e81c0c6efd8f9e1961aac79877274d14d3c901981"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-02-01T00:00:00/2025-02-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-02-01T00:00:00/2026-02-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-02-01T00:00:00/2024-02-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-02-01T00:00:00/2025-02-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

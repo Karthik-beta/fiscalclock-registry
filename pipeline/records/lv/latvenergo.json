@@ -1,0 +1,43 @@
+{
+  "id": "latvenergo",
+  "country": "LV",
+  "adapter": "esef",
+  "key": "213800DJRB539Q1EMW75",
+  "name": "Akciju sabiedrība \"Latvenergo\"",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800DJRB539Q1EMW75-2023-12-31-ESEF-LV-0",
+      "url": "https://filings.xbrl.org/213800DJRB539Q1EMW75/2023-12-31/ESEF/LV/0/latvenergo-2023-12-31-lv.json",
+      "retrieved": "2026-12-29",
+      "sha256": "cadfe8ef5c7c091515846ec125a6235110aca05929a5c27109447d931704a63d"
+    },
+    {
+      "document": "Annual report in ESEF format, 213800DJRB539Q1EMW75-2022-12-31-ESEF-LV-0",
+      "url": "https://filings.xbrl.org/213800DJRB539Q1EMW75/2022-12-31/ESEF/LV/0/latvenergo-2022-12-31-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "0d153bea2e2954108566f645f472beb6bb580b71a0039f7fa91565dd5eae3eb6"
+    }
+  ],
+  "years": [
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

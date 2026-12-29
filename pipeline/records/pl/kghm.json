@@ -1,0 +1,43 @@
+{
+  "id": "kghm",
+  "country": "PL",
+  "adapter": "esef",
+  "key": "G30CO71KTT9JDYJESN22",
+  "name": "KGHM Polska Miedź Spółka Akcyjna",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, G30CO71KTT9JDYJESN22-2023-12-31-ESEF-PL-0",
+      "url": "https://filings.xbrl.org/G30CO71KTT9JDYJESN22/2023-12-31/ESEF/PL/0/G30CO71KTT9JDYJESN22-2023-12-31-pl.json",
+      "retrieved": "2026-12-29",
+      "sha256": "314c7537a45a2b1de620252563c5e9bc76357536924849caf1be715a895f5286"
+    },
+    {
+      "document": "Annual report in ESEF format, G30CO71KTT9JDYJESN22-2022-12-31-ESEF-PL-0",
+      "url": "https://filings.xbrl.org/G30CO71KTT9JDYJESN22/2022-12-31/ESEF/PL/0/G30CO71KTT9JDYJESN22-2022-12-31-pl.json",
+      "retrieved": "2026-12-29",
+      "sha256": "01485dab94bb653d38797b1acc9af2f28f42ad7730cbb414fc68f0d758466f59"
+    }
+  ],
+  "years": [
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "national-bank-of-greece",
+  "country": "GR",
+  "adapter": "esef",
+  "key": "5UMCZOEYKCVFAW8ZLO05",
+  "name": "ΕΘΝΙΚΗ ΤΡΑΠΕΖΑ ΤΗΣ ΕΛΛΑΔΟΣ Α.Ε.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5UMCZOEYKCVFAW8ZLO05-2025-12-31-ESEF-GR-0",
+      "url": "https://filings.xbrl.org/5UMCZOEYKCVFAW8ZLO05/2025-12-31/ESEF/GR/0/5UMCZOEYKCVFAW8ZLO05-2025-12-31-1-el.json",
+      "retrieved": "2026-12-29",
+      "sha256": "9fa29d35aad59ecff43166d3edade67ee592516d0e62f89f8294369e65484de8"
+    },
+    {
+      "document": "Annual report in ESEF format, 5UMCZOEYKCVFAW8ZLO05-2024-12-31-ESEF-GR-0",
+      "url": "https://filings.xbrl.org/5UMCZOEYKCVFAW8ZLO05/2024-12-31/ESEF/GR/0/5UMCZOEYKCVFAW8ZLO05-2024-12-31-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "92c706677280b11dc51ca848fe3d81e84d85caac5c0aa4aff7f67ab536d7b9f5"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

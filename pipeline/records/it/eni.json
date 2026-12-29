@@ -1,0 +1,32 @@
+{
+  "id": "eni",
+  "country": "IT",
+  "adapter": "esef",
+  "key": "BUCRF72VH5RBN7X3VL35",
+  "name": "ENI S.P.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, BUCRF72VH5RBN7X3VL35-2025-12-31-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/BUCRF72VH5RBN7X3VL35/2025-12-31/ESEF/IT/0/BUCRF72VH5RBN7X3VL35-2025-12-31-1-it.json",
+      "retrieved": "2026-12-29",
+      "sha256": "47f9fe053a757cbe1cb2fc3931cd6d8efb6c532f82fe08b9027f7de50efc153c"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

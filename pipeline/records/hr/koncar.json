@@ -1,0 +1,43 @@
+{
+  "id": "koncar",
+  "country": "HR",
+  "adapter": "esef",
+  "key": "74780000H0SHMRAW0I15",
+  "name": "KONČAR - Elektroindustrija d.d. za proizvodnju i usluge",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 74780000H0SHMRAW0I15-2024-12-31-ESEF-HR-0",
+      "url": "https://filings.xbrl.org/74780000H0SHMRAW0I15/2024-12-31/ESEF/HR/0/74780000H0SHMRAW0I15-2024-12-31-0-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "338af33e1dd0f2474bfbf770177ba41a6db69b9457905819280f9e0927380330"
+    },
+    {
+      "document": "Annual report in ESEF format, 74780000H0SHMRAW0I15-2022-12-31-ESEF-HR-0",
+      "url": "https://filings.xbrl.org/74780000H0SHMRAW0I15/2022-12-31/ESEF/HR/0/74780000H0SHMRAW0I15-2022-12-31-hr.json",
+      "retrieved": "2026-12-29",
+      "sha256": "5d079e0593a4c09f36e5ab6fcb819157ca47577a39a6a8b7781b3158ab60fb7b"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

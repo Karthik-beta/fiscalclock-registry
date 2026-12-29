@@ -1,0 +1,48 @@
+{
+  "id": "telefonica",
+  "country": "ES",
+  "adapter": "esef",
+  "key": "549300EEJH4FEPDBBR25",
+  "name": "TELEFONICA SA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300EEJH4FEPDBBR25-2025-12-31-ESEF-ES-0",
+      "url": "https://filings.xbrl.org/549300EEJH4FEPDBBR25/2025-12-31/ESEF/ES/0/549300EEJH4FEPDBBR25-2025-12-31-1-es.json",
+      "retrieved": "2026-12-29",
+      "sha256": "281048fc0e33087b2176ae6e6c7af6f2a42c1d32d40203633bf64d9b8a5266b7"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300EEJH4FEPDBBR25-2024-12-31-ESEF-ES-0",
+      "url": "https://filings.xbrl.org/549300EEJH4FEPDBBR25/2024-12-31/ESEF/ES/0/549300EEJH4FEPDBBR25-20241231-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "7e47c675f2cc134e7ca784fa8e11f548154a7036fcbf1f0e7302a6c51a021849"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

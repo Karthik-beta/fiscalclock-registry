@@ -1,0 +1,43 @@
+{
+  "id": "edp",
+  "country": "PT",
+  "adapter": "esef",
+  "key": "529900CLC3WDMGI9VH80",
+  "name": "EDP, S.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900CLC3WDMGI9VH80-2025-12-31-ESEF-PT-2",
+      "url": "https://filings.xbrl.org/529900CLC3WDMGI9VH80/2025-12-31/ESEF/PT/2/529900CLC3WDMGI9VH80-2025-12-31.json",
+      "retrieved": "2026-12-29",
+      "sha256": "04e09997d17dabb03a2ce29d33e4817c66898daed9ddf4e701fd8a4ec6e1ab2d"
+    },
+    {
+      "document": "Annual report in ESEF format, 529900CLC3WDMGI9VH80-2024-12-31-ESEF-PT-0",
+      "url": "https://filings.xbrl.org/529900CLC3WDMGI9VH80/2024-12-31/ESEF/PT/0/000226-2024-12-31.json",
+      "retrieved": "2026-12-29",
+      "sha256": "fb9279b9c2ececbbb66e278a6319d3606fbf626b0be6ca2fd3bd66c539392376"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

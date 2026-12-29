@@ -1,0 +1,43 @@
+{
+  "id": "pko-bank-polski",
+  "country": "PL",
+  "adapter": "esef",
+  "key": "P4GTT6GF1W40CVIMFR43",
+  "name": "POWSZECHNA KASA OSZCZĘDNOŚCI BANK POLSKI SPÓŁKA AKCYJNA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, P4GTT6GF1W40CVIMFR43-2022-12-31-ESEF-PL-0",
+      "url": "https://filings.xbrl.org/P4GTT6GF1W40CVIMFR43/2022-12-31/ESEF/PL/0/PL_Skonsolidowane_sprawozdanie_finansowe_GKPKOBP_SA_31.12.2022.json",
+      "retrieved": "2026-12-29",
+      "sha256": "863bd85587c46f14c42564e9b8efcf9ca739046dac1801bf6d7243795f11a4f7"
+    },
+    {
+      "document": "Annual report in ESEF format, P4GTT6GF1W40CVIMFR43-2021-12-31-ESEF-PL-0",
+      "url": "https://filings.xbrl.org/P4GTT6GF1W40CVIMFR43/2021-12-31/ESEF/PL/0/ESEF_Skonsolidowane_sprawozdanie_finansowe_GK_PKOBP_SA_31.12.2021.json",
+      "retrieved": "2026-12-29",
+      "sha256": "4f486ab1d6453b0b5747a50c463e85b03c35d3d205eddc2e389498d048f76b76"
+    }
+  ],
+  "years": [
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "bank-of-valletta",
+  "country": "MT",
+  "adapter": "esef",
+  "key": "529900RWC8ZYB066JF16",
+  "name": "BANK OF VALLETTA P.L.C.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900RWC8ZYB066JF16-2025-12-31-ESEF-MT-0",
+      "url": "https://filings.xbrl.org/529900RWC8ZYB066JF16/2025-12-31/ESEF/MT/0/529900RWC8ZYB066JF16-2025-12-31-1-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "e9efb95406377e76e9284dc644666ec03426eba81936f47625708dc5c9f4b5c3"
+    },
+    {
+      "document": "Annual report in ESEF format, 529900RWC8ZYB066JF16-2024-12-31-ESEF-MT-0",
+      "url": "https://filings.xbrl.org/529900RWC8ZYB066JF16/2024-12-31/ESEF/MT/0/529900RWC8ZYB066JF16-2024-12-31-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "cf7c2b8df5fc5a43fdb26f36ee21665b715c74dc1c254b29f809e23523b9954d"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

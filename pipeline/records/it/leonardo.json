@@ -1,0 +1,43 @@
+{
+  "id": "leonardo",
+  "country": "IT",
+  "adapter": "esef",
+  "key": "529900X4EEX1U9LN3U39",
+  "name": "LEONARDO - SOCIETA' PER AZIONI",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900X4EEX1U9LN3U39-2024-12-31-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/529900X4EEX1U9LN3U39/2024-12-31/ESEF/IT/0/529900X4EEX1U9LN3U39-2024-12-31-0-it.json",
+      "retrieved": "2026-12-29",
+      "sha256": "37a5a3e892160d71b1d17f634449f24cea9a3d020c605cecee373a959a92cc34"
+    },
+    {
+      "document": "Annual report in ESEF format, 529900X4EEX1U9LN3U39-2023-12-31-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/529900X4EEX1U9LN3U39/2023-12-31/ESEF/IT/0/529900X4EEX1U9LN3U39-2023-12-31-it.json",
+      "retrieved": "2026-12-29",
+      "sha256": "b878bedc8a787fa8d309f0a71168cd3e93edc5efe946e9b41d089524b55ee43d"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "unicredit",
+  "country": "IT",
+  "adapter": "esef",
+  "key": "549300TRUWO2CD2G5692",
+  "name": "UNICREDIT, SOCIETA' PER AZIONI",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300TRUWO2CD2G5692-2024-12-31-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/549300TRUWO2CD2G5692/2024-12-31/ESEF/IT/0/549300TRUWO2CD2G5692-2024-12-31-0-it.json",
+      "retrieved": "2026-12-29",
+      "sha256": "a81f95bc32021416d450e22b1ac72cf9a36732ccc38f580db933995c184a2526"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300TRUWO2CD2G5692-2023-12-31-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/549300TRUWO2CD2G5692/2023-12-31/ESEF/IT/0/549300TRUWO2CD2G5692-2023-12-31-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "25035ec39afd1fa595a41496e13124305302608af06507cb4f8664f55fccd535"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "repsol",
+  "country": "ES",
+  "adapter": "esef",
+  "key": "BSYCX13Y0NOTV14V9N85",
+  "name": "REPSOL SA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, BSYCX13Y0NOTV14V9N85-2025-12-31-ESEF-ES-0",
+      "url": "https://filings.xbrl.org/BSYCX13Y0NOTV14V9N85/2025-12-31/ESEF/ES/0/BSYCX13Y0NOTV14V9N85-2025-12-31-1-es.json",
+      "retrieved": "2026-12-29",
+      "sha256": "8ceec9d17fad52e7531039d36be6910ffb62c6c1036fb51063da18d9389f7f54"
+    },
+    {
+      "document": "Annual report in ESEF format, BSYCX13Y0NOTV14V9N85-2024-12-31-ESEF-ES-0",
+      "url": "https://filings.xbrl.org/BSYCX13Y0NOTV14V9N85/2024-12-31/ESEF/ES/0/BSYCX13Y0NOTV14V9N85-20241231-es.json",
+      "retrieved": "2026-12-29",
+      "sha256": "970c71b81e8f3b3f4f9825cc6c72fd81e4a697f52a806977ab3c2e932bf6da11"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}
