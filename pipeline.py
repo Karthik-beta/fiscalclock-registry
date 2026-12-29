@@ -475,7 +475,7 @@ def pdf_pages(path):
     pages, places = [], []
     for mode in (["-layout"], []):
         run = subprocess.run(["pdftotext", *mode, "-enc", "UTF-8", str(path), "-"], capture_output=True, check=True)
-        for i, text in enumerate(run.stdout.decode("utf-8").split("\f")):
+        for i, text in enumerate(run.stdout.decode("utf-8", "replace").split("\f")):
             pages += [""] * (i + 1 - len(pages))
             pages[i] += squash(text) + "\n"
             if mode:
