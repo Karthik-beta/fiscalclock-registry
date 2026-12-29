@@ -1,0 +1,43 @@
+{
+  "id": "commonwealth-bank",
+  "country": "AU",
+  "adapter": "document",
+  "key": "",
+  "name": "Commonwealth Bank",
+  "sources": [
+    {
+      "document": "Annual Review 2025",
+      "url": "https://www.commbank.com.au/content/dam/commbank-assets/investors/2025-09/annual-review-2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "bf86060bb408dc6e185f735b3ba81b1dbac829909083198aeb5741d5ce15d62a"
+    },
+    {
+      "document": "Annual Review 2024",
+      "url": "https://www.commbank.com.au/content/dam/commbank-assets/investors/docs/CBA_Annual_Review_2024.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "ecc7ac4d2930d30bc0380f9ce136c2ccab9d6f7185c15a49297967ac92c85be2"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2025",
+      "where": "pp. 4 and 5, PDF p. 4",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "pp. 4 and 5, PDF p. 4",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "pp. 2 and 3, PDF p. 3",
+      "source": 1
+    },
+    {
+      "text": "year ended 30 June 2023",
+      "where": "pp. 2 and 3, PDF p. 3",
+      "source": 1
+    }
+  ]
+}

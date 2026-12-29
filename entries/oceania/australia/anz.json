@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "anz",
+  "name": "Australia and New Zealand Banking Group Limited",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 10,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "ANZBGL 2025 Annual Report",
+      "url": "https://www.anz.com/content/dam/anzcom/shareholder/2025-annual-report/anzbgl-2025-annual-report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "3a05ac270282dd923e7f9c9511b2f72feb0117a30986a0408ed53a6d307f5828",
+      "quotes": [
+        {
+          "text": "year ended 30 September 2025",
+          "where": "PDF p. 33"
+        },
+        {
+          "text": "year ended 30 September 2024",
+          "where": "PDF p. 95"
+        },
+        {
+          "text": "years ended 30 September 2023",
+          "where": "PDF p. 75"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-09-30",
+      "source": 0,
+      "where": "PDF p. 33"
+    },
+    {
+      "level": "year",
+      "end": "2024-09-30",
+      "source": 0,
+      "where": "PDF p. 95"
+    },
+    {
+      "level": "year",
+      "end": "2023-09-30",
+      "source": 0,
+      "where": "PDF p. 75"
+    }
+  ],
+  "validity": {
+    "from": "2023-09-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

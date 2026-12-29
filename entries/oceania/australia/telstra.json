@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "telstra",
+  "name": "Telstra",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Telstra Annual Report 2025",
+      "url": "https://www.telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/telstra-annual-report-2025-interactive.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "f4786ae7f8a0a02d05a57fcfe836a8a71a4af7539567ab5226a900bce684c73f",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2025",
+          "where": "PDF p. 2"
+        },
+        {
+          "text": "year ended 30 June 2024",
+          "where": "pp. 56 and 57, PDF p. 30"
+        },
+        {
+          "text": "year ended 30 June 2023",
+          "where": "pp. 74 and 75, PDF p. 39"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-06-30",
+      "source": 0,
+      "where": "PDF p. 2"
+    },
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 0,
+      "where": "pp. 56 and 57, PDF p. 30"
+    },
+    {
+      "level": "year",
+      "end": "2023-06-30",
+      "source": 0,
+      "where": "pp. 74 and 75, PDF p. 39"
+    }
+  ],
+  "validity": {
+    "from": "2023-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

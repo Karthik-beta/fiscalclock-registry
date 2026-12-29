@@ -1,0 +1,14 @@
+{
+  "name": "Westpac Banking Corporation",
+  "documents": [
+    {
+      "document": "Westpac Annual Report 2025",
+      "url": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/aw/ic/wbc-annual-report-2025.pdf",
+      "rule": "Our financial year ends on 30 September",
+      "years": [
+        "year ended 30 September 2025",
+        "year ended 30 September 2024"
+      ]
+    }
+  ]
+}

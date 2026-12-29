@@ -1,0 +1,43 @@
+{
+  "id": "macquarie-group",
+  "country": "AU",
+  "adapter": "document",
+  "key": "",
+  "name": "Macquarie Group Limited",
+  "sources": [
+    {
+      "document": "Macquarie Group FY25 Annual Report",
+      "url": "https://www.macquarie.com/assets/macq/investor/reports/2025/macquarie-group-fy25-annual-report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "8e787cb0f7f3aca7375957c18b850bc5865540445d19e722ea46f010e1936b62"
+    },
+    {
+      "document": "Macquarie Group FY24 Annual Report",
+      "url": "https://www.macquarie.com/assets/macq/investor/reports/2024/macquarie-group-fy24-annual-report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "949543bb927fd45d96dcf7922326e6be596c3a97b3e12ee8055d770ac2201027"
+    }
+  ],
+  "years": [
+    {
+      "text": "Year ended 31 March 2025",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 March 2024",
+      "where": "PDF p. 88",
+      "source": 0
+    },
+    {
+      "text": "Year ended 31 March 2024",
+      "where": "PDF p. 1",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 March 2023",
+      "where": "PDF p. 92",
+      "source": 1
+    }
+  ]
+}

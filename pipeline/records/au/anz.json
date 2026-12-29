@@ -1,0 +1,32 @@
+{
+  "id": "anz",
+  "country": "AU",
+  "adapter": "document",
+  "key": "",
+  "name": "Australia and New Zealand Banking Group Limited",
+  "sources": [
+    {
+      "document": "ANZBGL 2025 Annual Report",
+      "url": "https://www.anz.com/content/dam/anzcom/shareholder/2025-annual-report/anzbgl-2025-annual-report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "3a05ac270282dd923e7f9c9511b2f72feb0117a30986a0408ed53a6d307f5828"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 September 2025",
+      "where": "PDF p. 33",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 September 2024",
+      "where": "PDF p. 95",
+      "source": 0
+    },
+    {
+      "text": "years ended 30 September 2023",
+      "where": "PDF p. 75",
+      "source": 0
+    }
+  ]
+}

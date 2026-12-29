@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "commonwealth-bank",
+  "name": "Commonwealth Bank",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual Review 2025",
+      "url": "https://www.commbank.com.au/content/dam/commbank-assets/investors/2025-09/annual-review-2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "bf86060bb408dc6e185f735b3ba81b1dbac829909083198aeb5741d5ce15d62a",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2025",
+          "where": "pp. 4 and 5, PDF p. 4"
+        },
+        {
+          "text": "year ended 30 June 2024",
+          "where": "pp. 4 and 5, PDF p. 4"
+        }
+      ]
+    },
+    {
+      "document": "Annual Review 2024",
+      "url": "https://www.commbank.com.au/content/dam/commbank-assets/investors/docs/CBA_Annual_Review_2024.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "ecc7ac4d2930d30bc0380f9ce136c2ccab9d6f7185c15a49297967ac92c85be2",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2024",
+          "where": "pp. 2 and 3, PDF p. 3"
+        },
+        {
+          "text": "year ended 30 June 2023",
+          "where": "pp. 2 and 3, PDF p. 3"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-06-30",
+      "source": 0,
+      "where": "pp. 4 and 5, PDF p. 4"
+    },
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 0,
+      "where": "pp. 4 and 5, PDF p. 4"
+    },
+    {
+      "level": "year",
+      "end": "2023-06-30",
+      "source": 1,
+      "where": "pp. 2 and 3, PDF p. 3"
+    }
+  ],
+  "validity": {
+    "from": "2023-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

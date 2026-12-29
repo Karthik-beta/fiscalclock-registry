@@ -1,0 +1,21 @@
+{
+  "name": "Mainfreight",
+  "documents": [
+    {
+      "document": "Mainfreight Annual Report 2025",
+      "url": "https://www.mainfreight.com/getmedia/0b26d035-7ae9-4809-87c8-096761d342bf/Mainfreight-Annual-Report-2025.pdf?ext=.pdf",
+      "years": [
+        "year ended 31 March 2025",
+        "Year Ended 31 March 2024"
+      ]
+    },
+    {
+      "document": "Mainfreight Annual Report 2024",
+      "url": "https://www.mainfreight.com/getmedia/ddb5b7c2-1d01-4f7e-807a-59804fa07cdd/Mainfreight-Annual-Report-2024.pdf",
+      "years": [
+        "year ended 31 March 2024",
+        "Year Ended 31 March 2023"
+      ]
+    }
+  ]
+}

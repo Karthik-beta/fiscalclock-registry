@@ -1,0 +1,43 @@
+{
+  "id": "mainfreight",
+  "country": "NZ",
+  "adapter": "document",
+  "key": "",
+  "name": "Mainfreight",
+  "sources": [
+    {
+      "document": "Mainfreight Annual Report 2025",
+      "url": "https://www.mainfreight.com/getmedia/0b26d035-7ae9-4809-87c8-096761d342bf/Mainfreight-Annual-Report-2025.pdf?ext=.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "fa6600b0e191bea64846f0b3b2cafaf9658e152bac8ca8334ba7834add2e06bf"
+    },
+    {
+      "document": "Mainfreight Annual Report 2024",
+      "url": "https://www.mainfreight.com/getmedia/ddb5b7c2-1d01-4f7e-807a-59804fa07cdd/Mainfreight-Annual-Report-2024.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "e94ebe934ebfca693311f95e8e54201315b803b5bf91d2421e9d0d4ba5be6b7b"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 March 2025",
+      "where": "pp. 62 and 63, PDF p. 31",
+      "source": 0
+    },
+    {
+      "text": "Year Ended 31 March 2024",
+      "where": "pp. 78 and 79, PDF p. 39",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 March 2024",
+      "where": "PDF p. 64",
+      "source": 1
+    },
+    {
+      "text": "Year Ended 31 March 2023",
+      "where": "PDF p. 87",
+      "source": 1
+    }
+  ]
+}
