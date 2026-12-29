@@ -1,0 +1,150 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "ncc-group",
+  "name": "NCC GROUP PLC",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 6,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    },
+    "exceptions": {
+      "history": [
+        {
+          "from": "2024-10-01",
+          "transition": {
+            "start": "2023-06-01",
+            "subdivision": {
+              "type": "calendar_months",
+              "month_start_day": 1,
+              "quarters": [
+                3,
+                3,
+                3,
+                3,
+                3,
+                1
+              ]
+            }
+          },
+          "year": {
+            "type": "fixed_date",
+            "start": {
+              "month": 10,
+              "day": 1
+            }
+          },
+          "subdivision": {
+            "type": "calendar_months",
+            "month_start_day": 1,
+            "quarters": [
+              3,
+              3,
+              3,
+              3
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "exceptions.history[0].transition.subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "exceptions.history[0].subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800DJCGZRB6523934-2025-09-30-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/213800DJCGZRB6523934/2025-09-30/ESEF/GB/0/213800DJCGZRB6523934-2025-09-30-T01.json",
+      "retrieved": "2026-12-29",
+      "sha256": "a5476457d20561eb7942f2672f16f8aaf871b6108e7662f5d4944153c2e66f0f",
+      "quotes": [
+        {
+          "text": "2023-06-01T00:00:00/2024-10-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2024-10-01T00:00:00/2025-10-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    },
+    {
+      "document": "Annual report in ESEF format, 213800DJCGZRB6523934-2024-09-30-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/213800DJCGZRB6523934/2024-09-30/ESEF/GB/0/213800DJCGZRB6523934-2024-09-30-T01.json",
+      "retrieved": "2026-12-29",
+      "sha256": "d81af58e1b907021b7f26249df0347a2f65604e2a77da609dee8d7f0d8366c06",
+      "quotes": [
+        {
+          "text": "2022-06-01T00:00:00/2023-06-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2023-06-01T00:00:00/2024-10-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2024-10-01",
+      "end": "2025-09-30",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2023-06-01",
+      "end": "2024-09-30",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2022-06-01",
+      "end": "2023-05-31",
+      "source": 1,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    }
+  ],
+  "validity": {
+    "from": "2022-06-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

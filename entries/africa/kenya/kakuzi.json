@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "kakuzi",
+  "name": "Kakuzi Plc",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Kakuzi Plc Annual Report 2023",
+      "url": "https://www.kakuzi.co.ke/pages/65c5278c-2f9d-4fa7-b959-1c41de8a9bea/articles/65c5278c-2f9d-4fa7-b959-1c41de8a9bea.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "8db02e648af4fe6b90738315f4e58b379dbb4b93efebb1e968667c73894c86d6",
+      "quotes": [
+        {
+          "text": "For the year ended 31 December 2023",
+          "where": "PDF p. 2"
+        },
+        {
+          "text": "Year ended 31 December 2022",
+          "where": "PDF p. 46"
+        }
+      ]
+    },
+    {
+      "document": "Kakuzi Plc Annual Report 2021",
+      "url": "https://www.kakuzi.co.ke/pages/6a08cc44-6276-4e5c-a75e-9efbd62d3812/articles/6a08cc44-6276-4e5c-a75e-9efbd62d3812.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "1140f729dd63c6561166aa8b9ae0f2ae1870a341da80c82aec2de5ccb582c6ed",
+      "quotes": [
+        {
+          "text": "For the year ended 31 December 2021",
+          "where": "PDF p. 2"
+        },
+        {
+          "text": "Year ended 31 December 2020",
+          "where": "PDF p. 9"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 2"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "PDF p. 46"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 1,
+      "where": "PDF p. 2"
+    },
+    {
+      "level": "year",
+      "end": "2020-12-31",
+      "source": 1,
+      "where": "PDF p. 9"
+    }
+  ],
+  "validity": {
+    "from": "2020-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

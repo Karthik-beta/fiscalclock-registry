@@ -2,7 +2,7 @@
 
 Fiscal calendars of companies and governments as data. Each entry holds a calendar definition for [fiscalclock](https://github.com/Karthik-beta/fiscalclock), the source text that states the calendar, and period dates that the source prints. A check confirms that the definition gives those dates.
 
-**No entry has had a second reviewer.** The entries directly in `entries/` were each written by one author. Those in `entries/<country>/` were made by [`pipeline.py`](AGENTS.md), and no person has read them one by one. Check the quotes and dates yourself before you rely on an entry.
+**No entry has had a second reviewer.** Eleven entries were each written by one author. The rest, which have a record in [`pipeline/records/`](pipeline/records/), were made by [`pipeline.py`](AGENTS.md), and no person has read them one by one. Check the quotes and dates yourself before you rely on an entry.
 
 ## What it is not
 
@@ -12,13 +12,13 @@ Fiscal calendars of companies and governments as data. Each entry holds a calend
 
 ## Use an entry
 
-Copy `definition` from a file in [`entries/`](entries/), where most entries are in a folder named by the country's two-letter code, into your project and pass it to fiscalclock (`pip install fiscalclock`). From the root of this repository:
+Copy `definition` from a file in [`entries/<continent>/<country>/`](entries/) into your project and pass it to fiscalclock (`pip install fiscalclock`). From the root of this repository:
 
 ```python
 import json
 import fiscalclock
 
-entry = json.load(open("entries/costco.json", encoding="utf-8"))
+entry = json.load(open("entries/north-america/united-states/costco.json", encoding="utf-8"))
 calendar = fiscalclock.FiscalCalendar(entry["definition"])
 print(calendar.locate("2017-09-03").year.last_day)  # 2017-09-03
 ```
@@ -36,6 +36,8 @@ Before you rely on it, read four fields.
 - `illustrative` lists the parts of the definition that no source states, by path, with the reason. The format requires a value there, so one was chosen. Set those parts to what you need.
 - `independently_reviewed_by` is null when nobody but the author has compared the entry with its source.
 - `validity` is set when the organisation changed its calendar, and for every `observed` entry. It gives the days for which the sources support the definition.
+
+An organisation is in the country of its headquarters. Continents follow the United Nations' [M49 regions](https://unstats.un.org/unsd/methodology/m49/), with the Americas split in two and Mexico, Central America and the Caribbean in the north.
 
 Record the commit you copied from. A correction changes the file, and `calendar_id` shows whether two definitions are the same calendar.
 
@@ -61,7 +63,7 @@ On Windows the interpreter is `.venv\Scripts\python`. The check needs no network
 3. Every date and label in `reported` is what the definition gives. An `observed` entry has at least three reported years.
 4. fiscalclock's `infer`, given the reported year and quarter ends, returns the definition. `infer` returns every definition it covers that fits the dates, and they are tied: dates alone cannot rank them. An entry passes when one of them equals its definition in every field that `infer` does not mark as undetermined. For a calendar that `infer` does not cover, the check prints the reason instead.
 
-It cannot confirm that a quote or date is in the source. For an entry in `entries/<country>/`, `python pipeline.py recheck <id>` fetches the source again and compares, and a workflow does so for every entry once a quarter. For the others, a person does that.
+It cannot confirm that a quote or date is in the source. For an entry with a record in `pipeline/records/`, `python pipeline.py recheck <id>` fetches the source again and compares, and a workflow does so for every entry once a quarter. For the others, a person does that.
 
 `--self-test` breaks a good entry in several ways and confirms that each one fails.
 

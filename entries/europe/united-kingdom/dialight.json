@@ -1,0 +1,172 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "dialight",
+  "name": "DIALIGHT PLC",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    },
+    "exceptions": {
+      "history": [
+        {
+          "from": "2024-04-01",
+          "transition": {
+            "start": "2023-01-01",
+            "subdivision": {
+              "type": "calendar_months",
+              "month_start_day": 1,
+              "quarters": [
+                3,
+                3,
+                3,
+                3,
+                3
+              ]
+            }
+          },
+          "year": {
+            "type": "fixed_date",
+            "start": {
+              "month": 4,
+              "day": 1
+            }
+          },
+          "subdivision": {
+            "type": "calendar_months",
+            "month_start_day": 1,
+            "quarters": [
+              3,
+              3,
+              3,
+              3
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "exceptions.history[0].transition.subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "exceptions.history[0].subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 2138001AD31KKD29Z495-2026-03-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/2138001AD31KKD29Z495/2026-03-31/ESEF/GB/0/2138001AD31KKD29Z495-2026-03-31-T01.json",
+      "retrieved": "2026-12-29",
+      "sha256": "264a946dd217aecc2ad27a260e6b3eee1c0a8c6bed4e522e1ae8ffba52056a1a",
+      "quotes": [
+        {
+          "text": "2024-04-01T00:00:00/2025-04-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2025-04-01T00:00:00/2026-04-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    },
+    {
+      "document": "Annual report in ESEF format, 2138001AD31KKD29Z495-2025-03-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/2138001AD31KKD29Z495/2025-03-31/ESEF/GB/0/2138001AD31KKD29Z495-2025-03-31-T01.json",
+      "retrieved": "2026-12-29",
+      "sha256": "4f37e22197bdc1ea9fdd80c8b7e86f3b6bdde1393730aea97f0b8f2bed9fea63",
+      "quotes": [
+        {
+          "text": "2023-01-01T00:00:00/2024-04-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2024-04-01T00:00:00/2025-04-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    },
+    {
+      "document": "Annual report in ESEF format, 2138001AD31KKD29Z495-2024-03-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/2138001AD31KKD29Z495/2024-03-31/ESEF/GB/0/2138001AD31KKD29Z495-2024-03-31-T01.json",
+      "retrieved": "2026-12-29",
+      "sha256": "6615f30cfb5061255e9da7ef96673c5ac33521daa04e739efb908605d3e55b50",
+      "quotes": [
+        {
+          "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2023-01-01T00:00:00/2024-04-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2025-04-01",
+      "end": "2026-03-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2024-04-01",
+      "end": "2025-03-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2023-01-01",
+      "end": "2024-03-31",
+      "source": 1,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2022-01-01",
+      "end": "2022-12-31",
+      "source": 2,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    }
+  ],
+  "validity": {
+    "from": "2022-01-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

@@ -1,0 +1,145 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "siemens-india",
+  "name": "Siemens Limited",
+  "evidence": "rule_quoted",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 10,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [3, 3, 3, 3]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "start",
+          "templates": {
+            "year": "FY {yyyy}-{yy_end}"
+          }
+        }
+      }
+    },
+    "exceptions": {
+      "history": [
+        {
+          "from": "2026-04-01",
+          "transition": {
+            "start": "2024-10-01",
+            "subdivision": {
+              "type": "calendar_months",
+              "month_start_day": 1,
+              "quarters": [3, 3, 3, 3, 3, 3]
+            }
+          },
+          "year": {
+            "type": "fixed_date",
+            "start": {
+              "month": 4,
+              "day": 1
+            }
+          },
+          "subdivision": {
+            "type": "calendar_months",
+            "month_start_day": 1,
+            "quarters": [3, 3, 3, 3]
+          }
+        }
+      ]
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No source prints a quarter end or a month structure for the years before the change.",
+    "exceptions.history[0].transition.subdivision": "The report says that the eighteen months had six quarters, but prints none of their dates; three months each is a choice.",
+    "exceptions.history[0].subdivision.type": "The report prints quarter ends but no fiscal months.",
+    "exceptions.history[0].subdivision.month_start_day": "The report prints quarter ends but no fiscal months."
+  },
+  "sources": [
+    {
+      "document": "Siemens Limited Annual Report 2026",
+      "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:6d32b927-bec4-43f3-bbee-d617b2888331/Annual-Report-Siemens-Limited-2024-26.pdf",
+      "retrieved": "2026-11-03",
+      "sha256": "abb626c41f94d7226e5b670cd506ddf16a3ce13e6e34d662ebddc1326a998ac6",
+      "quotes": [
+        {
+          "text": "Consequently, as a transitional measure, the last financial year of the Company i.e. FY 2024-26 was for a period of eighteen months from October 1, 2024 to March 31, 2026, while the previous financial year i.e. FY 2023-24 was for a period of twelve months from October 1, 2023 to September 30, 2024.",
+          "where": "p. 35 (PDF p. 37)"
+        },
+        {
+          "text": "uniform financial year commencing on April 1 of every year and ending on March 31 of the following year",
+          "where": "p. 35 (PDF p. 37)"
+        },
+        {
+          "text": "which comprised of six quarters",
+          "where": "p. 110 (PDF p. 112)"
+        },
+        {
+          "text": "1st quarter ending June 30, 2026",
+          "where": "p. 74 (PDF p. 76), followed by the other quarter ends"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2023-10-01",
+      "end": "2024-09-30",
+      "label": "FY 2023-24",
+      "source": 0,
+      "where": "p. 35 (PDF p. 37)"
+    },
+    {
+      "level": "year",
+      "start": "2024-10-01",
+      "end": "2026-03-31",
+      "label": "FY 2024-26",
+      "source": 0,
+      "where": "p. 35 (PDF p. 37)"
+    },
+    {
+      "level": "year",
+      "end": "2027-03-31",
+      "label": "FY 2026-27",
+      "source": 0,
+      "where": "p. 74 (PDF p. 76)"
+    },
+    {
+      "level": "quarter",
+      "end": "2026-06-30",
+      "source": 0,
+      "where": "p. 74 (PDF p. 76)"
+    },
+    {
+      "level": "quarter",
+      "end": "2026-09-30",
+      "source": 0,
+      "where": "p. 74 (PDF p. 76)"
+    },
+    {
+      "level": "quarter",
+      "end": "2026-12-31",
+      "source": 0,
+      "where": "p. 74 (PDF p. 76)"
+    }
+  ],
+  "validity": {
+    "from": "2023-10-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

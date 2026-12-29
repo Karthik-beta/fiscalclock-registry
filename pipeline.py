@@ -3,6 +3,7 @@
 """Turn recorded source text into registry entries. AGENTS.md says how to run a batch.
 
     python pipeline.py select 20 [--country NO]  the next targets, least covered country first
+    python pipeline.py quotes URL                the names, rules and dated years that a PDF report prints
     python pipeline.py fetch ID ... [--refresh]  download sources, write pipeline/records/
     python pipeline.py build [--check]           write entries from the records; needs no network
     python pipeline.py status                    every target and why it has no entry
@@ -49,6 +50,10 @@ MONTHS = [m.lower() for m in calendar.month_name[1:]]
 WEEKDAYS = [d.lower() for d in calendar.day_name]
 MONTH = f"({'|'.join(m[:3] + '(?:' + m[3:] + ')?' for m in MONTHS)})"
 WEEKDAY = f"({'|'.join(WEEKDAYS)})"
+
+
+with (DATA / "countries.csv").open(encoding="utf-8", newline="") as f:
+    FOLDERS = {row["code"]: f"{row['continent']}/{row['folder']}" for row in csv.DictReader(f)}
 
 
 class Reject(Exception):
@@ -280,7 +285,7 @@ def build_entry(record):
     errors = []
     for number in ("end", "start", "majority"):  # the first that never gives two years one number
         entry = {
-            "$schema": "../../schema/entry.schema.json",
+            "$schema": "../../../schema/entry.schema.json",
             "entry_version": 1,
             "id": record["id"],
             "name": record["name"],
@@ -471,6 +476,33 @@ def find_quote(pages, quote):
     raise Reject(f"quote_not_found: {quote!r}")
 
 
+def print_quotes(url):
+    """What an agent can copy into a proposal: only text that the build step can read."""
+    if not allowed(url):
+        raise Reject(f"robots: {url}")
+    data, digest = saved(url)
+    if not data.startswith(b"%PDF"):
+        raise Reject(f"not_a_pdf: {url}")
+    pages = pdf_pages(CACHE / digest)
+    print(f"{len(pages)} pages; the first two start:")
+    for _, text in pages[:2]:
+        print(f"     {text[:200]!r}")
+    patterns = {
+        "rule": (parse_rule, rf"[^.;:\n]{{0,80}}(?:\blast {WEEKDAY} (?:in|of) {MONTH}|{WEEKDAY} (?:that is )?(?:nearest|closest)|\byear (?:ends|ending) (?:on )?(?:\d+ {MONTH}|{MONTH} \d+))[^.;:\n]{{0,60}}"),
+        "years": (parse_quoted_year, rf"(?:5[23][- ]weeks? (?:period )?|\byears? )(?:ended|ending) (?:on )?(?:\d{{1,2}}(?:st|nd|rd|th)? {MONTH}|{MONTH} \d{{1,2}}),? \d{{4}}"),
+    }
+    for kind, (read, pattern) in patterns.items():
+        seen = {}
+        for place, text in pages:
+            for m in re.finditer(pattern, text, re.I):
+                quote = m[0].strip()
+                try:
+                    seen.setdefault(str(read(quote)), f"{kind}: {quote!r} ({place})")
+                except Reject:
+                    continue
+        print("\n".join(list(seen.values())[:6]) or f"{kind}: none found")
+
+
 def fetch_document(_, path):
     """Check an agent's proposal against the document it names."""
     if not path.exists():
@@ -516,7 +548,7 @@ def record_path(target, folder="records"):
 
 
 def entry_path(target):
-    return ROOT / "entries" / target["country"].lower() / f"{target['id']}.json"
+    return ROOT / "entries" / FOLDERS[target["country"]] / f"{target['id']}.json"
 
 
 def dump(value):
@@ -591,10 +623,12 @@ def sample(batch):
 def print_sample(base):
     """A Markdown checklist of the sampled entries, with everything to compare."""
     run = subprocess.run(
-        ["git", "diff", "--name-only", "--no-renames", "--diff-filter=AM", base, "HEAD", "--", "entries/*/*.json"],
+        ["git", "diff", "--name-only", "--no-renames", "--diff-filter=AM", base, "HEAD", "--", "entries"],
         cwd=ROOT, capture_output=True, check=True, text=True, encoding="utf-8",
     )
-    batch = {Path(line).stem: (ROOT / line).read_text(encoding="utf-8") for line in run.stdout.splitlines()}
+    changed = {ROOT / line for line in run.stdout.splitlines()}
+    generated = {t["id"]: entry_path(t) for t in load_targets()}
+    batch = {i: path.read_text(encoding="utf-8") for i, path in generated.items() if path in changed}
     chosen = sample(batch)
     print(f"## Read these {len(chosen)} of {len(batch)} generated entries\n" if batch else "No generated entry changed.")
     for entry in (json.loads(batch[i]) for i in chosen):
@@ -631,8 +665,15 @@ def main():
     sub.add_argument("ids", nargs="*")
     sub.add_argument("--slice", type=int, choices=range(SLICES))
     commands.add_parser("sample").add_argument("base")
+    commands.add_parser("quotes").add_argument("url")
     args = parser.parse_args()
 
+    if args.command == "quotes":
+        try:
+            print_quotes(args.url)
+        except Reject as e:
+            sys.exit(str(e))
+        return 0
     targets = load_targets()
     by_id = {t["id"]: t for t in targets}
     if unknown := set(getattr(args, "ids", [])) - by_id.keys():

@@ -210,7 +210,7 @@ def check(entry, stem, schema):
 
 def self_test(schema):
     """Break a good entry in one way at a time. Each must fail with its own error."""
-    good = load(ROOT / "entries/costco.json")
+    good = load(ROOT / "entries/north-america/united-states/costco.json")
     last = copy.deepcopy(good["definition"])
     last["year"]["anchor"]["rule"] = "last"
     quarters = copy.deepcopy(good["definition"])
