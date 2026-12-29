@@ -58,7 +58,11 @@
         },
         {
           "text": "The reported periods conform to our fiscal calendar composed of thirteen 28-day periods. The fourth quarter of 2018 contained three 28-day periods.",
-          "where": "p. A-4; quarters of 16, 12, 12 and 12 weeks in 2018 on pp. A-77 and A-78"
+          "where": "p. A-4"
+        },
+        {
+          "text": "First (16 Weeks)",
+          "where": "p. A-77, a column heading of the table for 2018; the other three quarters are headed (12 Weeks)"
         },
         {
           "text": "All references to 2018, 2017 and 2016 are to the fiscal years ended February 2, 2019, February 3, 2018 and January 28, 2017, respectively",
@@ -116,5 +120,5 @@
     }
   ],
   "validity": null,
-  "independently_reviewed_by": "paridagourav-sys"
+  "independently_reviewed_by": null
 }
