@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "telefonica-brasil",
+  "name": "Telefônica Brasil",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Telefônica Brasil Form 20-F 2024",
+      "url": "https://api.mziq.com/mzfilemanager/v2/d/24165f81-24d6-4648-bf9f-66712905d5a2/24cccc00-5f6a-e04d-be02-dbb8ef7c68d2?origin=2",
+      "retrieved": "2026-12-29",
+      "sha256": "a861b7476516551bc208bc9fc25849cd010df8712d25eeed38bc934a4c05a836",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2024, 2023 and 2022",
+          "where": "PDF p. 107"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 107"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 107"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "PDF p. 107"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

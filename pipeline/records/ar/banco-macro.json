@@ -1,0 +1,22 @@
+{
+  "id": "banco-macro",
+  "country": "AR",
+  "adapter": "document",
+  "key": "",
+  "name": "Banco Macro",
+  "sources": [
+    {
+      "document": "Banco Macro Form 20-F 2024",
+      "url": "https://macro.com.ar/relaciones-inversores/documento/1580939522711/bma-20f-2024.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "8afc24fc7fdfdf3c939aaddfdc155f54126b1b4935a6b36363cfdc6db186e0d8"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended on December 31, 2024, 2023 and 2022",
+      "where": "PDF p. 7",
+      "source": 0
+    }
+  ]
+}

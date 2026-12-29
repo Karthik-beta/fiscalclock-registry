@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "grupo-financiero-galicia",
+  "name": "Grupo Financiero Galicia",
+  "evidence": "rule_quoted",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Grupo Financiero Galicia Form 20-F 2025",
+      "url": "https://b.gfgsa.com/app/uploads/2026/04/GGAL_20F_2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "c4baaf5d3135f4de40b210eead8fa289d74428c63e6c01b795a32749aeb1bd66",
+      "quotes": [
+        {
+          "text": "Our fiscal year ends on December 31",
+          "where": "PDF p. 7"
+        },
+        {
+          "text": "year ended December 31, 2025",
+          "where": "PDF p. 1"
+        },
+        {
+          "text": "Year Ended December 31, 2024",
+          "where": "PDF p. 80"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 1"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 80"
+    }
+  ],
+  "validity": null,
+  "independently_reviewed_by": null
+}

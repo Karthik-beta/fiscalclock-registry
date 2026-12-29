@@ -1,0 +1,44 @@
+{
+  "id": "vale",
+  "country": "BR",
+  "adapter": "document",
+  "key": "",
+  "name": "Vale",
+  "sources": [
+    {
+      "document": "Vale Integrated Report 2024",
+      "url": "https://vale.com/documents/d/guest/integrated-report-vale-2024",
+      "retrieved": "2026-12-29",
+      "sha256": "b25db0f05275af66865bfcad486e71b2195840e9df78b433555193e46cc1072e"
+    },
+    {
+      "document": "Vale Integrated Report 2023",
+      "url": "https://vale.com/documents/d/guest/valerelatointegrado2023-en-120424-final",
+      "retrieved": "2026-12-29",
+      "sha256": "932f2fb2cc22e13d4221efd2349b003bf9a962b56e65af8753a7f131ef7d63fd"
+    },
+    {
+      "document": "Vale Integrated Report 2022",
+      "url": "https://vale.com/documents/d/guest/vale_relatointegrado2022-en-final-1",
+      "retrieved": "2026-12-29",
+      "sha256": "6c96f2d0be577b0a40e74d38293364cf91b72771b1698640b1be562db8f2188a"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 21",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 99",
+      "source": 1
+    },
+    {
+      "text": "year ended December 31, 2022",
+      "where": "PDF p. 84",
+      "source": 2
+    }
+  ]
+}

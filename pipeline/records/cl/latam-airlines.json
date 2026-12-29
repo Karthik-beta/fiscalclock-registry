@@ -1,0 +1,32 @@
+{
+  "id": "latam-airlines",
+  "country": "CL",
+  "adapter": "document",
+  "key": "",
+  "name": "LATAM Airlines",
+  "sources": [
+    {
+      "document": "LATAM Airlines Group Form 20-F 2024",
+      "url": "https://s205.q4cdn.com/986550758/files/doc_financials/2024/ar/EN-20F-2024.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "ad41a8c263c1b58e8b415c7c8a1c47ba982a7dd5f29a05b4ce862292cedd869f"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 76",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2022",
+      "where": "PDF p. 38",
+      "source": 0
+    }
+  ]
+}

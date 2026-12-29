@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "vale",
+  "name": "Vale",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Vale Integrated Report 2024",
+      "url": "https://vale.com/documents/d/guest/integrated-report-vale-2024",
+      "retrieved": "2026-12-29",
+      "sha256": "b25db0f05275af66865bfcad486e71b2195840e9df78b433555193e46cc1072e",
+      "quotes": [
+        {
+          "text": "year ended December 31, 2024",
+          "where": "PDF p. 21"
+        }
+      ]
+    },
+    {
+      "document": "Vale Integrated Report 2023",
+      "url": "https://vale.com/documents/d/guest/valerelatointegrado2023-en-120424-final",
+      "retrieved": "2026-12-29",
+      "sha256": "932f2fb2cc22e13d4221efd2349b003bf9a962b56e65af8753a7f131ef7d63fd",
+      "quotes": [
+        {
+          "text": "year ended December 31, 2023",
+          "where": "PDF p. 99"
+        }
+      ]
+    },
+    {
+      "document": "Vale Integrated Report 2022",
+      "url": "https://vale.com/documents/d/guest/vale_relatointegrado2022-en-final-1",
+      "retrieved": "2026-12-29",
+      "sha256": "6c96f2d0be577b0a40e74d38293364cf91b72771b1698640b1be562db8f2188a",
+      "quotes": [
+        {
+          "text": "year ended December 31, 2022",
+          "where": "PDF p. 84"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 21"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 99"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 2,
+      "where": "PDF p. 84"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

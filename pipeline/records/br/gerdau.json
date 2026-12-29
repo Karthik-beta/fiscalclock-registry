@@ -1,0 +1,22 @@
+{
+  "id": "gerdau",
+  "country": "BR",
+  "adapter": "document",
+  "key": "",
+  "name": "Gerdau",
+  "sources": [
+    {
+      "document": "Gerdau Form 20-F 2024",
+      "url": "https://api.mziq.com/mzfilemanager/v2/d/21e1d193-5cab-456d-8bb8-f00a49a43c1c/5f4b5505-287a-ceaa-94c7-2eef66e15e16?origin=1",
+      "retrieved": "2026-12-29",
+      "sha256": "4c0405bb9f88bbf78ae6a023309370608aff1ebc11f795293457b8872b133094"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2024, 2023 and 2022",
+      "where": "PDF p. 127",
+      "source": 0
+    }
+  ]
+}
