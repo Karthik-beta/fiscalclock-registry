@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "mediatek",
+  "name": "MediaTek",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "2025 Annual Report",
+      "url": "https://www.mediatek.com/hubfs/728015/MediaTek%20Assets/Pdfs/Annual%20Reports/2025-English-Annual-Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "855dfb665f1aa12c8c55e158c3f1a4658f245c9b1a1ade7c07c7656b7e686014",
+      "quotes": [
+        {
+          "text": "year ended December 31, 2025",
+          "where": "PDF p. 18"
+        },
+        {
+          "text": "year ended December 31, 2024",
+          "where": "PDF p. 12"
+        }
+      ]
+    },
+    {
+      "document": "2024 Annual Report",
+      "url": "https://cdn-www.mediatek.com/posts/2024-English-Annual-Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "82b273623860de89ee850515724735207fe9c1877d0a66d531298486e2386d1f",
+      "quotes": [
+        {
+          "text": "year ended December 31, 2023",
+          "where": "PDF p. 12"
+        },
+        {
+          "text": "year ended December 31, 2024",
+          "where": "PDF p. 18"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 18"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 12"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 12"
+    }
+  ],
+  "validity": {
+    "from": "2023-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

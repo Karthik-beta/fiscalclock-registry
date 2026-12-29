@@ -1,0 +1,22 @@
+{
+  "id": "pldt",
+  "country": "PH",
+  "adapter": "document",
+  "key": "",
+  "name": "PLDT",
+  "sources": [
+    {
+      "document": "2023 SEC Form 17-A",
+      "url": "https://cms.pldt.com/drupal/sites/default/files/irannualandsustainablereports/2023%20Form%2017-A.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "53c96509a4b814030bfc4d298688084d76d437159eaed012caf1eb5591b85ef7"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2023, 2022 and 2021",
+      "where": "PDF p. 9",
+      "source": 0
+    }
+  ]
+}

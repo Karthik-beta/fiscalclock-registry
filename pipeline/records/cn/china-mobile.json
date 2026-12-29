@@ -1,0 +1,43 @@
+{
+  "id": "china-mobile",
+  "country": "CN",
+  "adapter": "document",
+  "key": "",
+  "name": "China Mobile Limited",
+  "sources": [
+    {
+      "document": "Annual Report 2024",
+      "url": "https://chinamobileltd.com/en/ir/reports/ar2024.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "2f4ca6b6480b58880ce41e0587629319a8e92de6a52df91925929db75f6a6e76"
+    },
+    {
+      "document": "Annual Report 2022",
+      "url": "https://chinamobileltd.com/en/ir/reports/ar2022.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "3c722841ce4e5329ef0a1be5e01c88fddb2a359fbff4d3c9f5ce1309eebde2bd"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2024",
+      "where": "PDF p. 21",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 53",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "PDF p. 20",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 December 2021",
+      "where": "PDF p. 55",
+      "source": 1
+    }
+  ]
+}

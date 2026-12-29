@@ -1,0 +1,33 @@
+{
+  "id": "lg-chem",
+  "country": "KR",
+  "adapter": "document",
+  "key": "",
+  "name": "LG Chem",
+  "sources": [
+    {
+      "document": "Consolidated financial statements FY2024",
+      "url": "https://www.lgchem.com/upload/file/audit-report/LG_Chem_FY2024_K-IFRS_English_Consolidated_Audit_report_signed%5B0%5D.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "ad38f2d52c49ac95d53af3744a22d4c1731aa86b36432d01f0ee6dc704cedff4"
+    },
+    {
+      "document": "Consolidated financial statements FY2022",
+      "url": "https://www.lgchem.com/upload/file/audit-report/LG_Chem_FY2022_K-IFRS_Eng_Consolidated_Audit_report%5B0%5D.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "9783060d69da769bafd790f4792206d390f263cdbeb315c799ef25627e4507dd"
+    }
+  ],
+  "years": [
+    {
+      "text": "Years Ended December 31, 2024 and 2023",
+      "where": "PDF p. 11",
+      "source": 0
+    },
+    {
+      "text": "Years Ended December 31, 2022 and 2021",
+      "where": "PDF p. 10",
+      "source": 1
+    }
+  ]
+}

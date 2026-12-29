@@ -1,0 +1,43 @@
+{
+  "id": "ping-an",
+  "country": "CN",
+  "adapter": "document",
+  "key": "",
+  "name": "Ping An",
+  "sources": [
+    {
+      "document": "Annual Report 2024",
+      "url": "https://group.pingan.com/resource/pingan/IR-Docs/2025/pingan-ar24-report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "62a5bd793ef9a787cc95750d65e52803aa58fa424b01d94e754ea0120d5be8a3"
+    },
+    {
+      "document": "Annual Report 2022",
+      "url": "https://group.pingan.com/resource/pingan/IR-Docs/2023/pingan-ar22-report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "b0c95d789e456ff787ea4fd7fa319a6f680dc938b4802020b5fb4f675d3334b1"
+    }
+  ],
+  "years": [
+    {
+      "text": "YEAR ENDED DECEMBER 31, 2024",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 194",
+      "source": 0
+    },
+    {
+      "text": "YEAR ENDED DECEMBER 31, 2022",
+      "where": "PDF p. 1",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 December 2021",
+      "where": "PDF p. 184",
+      "source": 1
+    }
+  ]
+}

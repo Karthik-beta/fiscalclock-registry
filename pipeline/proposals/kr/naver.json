@@ -1,0 +1,21 @@
+{
+  "name": "NAVER",
+  "documents": [
+    {
+      "document": "Consolidated financial statements 2024",
+      "url": "https://www.navercorp.com/api/article/download/206e1366-e168-4965-ad08-847fc2fcbea6",
+      "years": [
+        "year ended December 31, 2024",
+        "year ended December 31, 2023"
+      ]
+    },
+    {
+      "document": "Consolidated financial statements 2023",
+      "url": "https://www.navercorp.com/api/article/download/67e5e29b-daa6-4df6-98ea-b8ead74f0afa",
+      "years": [
+        "year ended December 31, 2023",
+        "year ended December 31, 2022"
+      ]
+    }
+  ]
+}

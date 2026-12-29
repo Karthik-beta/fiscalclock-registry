@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "naver",
+  "name": "NAVER",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Consolidated financial statements 2024",
+      "url": "https://www.navercorp.com/api/article/download/206e1366-e168-4965-ad08-847fc2fcbea6",
+      "retrieved": "2026-12-29",
+      "sha256": "e78b23122f9122b6f0e7da9e8ff86a7cbe18338e603e8030ae5b9c736fc2d0b0",
+      "quotes": [
+        {
+          "text": "year ended December 31, 2024",
+          "where": "PDF p. 15"
+        },
+        {
+          "text": "year ended December 31, 2023",
+          "where": "PDF p. 16"
+        }
+      ]
+    },
+    {
+      "document": "Consolidated financial statements 2023",
+      "url": "https://www.navercorp.com/api/article/download/67e5e29b-daa6-4df6-98ea-b8ead74f0afa",
+      "retrieved": "2026-12-29",
+      "sha256": "a24fc7b61110ae6e16cb5f640b9f494a9a3d0dda1d1b16a21c7bc1e01de967a2",
+      "quotes": [
+        {
+          "text": "year ended December 31, 2023",
+          "where": "PDF p. 16"
+        },
+        {
+          "text": "year ended December 31, 2022",
+          "where": "PDF p. 16"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 15"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 16"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 16"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

@@ -1,0 +1,44 @@
+{
+  "id": "lenovo",
+  "country": "HK",
+  "adapter": "document",
+  "key": "",
+  "name": "Lenovo Group",
+  "sources": [
+    {
+      "document": "Annual results 2024/25",
+      "url": "https://investor.lenovo.com/en/financial/results/press_2425_q4.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "aeedf5cfd7342360e43825f2bfa13b81d571ac3424626ea548dbad5e980ea76e"
+    },
+    {
+      "document": "Annual results 2023/24",
+      "url": "https://investor.lenovo.com/en/financial/results/press_2324_q4.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "1fcf2f0e9aea088dcc7c221005a3e452dfc595bc411928445bdbb7477b54d586"
+    },
+    {
+      "document": "Annual results 2022/23",
+      "url": "https://investor.lenovo.com/en/financial/results/press_2223_q4.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "5b0668419ec1c6e574b485f28c500b97412507420b1b268b6effb8229a080c25"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended March 31, 2025",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2024",
+      "where": "PDF p. 1",
+      "source": 1
+    },
+    {
+      "text": "year ended March 31, 2023",
+      "where": "PDF p. 1",
+      "source": 2
+    }
+  ]
+}

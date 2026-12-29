@@ -1,0 +1,37 @@
+{
+  "id": "ictsi",
+  "country": "PH",
+  "adapter": "document",
+  "key": "",
+  "name": "ICTSI",
+  "sources": [
+    {
+      "document": "2023 Annual Report",
+      "url": "https://cdnweb.ictsi.com/s3fs-public/2024-04/2023%20ICTSI%20Annual%20Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "0f8109cca1c16dba17d9074ff894aba2a10af3893f8230295e720f0c2b53296c"
+    }
+  ],
+  "years": [
+    {
+      "text": "Years Ended December 31, 2022 and 2023",
+      "where": "pp. 04 and 05, PDF p. 27",
+      "source": 0
+    },
+    {
+      "text": "Years Ended December 31, 2021 and 2022",
+      "where": "pp. 04 and 05, PDF p. 27",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "pp. 08 and 09, PDF p. 29",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2021 and 2020",
+      "where": "pp. 22 and 23, PDF p. 36",
+      "source": 0
+    }
+  ]
+}

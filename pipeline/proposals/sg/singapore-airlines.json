@@ -1,0 +1,26 @@
+{
+  "name": "Singapore Airlines",
+  "documents": [
+    {
+      "document": "Financial results FY2025/26",
+      "url": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/financial-results/fr-q4fy2526.pdf",
+      "years": [
+        "YEAR ENDED 31 MARCH 2026"
+      ]
+    },
+    {
+      "document": "Financial results FY2024/25",
+      "url": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/financial-results/fr-q4fy2425.pdf",
+      "years": [
+        "YEAR ENDED 31 MARCH 2025"
+      ]
+    },
+    {
+      "document": "Financial results FY2023/24",
+      "url": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/financial-results/fr-q4fy2324.pdf",
+      "years": [
+        "YEAR ENDED 31 MARCH 2024"
+      ]
+    }
+  ]
+}

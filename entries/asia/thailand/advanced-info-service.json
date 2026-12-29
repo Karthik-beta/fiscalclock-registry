@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "advanced-info-service",
+  "name": "Advanced Info Service",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual Report 2024",
+      "url": "https://investor.ais.co.th/storage/document/annual-reports/2024/advanc-ar2024-05-en.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "a056b799498a93ebba9a423136a3f7b18e3d559981814a4df24760434d9a1155",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2024 2023",
+          "where": "PDF p. 51"
+        }
+      ]
+    },
+    {
+      "document": "Annual Report 2022",
+      "url": "https://investor.ais.co.th/storage/document/annual-reports/2022/advanc-ar2022-05-en.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "4a6a097146c1baac1b8383a942175b03952bc5e8d6f3245fa88037eee53fdfd4",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2022 2021",
+          "where": "PDF p. 55"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 51"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 51"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 55"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 1,
+      "where": "PDF p. 55"
+    }
+  ],
+  "validity": {
+    "from": "2021-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "sk-telecom",
+  "name": "SK Telecom",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Consolidated financial statements FY2024",
+      "url": "https://sktelecom.com/img/eng/audit/20250311/FY2024_Audit_Report(Consolidated).pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "9ab56fe3135ef9de076f2a3ebf984b95975768bce1b36cae0bbd61e31ca36c4f",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2024 and 2023",
+          "where": "PDF p. 1"
+        }
+      ]
+    },
+    {
+      "document": "Consolidated financial statements FY2022",
+      "url": "https://sktelecom.com/img/eng/audit/20230320/SKT2022YEConsolidated.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "873ff99633885306d666236420925c6c7f490c68975acb8be698458daebf7046",
+      "quotes": [
+        {
+          "text": "YEARS ENDED DECEMBER 31, 2022 AND 2021",
+          "where": "PDF p. 7"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 1"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 1"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 7"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 1,
+      "where": "PDF p. 7"
+    }
+  ],
+  "validity": {
+    "from": "2021-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

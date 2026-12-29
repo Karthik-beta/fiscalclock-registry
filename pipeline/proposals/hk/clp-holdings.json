@@ -1,0 +1,21 @@
+{
+  "name": "CLP Holdings",
+  "documents": [
+    {
+      "document": "2025 Annual Report",
+      "url": "https://www.clpgroup.com/content/dam/clp-group/channels/investor/document/3-3-financial-reports/2025/e_2025%20Annual%20Report.pdf",
+      "years": [
+        "year ended 31 December 2025",
+        "year from 1 January 2024 to 31 December 2024"
+      ]
+    },
+    {
+      "document": "2024 Annual Report",
+      "url": "https://www.clpgroup.com/content/dam/clp-group/channels/investor/document/3-3-financial-reports/2024/e_2024%20Annual%20Report.pdf",
+      "years": [
+        "year ended 31 December 2024",
+        "years ended 31 December 2023"
+      ]
+    }
+  ]
+}

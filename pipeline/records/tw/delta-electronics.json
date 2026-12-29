@@ -1,0 +1,43 @@
+{
+  "id": "delta-electronics",
+  "country": "TW",
+  "adapter": "document",
+  "key": "",
+  "name": "Delta Electronics, Inc.",
+  "sources": [
+    {
+      "document": "2024 Consolidated Financial Report",
+      "url": "https://filecenter.deltaww.com/ir/download/financial_report/Q42024_eng_Consolidated%20Financial%20Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "fd4de597dc9d255fd27daa85e27d7123dba0211e5e3dc30c3128636717dbf555"
+    },
+    {
+      "document": "2022 Consolidated Financial Report",
+      "url": "https://filecenter.deltaww.com/ir/download/financial_report/Q42022_eng_Consolidated%20Financial%20Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "ee00c2546295715e7a4ee9caa81289dbc8e34c9978535b4c33eae5f459e92c46"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2024",
+      "where": "PDF p. 4",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 51",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2022",
+      "where": "PDF p. 5",
+      "source": 1
+    },
+    {
+      "text": "year ended December 31, 2021",
+      "where": "PDF p. 56",
+      "source": 1
+    }
+  ]
+}

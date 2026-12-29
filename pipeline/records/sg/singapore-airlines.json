@@ -1,0 +1,44 @@
+{
+  "id": "singapore-airlines",
+  "country": "SG",
+  "adapter": "document",
+  "key": "",
+  "name": "Singapore Airlines",
+  "sources": [
+    {
+      "document": "Financial results FY2025/26",
+      "url": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/financial-results/fr-q4fy2526.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "1c530fa97dc439bf21becd6b3ee446eefc3d2c0e8fcafbcfb22d78ef749577b3"
+    },
+    {
+      "document": "Financial results FY2024/25",
+      "url": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/financial-results/fr-q4fy2425.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "781d196988c17e26db15b5fd33c5aee6bdfef61a5d875321f90e9ca1f19b3bba"
+    },
+    {
+      "document": "Financial results FY2023/24",
+      "url": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/financial-results/fr-q4fy2324.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "c094ac88be7fe2c6ea0a62785082c178b5c87028f79cf22a35b9adebd2179193"
+    }
+  ],
+  "years": [
+    {
+      "text": "YEAR ENDED 31 MARCH 2026",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "YEAR ENDED 31 MARCH 2025",
+      "where": "PDF p. 1",
+      "source": 1
+    },
+    {
+      "text": "YEAR ENDED 31 MARCH 2024",
+      "where": "PDF p. 1",
+      "source": 2
+    }
+  ]
+}

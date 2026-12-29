@@ -1,0 +1,32 @@
+{
+  "id": "mtr-corporation",
+  "country": "HK",
+  "adapter": "document",
+  "key": "",
+  "name": "MTR Corporation",
+  "sources": [
+    {
+      "document": "Annual Report 2025 notes to the accounts",
+      "url": "https://www.mtr.com.hk/archive/corporate/en/investor/annual2025/E34.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "3fb4a55277753e3a15c4b33f896b0390288fc6767ed16f7147b304de8ca1a56b"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2025",
+      "where": "PDF p. 17",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2024",
+      "where": "PDF p. 15",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 25",
+      "source": 0
+    }
+  ]
+}

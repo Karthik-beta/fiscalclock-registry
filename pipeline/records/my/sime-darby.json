@@ -1,0 +1,32 @@
+{
+  "id": "sime-darby",
+  "country": "MY",
+  "adapter": "document",
+  "key": "",
+  "name": "Sime Darby",
+  "sources": [
+    {
+      "document": "Annual Report 2024",
+      "url": "https://www.sime.com/wp-content/uploads/2025/01/simedarby_berhad_ar_2024_interactive_18_oct24.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "5f89a91047965a9a698a4fcfe18e2ea57c6fff37160faacfec5dd27f18a8d0aa"
+    }
+  ],
+  "years": [
+    {
+      "text": "Year ended 30 June 2024",
+      "where": "PDF p. 56",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2023",
+      "where": "PDF p. 152",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2022",
+      "where": "PDF p. 171",
+      "source": 0
+    }
+  ]
+}

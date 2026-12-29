@@ -1,0 +1,20 @@
+{
+  "name": "Keppel",
+  "documents": [
+    {
+      "document": "2H and FY2024 financial statements",
+      "url": "https://keppel.com/file/mrel-1-keppel-ltd-2h24-fy24-financial-statements.pdf",
+      "years": [
+        "year ended 31 December 2024",
+        "year ended 31 December 2023"
+      ]
+    },
+    {
+      "document": "Annual Report 2022 financial report",
+      "url": "https://kepcorp.com/annualreport2022/theme/default/pdf/keppel-corporation-ar-22-financial-report.pdf",
+      "years": [
+        "year ended 31 December 2022"
+      ]
+    }
+  ]
+}
