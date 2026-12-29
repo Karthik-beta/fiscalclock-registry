@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "swiss-re",
+  "name": "Swiss Re",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Swiss Re Annual Report 2025, financial statements",
+      "url": "https://www.swissre.com/dam/jcr:ac057a57-915f-4769-91df-c32ff3e141e9/2025-annual-report-financial-statements.2026-03-12-05-19-07.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "aa4622573f220fa227a081f2de4a85b56db4cf66d62c654c5c8a4576f84e54fa",
+      "quotes": [
+        {
+          "text": "years ended 31 December 2025 and 2024",
+          "where": "PDF p. 22"
+        }
+      ]
+    },
+    {
+      "document": "Swiss Re Annual Report 2024, financial statements",
+      "url": "https://www.swissre.com/dam/jcr:2a7c343c-57fb-458d-b7a9-34455c8a30f6/2024-annual-report-financial-statements.2026-02-19-16-07-13.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "ad0f7eb0dff2933b46666d9355965fb3b3224d3454f7d50aa0c396321bcaf4a5",
+      "quotes": [
+        {
+          "text": "years ended 31 December 2024 and 2023",
+          "where": "PDF p. 90"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 22"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 22"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 90"
+    }
+  ],
+  "validity": {
+    "from": "2023-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

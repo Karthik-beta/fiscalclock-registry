@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "voestalpine",
+  "name": "voestalpine AG",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900ZAXBMQDIWPNB72-2026-03-31-ESEF-AT-0",
+      "url": "https://filings.xbrl.org/529900ZAXBMQDIWPNB72/2026-03-31/ESEF/AT/0/voestalpineag-2026-03-31-1-de.json",
+      "retrieved": "2026-12-29",
+      "sha256": "3862498605a38acccd2e22beb0223c8c829588d899f1786b1419a5eba0a31183",
+      "quotes": [
+        {
+          "text": "2024-04-01T00:00:00/2025-04-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2025-04-01T00:00:00/2026-04-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    },
+    {
+      "document": "Annual report in ESEF format, 529900ZAXBMQDIWPNB72-2025-03-31-ESEF-AT-0",
+      "url": "https://filings.xbrl.org/529900ZAXBMQDIWPNB72/2025-03-31/ESEF/AT/0/voestalpineag-2025-03-31-de.json",
+      "retrieved": "2026-12-29",
+      "sha256": "ea27886ac0c5be3c55e9a0b52c7c1206e728dcad6779ea74e9d6290909e1c08e",
+      "quotes": [
+        {
+          "text": "2023-04-01T00:00:00/2024-04-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2024-04-01T00:00:00/2025-04-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2025-04-01",
+      "end": "2026-03-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2024-04-01",
+      "end": "2025-03-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2023-04-01",
+      "end": "2024-03-31",
+      "source": 1,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    }
+  ],
+  "validity": {
+    "from": "2023-04-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

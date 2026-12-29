@@ -1,0 +1,26 @@
+{
+  "name": "METRO AG",
+  "documents": [
+    {
+      "document": "METRO Annual Report 2023/24",
+      "url": "https://reports.metroag.de/annual-report/2023-2024/_assets/downloads/entire-metro-ar24.pdf",
+      "years": [
+        "year from 1 October 2023 to 30 September 2024"
+      ]
+    },
+    {
+      "document": "METRO Annual Report 2022/23",
+      "url": "https://reports.metroag.de/annual-report/2022-2023/_assets/downloads/entire-metro-ar23.pdf",
+      "years": [
+        "year from 1 October 2022 to 30 September 2023"
+      ]
+    },
+    {
+      "document": "METRO Annual Report 2021/22",
+      "url": "https://reports.metroag.de/annual-report/2021-2022/_assets/downloads/entire-metro-ar22.pdf",
+      "years": [
+        "year from 1 October 2021 to 30 September 2022"
+      ]
+    }
+  ]
+}

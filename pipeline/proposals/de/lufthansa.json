@@ -1,0 +1,13 @@
+{
+  "name": "Deutsche Lufthansa",
+  "documents": [
+    {
+      "document": "Deutsche Lufthansa AG Financial Statements 2025",
+      "url": "https://report.lufthansagroup.com/ecomaXL/files/Financial_Statements_2025.pdf",
+      "rule": "for the fiscal year from 1 January to 31 December",
+      "years": [
+        "year from 1 January to 31 December 2025"
+      ]
+    }
+  ]
+}

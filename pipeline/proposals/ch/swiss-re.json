@@ -1,0 +1,19 @@
+{
+  "name": "Swiss Re",
+  "documents": [
+    {
+      "document": "Swiss Re Annual Report 2025, financial statements",
+      "url": "https://www.swissre.com/dam/jcr:ac057a57-915f-4769-91df-c32ff3e141e9/2025-annual-report-financial-statements.2026-03-12-05-19-07.pdf",
+      "years": [
+        "years ended 31 December 2025 and 2024"
+      ]
+    },
+    {
+      "document": "Swiss Re Annual Report 2024, financial statements",
+      "url": "https://www.swissre.com/dam/jcr:2a7c343c-57fb-458d-b7a9-34455c8a30f6/2024-annual-report-financial-statements.2026-02-19-16-07-13.pdf",
+      "years": [
+        "years ended 31 December 2024 and 2023"
+      ]
+    }
+  ]
+}

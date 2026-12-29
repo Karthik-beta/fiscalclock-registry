@@ -1,0 +1,44 @@
+{
+  "id": "volkswagen",
+  "country": "DE",
+  "adapter": "document",
+  "key": "",
+  "name": "Volkswagen",
+  "sources": [
+    {
+      "document": "Volkswagen Group Annual Report 2025, notes",
+      "url": "https://annualreport2025.volkswagen-group.com/_assets/downloads/nts-notes-vw-ar25.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "d442456ddb77654680db3eedadd342b6f1ba6e98c7c66afb68df54e8bc93f7ee"
+    },
+    {
+      "document": "Volkswagen Group Annual Report 2024, notes",
+      "url": "https://annualreport2024.volkswagen-group.com/_assets/downloads/nts-notes-vw-ar24.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "6942981d4b12c7ca992ea131390f94ab5e633be1e11b56110ec4bc126bfdf777"
+    },
+    {
+      "document": "Volkswagen Group Annual Report 2023, notes",
+      "url": "https://annualreport2023.volkswagen-group.com/_assets/downloads/nts-notes-vw-ar23.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "b488c92ec8315225211d59a898dec63655ecd01563d22da6e974617a6dd09121"
+    }
+  ],
+  "years": [
+    {
+      "text": "year from 1 January to 31 December 2025",
+      "where": "PDF p. 177",
+      "source": 0
+    },
+    {
+      "text": "year from 1 January to 31 December 2024",
+      "where": "PDF p. 172",
+      "source": 1
+    },
+    {
+      "text": "year from 1 January to 31 December 2023",
+      "where": "PDF p. 171",
+      "source": 2
+    }
+  ]
+}

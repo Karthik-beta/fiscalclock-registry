@@ -1,0 +1,32 @@
+{
+  "id": "equinor",
+  "country": "NO",
+  "adapter": "esef",
+  "key": "OW6OFBNCKXC4US5C7523",
+  "name": "EQUINOR ASA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, OW6OFBNCKXC4US5C7523-2025-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/OW6OFBNCKXC4US5C7523/2025-12-31/ESEF/NO/0/eqnr-2025-12-31-1-nb.json",
+      "retrieved": "2026-12-29",
+      "sha256": "d6dae23c7455af5228db4e5ea51d1b951d409806f65fe04d8ea37d6f77184b7d"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

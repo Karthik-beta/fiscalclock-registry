@@ -1,0 +1,32 @@
+{
+  "id": "ericsson",
+  "country": "SE",
+  "adapter": "esef",
+  "key": "549300W9JLPW15XIFM52",
+  "name": "Telefonaktiebolaget LM Ericsson",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300W9JLPW15XIFM52-2025-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/549300W9JLPW15XIFM52/2025-12-31/ESEF/SE/0/549300W9JLPW15XIFM52-2025-12-31-1-sv.json",
+      "retrieved": "2026-12-29",
+      "sha256": "e5e3884fa6f9bffe6628c28f247a342e17c5903fdc880c8e87fe9b915ad2a5fd"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

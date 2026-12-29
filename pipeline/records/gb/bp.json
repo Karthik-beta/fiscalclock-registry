@@ -1,0 +1,32 @@
+{
+  "id": "bp",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "213800LH1BZH3DI6G760",
+  "name": "BP P.L.C.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800LH1BZH3DI6G760-2025-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/213800LH1BZH3DI6G760/2025-12-31/ESEF/GB/0/213800LH1BZH3DI6G760-2025-12-31-T01.json",
+      "retrieved": "2026-12-29",
+      "sha256": "9069ed51cd5369481cf89232cfcca4f20e0c6db007791e0e3af37db0361490ff"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

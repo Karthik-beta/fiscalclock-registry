@@ -1,0 +1,32 @@
+{
+  "id": "hsbc",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "MLU0ZO3ML4LN2LL2TL39",
+  "name": "HSBC HOLDINGS PLC",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, MLU0ZO3ML4LN2LL2TL39-2025-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/MLU0ZO3ML4LN2LL2TL39/2025-12-31/ESEF/GB/0/MLU0ZO3ML4LN2LL2TL39-2025-12-31-T01.json",
+      "retrieved": "2026-12-29",
+      "sha256": "aa63e9fd8d4a9f4a0bce905c24f9913bf745e3a9b03e165482e78cb128056cfb"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

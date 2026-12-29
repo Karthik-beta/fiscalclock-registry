@@ -1,0 +1,27 @@
+{
+  "id": "infineon",
+  "country": "DE",
+  "adapter": "document",
+  "key": "",
+  "name": "Infineon",
+  "sources": [
+    {
+      "document": "Infineon Annual Report 2025",
+      "url": "https://www.infineon.com/row/public/documents/corporate/investors/annual-reports/2025/2025-annual-report-v01-00-en.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "4da7852d5e554c6cb4813e3bf0e19530e7b32b1ad7501bec0ca4d90a36451687"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ending 30 September 2025 and 2024",
+      "where": "PDF p. 118",
+      "source": 0
+    }
+  ],
+  "rule": {
+    "text": "Fiscal year from 1 October to 30 September",
+    "where": "PDF p. 3",
+    "source": 0
+  }
+}

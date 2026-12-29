@@ -1,0 +1,15 @@
+{
+  "name": "Ryanair Holdings plc",
+  "documents": [
+    {
+      "document": "Ryanair Annual Report 2026",
+      "url": "https://investor.ryanair.com/wp-content/uploads/2026/06/Ryanair-2026-Annual-Report.pdf",
+      "years": ["YEAR ENDED MARCH 31, 2026", "Year ended March 31, 2025"]
+    },
+    {
+      "document": "Ryanair Annual Report 2025",
+      "url": "https://investor.ryanair.com/wp-content/uploads/2025/05/Ryanair-2025-Annual-Report.pdf",
+      "years": ["year ended March 31, 2024"]
+    }
+  ]
+}

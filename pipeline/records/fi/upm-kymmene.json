@@ -1,0 +1,43 @@
+{
+  "id": "upm-kymmene",
+  "country": "FI",
+  "adapter": "esef",
+  "key": "213800EC6PW5VU4J9U64",
+  "name": "UPM-KYMMENE OYJ",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800EC6PW5VU4J9U64-2025-12-31-ESEF-FI-0",
+      "url": "https://filings.xbrl.org/213800EC6PW5VU4J9U64/2025-12-31/ESEF/FI/0/213800EC6PW5VU4J9U64-2025-12-31-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "6e5c3fe6c0be1d84c6114ff2d7f96ad6ffaef9d69913f448a55a0cf3c8b57ea3"
+    },
+    {
+      "document": "Annual report in ESEF format, 213800EC6PW5VU4J9U64-2024-12-31-ESEF-FI-0",
+      "url": "https://filings.xbrl.org/213800EC6PW5VU4J9U64/2024-12-31/ESEF/FI/0/213800EC6PW5VU4J9U64-2024-12-31-fi.json",
+      "retrieved": "2026-12-29",
+      "sha256": "3a1bf25d830dcd77028f43dce397e68141449e48c8200518bc0116903d32a4a4"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "voestalpine",
+  "country": "AT",
+  "adapter": "esef",
+  "key": "529900ZAXBMQDIWPNB72",
+  "name": "voestalpine AG",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900ZAXBMQDIWPNB72-2026-03-31-ESEF-AT-0",
+      "url": "https://filings.xbrl.org/529900ZAXBMQDIWPNB72/2026-03-31/ESEF/AT/0/voestalpineag-2026-03-31-1-de.json",
+      "retrieved": "2026-12-29",
+      "sha256": "3862498605a38acccd2e22beb0223c8c829588d899f1786b1419a5eba0a31183"
+    },
+    {
+      "document": "Annual report in ESEF format, 529900ZAXBMQDIWPNB72-2025-03-31-ESEF-AT-0",
+      "url": "https://filings.xbrl.org/529900ZAXBMQDIWPNB72/2025-03-31/ESEF/AT/0/voestalpineag-2025-03-31-de.json",
+      "retrieved": "2026-12-29",
+      "sha256": "ea27886ac0c5be3c55e9a0b52c7c1206e728dcad6779ea74e9d6290909e1c08e"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-04-01T00:00:00/2025-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-04-01T00:00:00/2026-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-04-01T00:00:00/2024-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-04-01T00:00:00/2025-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

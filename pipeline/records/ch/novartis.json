@@ -1,0 +1,32 @@
+{
+  "id": "novartis",
+  "country": "CH",
+  "adapter": "document",
+  "key": "",
+  "name": "Novartis",
+  "sources": [
+    {
+      "document": "Novartis Annual Report 2025",
+      "url": "https://www.novartis.com/sites/novartis_com/files/novartis-annual-report-2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "b19eafdf5e3b359ffb1459e94bdb54cf386a05461cdf909392a2f02a3fa2eb34"
+    }
+  ],
+  "years": [
+    {
+      "text": "Year ended Dec 31, 2025",
+      "where": "PDF p. 48",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2024",
+      "where": "PDF p. 46",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 179",
+      "source": 0
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "icelandair",
+  "country": "IS",
+  "adapter": "esef",
+  "key": "549300UMI5MBLZSXGL15",
+  "name": "Icelandair Group hf.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300UMI5MBLZSXGL15-2025-12-31-ESEF-IS-0",
+      "url": "https://filings.xbrl.org/549300UMI5MBLZSXGL15/2025-12-31/ESEF/IS/0/549300UMI5MBLZSXGL15-2025-12-31-1-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "969987c86774d9929e360395885740912a69daa4821211574bed651f7ee08597"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300UMI5MBLZSXGL15-2024-12-31-ESEF-IS-0",
+      "url": "https://filings.xbrl.org/549300UMI5MBLZSXGL15/2024-12-31/ESEF/IS/0/549300UMI5MBLZSXGL15-2024-12-31-0-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "7b8df5eb87f6c570bd865d21d2c7969f75559de74ece75312f91d6c733b26b75"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

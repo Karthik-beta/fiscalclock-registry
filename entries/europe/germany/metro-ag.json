@@ -1,0 +1,113 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "metro-ag",
+  "name": "METRO AG",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 10,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "METRO Annual Report 2023/24",
+      "url": "https://reports.metroag.de/annual-report/2023-2024/_assets/downloads/entire-metro-ar24.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "ef07085f134e66dcb4f56b6ae26037c590e16c82d333ccfff5ed90552e12213a",
+      "quotes": [
+        {
+          "text": "year from 1 October 2023 to 30 September 2024",
+          "where": "PDF p. 90"
+        }
+      ]
+    },
+    {
+      "document": "METRO Annual Report 2022/23",
+      "url": "https://reports.metroag.de/annual-report/2022-2023/_assets/downloads/entire-metro-ar23.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "c85143e44d6bef891b76d6a3e54173974ab709208b353e84214400b40e23d366",
+      "quotes": [
+        {
+          "text": "year from 1 October 2022 to 30 September 2023",
+          "where": "PDF p. 93"
+        }
+      ]
+    },
+    {
+      "document": "METRO Annual Report 2021/22",
+      "url": "https://reports.metroag.de/annual-report/2021-2022/_assets/downloads/entire-metro-ar22.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "38def655be9c7946a2e1e2dc72712dafb1c4c871ec5e728044e0d2419f98291d",
+      "quotes": [
+        {
+          "text": "year from 1 October 2021 to 30 September 2022",
+          "where": "PDF p. 75"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2023-10-01",
+      "end": "2024-09-30",
+      "source": 0,
+      "where": "PDF p. 90"
+    },
+    {
+      "level": "year",
+      "start": "2022-10-01",
+      "end": "2023-09-30",
+      "source": 1,
+      "where": "PDF p. 93"
+    },
+    {
+      "level": "year",
+      "start": "2021-10-01",
+      "end": "2022-09-30",
+      "source": 2,
+      "where": "PDF p. 75"
+    }
+  ],
+  "validity": {
+    "from": "2021-10-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

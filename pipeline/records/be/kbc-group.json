@@ -1,0 +1,43 @@
+{
+  "id": "kbc-group",
+  "country": "BE",
+  "adapter": "esef",
+  "key": "213800X3Q9LSAKRUWY91",
+  "name": "KBC GROEP",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800X3Q9LSAKRUWY91-2025-12-31-ESEF-BE-0",
+      "url": "https://filings.xbrl.org/213800X3Q9LSAKRUWY91/2025-12-31/ESEF/BE/0/213800X3Q9LSAKRUWY91-2025-12-31-1-nl.json",
+      "retrieved": "2026-12-29",
+      "sha256": "f252f474d99dedd43bbe134ab44e7f131c5f5f7f2977b4f7accc20e4597b01bd"
+    },
+    {
+      "document": "Annual report in ESEF format, 213800X3Q9LSAKRUWY91-2024-12-31-ESEF-BE-0",
+      "url": "https://filings.xbrl.org/213800X3Q9LSAKRUWY91/2024-12-31/ESEF/BE/0/213800X3Q9LSAKRUWY91-2024-12-31-0-nl.json",
+      "retrieved": "2026-12-29",
+      "sha256": "4bace9777beabced360243836deef9695f26a13932dd4cef56cff68f911db293"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

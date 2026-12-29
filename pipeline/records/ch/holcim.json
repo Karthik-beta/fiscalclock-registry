@@ -1,0 +1,44 @@
+{
+  "id": "holcim",
+  "country": "CH",
+  "adapter": "document",
+  "key": "",
+  "name": "Holcim",
+  "sources": [
+    {
+      "document": "Holcim Integrated Annual Report 2024",
+      "url": "https://holcim.com/sites/holcim/files/docs/28022025-finance-holcim-fy-2024-report-full-en.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "69c68fe50b4e8f93496c07ef69dcfd734f7ddcd5eef93432fd8b12e2c6715106"
+    },
+    {
+      "document": "Holcim Integrated Annual Report 2023",
+      "url": "https://www.holcim.com/sites/holcim/files/2024-02/28022024-finance-holcim-fy-2023-report-full-en.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "f5daef6bf4130e02d1f9958cee20e38b9e74bd291a6bb8286d12205ff6075d27"
+    },
+    {
+      "document": "Holcim Integrated Annual Report 2022",
+      "url": "https://www.holcim.com/sites/holcim/files/2023-02/24022023-finance-holcim-fy-2022-report-full-en-3914999618.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "41ed4569853671f689c0515eaa9b3a93750fae69edc5ac1b82227aab7763c755"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2024",
+      "where": "PDF p. 396",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 268",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "PDF p. 158",
+      "source": 2
+    }
+  ]
+}

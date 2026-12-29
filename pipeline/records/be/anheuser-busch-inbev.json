@@ -1,0 +1,43 @@
+{
+  "id": "anheuser-busch-inbev",
+  "country": "BE",
+  "adapter": "esef",
+  "key": "5493008H3828EMEXB082",
+  "name": "ANHEUSER-BUSCH INBEV",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5493008H3828EMEXB082-2025-12-31-ESEF-BE-0",
+      "url": "https://filings.xbrl.org/5493008H3828EMEXB082/2025-12-31/ESEF/BE/0/5493008H3828EMEXB082-2025-12-31-1-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "f30b7b47f330d9f1ae235b214238c649a4127d1223a0c4e4c6c7c86253813b7e"
+    },
+    {
+      "document": "Annual report in ESEF format, 5493008H3828EMEXB082-2024-12-31-ESEF-BE-0",
+      "url": "https://filings.xbrl.org/5493008H3828EMEXB082/2024-12-31/ESEF/BE/0/5493008H3828EMEXB082-2024-12-31-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "9b243b1ea50b3c48f48e5d9351917612ce7eb46ccebfdc00ba7cb2a077e67dec"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

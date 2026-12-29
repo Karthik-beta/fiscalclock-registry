@@ -1,0 +1,43 @@
+{
+  "id": "carlsberg",
+  "country": "DK",
+  "adapter": "esef",
+  "key": "5299001O0WJQYB5GYZ19",
+  "name": "CARLSBERG A/S",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5299001O0WJQYB5GYZ19-2025-12-31-ESEF-DK-0",
+      "url": "https://filings.xbrl.org/5299001O0WJQYB5GYZ19/2025-12-31/ESEF/DK/0/Carlsberg-2025-12-31-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "b563035074687df61a61c52d0cbe25995d4757dd6f64757cbf8541d314e1d3a8"
+    },
+    {
+      "document": "Annual report in ESEF format, 5299001O0WJQYB5GYZ19-2024-12-31-ESEF-DK-0",
+      "url": "https://filings.xbrl.org/5299001O0WJQYB5GYZ19/2024-12-31/ESEF/DK/0/Carlsberg-2024-12-31-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "ac5e058946b1949bef56d0f9d83260225afd3457adac97f652b5b584348920e6"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

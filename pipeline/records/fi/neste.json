@@ -1,0 +1,43 @@
+{
+  "id": "neste",
+  "country": "FI",
+  "adapter": "esef",
+  "key": "5493009GY1X8GQ66AM14",
+  "name": "Neste Oyj",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5493009GY1X8GQ66AM14-2025-12-31-ESEF-FI-0",
+      "url": "https://filings.xbrl.org/5493009GY1X8GQ66AM14/2025-12-31/ESEF/FI/0/5493009GY1X8GQ66AM14-2025-12-31-1-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "35dea5eb6211094b592e1d3e174b88a3432e688bbb14d9d142b5b96b2f86f884"
+    },
+    {
+      "document": "Annual report in ESEF format, 5493009GY1X8GQ66AM14-2024-12-31-ESEF-FI-0",
+      "url": "https://filings.xbrl.org/5493009GY1X8GQ66AM14/2024-12-31/ESEF/FI/0/5493009GY1X8GQ66AM14-2024-12-31-0-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "3e435f60a589829da114c56e200ad89c09958a2a2704d41e6432c0b875b370fd"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

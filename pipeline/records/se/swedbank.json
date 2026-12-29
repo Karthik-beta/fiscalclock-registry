@@ -1,0 +1,43 @@
+{
+  "id": "swedbank",
+  "country": "SE",
+  "adapter": "esef",
+  "key": "M312WZV08Y7LYUC71685",
+  "name": "Swedbank AB",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, M312WZV08Y7LYUC71685-2025-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/M312WZV08Y7LYUC71685/2025-12-31/ESEF/SE/0/swed-2025-12-31-1-sv.json",
+      "retrieved": "2026-12-29",
+      "sha256": "46edbf8bd39b028fb0c086d66b7adbc8e1007f2e4427c55e5be5e8fbe00738d8"
+    },
+    {
+      "document": "Annual report in ESEF format, M312WZV08Y7LYUC71685-2024-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/M312WZV08Y7LYUC71685/2024-12-31/ESEF/NO/0/swed-2024-12-31-0-sv.json",
+      "retrieved": "2026-12-29",
+      "sha256": "d82cf4a330e07d9a96cae563fd84791b5e67c857c3794e0af9b4a82b080c2654"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

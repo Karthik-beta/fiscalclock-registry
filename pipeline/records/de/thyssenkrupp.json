@@ -1,0 +1,43 @@
+{
+  "id": "thyssenkrupp",
+  "country": "DE",
+  "adapter": "document",
+  "key": "",
+  "name": "thyssenkrupp",
+  "sources": [
+    {
+      "document": "thyssenkrupp annual report 2025/2026",
+      "url": "https://ucpcdn.thyssenkrupp.com/_binary/UCP5thyssenkruppAG/38659527-4d26-459a-a7c3-6eb24cd2df2a/Annual_report_2025_2026_of_thyssenkrupp_AG_Web.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "d920c418a8aaeecfa2eb5afb0aff77612231dc3a9297bd9183a7b64a9c702e79"
+    },
+    {
+      "document": "thyssenkrupp annual report 2023/2024",
+      "url": "https://ucpcdn.thyssenkrupp.com/_binary/UCP5thyssenkruppAG/11db0871-643e-4061-83b7-139b0a51dd66/thyssenkrupp-GB_2023-2024_EN_WEB.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "35166c31a14fcc37ed942b31146ec483beafa2c33ef4b78028fa3a4d344fbf79"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended September 30, 2026",
+      "where": "PDF p. 20",
+      "source": 0
+    },
+    {
+      "text": "year from October 1, 2024 to September 30, 2025",
+      "where": "PDF p. 14",
+      "source": 0
+    },
+    {
+      "text": "year from October 1, 2023 to September 30, 2024",
+      "where": "PDF p. 17",
+      "source": 1
+    },
+    {
+      "text": "year ended September 30, 2023",
+      "where": "PDF p. 15",
+      "source": 1
+    }
+  ]
+}

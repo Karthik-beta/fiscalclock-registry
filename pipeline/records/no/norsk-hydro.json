@@ -1,0 +1,43 @@
+{
+  "id": "norsk-hydro",
+  "country": "NO",
+  "adapter": "esef",
+  "key": "549300N1SDN71ZZ8BO45",
+  "name": "Norsk Hydro ASA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300N1SDN71ZZ8BO45-2025-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/549300N1SDN71ZZ8BO45/2025-12-31/ESEF/NO/0/nhy-2025-12-31-1-nb.json",
+      "retrieved": "2026-12-29",
+      "sha256": "cffd92cd85e916f4abdfa39a46ae76ad24cf1ddd556b200515a806aafb01c873"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300N1SDN71ZZ8BO45-2024-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/549300N1SDN71ZZ8BO45/2024-12-31/ESEF/NO/0/549300N1SDN71ZZ8BO45-2024-12-31-0-nb.json",
+      "retrieved": "2026-12-29",
+      "sha256": "80a9c1a1a588a147a9305e32578d5fb7536cbb9f9a1eb090f72efcb0e1157348"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

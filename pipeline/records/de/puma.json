@@ -1,0 +1,44 @@
+{
+  "id": "puma",
+  "country": "DE",
+  "adapter": "document",
+  "key": "",
+  "name": "PUMA",
+  "sources": [
+    {
+      "document": "PUMA Annual Report 2025",
+      "url": "https://annual-report.puma.com/2025/en/downloads/PUMA_Annual_Report_2025_EN.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "d376e7dc2454df73f0750285e2cba255dc9ad05d61faa1aa5d508eb16991e13e"
+    },
+    {
+      "document": "PUMA Annual Report 2024",
+      "url": "https://annual-report.puma.com/2024/en/downloads/PUMA_Annual_Report_2024_EN.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "17138f1d8e4cdb0051b04a61026b294422dee2582020025f59b77104dec56756"
+    },
+    {
+      "document": "PUMA Annual Report 2023",
+      "url": "https://annual-report.puma.com/2023/en/downloads/puma-ar-2023_annual-report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "ce38099f9cceec35ee39d90ba544104208234fd1a0c52ffcbb1b39461ede57d8"
+    }
+  ],
+  "years": [
+    {
+      "text": "year from January 1 to December 31, 2025",
+      "where": "PDF p. 341",
+      "source": 0
+    },
+    {
+      "text": "year from January 1 to December 31, 2024",
+      "where": "PDF p. 326",
+      "source": 1
+    },
+    {
+      "text": "year from January 1 to December 31, 2023",
+      "where": "PDF p. 373",
+      "source": 2
+    }
+  ]
+}

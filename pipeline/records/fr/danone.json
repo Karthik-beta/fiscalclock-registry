@@ -1,0 +1,43 @@
+{
+  "id": "danone",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "969500KMUQ2B6CBAF162",
+  "name": "DANONE",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 969500KMUQ2B6CBAF162-2024-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/969500KMUQ2B6CBAF162/2024-12-31/ESEF/FR/0/dan-2024-12-31-fr.json",
+      "retrieved": "2026-12-29",
+      "sha256": "d0b137e9e4dde4861c754957a158eb52a28fc3374dedfd66bfdcf3306d5cd2f2"
+    },
+    {
+      "document": "Annual report in ESEF format, 969500KMUQ2B6CBAF162-2023-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/969500KMUQ2B6CBAF162/2023-12-31/ESEF/FR/0/dan-2023-12-31-fr.json",
+      "retrieved": "2026-12-29",
+      "sha256": "f581594763e0879286ac8c00b251635380c8ab2ad0ba7142e4df4e5d7e1bda0c"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

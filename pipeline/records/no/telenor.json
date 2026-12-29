@@ -1,0 +1,43 @@
+{
+  "id": "telenor",
+  "country": "NO",
+  "adapter": "esef",
+  "key": "549300IM1QSBY4SLPM26",
+  "name": "TELENOR ASA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300IM1QSBY4SLPM26-2025-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/549300IM1QSBY4SLPM26/2025-12-31/ESEF/NO/0/tel-2025-12-31-1-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "399872f3c4e4661a203ac0c57fc52b8bd80dd1a0d9960d8082c6b17b583dccf8"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300IM1QSBY4SLPM26-2024-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/549300IM1QSBY4SLPM26/2024-12-31/ESEF/NO/0/tel-2024-12-31-0-nb.json",
+      "retrieved": "2026-12-29",
+      "sha256": "f9184419b7c5acd73ca1e3a3402c9b6510cb2f095cd861844b0ec32dd8fdaa3d"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

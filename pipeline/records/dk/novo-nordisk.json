@@ -1,0 +1,32 @@
+{
+  "id": "novo-nordisk",
+  "country": "DK",
+  "adapter": "esef",
+  "key": "549300DAQ1CVT6CXN342",
+  "name": "NOVO NORDISK A/S",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300DAQ1CVT6CXN342-2025-12-31-ESEF-DK-0",
+      "url": "https://filings.xbrl.org/549300DAQ1CVT6CXN342/2025-12-31/ESEF/DK/0/NOVO-2025-12-31-1-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "94fb6ea366d374c3b864f4f1d1fa6308c944eb8bf9a00d22a44a7a0d620ed041"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

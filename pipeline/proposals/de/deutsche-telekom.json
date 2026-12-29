@@ -1,0 +1,26 @@
+{
+  "name": "Deutsche Telekom",
+  "documents": [
+    {
+      "document": "Deutsche Telekom consolidated financial statements 2025",
+      "url": "https://report.telekom.com/annual-report-2025/_assets/downloads/cfs-financial-statements-dtag-ar25.pdf",
+      "years": [
+        "year from January 1 to December 31, 2025"
+      ]
+    },
+    {
+      "document": "Deutsche Telekom consolidated financial statements 2024",
+      "url": "https://report.telekom.com/annual-report-2024/_assets/downloads/cfs-financial-statements-dtag-ar24.pdf",
+      "years": [
+        "year from January 1 to December 31, 2024"
+      ]
+    },
+    {
+      "document": "Deutsche Telekom consolidated financial statements 2023",
+      "url": "https://report.telekom.com/annual-report-2023/_assets/downloads/cfs-financial-statements-dtag-ar23.pdf",
+      "years": [
+        "year from 1 January to 31 December 2023"
+      ]
+    }
+  ]
+}

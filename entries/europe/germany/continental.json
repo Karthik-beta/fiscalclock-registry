@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "continental",
+  "name": "Continental AG",
+  "evidence": "rule_quoted",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Continental Annual Report 2025",
+      "url": "https://annualreport.continental.com/2025/en/service/docs/annual-report-2025-data.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "62072f217d8a7a77f744a16ec6db313ce1c611b67b291719d82bc42d74a81923",
+      "quotes": [
+        {
+          "text": "for the financial year from January 1 to December 31",
+          "where": "PDF p. 322"
+        },
+        {
+          "text": "year from January 1 to December 31, 2025",
+          "where": "PDF p. 95"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 95"
+    }
+  ],
+  "validity": null,
+  "independently_reviewed_by": null
+}

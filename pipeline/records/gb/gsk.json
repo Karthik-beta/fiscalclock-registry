@@ -1,0 +1,32 @@
+{
+  "id": "gsk",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "5493000HZTVUYLO1D793",
+  "name": "GSK PLC",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5493000HZTVUYLO1D793-2025-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/5493000HZTVUYLO1D793/2025-12-31/ESEF/GB/0/5493000HZTVUYLO1D793-2025-12-31-T01.json",
+      "retrieved": "2026-12-29",
+      "sha256": "b0e09737d19551f791d0614a048e5c95e7d6d8d0a8ef6aee8828184ca9dab81c"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

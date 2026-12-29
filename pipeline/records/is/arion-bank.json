@@ -1,0 +1,43 @@
+{
+  "id": "arion-bank",
+  "country": "IS",
+  "adapter": "esef",
+  "key": "RIL4VBPDB0M7Z3KXSF19",
+  "name": "Arion banki hf.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, RIL4VBPDB0M7Z3KXSF19-2025-12-31-ESEF-IS-0",
+      "url": "https://filings.xbrl.org/RIL4VBPDB0M7Z3KXSF19/2025-12-31/ESEF/IS/0/RIL4VBPDB0M7Z3KXSF19-2025-12-31-1-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "caa2265badae6dcc6af91043a46bf3fabac31a4176355389b641e998d8198674"
+    },
+    {
+      "document": "Annual report in ESEF format, RIL4VBPDB0M7Z3KXSF19-2024-12-31-ESEF-IS-0",
+      "url": "https://filings.xbrl.org/RIL4VBPDB0M7Z3KXSF19/2024-12-31/ESEF/IS/0/RIL4VBPDB0M7Z3KXSF19-2024-12-31-0-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "d7a5f5c2b48c3315d2b7fd5226b599f3d5e2f19dcd0fd6dee03ac71e88c1d3ed"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

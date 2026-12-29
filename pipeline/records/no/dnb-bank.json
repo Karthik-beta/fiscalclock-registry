@@ -1,0 +1,43 @@
+{
+  "id": "dnb-bank",
+  "country": "NO",
+  "adapter": "esef",
+  "key": "549300GKFG0RYRRQ1414",
+  "name": "DNB BANK ASA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300GKFG0RYRRQ1414-2025-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/549300GKFG0RYRRQ1414/2025-12-31/ESEF/NO/0/dnbbankasa-2025-12-31-1-nb.json",
+      "retrieved": "2026-12-29",
+      "sha256": "17c6e2e78aa402c321d4e6e4df76a69785a3181796bc1d59448eef43c3b35b03"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300GKFG0RYRRQ1414-2024-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/549300GKFG0RYRRQ1414/2024-12-31/ESEF/NO/0/dnbbankasa-2024-12-31-0-nb.json",
+      "retrieved": "2026-12-29",
+      "sha256": "4d7b2ddf03f375c3a50a6f122db31de44efc2b94b095e758a8e031009203c0c5"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "metro-ag",
+  "country": "DE",
+  "adapter": "document",
+  "key": "",
+  "name": "METRO AG",
+  "sources": [
+    {
+      "document": "METRO Annual Report 2023/24",
+      "url": "https://reports.metroag.de/annual-report/2023-2024/_assets/downloads/entire-metro-ar24.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "ef07085f134e66dcb4f56b6ae26037c590e16c82d333ccfff5ed90552e12213a"
+    },
+    {
+      "document": "METRO Annual Report 2022/23",
+      "url": "https://reports.metroag.de/annual-report/2022-2023/_assets/downloads/entire-metro-ar23.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "c85143e44d6bef891b76d6a3e54173974ab709208b353e84214400b40e23d366"
+    },
+    {
+      "document": "METRO Annual Report 2021/22",
+      "url": "https://reports.metroag.de/annual-report/2021-2022/_assets/downloads/entire-metro-ar22.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "38def655be9c7946a2e1e2dc72712dafb1c4c871ec5e728044e0d2419f98291d"
+    }
+  ],
+  "years": [
+    {
+      "text": "year from 1 October 2023 to 30 September 2024",
+      "where": "PDF p. 90",
+      "source": 0
+    },
+    {
+      "text": "year from 1 October 2022 to 30 September 2023",
+      "where": "PDF p. 93",
+      "source": 1
+    },
+    {
+      "text": "year from 1 October 2021 to 30 September 2022",
+      "where": "PDF p. 75",
+      "source": 2
+    }
+  ]
+}

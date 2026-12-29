@@ -1,0 +1,26 @@
+{
+  "name": "Volkswagen",
+  "documents": [
+    {
+      "document": "Volkswagen Group Annual Report 2025, notes",
+      "url": "https://annualreport2025.volkswagen-group.com/_assets/downloads/nts-notes-vw-ar25.pdf",
+      "years": [
+        "year from 1 January to 31 December 2025"
+      ]
+    },
+    {
+      "document": "Volkswagen Group Annual Report 2024, notes",
+      "url": "https://annualreport2024.volkswagen-group.com/_assets/downloads/nts-notes-vw-ar24.pdf",
+      "years": [
+        "year from 1 January to 31 December 2024"
+      ]
+    },
+    {
+      "document": "Volkswagen Group Annual Report 2023, notes",
+      "url": "https://annualreport2023.volkswagen-group.com/_assets/downloads/nts-notes-vw-ar23.pdf",
+      "years": [
+        "year from 1 January to 31 December 2023"
+      ]
+    }
+  ]
+}

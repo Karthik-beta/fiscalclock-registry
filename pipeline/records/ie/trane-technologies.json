@@ -1,0 +1,22 @@
+{
+  "id": "trane-technologies",
+  "country": "IE",
+  "adapter": "document",
+  "key": "",
+  "name": "Trane Technologies",
+  "sources": [
+    {
+      "document": "Trane Technologies Annual Report 2025",
+      "url": "https://s2.q4cdn.com/950394465/files/doc_financials/2025/ar/Trane-technologies-annual-report-web-ready-final.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "10ee249aa0b46ed66288b8630827c0ff26bfe3a2bcc45134aed9771a8ab4bdfd"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024 and 2023",
+      "where": "PDF p. 65",
+      "source": 0
+    }
+  ]
+}
