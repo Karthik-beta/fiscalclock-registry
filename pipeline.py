@@ -447,7 +447,7 @@ def fetch_esef(key, _):
             filings.setdefault(item["attributes"]["period_end"], item["attributes"])
     sources, years = [], []
     for end in sorted(filings, reverse=True)[:8]:
-        url = urllib.parse.urljoin(site, filings[end]["json_url"])
+        url = urllib.parse.quote(urllib.parse.urljoin(site, filings[end]["json_url"]), safe=":/%")
         data, digest = saved(url)
         texts = annual_periods(json.loads(data)["facts"], end)
         if not texts:
