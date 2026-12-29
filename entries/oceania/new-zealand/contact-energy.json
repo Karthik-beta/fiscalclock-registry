@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "contact-energy",
+  "name": "Contact Energy Limited",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Contact 2025 Integrated Report",
+      "url": "https://contact.co.nz/getContentAsset/03d23b99-d70b-4487-ace9-71025db398cc/a677e4b4-b3c2-492c-ae74-9399720288b8/2025-Integrated-Report.pdf?language=en",
+      "retrieved": "2026-12-29",
+      "sha256": "9fa925fa2719364c0f0f4b7c0854d665911bf9018a539f3b17f732466cbcddb0",
+      "quotes": [
+        {
+          "text": "year ending 30 June 2025",
+          "where": "PDF p. 81"
+        },
+        {
+          "text": "Year ended 30 June 2024",
+          "where": "PDF p. 106"
+        },
+        {
+          "text": "year ended 30 June 2023",
+          "where": "PDF p. 128"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-06-30",
+      "source": 0,
+      "where": "PDF p. 81"
+    },
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 0,
+      "where": "PDF p. 106"
+    },
+    {
+      "level": "year",
+      "end": "2023-06-30",
+      "source": 0,
+      "where": "PDF p. 128"
+    }
+  ],
+  "validity": {
+    "from": "2023-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

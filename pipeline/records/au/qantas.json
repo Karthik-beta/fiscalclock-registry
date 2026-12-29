@@ -1,0 +1,38 @@
+{
+  "id": "qantas",
+  "country": "AU",
+  "adapter": "document",
+  "key": "",
+  "name": "Qantas",
+  "sources": [
+    {
+      "document": "Qantas Annual Report 2024",
+      "url": "https://investor.qantas.com/FormBuilder/_Resource/_module/doLLG5ufYkCyEPjF1tpgyw/file/annual-reports/2024-Annual-Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "25209f6821cff582f11f6bf7c1036ea91b14460132a4455c31ccc139c7289327"
+    },
+    {
+      "document": "Qantas Annual Report 2023",
+      "url": "https://investor.qantas.com/FormBuilder/_Resource/_module/doLLG5ufYkCyEPjF1tpgyw/file/annual-reports/2023-Annual-Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "4b58b879c4e13130b8a5538b655d2e8e891a9f2c50d6d719f14872457e251b23"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2024",
+      "where": "PDF p. 13",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2023",
+      "where": "PDF p. 14",
+      "source": 1
+    },
+    {
+      "text": "year ended 30 June 2022",
+      "where": "PDF p. 77",
+      "source": 1
+    }
+  ]
+}

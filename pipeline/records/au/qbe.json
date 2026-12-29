@@ -1,0 +1,43 @@
+{
+  "id": "qbe",
+  "country": "AU",
+  "adapter": "document",
+  "key": "",
+  "name": "QBE Insurance Group",
+  "sources": [
+    {
+      "document": "QBE Annual Report 2025",
+      "url": "https://www.qbe.com/media/qbe/group/document-listing/2026/02/19/21/01/2025-qbe-annual-report---with-signatures(11277941).pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "5b0e72a0d234e117c68ff8d37c44047617dcc0c5a2a8c71134b14e71d4af893f"
+    },
+    {
+      "document": "QBE Annual Report 2023",
+      "url": "https://www.qbe.com/media/qbe/group/document-listing/2024/02/15/20/45/qbe-annual-reportfy23vsigned.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "6ba1db3f9dbf0f46780e4f44bc2bc0e080a95203c77cf46286715458c1679724"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2025",
+      "where": "PDF p. 2",
+      "source": 0
+    },
+    {
+      "text": "YEAR ENDED 31 DECEMBER 2024",
+      "where": "PDF p. 16",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 2",
+      "source": 1
+    },
+    {
+      "text": "YEAR ENDED 31 DECEMBER 2022",
+      "where": "PDF p. 16",
+      "source": 1
+    }
+  ]
+}

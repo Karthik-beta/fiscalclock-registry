@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "westpac",
+  "name": "Westpac Banking Corporation",
+  "evidence": "rule_quoted",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 10,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Westpac Annual Report 2025",
+      "url": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/aw/ic/wbc-annual-report-2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "b57f4c5e4a9edfa7ca29ea1e0a9e076d13e44c7fec888c07d00eaccd5bee32e4",
+      "quotes": [
+        {
+          "text": "Our financial year ends on 30 September",
+          "where": "PDF p. 246"
+        },
+        {
+          "text": "year ended 30 September 2025",
+          "where": "PDF p. 17"
+        },
+        {
+          "text": "year ended 30 September 2024",
+          "where": "PDF p. 17"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-09-30",
+      "source": 0,
+      "where": "PDF p. 17"
+    },
+    {
+      "level": "year",
+      "end": "2024-09-30",
+      "source": 0,
+      "where": "PDF p. 17"
+    }
+  ],
+  "validity": null,
+  "independently_reviewed_by": null
+}

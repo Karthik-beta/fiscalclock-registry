@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "fletcher-building",
+  "name": "Fletcher Building",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Fletcher Building Annual Report 2025",
+      "url": "https://fletcherbuilding.com/assets/4-investor-centre/annual-reports/2025-annual-report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "428a214eb275f0b267c7062cf1e00fb51efa744a0106db5638b3ae21f6c57534",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2025",
+          "where": "PDF p. 2"
+        },
+        {
+          "text": "year ended 30 June 2024",
+          "where": "PDF p. 12"
+        }
+      ]
+    },
+    {
+      "document": "Fletcher Building Annual Report 2024",
+      "url": "https://fletcherbuilding.com/assets/4-investor-centre/annual-reports/2024-annual-report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "5e039e23936313d96bab89bdee69cd597f4d860c5c8d7d46e9cfcf1e177e7ffc",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2024",
+          "where": "PDF p. 5"
+        },
+        {
+          "text": "year ended 30 June 2023",
+          "where": "PDF p. 100"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-06-30",
+      "source": 0,
+      "where": "PDF p. 2"
+    },
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 0,
+      "where": "PDF p. 12"
+    },
+    {
+      "level": "year",
+      "end": "2023-06-30",
+      "source": 1,
+      "where": "PDF p. 100"
+    }
+  ],
+  "validity": {
+    "from": "2023-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

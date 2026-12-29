@@ -1,0 +1,27 @@
+{
+  "name": "Santos",
+  "documents": [
+    {
+      "document": "Santos Annual Report 2023",
+      "url": "https://www.santos.com/wp-content/uploads/2024/02/Annual-Report-2023.pdf",
+      "years": [
+        "year ended 31 December 2023"
+      ]
+    },
+    {
+      "document": "Santos Annual Report 2022",
+      "url": "https://www.santos.com/wp-content/uploads/2023/02/2022-Annual-Report.pdf",
+      "years": [
+        "year ended 31 December 2022"
+      ]
+    },
+    {
+      "document": "Santos Annual Report 2021",
+      "url": "https://www.santos.com/wp-content/uploads/2022/02/2021-Annual-Report.pdf",
+      "years": [
+        "year ended 31 December 2021",
+        "year ended 31 December 2020"
+      ]
+    }
+  ]
+}

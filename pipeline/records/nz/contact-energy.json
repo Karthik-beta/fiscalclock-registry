@@ -1,0 +1,32 @@
+{
+  "id": "contact-energy",
+  "country": "NZ",
+  "adapter": "document",
+  "key": "",
+  "name": "Contact Energy Limited",
+  "sources": [
+    {
+      "document": "Contact 2025 Integrated Report",
+      "url": "https://contact.co.nz/getContentAsset/03d23b99-d70b-4487-ace9-71025db398cc/a677e4b4-b3c2-492c-ae74-9399720288b8/2025-Integrated-Report.pdf?language=en",
+      "retrieved": "2026-12-29",
+      "sha256": "9fa925fa2719364c0f0f4b7c0854d665911bf9018a539f3b17f732466cbcddb0"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ending 30 June 2025",
+      "where": "PDF p. 81",
+      "source": 0
+    },
+    {
+      "text": "Year ended 30 June 2024",
+      "where": "PDF p. 106",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2023",
+      "where": "PDF p. 128",
+      "source": 0
+    }
+  ]
+}

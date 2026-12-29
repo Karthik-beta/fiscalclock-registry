@@ -1,0 +1,21 @@
+{
+  "name": "Macquarie Group Limited",
+  "documents": [
+    {
+      "document": "Macquarie Group FY25 Annual Report",
+      "url": "https://www.macquarie.com/assets/macq/investor/reports/2025/macquarie-group-fy25-annual-report.pdf",
+      "years": [
+        "Year ended 31 March 2025",
+        "year ended 31 March 2024"
+      ]
+    },
+    {
+      "document": "Macquarie Group FY24 Annual Report",
+      "url": "https://www.macquarie.com/assets/macq/investor/reports/2024/macquarie-group-fy24-annual-report.pdf",
+      "years": [
+        "Year ended 31 March 2024",
+        "year ended 31 March 2023"
+      ]
+    }
+  ]
+}

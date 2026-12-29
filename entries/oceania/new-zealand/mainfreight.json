@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "mainfreight",
+  "name": "Mainfreight",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Mainfreight Annual Report 2025",
+      "url": "https://www.mainfreight.com/getmedia/0b26d035-7ae9-4809-87c8-096761d342bf/Mainfreight-Annual-Report-2025.pdf?ext=.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "fa6600b0e191bea64846f0b3b2cafaf9658e152bac8ca8334ba7834add2e06bf",
+      "quotes": [
+        {
+          "text": "year ended 31 March 2025",
+          "where": "pp. 62 and 63, PDF p. 31"
+        },
+        {
+          "text": "Year Ended 31 March 2024",
+          "where": "pp. 78 and 79, PDF p. 39"
+        }
+      ]
+    },
+    {
+      "document": "Mainfreight Annual Report 2024",
+      "url": "https://www.mainfreight.com/getmedia/ddb5b7c2-1d01-4f7e-807a-59804fa07cdd/Mainfreight-Annual-Report-2024.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "e94ebe934ebfca693311f95e8e54201315b803b5bf91d2421e9d0d4ba5be6b7b",
+      "quotes": [
+        {
+          "text": "year ended 31 March 2024",
+          "where": "PDF p. 64"
+        },
+        {
+          "text": "Year Ended 31 March 2023",
+          "where": "PDF p. 87"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-03-31",
+      "source": 0,
+      "where": "pp. 62 and 63, PDF p. 31"
+    },
+    {
+      "level": "year",
+      "end": "2024-03-31",
+      "source": 0,
+      "where": "pp. 78 and 79, PDF p. 39"
+    },
+    {
+      "level": "year",
+      "end": "2023-03-31",
+      "source": 1,
+      "where": "PDF p. 87"
+    }
+  ],
+  "validity": {
+    "from": "2023-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

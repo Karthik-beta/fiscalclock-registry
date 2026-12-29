@@ -1,0 +1,43 @@
+{
+  "id": "fletcher-building",
+  "country": "NZ",
+  "adapter": "document",
+  "key": "",
+  "name": "Fletcher Building",
+  "sources": [
+    {
+      "document": "Fletcher Building Annual Report 2025",
+      "url": "https://fletcherbuilding.com/assets/4-investor-centre/annual-reports/2025-annual-report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "428a214eb275f0b267c7062cf1e00fb51efa744a0106db5638b3ae21f6c57534"
+    },
+    {
+      "document": "Fletcher Building Annual Report 2024",
+      "url": "https://fletcherbuilding.com/assets/4-investor-centre/annual-reports/2024-annual-report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "5e039e23936313d96bab89bdee69cd597f4d860c5c8d7d46e9cfcf1e177e7ffc"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2025",
+      "where": "PDF p. 2",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "PDF p. 12",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "PDF p. 5",
+      "source": 1
+    },
+    {
+      "text": "year ended 30 June 2023",
+      "where": "PDF p. 100",
+      "source": 1
+    }
+  ]
+}

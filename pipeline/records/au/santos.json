@@ -1,0 +1,49 @@
+{
+  "id": "santos",
+  "country": "AU",
+  "adapter": "document",
+  "key": "",
+  "name": "Santos",
+  "sources": [
+    {
+      "document": "Santos Annual Report 2023",
+      "url": "https://www.santos.com/wp-content/uploads/2024/02/Annual-Report-2023.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "8e3dd48577a480af8769502bb8fe82140e2b2743b1e719624bf1dbdd7647485f"
+    },
+    {
+      "document": "Santos Annual Report 2022",
+      "url": "https://www.santos.com/wp-content/uploads/2023/02/2022-Annual-Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "1b2989c67e9d51a52f91b594cbc517061186759358de5244c09f29ebb6d4a5b1"
+    },
+    {
+      "document": "Santos Annual Report 2021",
+      "url": "https://www.santos.com/wp-content/uploads/2022/02/2021-Annual-Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "e004f9810693463d54fba3990b2269378cc7a821ce1be7a1de22cc65cde6d1bc"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 16",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "PDF p. 16",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 December 2021",
+      "where": "PDF p. 15",
+      "source": 2
+    },
+    {
+      "text": "year ended 31 December 2020",
+      "where": "PDF p. 95",
+      "source": 2
+    }
+  ]
+}

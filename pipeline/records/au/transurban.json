@@ -1,0 +1,43 @@
+{
+  "id": "transurban",
+  "country": "AU",
+  "adapter": "document",
+  "key": "",
+  "name": "Transurban",
+  "sources": [
+    {
+      "document": "Appendix 4E and FY25 Corporate Report",
+      "url": "https://www.transurban.com/content/dam/investor-centre/03/250820TQ-SIX-Appendix-4E-FY25-Corporate-Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "e9d5044ebfbf9fd8f4fe48ced78887d68c203a3daa2b55c0a3b5e49e9dff68c9"
+    },
+    {
+      "document": "2024 Corporate Report",
+      "url": "https://www.transurban.com/content/dam/investor-centre/04/2024-Corporate-Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "1d5e15cb28b2840239ba031b8e089254c7bc13a388217472f0359d6c44ed4cae"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2025",
+      "where": "PDF p. 2",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "PDF p. 3",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "PDF p. 1",
+      "source": 1
+    },
+    {
+      "text": "year ended 30 June 2023",
+      "where": "PDF p. 138",
+      "source": 1
+    }
+  ]
+}

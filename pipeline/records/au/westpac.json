@@ -1,0 +1,32 @@
+{
+  "id": "westpac",
+  "country": "AU",
+  "adapter": "document",
+  "key": "",
+  "name": "Westpac Banking Corporation",
+  "sources": [
+    {
+      "document": "Westpac Annual Report 2025",
+      "url": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/aw/ic/wbc-annual-report-2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "b57f4c5e4a9edfa7ca29ea1e0a9e076d13e44c7fec888c07d00eaccd5bee32e4"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 September 2025",
+      "where": "PDF p. 17",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 September 2024",
+      "where": "PDF p. 17",
+      "source": 0
+    }
+  ],
+  "rule": {
+    "text": "Our financial year ends on 30 September",
+    "where": "PDF p. 246",
+    "source": 0
+  }
+}

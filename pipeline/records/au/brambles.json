@@ -1,0 +1,43 @@
+{
+  "id": "brambles",
+  "country": "AU",
+  "adapter": "document",
+  "key": "",
+  "name": "Brambles",
+  "sources": [
+    {
+      "document": "Brambles FY25 Annual Report",
+      "url": "https://brambles.com/Content/cms/FY25-Results/pdf/Brambles-FY25-Annual-Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "2601a36b18583d4fdb7f35a0625fa07300fb964635d07ad7fdc63a7e7ac6d117"
+    },
+    {
+      "document": "Brambles Annual Report 2024",
+      "url": "https://www.brambles.com/Content/cms/FY24-Results/pdf/Brambles_2024_Annual_Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "462ab56f700784d5f7a475ce021307a86f9a51f15c42dc55b9d2bcdeccce66e8"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2025",
+      "where": "pp. 56 and 57, PDF p. 30",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "pp. 78 and 79, PDF p. 41",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "pp. 54 and 55, PDF p. 29",
+      "source": 1
+    },
+    {
+      "text": "year ended 30 June 2023",
+      "where": "pp. 76 and 77, PDF p. 40",
+      "source": 1
+    }
+  ]
+}

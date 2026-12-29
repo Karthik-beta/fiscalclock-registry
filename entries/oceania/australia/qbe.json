@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "qbe",
+  "name": "QBE Insurance Group",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "QBE Annual Report 2025",
+      "url": "https://www.qbe.com/media/qbe/group/document-listing/2026/02/19/21/01/2025-qbe-annual-report---with-signatures(11277941).pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "5b0e72a0d234e117c68ff8d37c44047617dcc0c5a2a8c71134b14e71d4af893f",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2025",
+          "where": "PDF p. 2"
+        },
+        {
+          "text": "YEAR ENDED 31 DECEMBER 2024",
+          "where": "PDF p. 16"
+        }
+      ]
+    },
+    {
+      "document": "QBE Annual Report 2023",
+      "url": "https://www.qbe.com/media/qbe/group/document-listing/2024/02/15/20/45/qbe-annual-reportfy23vsigned.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "6ba1db3f9dbf0f46780e4f44bc2bc0e080a95203c77cf46286715458c1679724",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2023",
+          "where": "PDF p. 2"
+        },
+        {
+          "text": "YEAR ENDED 31 DECEMBER 2022",
+          "where": "PDF p. 16"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 2"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 16"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 2"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 16"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

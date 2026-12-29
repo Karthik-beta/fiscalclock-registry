@@ -1,0 +1,21 @@
+{
+  "name": "Transurban",
+  "documents": [
+    {
+      "document": "Appendix 4E and FY25 Corporate Report",
+      "url": "https://www.transurban.com/content/dam/investor-centre/03/250820TQ-SIX-Appendix-4E-FY25-Corporate-Report.pdf",
+      "years": [
+        "year ended 30 June 2025",
+        "year ended 30 June 2024"
+      ]
+    },
+    {
+      "document": "2024 Corporate Report",
+      "url": "https://www.transurban.com/content/dam/investor-centre/04/2024-Corporate-Report.pdf",
+      "years": [
+        "year ended 30 June 2024",
+        "year ended 30 June 2023"
+      ]
+    }
+  ]
+}

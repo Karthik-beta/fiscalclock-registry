@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "macquarie-group",
+  "name": "Macquarie Group Limited",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Macquarie Group FY25 Annual Report",
+      "url": "https://www.macquarie.com/assets/macq/investor/reports/2025/macquarie-group-fy25-annual-report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "8e787cb0f7f3aca7375957c18b850bc5865540445d19e722ea46f010e1936b62",
+      "quotes": [
+        {
+          "text": "Year ended 31 March 2025",
+          "where": "PDF p. 1"
+        },
+        {
+          "text": "year ended 31 March 2024",
+          "where": "PDF p. 88"
+        }
+      ]
+    },
+    {
+      "document": "Macquarie Group FY24 Annual Report",
+      "url": "https://www.macquarie.com/assets/macq/investor/reports/2024/macquarie-group-fy24-annual-report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "949543bb927fd45d96dcf7922326e6be596c3a97b3e12ee8055d770ac2201027",
+      "quotes": [
+        {
+          "text": "Year ended 31 March 2024",
+          "where": "PDF p. 1"
+        },
+        {
+          "text": "year ended 31 March 2023",
+          "where": "PDF p. 92"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-03-31",
+      "source": 0,
+      "where": "PDF p. 1"
+    },
+    {
+      "level": "year",
+      "end": "2024-03-31",
+      "source": 0,
+      "where": "PDF p. 88"
+    },
+    {
+      "level": "year",
+      "end": "2023-03-31",
+      "source": 1,
+      "where": "PDF p. 92"
+    }
+  ],
+  "validity": {
+    "from": "2023-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

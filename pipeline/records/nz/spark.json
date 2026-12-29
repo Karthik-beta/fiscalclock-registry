@@ -1,0 +1,43 @@
+{
+  "id": "spark",
+  "country": "NZ",
+  "adapter": "document",
+  "key": "",
+  "name": "Spark New Zealand Limited",
+  "sources": [
+    {
+      "document": "Spark Annual Report FY25",
+      "url": "https://investors.sparknz.co.nz/FormBuilder/_Resource/_module/gXbeer80tkeL4nEaF-kwFA/doc/FY25_Annual_Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "6e749bcf2335655424230a6473a3099e7b3fd59b884c0991642e20faef1cd79b"
+    },
+    {
+      "document": "Spark Annual Report 2023",
+      "url": "https://www.sparknz.co.nz/content/dam/SparkNZ/pdf-documents/governance/Annual_Report_(2023).pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "2604437d3db7a34e806367e7fc0e4f76bd3595684cdef3407a2613a812f81231"
+    }
+  ],
+  "years": [
+    {
+      "text": "YEAR ENDED 30 JUNE 2025",
+      "where": "PDF p. 20",
+      "source": 0
+    },
+    {
+      "text": "YEAR ENDED 30 JUNE 2024",
+      "where": "PDF p. 77",
+      "source": 0
+    },
+    {
+      "text": "YEAR ENDED 30 JUNE 2023",
+      "where": "PDF p. 22",
+      "source": 1
+    },
+    {
+      "text": "YEAR ENDED 30 JUNE 2022",
+      "where": "PDF p. 93",
+      "source": 1
+    }
+  ]
+}

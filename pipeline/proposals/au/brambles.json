@@ -1,0 +1,21 @@
+{
+  "name": "Brambles",
+  "documents": [
+    {
+      "document": "Brambles FY25 Annual Report",
+      "url": "https://brambles.com/Content/cms/FY25-Results/pdf/Brambles-FY25-Annual-Report.pdf",
+      "years": [
+        "year ended 30 June 2025",
+        "year ended 30 June 2024"
+      ]
+    },
+    {
+      "document": "Brambles Annual Report 2024",
+      "url": "https://www.brambles.com/Content/cms/FY24-Results/pdf/Brambles_2024_Annual_Report.pdf",
+      "years": [
+        "year ended 30 June 2024",
+        "year ended 30 June 2023"
+      ]
+    }
+  ]
+}

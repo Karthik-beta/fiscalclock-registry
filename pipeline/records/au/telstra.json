@@ -1,0 +1,32 @@
+{
+  "id": "telstra",
+  "country": "AU",
+  "adapter": "document",
+  "key": "",
+  "name": "Telstra",
+  "sources": [
+    {
+      "document": "Telstra Annual Report 2025",
+      "url": "https://www.telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/telstra-annual-report-2025-interactive.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "f4786ae7f8a0a02d05a57fcfe836a8a71a4af7539567ab5226a900bce684c73f"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2025",
+      "where": "PDF p. 2",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "pp. 56 and 57, PDF p. 30",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2023",
+      "where": "pp. 74 and 75, PDF p. 39",
+      "source": 0
+    }
+  ]
+}
