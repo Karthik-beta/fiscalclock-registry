@@ -509,7 +509,13 @@ def print_quotes(url):
         seen = {}
         for place, text in pages:
             for m in re.finditer(pattern, text, re.I):
-                quote = m[0].strip()
+                # whole words only: the pattern can start or stop inside one
+                quote = text[m.start():m.end()]
+                if m.start() and re.match(r"\w\w", text[m.start() - 1:m.start() + 1]):
+                    quote = quote.partition(" ")[2]
+                if re.match(r"\w\w", text[m.end() - 1:m.end() + 1]):
+                    quote = quote.rpartition(" ")[0]
+                quote = quote.strip()
                 try:
                     seen.setdefault(str(read(quote)), f"{kind}: {quote!r} ({place})")
                 except Reject:
