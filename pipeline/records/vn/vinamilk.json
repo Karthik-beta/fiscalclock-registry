@@ -1,0 +1,38 @@
+{
+  "id": "vinamilk",
+  "country": "VN",
+  "adapter": "document",
+  "key": "",
+  "name": "Vinamilk",
+  "sources": [
+    {
+      "document": "Annual Report 2024",
+      "url": "https://www.vinamilk.com.vn/bao-cao-thuong-nien/bao-cao/2024/doc/en/vinamilk-ar-eng-full-layout-interactive.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "4313d34c5d2131803e87c11bdd34ff3313d607e901dd37ea6e09f5600441a6ab"
+    },
+    {
+      "document": "Annual Report 2023",
+      "url": "https://www.vinamilk.com.vn/bao-cao-thuong-nien/bao-cao/2023/_astro/VINAMILK-ANNUAL-REPORT-2023.CA8i9BsJ.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "2657fc85faa2e719e8be462e92119782de5b5b30a2e854f24271d73f3581d5d0"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2024",
+      "where": "pp. 178 and 179, PDF p. 90",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 86",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "PDF p. 160",
+      "source": 1
+    }
+  ]
+}

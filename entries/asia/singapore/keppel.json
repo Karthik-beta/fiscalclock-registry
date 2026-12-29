@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "keppel",
+  "name": "Keppel",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "2H and FY2024 financial statements",
+      "url": "https://keppel.com/file/mrel-1-keppel-ltd-2h24-fy24-financial-statements.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "8fdadd3db149d341367db8cb6b260eed1b707a846b3a19b78cd48da80733ae59",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2024",
+          "where": "PDF p. 1"
+        },
+        {
+          "text": "year ended 31 December 2023",
+          "where": "PDF p. 21"
+        }
+      ]
+    },
+    {
+      "document": "Annual Report 2022 financial report",
+      "url": "https://kepcorp.com/annualreport2022/theme/default/pdf/keppel-corporation-ar-22-financial-report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "78520e36e21b6301d1cde179d3737910e3d3f4ec2476e2b1bd4ba5b3a78c4513",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2022",
+          "where": "PDF p. 2"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 1"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 21"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 2"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "advantech",
+  "name": "Advantech",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "2024 consolidated financial statements",
+      "url": "https://advcloudfiles.advantech.com/investor/Annual/2024_Annual_Consolidated_English.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "e38338cdfe4cfe6ab70db22f180962cca11085606853c87bf03f89e5a76654ec",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2024 and 2023",
+          "where": "PDF p. 4"
+        }
+      ]
+    },
+    {
+      "document": "2023 consolidated financial statements",
+      "url": "https://advcloudfiles.advantech.com/investor/Annual/2023_Annual_Consolidated_English.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "6b11a6f90d68698627f80acf33aa78d8ea9402c8cb9986bc63e784f0d1173745",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2023 and 2022",
+          "where": "PDF p. 5"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 4"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 4"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 5"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

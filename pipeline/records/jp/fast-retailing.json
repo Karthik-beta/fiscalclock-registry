@@ -1,0 +1,20 @@
+{
+  "id": "fast-retailing",
+  "country": "JP",
+  "adapter": "edinet",
+  "key": "E03217",
+  "name": "FAST RETAILING CO., LTD.",
+  "sources": [
+    {
+      "document": "EDINET code list, Financial Services Agency of Japan (PDL 1.0)",
+      "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
+      "retrieved": "2026-12-29"
+    }
+  ],
+  "rule": {
+    "text": "8月31日",
+    "where": "EdinetcodeDlInfo.csv, row E03217, column 決算日",
+    "source": 0
+  },
+  "years": []
+}

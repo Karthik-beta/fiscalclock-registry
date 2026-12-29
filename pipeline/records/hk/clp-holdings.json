@@ -1,0 +1,43 @@
+{
+  "id": "clp-holdings",
+  "country": "HK",
+  "adapter": "document",
+  "key": "",
+  "name": "CLP Holdings",
+  "sources": [
+    {
+      "document": "2025 Annual Report",
+      "url": "https://www.clpgroup.com/content/dam/clp-group/channels/investor/document/3-3-financial-reports/2025/e_2025%20Annual%20Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "23502639642536e08428a3662729a87c69490d9ea241ac5373817fe49f2afe55"
+    },
+    {
+      "document": "2024 Annual Report",
+      "url": "https://www.clpgroup.com/content/dam/clp-group/channels/investor/document/3-3-financial-reports/2024/e_2024%20Annual%20Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "3ac66290aba91a85e5949fe7ca0e01fe3e91c6578b2d532a017835024798dbf5"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2025",
+      "where": "PDF p. 44",
+      "source": 0
+    },
+    {
+      "text": "year from 1 January 2024 to 31 December 2024",
+      "where": "PDF p. 137",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2024",
+      "where": "PDF p. 50",
+      "source": 1
+    },
+    {
+      "text": "years ended 31 December 2023",
+      "where": "PDF p. 94",
+      "source": 1
+    }
+  ]
+}

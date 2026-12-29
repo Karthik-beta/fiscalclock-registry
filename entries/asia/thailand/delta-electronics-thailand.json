@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "delta-electronics-thailand",
+  "name": "Delta Electronics (Thailand)",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual Report 2024",
+      "url": "https://www.deltathailand.com/en/pdf/ir/annual-report-2024.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "fb9210adb11f8dd31f5e10ba5e3493d39845f2f28c94a519af55a4f3be207a9d",
+      "quotes": [
+        {
+          "text": "year ending 31 December 2024, 2023, 2022",
+          "where": "PDF p. 89"
+        },
+        {
+          "text": "years ended 31 December 2024 and 2023",
+          "where": "PDF p. 162"
+        }
+      ]
+    },
+    {
+      "document": "Annual Report 2025",
+      "url": "https://www.deltathailand.com/en/pdf/ir/annual-report-2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "62eca955975db9b1ee878f47fc0e2a5f6e482330c4b1a457bb67e0d69ed5f5bd",
+      "quotes": [
+        {
+          "text": "years ended 31 December 2025 and 2024",
+          "where": "PDF p. 308"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 1,
+      "where": "PDF p. 308"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 89"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 162"
+    }
+  ],
+  "validity": {
+    "from": "2023-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

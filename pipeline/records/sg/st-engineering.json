@@ -1,0 +1,43 @@
+{
+  "id": "st-engineering",
+  "country": "SG",
+  "adapter": "document",
+  "key": "",
+  "name": "ST Engineering",
+  "sources": [
+    {
+      "document": "Annual Report 2025",
+      "url": "https://www.stengg.com/getmedia/e7fbfe6a-b8b1-4ebb-b9e8-0962e4b08b46/ST-Engineering-Annual-Report-2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "fe09b3174b85007e0d8beba4a7a03e109a07ed1eb9f0de9bcdc4a9e9966b99f2"
+    },
+    {
+      "document": "Annual Report 2023",
+      "url": "https://www.stengg.com/media/vg0gdhy2/st-engineering-annual-report-2023.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "4e929376344eb1308597950c55d343b33700e5c3de6a231005ee8cd6667d0062"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2025",
+      "where": "PDF p. 102",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2024",
+      "where": "PDF p. 232",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "pp. 2022 and 2023, PDF p. 58",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "PDF p. 242",
+      "source": 1
+    }
+  ]
+}

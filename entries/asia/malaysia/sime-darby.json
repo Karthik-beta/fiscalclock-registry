@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "sime-darby",
+  "name": "Sime Darby",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual Report 2024",
+      "url": "https://www.sime.com/wp-content/uploads/2025/01/simedarby_berhad_ar_2024_interactive_18_oct24.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "5f89a91047965a9a698a4fcfe18e2ea57c6fff37160faacfec5dd27f18a8d0aa",
+      "quotes": [
+        {
+          "text": "Year ended 30 June 2024",
+          "where": "PDF p. 56"
+        },
+        {
+          "text": "year ended 30 June 2023",
+          "where": "PDF p. 152"
+        },
+        {
+          "text": "year ended 30 June 2022",
+          "where": "PDF p. 171"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 0,
+      "where": "PDF p. 56"
+    },
+    {
+      "level": "year",
+      "end": "2023-06-30",
+      "source": 0,
+      "where": "PDF p. 152"
+    },
+    {
+      "level": "year",
+      "end": "2022-06-30",
+      "source": 0,
+      "where": "PDF p. 171"
+    }
+  ],
+  "validity": {
+    "from": "2022-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

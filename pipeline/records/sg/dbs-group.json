@@ -1,0 +1,44 @@
+{
+  "id": "dbs-group",
+  "country": "SG",
+  "adapter": "document",
+  "key": "",
+  "name": "DBS Group Holdings",
+  "sources": [
+    {
+      "document": "DBS Annual Report 2024",
+      "url": "https://www.dbs.com/iwov-resources/images/investors/other-materials/2025/DBS%20Annual%20Report%202024.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "ac3582ba56dce0d3e87aa9283f4bf8490a4b6abe966d4285af7faca817d2c78c"
+    },
+    {
+      "document": "DBS Annual Report 2023",
+      "url": "https://www.dbs.com/iwov-resources/images/investors/other-materials/2024/DBS%20Annual%20Report%202023.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "ea8baf8e532e0a126ab76a0b8eab07708113da964afe6138cf43bf109c2eb4f9"
+    },
+    {
+      "document": "DBS Annual Report 2022",
+      "url": "https://www.dbs.com/iwov-resources/images/investors/other-materials/2023/DBS%20Annual%20Report%202022.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "f9e17ebb18349eed440cac3de0147b07c980b69031b0ec1f8cac142269dbe114"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2024",
+      "where": "pp. 46 and 47, PDF p. 25",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "pp. 42 and 43, PDF p. 24",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "pp. 42 and 43, PDF p. 24",
+      "source": 2
+    }
+  ]
+}

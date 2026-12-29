@@ -1,0 +1,43 @@
+{
+  "id": "samsung-electronics",
+  "country": "KR",
+  "adapter": "document",
+  "key": "",
+  "name": "Samsung Electronics Co., Ltd.",
+  "sources": [
+    {
+      "document": "Consolidated Financial Statements December 31, 2024 and 2023",
+      "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2024_con_quarter04_all.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "7c0b31d9926fc3ce6a932abd2e52bf804406c38858b16e50526d799e354b24a4"
+    },
+    {
+      "document": "Consolidated Financial Statements December 31, 2022 and 2021",
+      "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2022_con_quarter04_all.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "43d7f896abb11bf50068ee326f75704f83e39c36e3f87d02531d86030f0ba9c3"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 3",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023",
+      "where": "PDF p. 9",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2022",
+      "where": "PDF p. 17",
+      "source": 1
+    },
+    {
+      "text": "years ended December 31, 2021",
+      "where": "PDF p. 9",
+      "source": 1
+    }
+  ]
+}

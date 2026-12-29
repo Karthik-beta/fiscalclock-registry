@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "ping-an",
+  "name": "Ping An",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual Report 2024",
+      "url": "https://group.pingan.com/resource/pingan/IR-Docs/2025/pingan-ar24-report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "62a5bd793ef9a787cc95750d65e52803aa58fa424b01d94e754ea0120d5be8a3",
+      "quotes": [
+        {
+          "text": "YEAR ENDED DECEMBER 31, 2024",
+          "where": "PDF p. 1"
+        },
+        {
+          "text": "year ended 31 December 2023",
+          "where": "PDF p. 194"
+        }
+      ]
+    },
+    {
+      "document": "Annual Report 2022",
+      "url": "https://group.pingan.com/resource/pingan/IR-Docs/2023/pingan-ar22-report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "b0c95d789e456ff787ea4fd7fa319a6f680dc938b4802020b5fb4f675d3334b1",
+      "quotes": [
+        {
+          "text": "YEAR ENDED DECEMBER 31, 2022",
+          "where": "PDF p. 1"
+        },
+        {
+          "text": "year ended 31 December 2021",
+          "where": "PDF p. 184"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 1"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 194"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 1"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 1,
+      "where": "PDF p. 184"
+    }
+  ],
+  "validity": {
+    "from": "2021-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

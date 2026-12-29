@@ -1,0 +1,33 @@
+{
+  "id": "advantech",
+  "country": "TW",
+  "adapter": "document",
+  "key": "",
+  "name": "Advantech",
+  "sources": [
+    {
+      "document": "2024 consolidated financial statements",
+      "url": "https://advcloudfiles.advantech.com/investor/Annual/2024_Annual_Consolidated_English.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "e38338cdfe4cfe6ab70db22f180962cca11085606853c87bf03f89e5a76654ec"
+    },
+    {
+      "document": "2023 consolidated financial statements",
+      "url": "https://advcloudfiles.advantech.com/investor/Annual/2023_Annual_Consolidated_English.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "6b11a6f90d68698627f80acf33aa78d8ea9402c8cb9986bc63e784f0d1173745"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2024 and 2023",
+      "where": "PDF p. 4",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023 and 2022",
+      "where": "PDF p. 5",
+      "source": 1
+    }
+  ]
+}

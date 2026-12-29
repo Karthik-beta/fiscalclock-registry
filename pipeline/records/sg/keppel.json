@@ -1,0 +1,38 @@
+{
+  "id": "keppel",
+  "country": "SG",
+  "adapter": "document",
+  "key": "",
+  "name": "Keppel",
+  "sources": [
+    {
+      "document": "2H and FY2024 financial statements",
+      "url": "https://keppel.com/file/mrel-1-keppel-ltd-2h24-fy24-financial-statements.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "8fdadd3db149d341367db8cb6b260eed1b707a846b3a19b78cd48da80733ae59"
+    },
+    {
+      "document": "Annual Report 2022 financial report",
+      "url": "https://kepcorp.com/annualreport2022/theme/default/pdf/keppel-corporation-ar-22-financial-report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "78520e36e21b6301d1cde179d3737910e3d3f4ec2476e2b1bd4ba5b3a78c4513"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2024",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 21",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "PDF p. 2",
+      "source": 1
+    }
+  ]
+}

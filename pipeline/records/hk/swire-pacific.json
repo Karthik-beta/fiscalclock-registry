@@ -1,0 +1,43 @@
+{
+  "id": "swire-pacific",
+  "country": "HK",
+  "adapter": "document",
+  "key": "",
+  "name": "Swire Pacific",
+  "sources": [
+    {
+      "document": "2024 final results",
+      "url": "https://swirepacific.com/storage/fm/PressRelease/pdf/en/p250313a.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "39c09bd64d6090c5fb919dec460bd72585d5cd9736cc2040d63e5753a0a12de2"
+    },
+    {
+      "document": "2023 final results",
+      "url": "https://swirepacific.com/storage/fm/PressRelease/pdf/en/p240314a.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "06f868f1d7cfa9592e42066f57398424c41c168194b29674185c7afcc3c2d440"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31st December 2024",
+      "where": "PDF p. 33",
+      "source": 0
+    },
+    {
+      "text": "Year ended 31st December 2023",
+      "where": "PDF p. 57",
+      "source": 0
+    },
+    {
+      "text": "year ended 31st December 2023",
+      "where": "PDF p. 33",
+      "source": 1
+    },
+    {
+      "text": "Year ended 31st December 2022",
+      "where": "PDF p. 57",
+      "source": 1
+    }
+  ]
+}

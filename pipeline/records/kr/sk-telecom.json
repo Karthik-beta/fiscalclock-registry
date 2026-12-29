@@ -1,0 +1,33 @@
+{
+  "id": "sk-telecom",
+  "country": "KR",
+  "adapter": "document",
+  "key": "",
+  "name": "SK Telecom",
+  "sources": [
+    {
+      "document": "Consolidated financial statements FY2024",
+      "url": "https://sktelecom.com/img/eng/audit/20250311/FY2024_Audit_Report(Consolidated).pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "9ab56fe3135ef9de076f2a3ebf984b95975768bce1b36cae0bbd61e31ca36c4f"
+    },
+    {
+      "document": "Consolidated financial statements FY2022",
+      "url": "https://sktelecom.com/img/eng/audit/20230320/SKT2022YEConsolidated.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "873ff99633885306d666236420925c6c7f490c68975acb8be698458daebf7046"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2024 and 2023",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "YEARS ENDED DECEMBER 31, 2022 AND 2021",
+      "where": "PDF p. 7",
+      "source": 1
+    }
+  ]
+}

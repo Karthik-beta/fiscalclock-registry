@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "lenovo",
+  "name": "Lenovo Group",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual results 2024/25",
+      "url": "https://investor.lenovo.com/en/financial/results/press_2425_q4.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "aeedf5cfd7342360e43825f2bfa13b81d571ac3424626ea548dbad5e980ea76e",
+      "quotes": [
+        {
+          "text": "year ended March 31, 2025",
+          "where": "PDF p. 1"
+        }
+      ]
+    },
+    {
+      "document": "Annual results 2023/24",
+      "url": "https://investor.lenovo.com/en/financial/results/press_2324_q4.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "1fcf2f0e9aea088dcc7c221005a3e452dfc595bc411928445bdbb7477b54d586",
+      "quotes": [
+        {
+          "text": "year ended March 31, 2024",
+          "where": "PDF p. 1"
+        }
+      ]
+    },
+    {
+      "document": "Annual results 2022/23",
+      "url": "https://investor.lenovo.com/en/financial/results/press_2223_q4.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "5b0668419ec1c6e574b485f28c500b97412507420b1b268b6effb8229a080c25",
+      "quotes": [
+        {
+          "text": "year ended March 31, 2023",
+          "where": "PDF p. 1"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-03-31",
+      "source": 0,
+      "where": "PDF p. 1"
+    },
+    {
+      "level": "year",
+      "end": "2024-03-31",
+      "source": 1,
+      "where": "PDF p. 1"
+    },
+    {
+      "level": "year",
+      "end": "2023-03-31",
+      "source": 2,
+      "where": "PDF p. 1"
+    }
+  ],
+  "validity": {
+    "from": "2023-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

@@ -1,0 +1,22 @@
+{
+  "id": "aboitiz-power",
+  "country": "PH",
+  "adapter": "document",
+  "key": "",
+  "name": "AboitizPower",
+  "sources": [
+    {
+      "document": "2024 Integrated Report",
+      "url": "https://aboitizpower.com/static-assets/uploads/pdf/2024-aboitiz-integrated-report--final-.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "1ead45b9be6ea1e920cc95bb69ef722cdee09b3bc6833993ef735909a288a581"
+    }
+  ],
+  "years": [
+    {
+      "text": "Years Ended December 31 2024 2023 2022 2024 2023 2022",
+      "where": "PDF p. 107",
+      "source": 0
+    }
+  ]
+}

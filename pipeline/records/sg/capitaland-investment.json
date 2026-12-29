@@ -1,0 +1,32 @@
+{
+  "id": "capitaland-investment",
+  "country": "SG",
+  "adapter": "document",
+  "key": "",
+  "name": "CapitaLand Investment",
+  "sources": [
+    {
+      "document": "Annual Report 2025",
+      "url": "https://www.capitaland.com/content/dam/capitalandinvestment/investor-relations/publications/CapitaLand-Investment-Limited-Annual-Report-2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "e48ee55cc159715865716d9fc2ed85245dde796311ca7ae6ae660a89f4dbc543"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2025",
+      "where": "PDF p. 39",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2024",
+      "where": "PDF p. 53",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 52",
+      "source": 0
+    }
+  ]
+}

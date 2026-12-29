@@ -1,0 +1,26 @@
+{
+  "name": "Lenovo Group",
+  "documents": [
+    {
+      "document": "Annual results 2024/25",
+      "url": "https://investor.lenovo.com/en/financial/results/press_2425_q4.pdf",
+      "years": [
+        "year ended March 31, 2025"
+      ]
+    },
+    {
+      "document": "Annual results 2023/24",
+      "url": "https://investor.lenovo.com/en/financial/results/press_2324_q4.pdf",
+      "years": [
+        "year ended March 31, 2024"
+      ]
+    },
+    {
+      "document": "Annual results 2022/23",
+      "url": "https://investor.lenovo.com/en/financial/results/press_2223_q4.pdf",
+      "years": [
+        "year ended March 31, 2023"
+      ]
+    }
+  ]
+}
