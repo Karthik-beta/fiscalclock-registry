@@ -1,0 +1,38 @@
+{
+  "id": "buenaventura",
+  "country": "PE",
+  "adapter": "document",
+  "key": "",
+  "name": "Compañía de Minas Buenaventura S.A.A.",
+  "sources": [
+    {
+      "document": "Integrated Annual Report 2025",
+      "url": "https://buenaventura.com/wp-content/uploads/2026/04/Integrated-annual-report-2025_Buenaventura_ENG.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "789b0d99b443eb7cdc4f39ee8f6a10c7443fd1490e8af04eceeaa2aa47ad498f"
+    },
+    {
+      "document": "Consolidated Financial Statements December 31, 2024",
+      "url": "https://buenaventura.com/wp-content/uploads/2025/02/Informe-Anual-Consolidado-Dic-2024-Ingles.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "784056d3bd233dd700bb436c7be0c09cbb5e046d04e0f843fdbc659efbed0da5"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025",
+      "where": "PDF p. 128",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2024",
+      "where": "PDF p. 1",
+      "source": 1
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 57",
+      "source": 1
+    }
+  ]
+}

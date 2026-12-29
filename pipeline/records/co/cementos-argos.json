@@ -1,0 +1,27 @@
+{
+  "id": "cementos-argos",
+  "country": "CO",
+  "adapter": "document",
+  "key": "",
+  "name": "Cementos Argos",
+  "sources": [
+    {
+      "document": "Cementos Argos Integrated Report 2023",
+      "url": "https://files.grupoargos.com/uploads-grupo-argos/2024/06/Integrated-Report-2023-cementos-argos-eng.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "89f5ec7550aa22a1306bf10cd5a9b33869a8e7995217583978da2b65ae9c1d08"
+    }
+  ],
+  "years": [
+    {
+      "text": "Years ended December 31, 2023 and 2022",
+      "where": "PDF p. 187",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2021",
+      "where": "PDF p. 182",
+      "source": 0
+    }
+  ]
+}

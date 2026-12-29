@@ -1,0 +1,43 @@
+{
+  "id": "grupo-argos",
+  "country": "CO",
+  "adapter": "document",
+  "key": "",
+  "name": "Grupo Argos",
+  "sources": [
+    {
+      "document": "Grupo Argos Integrated Report 2024",
+      "url": "https://files.grupoargos.com/uploads-grupo-argos/2025/04/grupo-argos-integrated-report-2024-english.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "4cb81fc6c08ab60b90e0f2fbfa127908ac4249f5e61b830d74366afbf9b7cd8d"
+    },
+    {
+      "document": "Grupo Argos Integrated Report 2023",
+      "url": "https://files.grupoargos.com/uploads-grupo-argos/2024/05/grupo-argos-reporte-integrado-2023-eng.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "868dba9e9520b1bc0e6e41c9f0b2e03c8ce2ce30fa9d5801bdb13deb9cfe5673"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 31 December 2024",
+      "where": "PDF p. 73",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 78",
+      "source": 0
+    },
+    {
+      "text": "years ending on December 31, 2023",
+      "where": "PDF p. 82",
+      "source": 1
+    },
+    {
+      "text": "year ended December 31, 2022",
+      "where": "PDF p. 86",
+      "source": 1
+    }
+  ]
+}

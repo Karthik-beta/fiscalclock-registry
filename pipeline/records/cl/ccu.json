@@ -1,0 +1,27 @@
+{
+  "id": "ccu",
+  "country": "CL",
+  "adapter": "document",
+  "key": "",
+  "name": "Compañía Cervecerías Unidas S.A.",
+  "sources": [
+    {
+      "document": "CCU Form 20-F 2025",
+      "url": "https://ccuinvestor.com/wp-content/uploads/2026/05/CCU_2025_20-F_completo.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "b0194e564edcbd90918a81df354012edab944e5904e3bac84ab04ab617ac55c0"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2025",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2024 and 2023",
+      "where": "PDF p. 77",
+      "source": 0
+    }
+  ]
+}
