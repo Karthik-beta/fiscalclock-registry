@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "emirates-nbd",
+  "name": "Emirates NBD",
+  "evidence": "rule_quoted",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Emirates NBD integrated report financial statements 2024",
+      "url": "https://cdn.emiratesnbd.com/assets/pdf/2024/integrated_report_financial_statements_2024.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "4ca52123beb606ecd9ef71bb73b2cfddd231c3bad2987abff6b058716622e382",
+      "quotes": [
+        {
+          "text": "the Group’s accounting year ends on 31 December",
+          "where": "pp. 42 and 43, PDF p. 23"
+        },
+        {
+          "text": "year ended 31 December 2024",
+          "where": "pp. 6 and 7, PDF p. 5"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "pp. 6 and 7, PDF p. 5"
+    }
+  ],
+  "validity": null,
+  "independently_reviewed_by": null
+}

@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "marico-bangladesh",
+  "name": "Marico Bangladesh Limited",
+  "evidence": "rule_quoted",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual Report 2024-25",
+      "url": "https://marico.com/investorspdf/Annual_Report_2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "0c5138bc47f61127515600e4951330a3502e5aec78879feb3901d22b1d25a63b",
+      "quotes": [
+        {
+          "text": "The financial period of the Company covers one year from 01 April to 31 March and is followed consistently",
+          "where": "PDF p. 216"
+        },
+        {
+          "text": "YEAR ENDED 31 MARCH 2025",
+          "where": "PDF p. 154"
+        },
+        {
+          "text": "year ended 31 March 2024",
+          "where": "PDF p. 176"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-03-31",
+      "source": 0,
+      "where": "PDF p. 154"
+    },
+    {
+      "level": "year",
+      "end": "2024-03-31",
+      "source": 0,
+      "where": "PDF p. 176"
+    }
+  ],
+  "validity": null,
+  "independently_reviewed_by": null
+}

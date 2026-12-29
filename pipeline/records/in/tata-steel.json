@@ -1,0 +1,38 @@
+{
+  "id": "tata-steel",
+  "country": "IN",
+  "adapter": "document",
+  "key": "",
+  "name": "Tata Steel",
+  "sources": [
+    {
+      "document": "10th Integrated Report & 118th Annual Accounts 2024-25",
+      "url": "https://www.tatasteel.com/media/23894/fy25-integratedreport.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "40fe520d35a1b277e3d20eaf1c10ecc5115425f3f678145efcc7c62c28a93dfa"
+    },
+    {
+      "document": "Standalone Financial Statements 2023-24",
+      "url": "https://www.tatasteel.com/investors/integrated-report-2023-24/pdf/standalone-financial-statements.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "7f529b6f2a508ffe70d38259e4c0b2d054b9d6458e1ba1f117c7f45717d780b5"
+    }
+  ],
+  "years": [
+    {
+      "text": "Year ended March 31, 2025",
+      "where": "PDF p. 33",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2024",
+      "where": "PDF p. 6",
+      "source": 1
+    },
+    {
+      "text": "year ended March 31, 2023",
+      "where": "PDF p. 2",
+      "source": 1
+    }
+  ]
+}

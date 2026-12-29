@@ -1,0 +1,43 @@
+{
+  "id": "milaha",
+  "country": "QA",
+  "adapter": "document",
+  "key": "",
+  "name": "Milaha",
+  "sources": [
+    {
+      "document": "Milaha Annual Report 2024",
+      "url": "https://milaha.com/sites/default/files/2025-03/Milaha-Annual-Report-2024-EN.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "c8a1b71296410a2fa4ff01d6d5be1fcf51e543555b383d20caf5f4e80dd89ccd"
+    },
+    {
+      "document": "Milaha Annual Report 2022",
+      "url": "https://milaha.com/sites/default/files/2023-03/Milaha-Annual-Report-2022-EN.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "4ee576796eb8bde249785e2129cd01c1560013c3be7fc24d3839eaecd3647497"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2024",
+      "where": "pp. 2 and 3, PDF p. 3",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "pp. 54 and 55, PDF p. 29",
+      "source": 0
+    },
+    {
+      "text": "Year Ended 31 December 2022",
+      "where": "pp. 26 and 27, PDF p. 15",
+      "source": 1
+    },
+    {
+      "text": "Year ended 31 December 2021",
+      "where": "PDF p. 49",
+      "source": 1
+    }
+  ]
+}

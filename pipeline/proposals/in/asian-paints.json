@@ -1,0 +1,28 @@
+{
+  "name": "Asian Paints Limited",
+  "documents": [
+    {
+      "document": "Standalone Financial Statements 2024-25",
+      "url": "https://www.asianpaints.com/content/dam/annual-folder-2425/pdf/Standalone.pdf",
+      "years": [
+        "year ended 31st March 2025"
+      ]
+    },
+    {
+      "document": "Financial Statements 2023-24",
+      "url": "https://www.asianpaints.com/content/dam/annual-report-2024/pdf/financial-statements.pdf",
+      "years": [
+        "year ended 31st March, 2024",
+        "year ended 31st March, 2023"
+      ]
+    },
+    {
+      "document": "Financial Statements 2022-23",
+      "url": "https://www.asianpaints.com/content/dam/annual-report-2023/pdf/Asian%20Paints%2022-23_Financial%20Statements.pdf",
+      "years": [
+        "year ended 31st March, 2023",
+        "year ended 31st March, 2022"
+      ]
+    }
+  ]
+}

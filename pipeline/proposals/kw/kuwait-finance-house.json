@@ -1,0 +1,21 @@
+{
+  "name": "Kuwait Finance House",
+  "documents": [
+    {
+      "document": "KFH consolidated financial statements 2024",
+      "url": "https://www.kfh.com/en/reports/kuwait/Financial-Reports/Year-end-financial-statements-2024/document_en/KFH%20Consolidated%20FS%2031%20Dec%202024%20(EN).pdf.pdf",
+      "years": [
+        "year ended 31 December 2024",
+        "year ended 31 December 2023"
+      ]
+    },
+    {
+      "document": "KFH Annual Report 2023",
+      "url": "https://www.kfh.com/dam/jcr:42b9d3bd-d33b-4639-ad6a-e18ff0d254d9/KFH%20Annual%20Report%20En%202023.pdf",
+      "years": [
+        "year ended 31 December 2023",
+        "year ended 31 December 2022"
+      ]
+    }
+  ]
+}

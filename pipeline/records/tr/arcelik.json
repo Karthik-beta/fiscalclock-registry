@@ -1,0 +1,43 @@
+{
+  "id": "arcelik",
+  "country": "TR",
+  "adapter": "document",
+  "key": "",
+  "name": "Arçelik",
+  "sources": [
+    {
+      "document": "Arçelik Annual Report 2024",
+      "url": "https://www.arcelikglobal.com/media/bovh23pl/arcelik_2024-eng.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "872c6effc125ba162d9057f9899bef9d3969c1f96702dd5308e07f86c087e620"
+    },
+    {
+      "document": "Arçelik Annual Report 2022",
+      "url": "https://www.arcelikglobal.com/media/ti0ly2an/_arcelik-2022eng.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "30364ddd59dacda2c517085598361b9053ffa7d1ca6c50a2026d4bbfb14cfc53"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 316",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 317",
+      "source": 0
+    },
+    {
+      "text": "YEAR ENDED DECEMBER 31, 2022",
+      "where": "PDF p. 259",
+      "source": 1
+    },
+    {
+      "text": "year ended December 31, 2021",
+      "where": "PDF p. 287",
+      "source": 1
+    }
+  ]
+}

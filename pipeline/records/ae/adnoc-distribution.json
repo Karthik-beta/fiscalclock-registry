@@ -1,0 +1,32 @@
+{
+  "id": "adnoc-distribution",
+  "country": "AE",
+  "adapter": "document",
+  "key": "",
+  "name": "ADNOC Distribution",
+  "sources": [
+    {
+      "document": "ADNOC Distribution Annual Report 2024",
+      "url": "https://www.adnocdistribution.ae/-/media/add/adnoc-distribution_annual_report_2024_english_f.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "321a900b7cfda3ee06ade550f23f48e126e2c6cee08fe85103a879bdaf5c9980"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ending December 31, 2024",
+      "where": "PDF p. 25",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 92",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "PDF p. 138",
+      "source": 0
+    }
+  ]
+}

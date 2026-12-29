@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "grasim-industries",
+  "name": "Grasim Industries Limited",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Standalone Financial Statements 2024-25",
+      "url": "https://www.grasim.com/fy25-annualreport/pdf/Standalone%20Financial%20Statements.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "4dfdd8290f600af039a9d920dcfab210f1ce6c304cb4d208b4b931b366919b61",
+      "quotes": [
+        {
+          "text": "year ended 31st March 2025",
+          "where": "PDF p. 8"
+        },
+        {
+          "text": "Year Ended 31st March 2024",
+          "where": "PDF p. 19"
+        }
+      ]
+    },
+    {
+      "document": "Financial Statements 2022-23",
+      "url": "https://www.grasim.com/fy23annualreport/pdf/Grasim%20IR-2022-23-Financial%20Statements.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "e62d842edfa98935386965c5f4230ce3eb7bcbfc89b8153bb9a15151e267abf7",
+      "quotes": [
+        {
+          "text": "year ended 31st March 2023",
+          "where": "pp. 298 and 299, PDF p. 3"
+        },
+        {
+          "text": "year ended 31st March 2022",
+          "where": "pp. 296 and 297, PDF p. 2"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-03-31",
+      "source": 0,
+      "where": "PDF p. 8"
+    },
+    {
+      "level": "year",
+      "end": "2024-03-31",
+      "source": 0,
+      "where": "PDF p. 19"
+    },
+    {
+      "level": "year",
+      "end": "2023-03-31",
+      "source": 1,
+      "where": "pp. 298 and 299, PDF p. 3"
+    },
+    {
+      "level": "year",
+      "end": "2022-03-31",
+      "source": 1,
+      "where": "pp. 296 and 297, PDF p. 2"
+    }
+  ],
+  "validity": {
+    "from": "2022-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

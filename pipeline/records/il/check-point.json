@@ -1,0 +1,32 @@
+{
+  "id": "check-point",
+  "country": "IL",
+  "adapter": "document",
+  "key": "",
+  "name": "Check Point Software Technologies",
+  "sources": [
+    {
+      "document": "Check Point Form 20-F 2024",
+      "url": "https://checkpoint.com/downloads/investor/20F-2024.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "5065a924ecaa81f11650783d12dfab266ef7b399358fe674a4a1ff6f5cde2c59"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "Year Ended December 31, 2023",
+      "where": "PDF p. 31",
+      "source": 0
+    },
+    {
+      "text": "Year Ended December 31, 2022",
+      "where": "PDF p. 31",
+      "source": 0
+    }
+  ]
+}

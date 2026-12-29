@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "bajaj-finance",
+  "name": "Bajaj Finance Limited",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Standalone Financial Statements 2024-25",
+      "url": "https://www.bajajfinserv.in/finance-digital-annual-report-fy25/bajaj-finance-ltd-ar-2024-25-assets/pdf/standalone-financial-statements.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "2185bc6a6886c2a53c81b40a5e77dc19bf7c635a5db1b763f797c9d392ae51d2",
+      "quotes": [
+        {
+          "text": "year ended 31 March 2025",
+          "where": "PDF p. 7"
+        },
+        {
+          "text": "year ended 31 March 2024",
+          "where": "PDF p. 5"
+        },
+        {
+          "text": "year ended 31 March 2023",
+          "where": "PDF p. 133"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-03-31",
+      "source": 0,
+      "where": "PDF p. 7"
+    },
+    {
+      "level": "year",
+      "end": "2024-03-31",
+      "source": 0,
+      "where": "PDF p. 5"
+    },
+    {
+      "level": "year",
+      "end": "2023-03-31",
+      "source": 0,
+      "where": "PDF p. 133"
+    }
+  ],
+  "validity": {
+    "from": "2023-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

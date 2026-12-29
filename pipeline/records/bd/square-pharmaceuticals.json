@@ -1,0 +1,43 @@
+{
+  "id": "square-pharmaceuticals",
+  "country": "BD",
+  "adapter": "document",
+  "key": "",
+  "name": "Square Pharmaceuticals PLC",
+  "sources": [
+    {
+      "document": "Annual Report 2024-25",
+      "url": "https://www.squarepharma.com.bd/PDF_for_Web_AR_25_SPL.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "507d4abda72c2b5d704a350181020c7b0375d3d9d3aa09fe39fdd64dac8ce600"
+    },
+    {
+      "document": "Annual Report 2023-24",
+      "url": "https://www.squarepharma.com.bd/downloads/Square%20Pharma_AR_24%20dt-24-11-24_compressed_1.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "5a7b648f69ee9e43ffbd2c2cb44fdc7d4d30e38d7ddd881d448c8aef61319b4c"
+    }
+  ],
+  "years": [
+    {
+      "text": "Year ended 30 June 2025",
+      "where": "PDF p. 4",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June, 2024",
+      "where": "PDF p. 38",
+      "source": 0
+    },
+    {
+      "text": "Year ended 30 June 2024",
+      "where": "PDF p. 4",
+      "source": 1
+    },
+    {
+      "text": "year ended 30 June 2023",
+      "where": "PDF p. 34",
+      "source": 1
+    }
+  ]
+}

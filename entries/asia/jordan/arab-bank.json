@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "arab-bank",
+  "name": "Arab Bank",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Arab Bank Group consolidated financial statements 2024",
+      "url": "https://www.arabbank.jo/docs/default-source/annual-reports-sorted/arab-bank-group-financial-statements-2024.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "9f8545dfe23d56297fbb2354b7a96b7aa9b76f954d27b66c78670f0272f21258",
+      "quotes": [
+        {
+          "text": "YEAR ENDED DECEMBER 31, 2024",
+          "where": "PDF p. 1"
+        },
+        {
+          "text": "year ended 31 December 2023",
+          "where": "PDF p. 12"
+        }
+      ]
+    },
+    {
+      "document": "Arab Bank Group consolidated financial statements 2023",
+      "url": "https://www.arabbank.jo/docs/default-source/annual-reports-sorted/arab-bank-group-financial-statements-2023.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "820530ee797c03eacc10cefe9ef9fe123c399a93b79c0968db4a197ea5bb0558",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2023",
+          "where": "PDF p. 12"
+        },
+        {
+          "text": "year ended December 31, 2022",
+          "where": "PDF p. 6"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 1"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 12"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 6"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

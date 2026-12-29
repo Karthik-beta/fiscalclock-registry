@@ -1,0 +1,32 @@
+{
+  "id": "mahindra-and-mahindra",
+  "country": "IN",
+  "adapter": "document",
+  "key": "",
+  "name": "Mahindra & Mahindra",
+  "sources": [
+    {
+      "document": "Integrated Annual Report 2024-25",
+      "url": "https://www.mahindra.com/sites/default/files/2025-06/MM-Annual-Report-2024-25.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "a50d5827fc76b8360c444a2fc3bbe590bbfbed10a3dbcee623871a84509efe0a"
+    }
+  ],
+  "years": [
+    {
+      "text": "Year ended 31st March, 2025",
+      "where": "PDF p. 45",
+      "source": 0
+    },
+    {
+      "text": "Year ended 31st March, 2024",
+      "where": "PDF p. 45",
+      "source": 0
+    },
+    {
+      "text": "year ended 31st March, 2023",
+      "where": "PDF p. 159",
+      "source": 0
+    }
+  ]
+}

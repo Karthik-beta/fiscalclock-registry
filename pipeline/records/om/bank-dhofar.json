@@ -1,0 +1,43 @@
+{
+  "id": "bank-dhofar",
+  "country": "OM",
+  "adapter": "document",
+  "key": "",
+  "name": "Bank Dhofar",
+  "sources": [
+    {
+      "document": "Bank Dhofar Annual Report 2024",
+      "url": "https://www.bankdhofar.com/media/xweotihg/annual-report-2024-_-v2.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "258dacb0b6d1f5f02a749d1327fc12922fcfd40d2355a0cec629ba283d65abed"
+    },
+    {
+      "document": "Bank Dhofar Annual Report 2023",
+      "url": "https://bankdhofar.com/media/4edbsroz/annual-report-2023-en.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "0e5d53f6ffb00e7df9ba8629da4cb04f8fe3089d51030e400f2ae095150745aa"
+    }
+  ],
+  "years": [
+    {
+      "text": "YEAR ENDED 31 DECEMBER 2024",
+      "where": "PDF p. 8",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 61",
+      "source": 0
+    },
+    {
+      "text": "YEAR ENDED 31 DECEMBER 2023",
+      "where": "PDF p. 8",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "PDF p. 10",
+      "source": 1
+    }
+  ]
+}

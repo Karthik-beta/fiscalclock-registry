@@ -1,0 +1,43 @@
+{
+  "id": "hindalco",
+  "country": "IN",
+  "adapter": "document",
+  "key": "",
+  "name": "Hindalco Industries Limited",
+  "sources": [
+    {
+      "document": "Statutory Reports 2024-25",
+      "url": "https://www.hindalco.com/flip-book-IR-2024-25/assets/pdf/Statutory-Reports.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "33ad1dbe7640561af879de4a73c43d81d8277b2f13b6e0935a3732884f2544cc"
+    },
+    {
+      "document": "Statutory Report 2022-23",
+      "url": "https://www.hindalco.com/integrated-annual-report2022-23/pdf/statutory-report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "6d994f76380adbb23b8b5c45af37e783afd7932bdd7655b059ae15d48d6baa5d"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended March 31, 2025",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "Year ended March 31, 2024",
+      "where": "PDF p. 33",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2023",
+      "where": "PDF p. 1",
+      "source": 1
+    },
+    {
+      "text": "year ended March 31, 2022",
+      "where": "pp. 220 and 221, PDF p. 7",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "tata-motors",
+  "name": "Tata Motors",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "80th Integrated Annual Report 2024-25",
+      "url": "https://www.tatamotors.com/wp-content/uploads/2024/05/tata-motor-IAR-2024-25.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "5e90978857f304a9f08b5eade121e14256756d4c8db0f87cf964f54d512ce360",
+      "quotes": [
+        {
+          "text": "YEAR ENDED MARCH 31, 2025",
+          "where": "PDF p. 180"
+        },
+        {
+          "text": "Year ended Mar 31, 2024",
+          "where": "PDF p. 260"
+        }
+      ]
+    },
+    {
+      "document": "Financial Statements 2022-23",
+      "url": "https://tatamotors.com/financials/78-ar-html/pdf/Tata-Motors-IR-2022-23-Financial-statements.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "f8ec7ea67cdd68efe4e654b825f65d7eecf02696f2ab872fae6f7da720bb26e5",
+      "quotes": [
+        {
+          "text": "year ended 31 March 2023",
+          "where": "PDF p. 5"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-03-31",
+      "source": 0,
+      "where": "PDF p. 180"
+    },
+    {
+      "level": "year",
+      "end": "2024-03-31",
+      "source": 0,
+      "where": "PDF p. 260"
+    },
+    {
+      "level": "year",
+      "end": "2023-03-31",
+      "source": 1,
+      "where": "PDF p. 5"
+    }
+  ],
+  "validity": {
+    "from": "2023-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

@@ -1,0 +1,43 @@
+{
+  "id": "sunshine-holdings",
+  "country": "LK",
+  "adapter": "document",
+  "key": "",
+  "name": "Sunshine Holdings PLC",
+  "sources": [
+    {
+      "document": "Annual Report 2024-25",
+      "url": "https://www.sunshineholdings.lk/images/financial-reports/annual-report/sunshine-holdings-plc-ar-2024-25.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "c864ffb6a6ec3ac3b505cf62f7cab91a92b414f992c23fc37ddc33eaedf49749"
+    },
+    {
+      "document": "Annual Report 2023-24",
+      "url": "https://www.sunshineholdings.lk/images/financial-reports/annual-report/sunshine-holdings-plc-ar-2023-24.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "1f3bf7c5252e329c0c234df94be616a03a1a84e4503527a1e1604c8ba56bfdb0"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 March 2025",
+      "where": "PDF p. 5",
+      "source": 0
+    },
+    {
+      "text": "Year ended 31 March 2024",
+      "where": "PDF p. 123",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 March 2024",
+      "where": "PDF p. 11",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 March 2023",
+      "where": "PDF p. 162",
+      "source": 1
+    }
+  ]
+}

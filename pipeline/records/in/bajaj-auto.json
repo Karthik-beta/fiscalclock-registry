@@ -1,0 +1,32 @@
+{
+  "id": "bajaj-auto",
+  "country": "IN",
+  "adapter": "document",
+  "key": "",
+  "name": "Bajaj Auto Limited",
+  "sources": [
+    {
+      "document": "18th Annual Report 2024-25",
+      "url": "https://investors.bajajauto.com/ar25/wp-content/uploads/2025/07/BAL_Annual_Report_2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "4debb786700237a601a7358363cdcdf00519f8c45e818461af59b3c69819d70d"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 March 2025",
+      "where": "PDF p. 37",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 March 2024",
+      "where": "PDF p. 149",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 March 2023",
+      "where": "PDF p. 149",
+      "source": 0
+    }
+  ]
+}

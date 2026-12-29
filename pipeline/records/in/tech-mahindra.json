@@ -1,0 +1,32 @@
+{
+  "id": "tech-mahindra",
+  "country": "IN",
+  "adapter": "document",
+  "key": "",
+  "name": "Tech Mahindra Limited",
+  "sources": [
+    {
+      "document": "Integrated Annual Report 2024-25",
+      "url": "https://insights.techmahindra.com/investors/tml-integrated-annual-report-fy-2024-25.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "4cea7e471f74ded4c1c8aaa57573377148e854ac571ae762be40c85e064981b8"
+    }
+  ],
+  "years": [
+    {
+      "text": "Year ending March 31, 2025",
+      "where": "PDF p. 6",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2024",
+      "where": "PDF p. 468",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2023",
+      "where": "PDF p. 468",
+      "source": 0
+    }
+  ]
+}
