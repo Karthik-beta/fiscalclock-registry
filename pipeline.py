@@ -3,6 +3,7 @@
 """Turn recorded source text into registry entries. AGENTS.md says how to run a batch.
 
     python pipeline.py select 20 [--country NO]  the next targets, least covered country first
+    python pipeline.py quotes URL                the names, rules and dated years that a PDF report prints
     python pipeline.py fetch ID ... [--refresh]  download sources, write pipeline/records/
     python pipeline.py build [--check]           write entries from the records; needs no network
     python pipeline.py status                    every target and why it has no entry
@@ -51,6 +52,10 @@ MONTH = f"({'|'.join(m[:3] + '(?:' + m[3:] + ')?' for m in MONTHS)})"
 WEEKDAY = f"({'|'.join(WEEKDAYS)})"
 
 
+with (DATA / "countries.csv").open(encoding="utf-8", newline="") as f:
+    FOLDERS = {row["code"]: f"{row['continent']}/{row['folder']}" for row in csv.DictReader(f)}
+
+
 class Reject(Exception):
     """A target that gives no entry. The message is the recorded reason."""
 
@@ -79,11 +84,25 @@ def numeric_date(text, year_end):
 
 def parse_quoted_year(text):
     """Every dated year in a quoted sentence, as (start, end, weeks); start and weeks may be None."""
-    day = rf"(?:(\d{{1,2}})(?:st|nd|rd|th)? {MONTH}|{MONTH} (\d{{1,2}})),? (\d{{4}})"
+    day_month = rf"(?:(\d{{1,2}})(?:st|nd|rd|th)? {MONTH}|{MONTH} (\d{{1,2}}))"
+    day = rf"{day_month},? (\d{{4}})"
     found = []
-    for m in re.finditer(rf"(?:(5[23])[- ]weeks? (?:period )?|years? )(?:and )?(?:ended|ending|to) (?:on )?{day}", text, re.I):
-        weeks, d1, m1, m2, d2, year = m.groups()
-        found.append((None, date(int(year), month_number(m1 or m2), int(d1 or d2)), weeks and int(weeks)))
+    for m in re.finditer(rf"(?:(5[23])[- ]weeks? (?:period )?|years? )(?:and )?(?:ended|ending|to) (?:on )?{day}((?:,? (?:and )?\d{{4}}\b)*)", text, re.I):
+        weeks, d1, m1, m2, d2, year, more = m.groups()
+        end = date(int(year), month_number(m1 or m2), int(d1 or d2))
+        found.append((None, end, weeks and int(weeks)))
+        for other in map(int, re.findall(r"\d{4}", more)):  # "years ended December 31, 2024, 2023 and 2022"
+            if m[0][:5].lower() != "years" or end.year - other != 1 or (end.month, end.day) == (2, 29):
+                break
+            end = end.replace(year=other)
+            found.append((None, end, None))
+    for m in re.finditer(rf"\byear from {day_month}(?:,? (\d{{4}}))? to {day}", text, re.I):
+        d1, m1, m2, d2, y1, d3, m3, m4, d4, y2 = m.groups()
+        start = date(int(y1 or y2), month_number(m1 or m2), int(d1 or d2))
+        end = date(int(y2), month_number(m3 or m4), int(d3 or d4))
+        if not twelve_months(start, end):
+            raise Reject(f"not_a_year: {text!r}")
+        found.append((start, end, None))
     number = r"\d{2}[-/.]\d{2}[-/.]\d{4}"
     for m in re.finditer(rf"\byear .*?\b({number})(?: (?:to |[-–] )?({number}))?", text, re.I):
         end = numeric_date(m[2] or m[1], True)
@@ -246,6 +265,9 @@ def build_entry(record):
         raise Reject(record["error"])
     read_rule, read_year = PARSERS[record["adapter"]]
     dated = read_years(record["years"], read_year)
+    for _, end, _, item in dated:
+        if str(end) > record["sources"][item["source"]]["retrieved"]:
+            raise Reject(f"not_ended: {end}")
     starts_on = "monday"
     if record.get("rule"):
         evidence = "register" if record["adapter"] == "edinet" else "rule_quoted"
@@ -280,7 +302,7 @@ def build_entry(record):
     errors = []
     for number in ("end", "start", "majority"):  # the first that never gives two years one number
         entry = {
-            "$schema": "../../schema/entry.schema.json",
+            "$schema": "../../../schema/entry.schema.json",
             "entry_version": 1,
             "id": record["id"],
             "name": record["name"],
@@ -425,7 +447,7 @@ def fetch_esef(key, _):
             filings.setdefault(item["attributes"]["period_end"], item["attributes"])
     sources, years = [], []
     for end in sorted(filings, reverse=True)[:8]:
-        url = urllib.parse.urljoin(site, filings[end]["json_url"])
+        url = urllib.parse.quote(urllib.parse.urljoin(site, filings[end]["json_url"]), safe=":/%")
         data, digest = saved(url)
         texts = annual_periods(json.loads(data)["facts"], end)
         if not texts:
@@ -456,7 +478,7 @@ def pdf_pages(path):
     pages, places = [], []
     for mode in (["-layout"], []):
         run = subprocess.run(["pdftotext", *mode, "-enc", "UTF-8", str(path), "-"], capture_output=True, check=True)
-        for i, text in enumerate(run.stdout.decode("utf-8").split("\f")):
+        for i, text in enumerate(run.stdout.decode("utf-8", "replace").split("\f")):
             pages += [""] * (i + 1 - len(pages))
             pages[i] += squash(text) + "\n"
             if mode:
@@ -469,6 +491,39 @@ def find_quote(pages, quote):
         if quote.strip() and quote == squash(quote) and quote in text:
             return {"text": quote, "where": place}
     raise Reject(f"quote_not_found: {quote!r}")
+
+
+def print_quotes(url):
+    """What an agent can copy into a proposal: only text that the build step can read."""
+    if not allowed(url):
+        raise Reject(f"robots: {url}")
+    data, digest = saved(url)
+    if not data.startswith(b"%PDF"):
+        raise Reject(f"not_a_pdf: {url}")
+    pages = pdf_pages(CACHE / digest)
+    print(f"{len(pages)} pages; the first two start:")
+    for _, text in pages[:2]:
+        print(f"     {text[:200]!r}")
+    patterns = {
+        "rule": (parse_rule, rf"[^.;:\n]{{0,80}}(?:\blast {WEEKDAY} (?:in|of) {MONTH}|{WEEKDAY} (?:that is )?(?:nearest|closest)|\byear from \w+ \w+ to|\byear (?:ends|ending) (?:on )?(?:\d+ {MONTH}|{MONTH} \d+))[^.;:\n]{{0,60}}"),
+        "years": (parse_quoted_year, rf"(?:5[23][- ]weeks? (?:period )?|\byears? )(?:ended|ending) (?:on )?(?:\d{{1,2}}(?:st|nd|rd|th)? {MONTH}|{MONTH} \d{{1,2}}),? \d{{4}}(?:,? (?:and )?\d{{4}}\b)*|\byear from [\w, ]{{5,20}} to [\w, ]{{5,20}}\d{{4}}"),
+    }
+    for kind, (read, pattern) in patterns.items():
+        seen = {}
+        for place, text in pages:
+            for m in re.finditer(pattern, text, re.I):
+                # whole words only: the pattern can start or stop inside one
+                quote = text[m.start():m.end()]
+                if m.start() and re.match(r"\w\w", text[m.start() - 1:m.start() + 1]):
+                    quote = quote.partition(" ")[2]
+                if re.match(r"\w\w", text[m.end() - 1:m.end() + 1]):
+                    quote = quote.rpartition(" ")[0]
+                quote = quote.strip()
+                try:
+                    seen.setdefault(str(read(quote)), f"{kind}: {quote!r} ({place})")
+                except Reject:
+                    continue
+        print("\n".join(list(seen.values())[:6]) or f"{kind}: none found")
 
 
 def fetch_document(_, path):
@@ -516,7 +571,7 @@ def record_path(target, folder="records"):
 
 
 def entry_path(target):
-    return ROOT / "entries" / target["country"].lower() / f"{target['id']}.json"
+    return ROOT / "entries" / FOLDERS[target["country"]] / f"{target['id']}.json"
 
 
 def dump(value):
@@ -591,10 +646,12 @@ def sample(batch):
 def print_sample(base):
     """A Markdown checklist of the sampled entries, with everything to compare."""
     run = subprocess.run(
-        ["git", "diff", "--name-only", "--no-renames", "--diff-filter=AM", base, "HEAD", "--", "entries/*/*.json"],
+        ["git", "diff", "--name-only", "--no-renames", "--diff-filter=AM", base, "HEAD", "--", "entries"],
         cwd=ROOT, capture_output=True, check=True, text=True, encoding="utf-8",
     )
-    batch = {Path(line).stem: (ROOT / line).read_text(encoding="utf-8") for line in run.stdout.splitlines()}
+    changed = {ROOT / line for line in run.stdout.splitlines()}
+    generated = {t["id"]: entry_path(t) for t in load_targets()}
+    batch = {i: path.read_text(encoding="utf-8") for i, path in generated.items() if path in changed}
     chosen = sample(batch)
     print(f"## Read these {len(chosen)} of {len(batch)} generated entries\n" if batch else "No generated entry changed.")
     for entry in (json.loads(batch[i]) for i in chosen):
@@ -631,8 +688,15 @@ def main():
     sub.add_argument("ids", nargs="*")
     sub.add_argument("--slice", type=int, choices=range(SLICES))
     commands.add_parser("sample").add_argument("base")
+    commands.add_parser("quotes").add_argument("url")
     args = parser.parse_args()
 
+    if args.command == "quotes":
+        try:
+            print_quotes(args.url)
+        except Reject as e:
+            sys.exit(str(e))
+        return 0
     targets = load_targets()
     by_id = {t["id"]: t for t in targets}
     if unknown := set(getattr(args, "ids", [])) - by_id.keys():

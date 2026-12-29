@@ -2,7 +2,9 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 """Tests of pipeline.py's logic. No network: python -m unittest test_pipeline"""
 
+import json
 import unittest
+from unittest import mock
 from datetime import date
 
 import pipeline as p
@@ -53,6 +55,23 @@ class Reading(unittest.TestCase):
             (None, date(2025, 6, 29), 52), (None, date(2023, 9, 30), None), (None, date(2024, 6, 30), 53),
         ])
 
+    def test_several_years_in_one_quote(self):
+        ends = lambda text: [str(end) for _, end, _ in p.parse_quoted_year(text)]
+        three = ["2024-12-31", "2023-12-31", "2022-12-31"]
+        self.assertEqual(ends("for the years ended December 31, 2024, 2023 and 2022"), three)
+        self.assertEqual(ends("Years ended 31 December 2024 and 2023"), three[:2])
+        self.assertEqual(ends("the year ended 31 December 2024 and 2025 outlook"), three[:1])
+        self.assertEqual(ends("years ended December 31, 2024 and 2020 emissions"), three[:1])
+
+    def test_a_year_with_both_days(self):
+        whole = [(date(2023, 10, 1), date(2024, 9, 30), None)]
+        self.assertEqual(p.parse_quoted_year("fiscal year from October 1, 2023 to September 30, 2024"), whole)
+        self.assertEqual(p.parse_quoted_year("the financial year from 1 October 2023 to 30 September 2024"), whole)
+        self.assertEqual(p.parse_quoted_year("fiscal year from January 1 to December 31, 2024"), [(date(2024, 1, 1), date(2024, 12, 31), None)])
+        for text in ("fiscal year from January 1 to June 30, 2024", "the year from October 1 to September 30, 2024"):
+            with self.assertRaises(p.Reject, msg=text):
+                p.parse_quoted_year(text)
+
     def test_numeric_dates(self):
         text = "Financial Year for which reporting is done 01-04-2025 31-03-2026"
         self.assertEqual(p.parse_quoted_year(text), [(date(2025, 4, 1), date(2026, 3, 31), None)])
@@ -75,6 +94,15 @@ class Reading(unittest.TestCase):
         self.assertEqual(p.annual_periods(facts(year, half), "2022-06-30"), [year, half])  # a six-month year
 
 
+class Fetching(unittest.TestCase):
+    def test_a_file_name_with_spaces_or_accents_becomes_a_valid_url(self):
+        filing = {"fxo_id": "x", "json_url": "/L/FS Kon\u010dar.json", "period_end": "2022-12-31"}
+        listing = json.dumps({"included": [{"attributes": filing}]})
+        with mock.patch.object(p, "get", return_value=listing), mock.patch.object(p, "saved", side_effect=p.Reject) as saved:
+            self.assertRaises(p.Reject, p.fetch_esef, "L", None)
+        saved.assert_called_once_with("https://filings.xbrl.org/L/FS%20Kon%C4%8Dar.json")
+
+
 class Building(unittest.TestCase):
     def rejected(self, record, reason):
         with self.assertRaises(p.Reject) as caught:
@@ -91,6 +119,9 @@ class Building(unittest.TestCase):
     def test_observed_needs_three_consecutive_years(self):
         self.rejected(record("esef", spans("2023-01-01", "2024-01-01", "2025-01-01")), "too_few_years")
         self.rejected(record("supersociedades", ["2020-12-31", "2021-12-31", "2023-12-31"]), "gap")
+
+    def test_a_year_that_has_not_ended_is_not_evidence(self):
+        self.rejected(record("esef", spans("2024-01-01", "2025-01-01", "2026-01-01", "2027-01-01")), "not_ended: 2026-12-31")
 
     def test_moving_ends_never_become_a_rule(self):
         self.rejected(record("esef", spans("2022-02-27", "2023-02-26", "2024-02-25", "2025-02-23")), "needs_rule")

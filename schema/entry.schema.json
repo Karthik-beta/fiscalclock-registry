@@ -6,7 +6,7 @@
   "additionalProperties": false,
   "required": ["$schema", "entry_version", "id", "name", "evidence", "definition", "illustrative", "sources", "reported", "validity", "independently_reviewed_by"],
   "properties": {
-    "$schema": { "enum": ["../schema/entry.schema.json", "../../schema/entry.schema.json"] },
+    "$schema": { "enum": ["../../../schema/entry.schema.json"] },
     "entry_version": { "description": "Version of this entry format.", "enum": [1] },
     "id": { "description": "The file name without .json. It does not change once merged.", "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
     "name": { "description": "The organisation's name as its source writes it.", "type": "string", "pattern": "\\S" },

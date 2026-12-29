@@ -1,0 +1,159 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "vishay",
+  "name": "Vishay Intertechnology",
+  "evidence": "rule_quoted",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "sunday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "week_pattern",
+      "periods": [13, 13, 13, 13],
+      "quarters": [1, 1, 1, 1],
+      "stub": {
+        "anchor": {
+          "month": 4,
+          "day": 1,
+          "rule": "nearest"
+        },
+        "absorb": "first_and_last"
+      }
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "start",
+          "templates": {
+            "year": "FY{yyyy}",
+            "quarter": "Q{q} FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week.numbering": "No source numbers weeks.",
+    "subdivision.stub.anchor": "The filings print the first-quarter ends but no rule for them. The Saturday nearest 1 April fits 2024 to 2026.",
+    "naming.schemes.fy.year_number": "For a calendar year, start, end and majority give the same number.",
+    "naming.schemes.fy.templates": "The label style is chosen for this entry; no source prints it."
+  },
+  "sources": [
+    {
+      "document": "Form 10-Q for the quarterly period ended October 3, 2026",
+      "url": "https://ir.vishay.com/node/21866/html",
+      "retrieved": "2026-11-21",
+      "quotes": [
+        {
+          "text": "The Company reports interim financial information for 13-week periods beginning on a Sunday and ending on a Saturday, except for the first fiscal quarter, which always begins on January 1, and the fourth fiscal quarter, which always ends on December 31.",
+          "where": "Notes to the financial statements"
+        },
+        {
+          "text": "The four fiscal quarters in 2026 end on April 4, 2026, July 4, 2026, October 3, 2026, and December 31, 2026, respectively.",
+          "where": "Notes to the financial statements"
+        }
+      ]
+    },
+    {
+      "document": "Form 10-Q for the quarterly period ended March 29, 2025",
+      "url": "https://ir.vishay.com/node/20161/html",
+      "retrieved": "2026-11-21",
+      "quotes": [
+        {
+          "text": "The four fiscal quarters in 2024 ended on March 30, 2024, June 29, 2024, September 28, 2024, and December 31, 2024, respectively.",
+          "where": "Notes to the financial statements"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "quarter",
+      "start": "2024-01-01",
+      "end": "2024-03-30",
+      "source": 1,
+      "where": "Notes to the financial statements"
+    },
+    {
+      "level": "quarter",
+      "end": "2024-06-29",
+      "source": 1,
+      "where": "Notes to the financial statements"
+    },
+    {
+      "level": "quarter",
+      "end": "2024-09-28",
+      "source": 1,
+      "where": "Notes to the financial statements"
+    },
+    {
+      "level": "quarter",
+      "end": "2024-12-31",
+      "source": 1,
+      "where": "Notes to the financial statements"
+    },
+    {
+      "level": "quarter",
+      "start": "2025-01-01",
+      "end": "2025-03-29",
+      "source": 0,
+      "where": "Notes to the financial statements"
+    },
+    {
+      "level": "quarter",
+      "end": "2025-06-28",
+      "source": 0,
+      "where": "Notes to the financial statements"
+    },
+    {
+      "level": "quarter",
+      "end": "2025-09-27",
+      "source": 0,
+      "where": "Notes to the financial statements"
+    },
+    {
+      "level": "quarter",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "Notes to the financial statements"
+    },
+    {
+      "level": "quarter",
+      "start": "2026-01-01",
+      "end": "2026-04-04",
+      "source": 0,
+      "where": "Notes to the financial statements"
+    },
+    {
+      "level": "quarter",
+      "end": "2026-07-04",
+      "source": 0,
+      "where": "Notes to the financial statements"
+    },
+    {
+      "level": "quarter",
+      "end": "2026-10-03",
+      "source": 0,
+      "where": "Notes to the financial statements"
+    },
+    {
+      "level": "quarter",
+      "end": "2026-12-31",
+      "source": 0,
+      "where": "Notes to the financial statements"
+    }
+  ],
+  "validity": null,
+  "independently_reviewed_by": null
+}

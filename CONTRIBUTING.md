@@ -17,7 +17,7 @@ The rules below are for an entry written by hand, one at a time. [Generated entr
 3. **Copy the dates of periods that it prints**, with their pages. Leave `start` out if only the last day is printed. Do not compute dates, and do not use SEC EDGAR frames, which align facts to calendar periods. Give every year end that the source prints: with only one or two, several rules can fit.
 4. **Write the definition** in the [definition format](https://github.com/Karthik-beta/fiscalclock/blob/main/spec/definition-v1.md).
 5. **Go through the definition field by field.** If no source states a value, add its path to `illustrative` with the reason. A value that follows from the source is stated: a year that ends on a Saturday has weeks that start on Sunday. A value that only fits the source, when others would fit too, is illustrative.
-6. **Save it as `entries/<id>.json`**, with `evidence` set to `rule_quoted`. [`entries/kroger.json`](entries/kroger.json) is an example, and the [schema](schema/entry.schema.json) describes every field. Leave `independently_reviewed_by` as null.
+6. **Save it as `entries/<continent>/<country>/<id>.json`**, with `evidence` set to `rule_quoted`. [The Kroger entry](entries/north-america/united-states/kroger.json) is an example, and the [schema](schema/entry.schema.json) describes every field. Leave `independently_reviewed_by` as null.
 7. **Run `python validate.py`** ([README](README.md#check-the-entries)). The dates in the entry are its test, so there is no separate test file.
 
 If a check fails, look for the mistake in the definition or in your reading of the source. Never change a quote or a date to make it pass.
@@ -35,7 +35,7 @@ CI checks the arithmetic. The reviewer opens the source and checks that:
 
 ## Generated entries
 
-The files in `entries/<country>/` are written by `pipeline.py` from recorded source text. [AGENTS.md](AGENTS.md) describes how. They differ from the rules above in these ways:
+The entries that have a record in `pipeline/records/` are written by `pipeline.py` from recorded source text. [AGENTS.md](AGENTS.md) describes how. They differ from the rules above in these ways:
 
 - **Evidence.** A quoted rule is not required. An official register's day and month, or at least three consecutive reported years on the same day of the year, is enough. `evidence` says which one an entry has, and the [README](README.md#use-an-entry) says what can still be wrong.
 - **Quotes.** The script finds each quote in the source. No person compares all of them.
