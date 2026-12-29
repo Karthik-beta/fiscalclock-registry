@@ -609,7 +609,10 @@ def print_sample(base):
             for r in entry["reported"]:
                 if r["source"] == number:
                     print(f"  - year {r.get('start', '')} to {r['end']}")
-        print(f"- [ ] The year is right: `{json.dumps(entry['definition']['year'])}`\n")
+        print(f"- [ ] The year is right: `{json.dumps(entry['definition']['year'])}`")
+        for change in entry["definition"].get("exceptions", {}).get("history", []):
+            print(f"- [ ] From {change['from']} it is: `{json.dumps(change['year'])}`")
+        print()
 
 
 def main():
