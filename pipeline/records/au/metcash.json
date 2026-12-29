@@ -1,0 +1,27 @@
+{
+  "id": "metcash",
+  "country": "AU",
+  "adapter": "document",
+  "key": "",
+  "name": "Metcash Limited",
+  "sources": [
+    {
+      "document": "Metcash Limited Annual Report 2025",
+      "url": "https://www.metcash.com/wp-content/uploads/2025/08/8-Aug-2025-Annual-Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "1fd9a5039f2ce7d66745799ebf147c052c936320367c52f3f5adc52986c0a191"
+    }
+  ],
+  "years": [
+    {
+      "text": "The current financial year comprises a 52-week period that commenced on 29 April 2024 and ended on 27 April 2025.",
+      "where": "PDF p. 66",
+      "source": 0
+    }
+  ],
+  "rule": {
+    "text": "The current financial year comprises a 52-week period that commenced on 29 April 2024 and ended on 27 April 2025.",
+    "where": "PDF p. 66",
+    "source": 0
+  }
+}

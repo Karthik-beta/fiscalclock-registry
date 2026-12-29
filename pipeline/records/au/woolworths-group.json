@@ -1,0 +1,22 @@
+{
+  "id": "woolworths-group",
+  "country": "AU",
+  "adapter": "document",
+  "key": "",
+  "name": "WOOLWORTHS GROUP LIMITED",
+  "sources": [
+    {
+      "document": "Woolworths Group Annual Report 2025",
+      "url": "https://www.woolworthsgroup.com.au/content/dam/wwg/sustainability/reports/f25/Woolworths%20Group%20Annual%20Report%202025%20.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "6062a3bfd6a1bd01fec997f8ed34df3e6b286bac059ee81b7943f26f901aa206"
+    }
+  ],
+  "years": [
+    {
+      "text": "The Financial Report of the Company is for the 52-week period ended 29 June 2025",
+      "where": "PDF p. 57",
+      "source": 0
+    }
+  ]
+}

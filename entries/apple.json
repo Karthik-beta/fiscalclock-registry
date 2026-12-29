@@ -3,6 +3,7 @@
   "entry_version": 1,
   "id": "apple",
   "name": "Apple Inc.",
+  "evidence": "rule_quoted",
   "definition": {
     "spec_version": 1,
     "year": {

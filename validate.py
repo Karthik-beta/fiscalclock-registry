@@ -170,6 +170,12 @@ def check(entry, stem, schema):
     if definition.get("exceptions") and validity is None:
         errors.append("validity: required, because the definition has a change of calendar")
 
+    years = sum(r["level"] == "year" for r in reported)
+    if entry["evidence"] == "observed" and (validity is None or years < 3):
+        errors.append("evidence: observed needs validity and at least 3 reported years")
+    if entry["evidence"] != "register" and not reported:
+        errors.append("reported: needs at least 1 item")
+
     calendar = fiscalclock.FiscalCalendar(definition)
     for i, r in enumerate(reported):
         at = f"reported[{i}]"
@@ -193,10 +199,10 @@ def check(entry, stem, schema):
         except fiscalclock.FiscalclockError as e:
             errors.append(f"{at}: {e}")
 
-    error, note = check_infer(definition, reported)
+    error, note = check_infer(definition, reported) if reported else (None, "infer: no reported dates to use")
     reviewer = entry["independently_reviewed_by"]
     notes = [
-        f"{len(reported)} reported periods reproduced", note,
+        f"evidence: {entry['evidence']}", f"{len(reported)} reported periods reproduced", note,
         f"reviewed by {reviewer}" if reviewer else "not independently reviewed",
     ]
     return errors + ([error] if error else []), notes
@@ -220,6 +226,8 @@ def self_test(schema):
         ("an invalid definition", ["definition", "week"], {}, "definition: MISSING_FIELD"),
         ("an illustrative path that does not exist", ["illustrative", "week.colour"], "x", "has no week.colour"),
         ("a wrong label", ["reported", 0, "label"], "FY2018", "the source prints 'FY2018'"),
+        ("no reported dates", ["reported"], [], "reported: needs at least 1 item"),
+        ("observed without validity", ["evidence"], "observed", "observed needs validity"),
         ("an unknown field", ["reviewed"], True, "unknown field reviewed"),
     ]
     failed = 0
@@ -254,7 +262,9 @@ def main():
         return self_test(schema) > 0
     if sys.argv[1:]:
         sys.exit(__doc__)
-    paths = sorted((ROOT / "entries").iterdir())
+    paths = sorted(p for p in (ROOT / "entries").rglob("*") if p.is_file())
+    if len({p.stem for p in paths}) != len(paths):
+        sys.exit("two entries have the same id")
     failed = 0
     for path in paths:
         try:

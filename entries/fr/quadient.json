@@ -1,0 +1,109 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "quadient",
+  "name": "QUADIENT S.A.",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 2,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300K4W3A5ITOPTK67-2026-01-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/549300K4W3A5ITOPTK67/2026-01-31/ESEF/FR/0/quadient-2026-01-31-1-fr.json",
+      "retrieved": "2026-12-29",
+      "sha256": "78443212db70a8fc7c7428003423e32b28109271a328235778e28d2e0da0308a",
+      "quotes": [
+        {
+          "text": "2024-02-01T00:00:00/2025-02-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2025-02-01T00:00:00/2026-02-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    },
+    {
+      "document": "Annual report in ESEF format, 549300K4W3A5ITOPTK67-2025-01-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/549300K4W3A5ITOPTK67/2025-01-31/ESEF/FR/0/quadient-2024-01-31-fr.json",
+      "retrieved": "2026-12-29",
+      "sha256": "b2215d9c7d7996abb2f6454d37eacd86b6b641e1a53cd039d333d670fb1bdfda",
+      "quotes": [
+        {
+          "text": "2023-02-01T00:00:00/2024-02-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2024-02-01T00:00:00/2025-02-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2025-02-01",
+      "end": "2026-01-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2024-02-01",
+      "end": "2025-01-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2023-02-01",
+      "end": "2024-01-31",
+      "source": 1,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    }
+  ],
+  "validity": {
+    "from": "2023-02-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

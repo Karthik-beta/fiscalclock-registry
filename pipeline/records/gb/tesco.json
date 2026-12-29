@@ -1,0 +1,43 @@
+{
+  "id": "tesco",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "2138002P5RNKC5W2JZ46",
+  "name": "TESCO PLC",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 2138002P5RNKC5W2JZ46-2026-02-28-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/2138002P5RNKC5W2JZ46/2026-02-28/ESEF/GB/0/2138002P5RNKC5W2JZ46-2026-02-28-T01.json",
+      "retrieved": "2026-12-29",
+      "sha256": "2ea7240a4a183609bdde8aa638c9932bb5cba940a459b8e3b14f98fc375b2950"
+    },
+    {
+      "document": "Annual report in ESEF format, 2138002P5RNKC5W2JZ46-2025-02-22-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/2138002P5RNKC5W2JZ46/2025-02-22/ESEF/GB/0/2138002P5RNKC5W2JZ46-2025-02-22-T01.json",
+      "retrieved": "2026-12-29",
+      "sha256": "470622e8685389afe1d07344ad536162ad119bf50cff86b8a3f617c67011294a"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-02-25T00:00:00/2025-02-23T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-02-23T00:00:00/2026-03-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-02-26T00:00:00/2024-02-25T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-02-25T00:00:00/2025-02-23T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

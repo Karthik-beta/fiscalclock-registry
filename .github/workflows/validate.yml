@@ -16,6 +16,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          fetch-depth: 2
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.13"
@@ -25,3 +26,11 @@ jobs:
         run: python validate.py --self-test
       - name: Every entry passes
         run: python validate.py
+      - name: The pipeline's logic
+        run: python -m unittest test_pipeline
+      - name: The generated entries match their records
+        run: python pipeline.py build --check
+      - name: Draw the entries that a person reads
+        if: github.event_name == 'pull_request'
+        run: python pipeline.py sample HEAD^1 | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash

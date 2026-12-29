@@ -1,0 +1,43 @@
+{
+  "id": "kakuzi",
+  "country": "KE",
+  "adapter": "document",
+  "key": "",
+  "name": "Kakuzi Plc",
+  "sources": [
+    {
+      "document": "Kakuzi Plc Annual Report 2023",
+      "url": "https://www.kakuzi.co.ke/pages/65c5278c-2f9d-4fa7-b959-1c41de8a9bea/articles/65c5278c-2f9d-4fa7-b959-1c41de8a9bea.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "8db02e648af4fe6b90738315f4e58b379dbb4b93efebb1e968667c73894c86d6"
+    },
+    {
+      "document": "Kakuzi Plc Annual Report 2021",
+      "url": "https://www.kakuzi.co.ke/pages/6a08cc44-6276-4e5c-a75e-9efbd62d3812/articles/6a08cc44-6276-4e5c-a75e-9efbd62d3812.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "1140f729dd63c6561166aa8b9ae0f2ae1870a341da80c82aec2de5ccb582c6ed"
+    }
+  ],
+  "years": [
+    {
+      "text": "For the year ended 31 December 2023",
+      "where": "PDF p. 2",
+      "source": 0
+    },
+    {
+      "text": "Year ended 31 December 2022",
+      "where": "PDF p. 46",
+      "source": 0
+    },
+    {
+      "text": "For the year ended 31 December 2021",
+      "where": "PDF p. 2",
+      "source": 1
+    },
+    {
+      "text": "Year ended 31 December 2020",
+      "where": "PDF p. 9",
+      "source": 1
+    }
+  ]
+}

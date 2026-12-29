@@ -1,0 +1,43 @@
+{
+  "id": "clas-ohlson",
+  "country": "SE",
+  "adapter": "esef",
+  "key": "549300MH8OETHBBKJU80",
+  "name": "Clas Ohlson Aktiebolag",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300MH8OETHBBKJU80-2026-04-30-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/549300MH8OETHBBKJU80/2026-04-30/ESEF/SE/0/clas-2026-04-30-0-sv.json",
+      "retrieved": "2026-12-29",
+      "sha256": "0745100dff19fb1e8085b0145eb3926ea0ac3ba83a2958044036025201a9da8a"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300MH8OETHBBKJU80-2025-04-30-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/549300MH8OETHBBKJU80/2025-04-30/ESEF/SE/0/clas-2025-04-30-0-sv.json",
+      "retrieved": "2026-12-29",
+      "sha256": "c352dd2b5efa0d2871fb6c8ed7434bd7b14ec1fb39ed1f4971444cd733b34fef"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-05-01T00:00:00/2025-05-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-05-01T00:00:00/2026-05-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-05-01T00:00:00/2024-05-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-05-01T00:00:00/2025-05-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

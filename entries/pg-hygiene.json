@@ -3,6 +3,7 @@
   "entry_version": 1,
   "id": "pg-hygiene",
   "name": "Procter & Gamble Hygiene and Health Care Limited",
+  "evidence": "rule_quoted",
   "definition": {
     "spec_version": 1,
     "year": {

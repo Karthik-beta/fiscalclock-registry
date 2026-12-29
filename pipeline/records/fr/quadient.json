@@ -1,0 +1,43 @@
+{
+  "id": "quadient",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "549300K4W3A5ITOPTK67",
+  "name": "QUADIENT S.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300K4W3A5ITOPTK67-2026-01-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/549300K4W3A5ITOPTK67/2026-01-31/ESEF/FR/0/quadient-2026-01-31-1-fr.json",
+      "retrieved": "2026-12-29",
+      "sha256": "78443212db70a8fc7c7428003423e32b28109271a328235778e28d2e0da0308a"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300K4W3A5ITOPTK67-2025-01-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/549300K4W3A5ITOPTK67/2025-01-31/ESEF/FR/0/quadient-2024-01-31-fr.json",
+      "retrieved": "2026-12-29",
+      "sha256": "b2215d9c7d7996abb2f6454d37eacd86b6b641e1a53cd039d333d670fb1bdfda"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-02-01T00:00:00/2025-02-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-02-01T00:00:00/2026-02-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-02-01T00:00:00/2024-02-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-02-01T00:00:00/2025-02-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

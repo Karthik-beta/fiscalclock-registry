@@ -1,0 +1,59 @@
+{
+  "id": "dialight",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "2138001AD31KKD29Z495",
+  "name": "DIALIGHT PLC",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 2138001AD31KKD29Z495-2026-03-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/2138001AD31KKD29Z495/2026-03-31/ESEF/GB/0/2138001AD31KKD29Z495-2026-03-31-T01.json",
+      "retrieved": "2026-12-29",
+      "sha256": "264a946dd217aecc2ad27a260e6b3eee1c0a8c6bed4e522e1ae8ffba52056a1a"
+    },
+    {
+      "document": "Annual report in ESEF format, 2138001AD31KKD29Z495-2025-03-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/2138001AD31KKD29Z495/2025-03-31/ESEF/GB/0/2138001AD31KKD29Z495-2025-03-31-T01.json",
+      "retrieved": "2026-12-29",
+      "sha256": "4f37e22197bdc1ea9fdd80c8b7e86f3b6bdde1393730aea97f0b8f2bed9fea63"
+    },
+    {
+      "document": "Annual report in ESEF format, 2138001AD31KKD29Z495-2024-03-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/2138001AD31KKD29Z495/2024-03-31/ESEF/GB/0/2138001AD31KKD29Z495-2024-03-31-T01.json",
+      "retrieved": "2026-12-29",
+      "sha256": "6615f30cfb5061255e9da7ef96673c5ac33521daa04e739efb908605d3e55b50"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-04-01T00:00:00/2025-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-04-01T00:00:00/2026-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-04-01T00:00:00/2025-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 2
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 2
+    }
+  ]
+}

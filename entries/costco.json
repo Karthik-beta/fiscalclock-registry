@@ -3,6 +3,7 @@
   "entry_version": 1,
   "id": "costco",
   "name": "Costco Wholesale Corporation",
+  "evidence": "rule_quoted",
   "definition": {
     "spec_version": 1,
     "year": {

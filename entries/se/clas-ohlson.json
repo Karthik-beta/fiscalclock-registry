@@ -1,0 +1,109 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "clas-ohlson",
+  "name": "Clas Ohlson Aktiebolag",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 5,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300MH8OETHBBKJU80-2026-04-30-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/549300MH8OETHBBKJU80/2026-04-30/ESEF/SE/0/clas-2026-04-30-0-sv.json",
+      "retrieved": "2026-12-29",
+      "sha256": "0745100dff19fb1e8085b0145eb3926ea0ac3ba83a2958044036025201a9da8a",
+      "quotes": [
+        {
+          "text": "2024-05-01T00:00:00/2025-05-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2025-05-01T00:00:00/2026-05-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    },
+    {
+      "document": "Annual report in ESEF format, 549300MH8OETHBBKJU80-2025-04-30-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/549300MH8OETHBBKJU80/2025-04-30/ESEF/SE/0/clas-2025-04-30-0-sv.json",
+      "retrieved": "2026-12-29",
+      "sha256": "c352dd2b5efa0d2871fb6c8ed7434bd7b14ec1fb39ed1f4971444cd733b34fef",
+      "quotes": [
+        {
+          "text": "2023-05-01T00:00:00/2024-05-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2024-05-01T00:00:00/2025-05-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2025-05-01",
+      "end": "2026-04-30",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2024-05-01",
+      "end": "2025-04-30",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2023-05-01",
+      "end": "2024-04-30",
+      "source": 1,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    }
+  ],
+  "validity": {
+    "from": "2023-05-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}
