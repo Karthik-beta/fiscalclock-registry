@@ -71,6 +71,12 @@ It cannot confirm that a quote or date is in the source. For an entry with a rec
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). To report a mistake in an entry, open an issue with the source and page.
 
+## Contributors
+
+Thank you to the people outside the project who have improved the registry:
+
+- [Gourav Parida](https://github.com/paridagourav-sys) made the first independent review, of [Kroger](https://github.com/Karthik-beta/fiscalclock-registry/pull/11): they compared its quotes and dates with the 2018 Annual Report. They also found that no quote showed the 16-week first quarter, which [was then added](https://github.com/Karthik-beta/fiscalclock-registry/pull/14).
+
 ## Licence
 
 The entries are dedicated to the public domain under [CC0 1.0](LICENSES/CC0-1.0.txt), so a definition can be copied without a notice. This covers what the contributors wrote. The short quotations remain their publishers' text and are included only as evidence. The rest of the repository is under [MIT](LICENSES/MIT.txt) or [Apache-2.0](LICENSES/Apache-2.0.txt), at your choice.
