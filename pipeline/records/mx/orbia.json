@@ -1,0 +1,22 @@
+{
+  "id": "orbia",
+  "country": "MX",
+  "adapter": "document",
+  "key": "",
+  "name": "Orbia",
+  "sources": [
+    {
+      "document": "Orbia Annual Report 2024",
+      "url": "https://www.orbia.com/498a9a/siteassets/5.-investor-relations/annual-reports/2024-annual-report/orbia_annual-report-2024_en.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "16b8dbc57127df851663dd2763af484cd2919cf5f13ba684c96f31f03af704a6"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ending December 31, 2024, 2023 and 2022",
+      "where": "PDF p. 87",
+      "source": 0
+    }
+  ]
+}

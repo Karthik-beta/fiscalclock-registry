@@ -1,0 +1,32 @@
+{
+  "id": "caterpillar",
+  "country": "US",
+  "adapter": "document",
+  "key": "",
+  "name": "Caterpillar Inc.",
+  "sources": [
+    {
+      "document": "Caterpillar 2024 Form 10-K",
+      "url": "https://s25.q4cdn.com/358376879/files/doc_financials/2024/q4/d10913c3-95ae-450c-9432-f55a05fa18c0.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "110055e522c516a7965a3042a4de175be05a17f919a110680771f4cd5bcafd47"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 37",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2024, 2023 and 2022",
+      "where": "PDF p. 64",
+      "source": 0
+    }
+  ]
+}

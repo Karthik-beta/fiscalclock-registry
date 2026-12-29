@@ -1,0 +1,32 @@
+{
+  "id": "coca-cola",
+  "country": "US",
+  "adapter": "document",
+  "key": "",
+  "name": "The Coca-Cola Company",
+  "sources": [
+    {
+      "document": "The Coca-Cola Company Form 10-K for 2024",
+      "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-25-000011/0000021344-25-000011.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "9a208552a31a8ffe592b8f0cac6892d072f4efa3e9cf8fa3888641b8bf658133"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 38",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2022",
+      "where": "PDF p. 76",
+      "source": 0
+    }
+  ]
+}

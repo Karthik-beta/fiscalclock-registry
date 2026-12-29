@@ -1,0 +1,32 @@
+{
+  "id": "alphabet",
+  "country": "US",
+  "adapter": "document",
+  "key": "",
+  "name": "Alphabet",
+  "sources": [
+    {
+      "document": "Alphabet 2024 Annual Report",
+      "url": "https://s206.q4cdn.com/479360582/files/doc_financials/2025/q4/2024-annual-report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "745700dad59d69a137d705194b7944c91dc1fb1d5de6b3866df0da7db9cee2d6"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 5",
+      "source": 0
+    },
+    {
+      "text": "Year Ended December 31, 2023",
+      "where": "PDF p. 39",
+      "source": 0
+    },
+    {
+      "text": "Year Ended December 31, 2022",
+      "where": "PDF p. 58",
+      "source": 0
+    }
+  ]
+}

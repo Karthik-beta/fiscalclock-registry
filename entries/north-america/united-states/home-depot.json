@@ -1,0 +1,103 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "home-depot",
+  "name": "The Home Depot",
+  "evidence": "rule_quoted",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "week_based",
+      "anchor": {
+        "edge": "end",
+        "month": 1,
+        "day": "last",
+        "rule": "nearest"
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "week_pattern",
+      "periods": [
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        5
+      ],
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "extra_week": {
+        "period": 12
+      }
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week.numbering": "No recorded source text numbers weeks.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "The Home Depot Annual Report 2024",
+      "url": "https://ir.homedepot.com/~/media/Files/H/HomeDepot-IR/2025/HD_2024_AR_IRsite_v2.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "a291decad3543d1a6ce98939f1972a0228e493e657005787f4cd9f18619f2f95",
+      "quotes": [
+        {
+          "text": "Our fiscal year is a 52- or 53-week period ending on the Sunday nearest to January 31",
+          "where": "PDF p. 51"
+        },
+        {
+          "text": "year ended February 2, 2025",
+          "where": "PDF p. 4"
+        },
+        {
+          "text": "year ended January 28, 2024",
+          "where": "PDF p. 6"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-02-02",
+      "source": 0,
+      "where": "PDF p. 4"
+    },
+    {
+      "level": "year",
+      "end": "2024-01-28",
+      "source": 0,
+      "where": "PDF p. 6"
+    }
+  ],
+  "validity": null,
+  "independently_reviewed_by": null
+}

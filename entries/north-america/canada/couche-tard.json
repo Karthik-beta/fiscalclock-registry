@@ -1,0 +1,103 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "couche-tard",
+  "name": "Alimentation Couche-Tard Inc.",
+  "evidence": "rule_quoted",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "week_based",
+      "anchor": {
+        "edge": "end",
+        "month": 4,
+        "day": "last",
+        "rule": "last"
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "week_pattern",
+      "periods": [
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        5
+      ],
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "extra_week": {
+        "period": 12
+      }
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week.numbering": "No recorded source text numbers weeks.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Alimentation Couche-Tard Annual Report 2025",
+      "url": "https://filecache.investorroom.com/mr5ircnw_alimentationcouchetard/1195/download/COTA086_ACT_Annual%20Report_PRINT_EN_20250626_v2.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "872b4b3c958794ef17a212b1607dbb1f0cb376dbfe414a6f321f54cb9e71daaf",
+      "quotes": [
+        {
+          "text": "BASIS OF PREPARATION Year-end date The Corporation’s year-end is the last Sunday of April of each year",
+          "where": "PDF p. 83"
+        },
+        {
+          "text": "year ended April 27, 2025",
+          "where": "PDF p. 27"
+        },
+        {
+          "text": "year ended April 28, 2024",
+          "where": "PDF p. 32"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-04-27",
+      "source": 0,
+      "where": "PDF p. 27"
+    },
+    {
+      "level": "year",
+      "end": "2024-04-28",
+      "source": 0,
+      "where": "PDF p. 32"
+    }
+  ],
+  "validity": null,
+  "independently_reviewed_by": null
+}

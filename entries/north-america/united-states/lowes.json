@@ -1,0 +1,103 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "lowes",
+  "name": "Lowe’s Companies, Inc.",
+  "evidence": "rule_quoted",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "week_based",
+      "anchor": {
+        "edge": "end",
+        "month": 1,
+        "day": "last",
+        "rule": "nearest"
+      }
+    },
+    "week": {
+      "starts_on": "saturday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "week_pattern",
+      "periods": [
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        5
+      ],
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "extra_week": {
+        "period": 12
+      }
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week.numbering": "No recorded source text numbers weeks.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Lowe's 2024 Annual Report",
+      "url": "https://corporate.lowes.com/sites/lowes-corp/files/2025-04/Lowes_2024_Annual_Report_Website.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "cab85ba70148f30925f4ef01a7fdd77f1ea51394d4774ef3821e28b259fdc94a",
+      "quotes": [
+        {
+          "text": "Fiscal Year - The Company’s fiscal year ends on the Friday nearest the end of January",
+          "where": "PDF p. 56"
+        },
+        {
+          "text": "year ended January 31, 2025",
+          "where": "PDF p. 12"
+        },
+        {
+          "text": "years ended February 2, 2024",
+          "where": "PDF p. 40"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-01-31",
+      "source": 0,
+      "where": "PDF p. 12"
+    },
+    {
+      "level": "year",
+      "end": "2024-02-02",
+      "source": 0,
+      "where": "PDF p. 40"
+    }
+  ],
+  "validity": null,
+  "independently_reviewed_by": null
+}

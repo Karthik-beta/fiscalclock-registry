@@ -1,0 +1,14 @@
+{
+  "name": "Starbucks",
+  "documents": [
+    {
+      "document": "Starbucks Fiscal 2025 Annual Report",
+      "url": "https://s203.q4cdn.com/326826266/files/doc_financials/2025/ar/Starbucks-Corporation_2025-Annual-Report-Web-Ready.pdf",
+      "rule": "General Our fiscal year ends on the Sunday closest to September 30",
+      "years": [
+        "Year Ended September 28, 2025",
+        "year ended September 29, 2024"
+      ]
+    }
+  ]
+}

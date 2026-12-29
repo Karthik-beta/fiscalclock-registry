@@ -1,0 +1,14 @@
+{
+  "name": "Tesla, Inc.",
+  "documents": [
+    {
+      "document": "Tesla 2024 Form 10-K",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828025003063/tsla-20241231-gen.pdf",
+      "years": [
+        "year ended December 31, 2024",
+        "year ended December 31, 2023",
+        "Year Ended December 31, 2022"
+      ]
+    }
+  ]
+}

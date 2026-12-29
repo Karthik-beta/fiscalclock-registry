@@ -1,0 +1,32 @@
+{
+  "id": "couche-tard",
+  "country": "CA",
+  "adapter": "document",
+  "key": "",
+  "name": "Alimentation Couche-Tard Inc.",
+  "sources": [
+    {
+      "document": "Alimentation Couche-Tard Annual Report 2025",
+      "url": "https://filecache.investorroom.com/mr5ircnw_alimentationcouchetard/1195/download/COTA086_ACT_Annual%20Report_PRINT_EN_20250626_v2.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "872b4b3c958794ef17a212b1607dbb1f0cb376dbfe414a6f321f54cb9e71daaf"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended April 27, 2025",
+      "where": "PDF p. 27",
+      "source": 0
+    },
+    {
+      "text": "year ended April 28, 2024",
+      "where": "PDF p. 32",
+      "source": 0
+    }
+  ],
+  "rule": {
+    "text": "BASIS OF PREPARATION Year-end date The Corporation’s year-end is the last Sunday of April of each year",
+    "where": "PDF p. 83",
+    "source": 0
+  }
+}

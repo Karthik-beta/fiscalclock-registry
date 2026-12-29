@@ -1,0 +1,32 @@
+{
+  "id": "intel",
+  "country": "US",
+  "adapter": "document",
+  "key": "",
+  "name": "Intel Corporation",
+  "sources": [
+    {
+      "document": "Intel Corporation Form 10-K for 2024",
+      "url": "https://www.intc.com/filings-reports/annual-reports/content/0000050863-25-000009/0000050863-25-000009.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "a4d3952ee70acb8f51debc09adc0c5cde57446cfac061ed57398fbac72de8023"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 28, 2024",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended December 30, 2023",
+      "where": "PDF p. 102",
+      "source": 0
+    }
+  ],
+  "rule": {
+    "text": "Basis of Presentation We have a 52- or 53-week fiscal year that ends on the last Saturday in December",
+    "where": "PDF p. 64",
+    "source": 0
+  }
+}

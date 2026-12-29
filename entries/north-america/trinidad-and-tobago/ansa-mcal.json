@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "ansa-mcal",
+  "name": "ANSA McAL",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "ANSA McAL Year End 2024 Press Release",
+      "url": "https://ansamcal.com/wp-content/uploads/2025/03/ANSA-McAL-Press-Release-YE-2024-signed.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "b2912fec3824a7802c1459521d92f282a0a044b63a18cfda781fecf60b7d2c2a",
+      "quotes": [
+        {
+          "text": "YEAR ENDED 31 DECEMBER 2024",
+          "where": "PDF p. 1"
+        }
+      ]
+    },
+    {
+      "document": "ANSA McAL Annual Report 2023",
+      "url": "https://www.ansamcal.com/wp-content/uploads/ar/ANSA_McAL_-_Annual_Report_2023_Spreads.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "8baeee1ec5c0ad062fded714d8f757853a515bd2d818ecc7908446b2e62db080",
+      "quotes": [
+        {
+          "text": "year ended December 31, 2023",
+          "where": "pp. 162 and 163, PDF p. 82"
+        },
+        {
+          "text": "year ended 31 December 2022",
+          "where": "pp. 208 and 209, PDF p. 105"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 1"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "pp. 162 and 163, PDF p. 82"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "pp. 208 and 209, PDF p. 105"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

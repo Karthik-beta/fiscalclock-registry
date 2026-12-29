@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "oracle",
+  "name": "Oracle Corporation",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 6,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Oracle Fiscal Year 2025 Form 10-K",
+      "url": "https://s23.q4cdn.com/440135859/files/doc_downloads/proxy-voting-material/2025/09/Oracle-2025-10-K-PDF-Final-9-26-25.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "ba355951a779c6f1335e598b68ce9929616d8f5738477287ca5a85c5b190c772",
+      "quotes": [
+        {
+          "text": "year ended May 31, 2025",
+          "where": "PDF p. 1"
+        },
+        {
+          "text": "year ended May 31, 2024",
+          "where": "PDF p. 38"
+        },
+        {
+          "text": "Year Ended May 31, 2023",
+          "where": "PDF p. 66"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-05-31",
+      "source": 0,
+      "where": "PDF p. 1"
+    },
+    {
+      "level": "year",
+      "end": "2024-05-31",
+      "source": 0,
+      "where": "PDF p. 38"
+    },
+    {
+      "level": "year",
+      "end": "2023-05-31",
+      "source": 0,
+      "where": "PDF p. 66"
+    }
+  ],
+  "validity": {
+    "from": "2023-05-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

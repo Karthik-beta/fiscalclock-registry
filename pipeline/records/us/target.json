@@ -1,0 +1,32 @@
+{
+  "id": "target",
+  "country": "US",
+  "adapter": "document",
+  "key": "",
+  "name": "Target Corporation",
+  "sources": [
+    {
+      "document": "Target Corporation 2024 Annual Report",
+      "url": "https://corporate.target.com/getmedia/c23bca62-1790-47bd-ad0e-6971aee4f78d/2024-Annual-Report-Target-Corporation.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "0ea59d72e596171693c01e46711ca63fd411da64d059f192a2e7dff2b6492271"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended February 1, 2025",
+      "where": "PDF p. 7",
+      "source": 0
+    },
+    {
+      "text": "year ended February 3, 2024",
+      "where": "PDF p. 29",
+      "source": 0
+    }
+  ],
+  "rule": {
+    "text": "Fiscal year - Our fiscal year ends on the Saturday nearest January 31",
+    "where": "PDF p. 54",
+    "source": 0
+  }
+}

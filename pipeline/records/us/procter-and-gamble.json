@@ -1,0 +1,32 @@
+{
+  "id": "procter-and-gamble",
+  "country": "US",
+  "adapter": "document",
+  "key": "",
+  "name": "The Procter & Gamble Company",
+  "sources": [
+    {
+      "document": "P&G 2025 Annual Report",
+      "url": "https://s204.q4cdn.com/332108499/files/doc_financials/2025/ar/2025_annual_report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "748aa35da4a32cc8492eeccd0ac5633012ad49eed3a184f8741ee2a1a6489338"
+    }
+  ],
+  "years": [
+    {
+      "text": "Year Ended June 30, 2025",
+      "where": "PDF p. 11",
+      "source": 0
+    },
+    {
+      "text": "year ended June 30, 2024",
+      "where": "PDF p. 30",
+      "source": 0
+    },
+    {
+      "text": "Year Ended June 30, 2023",
+      "where": "PDF p. 56",
+      "source": 0
+    }
+  ]
+}

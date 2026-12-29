@@ -1,0 +1,14 @@
+{
+  "name": "Canadian Tire",
+  "documents": [
+    {
+      "document": "Canadian Tire Corporation 2025 Annual Report to Shareholders",
+      "url": "https://s201.q4cdn.com/326551073/files/doc_financials/2025/ar/2025-Annual-Report-to-Shareholders-ENG-AODA-File_FINAL.pdf",
+      "rule": "The fiscal year of the Company consists of a 52 or 53-week period ending on the Saturday closest to December 31",
+      "years": [
+        "53 weeks ended January 3, 2026",
+        "52 weeks ended December 28, 2024"
+      ]
+    }
+  ]
+}

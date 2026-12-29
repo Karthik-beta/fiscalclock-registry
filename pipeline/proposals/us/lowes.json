@@ -1,0 +1,14 @@
+{
+  "name": "Lowe’s Companies, Inc.",
+  "documents": [
+    {
+      "document": "Lowe's 2024 Annual Report",
+      "url": "https://corporate.lowes.com/sites/lowes-corp/files/2025-04/Lowes_2024_Annual_Report_Website.pdf",
+      "rule": "Fiscal Year - The Company’s fiscal year ends on the Friday nearest the end of January",
+      "years": [
+        "year ended January 31, 2025",
+        "years ended February 2, 2024"
+      ]
+    }
+  ]
+}

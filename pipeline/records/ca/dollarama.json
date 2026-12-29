@@ -1,0 +1,32 @@
+{
+  "id": "dollarama",
+  "country": "CA",
+  "adapter": "document",
+  "key": "",
+  "name": "Dollarama",
+  "sources": [
+    {
+      "document": "Dollarama Consolidated Financial Statements fiscal 2025",
+      "url": "https://www.dollarama.com/en-CA/corp/wp-content/uploads/2024/06/Q4FY25-DOL-FS-EN.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "ed06a8f024d0da0d6216681f128b9693271a6b42265537391800996320e45713"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended February 2, 2025",
+      "where": "PDF p. 2",
+      "source": 0
+    },
+    {
+      "text": "year ended January 28, 2024",
+      "where": "PDF p. 11",
+      "source": 0
+    }
+  ],
+  "rule": {
+    "text": "The Corporation’s fiscal year ends on the Sunday closest to January 31 of each year and usually has 52 weeks",
+    "where": "PDF p. 11",
+    "source": 0
+  }
+}

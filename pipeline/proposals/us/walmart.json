@@ -1,0 +1,13 @@
+{
+  "name": "Walmart Inc.",
+  "documents": [
+    {
+      "document": "Walmart 2025 Annual Report",
+      "url": "https://stock.walmart.com/_assets/_cd0ce4e53d14436b9cf8ed15e0eb1c62/walmart/db/950/9949/annual_report/Walmart+2025+Annual+Report.pdf",
+      "rule": "Our fiscal year ends on January 31",
+      "years": [
+        "year ended January 31, 2025"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "meta",
+  "country": "US",
+  "adapter": "document",
+  "key": "",
+  "name": "Meta Platforms, Inc.",
+  "sources": [
+    {
+      "document": "Meta Platforms 2024 Annual Report on Form 10-K",
+      "url": "https://s21.q4cdn.com/399680738/files/doc_financials/2024/ar/Meta-12-31-2024-10K-ARS.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "9b81ad9b6ecb9e23b1d810b9cecabcad05e00386d24dd64b4cd44a5bab54a13f"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 2",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 73",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2022",
+      "where": "PDF p. 73",
+      "source": 0
+    }
+  ]
+}
