@@ -109,6 +109,9 @@ class Building(unittest.TestCase):
         self.rejected(record("esef", spans("2023-01-01", "2024-01-01", "2025-01-01")), "too_few_years")
         self.rejected(record("supersociedades", ["2020-12-31", "2021-12-31", "2023-12-31"]), "gap")
 
+    def test_a_year_that_has_not_ended_is_not_evidence(self):
+        self.rejected(record("esef", spans("2024-01-01", "2025-01-01", "2026-01-01", "2027-01-01")), "not_ended: 2026-12-31")
+
     def test_moving_ends_never_become_a_rule(self):
         self.rejected(record("esef", spans("2022-02-27", "2023-02-26", "2024-02-25", "2025-02-23")), "needs_rule")
 

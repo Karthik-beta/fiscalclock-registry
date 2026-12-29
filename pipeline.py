@@ -265,6 +265,9 @@ def build_entry(record):
         raise Reject(record["error"])
     read_rule, read_year = PARSERS[record["adapter"]]
     dated = read_years(record["years"], read_year)
+    for _, end, _, item in dated:
+        if str(end) > record["sources"][item["source"]]["retrieved"]:
+            raise Reject(f"not_ended: {end}")
     starts_on = "monday"
     if record.get("rule"):
         evidence = "register" if record["adapter"] == "edinet" else "rule_quoted"
