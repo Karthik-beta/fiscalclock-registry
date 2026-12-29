@@ -1,0 +1,43 @@
+{
+  "id": "omv",
+  "country": "AT",
+  "adapter": "esef",
+  "key": "549300V62YJ9HTLRI486",
+  "name": "OMV AKTIENGESELLSCHAFT",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300V62YJ9HTLRI486-2025-12-31-ESEF-AT-0",
+      "url": "https://filings.xbrl.org/549300V62YJ9HTLRI486/2025-12-31/ESEF/AT/0/omvag-2025-12-31-1-de.json",
+      "retrieved": "2026-12-29",
+      "sha256": "029fff93bbba92001f3d8820b7252ed82eec5d41e147bf7ce191ff6ed0a6cc68"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300V62YJ9HTLRI486-2024-12-31-ESEF-AT-0",
+      "url": "https://filings.xbrl.org/549300V62YJ9HTLRI486/2024-12-31/ESEF/AT/0/OMV_AFR_ESEF-2024-12-31-0-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "310c73616663a663b2a275de490d04facc73e4d0cc1d9e1ddb612acbe7f744a2"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

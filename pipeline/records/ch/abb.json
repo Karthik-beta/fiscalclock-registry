@@ -1,0 +1,33 @@
+{
+  "id": "abb",
+  "country": "CH",
+  "adapter": "document",
+  "key": "",
+  "name": "ABB",
+  "sources": [
+    {
+      "document": "ABB Financial Report 2025",
+      "url": "https://library.e.abb.com/public/b32991481e8b4418a5c5261c5ff25440/ABB%20Financial%20Report%202025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "df0f0ba33dcf5efc1bbcd98c508e056770de5c1a7a4c3446f466099664d2a7c9"
+    },
+    {
+      "document": "ABB Integrated Report 2023",
+      "url": "https://library.e.abb.com/public/2179ba115d0b4e95abaf587c8f065623/ABB%20Integrated%20Report%202023.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "b1a21d57ce1e2db981043c43e77637a1fc132d37a461b338fdede09652325eb6"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025 and 2024",
+      "where": "PDF p. 24",
+      "source": 0
+    },
+    {
+      "text": "year ending December 31, 2023",
+      "where": "PDF p. 7",
+      "source": 1
+    }
+  ]
+}

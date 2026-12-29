@@ -1,0 +1,113 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "volkswagen",
+  "name": "Volkswagen",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Volkswagen Group Annual Report 2025, notes",
+      "url": "https://annualreport2025.volkswagen-group.com/_assets/downloads/nts-notes-vw-ar25.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "d442456ddb77654680db3eedadd342b6f1ba6e98c7c66afb68df54e8bc93f7ee",
+      "quotes": [
+        {
+          "text": "year from 1 January to 31 December 2025",
+          "where": "PDF p. 177"
+        }
+      ]
+    },
+    {
+      "document": "Volkswagen Group Annual Report 2024, notes",
+      "url": "https://annualreport2024.volkswagen-group.com/_assets/downloads/nts-notes-vw-ar24.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "6942981d4b12c7ca992ea131390f94ab5e633be1e11b56110ec4bc126bfdf777",
+      "quotes": [
+        {
+          "text": "year from 1 January to 31 December 2024",
+          "where": "PDF p. 172"
+        }
+      ]
+    },
+    {
+      "document": "Volkswagen Group Annual Report 2023, notes",
+      "url": "https://annualreport2023.volkswagen-group.com/_assets/downloads/nts-notes-vw-ar23.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "b488c92ec8315225211d59a898dec63655ecd01563d22da6e974617a6dd09121",
+      "quotes": [
+        {
+          "text": "year from 1 January to 31 December 2023",
+          "where": "PDF p. 171"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 177"
+    },
+    {
+      "level": "year",
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "source": 1,
+      "where": "PDF p. 172"
+    },
+    {
+      "level": "year",
+      "start": "2023-01-01",
+      "end": "2023-12-31",
+      "source": 2,
+      "where": "PDF p. 171"
+    }
+  ],
+  "validity": {
+    "from": "2023-01-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

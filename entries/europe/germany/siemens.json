@@ -1,0 +1,113 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "siemens",
+  "name": "Siemens",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 10,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Siemens Report for fiscal 2025",
+      "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:428ea18a-e7ab-4f93-a160-33908f1c3540/Siemens-Annual-Report-2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "a702335f2c2d4f18d3ead4053df2fc3a9be3ad69b062bedd938f3b2551213b27",
+      "quotes": [
+        {
+          "text": "year from October 1, 2024 to September 30, 2025",
+          "where": "PDF p. 104"
+        }
+      ]
+    },
+    {
+      "document": "Siemens Report for fiscal 2024",
+      "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:344347ec-a1bd-44cb-aaaa-711d1b3ec1b8/Siemens-Annual-Report-2024.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "75f568180a8d35287f970a4812817dcd2b5c690ec937bf80f17b6fe68f42521e",
+      "quotes": [
+        {
+          "text": "year from October 1, 2023 to September 30, 2024",
+          "where": "PDF p. 109"
+        }
+      ]
+    },
+    {
+      "document": "Siemens Report for fiscal 2023",
+      "url": "https://assets.ctfassets.net/17si5cpawjzf/75NjPd0MkpOq6dkbksOUYX/2d0b2a1263c51e853fcdfc91025dda82/Siemens-Annual-Report-2023.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "a1bde2b6f7b0408c34ee7188cff4fe42feccd3a886eaf47c05827aa3452969b1",
+      "quotes": [
+        {
+          "text": "year from October 1, 2022 to September 30, 2023",
+          "where": "PDF p. 108"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2024-10-01",
+      "end": "2025-09-30",
+      "source": 0,
+      "where": "PDF p. 104"
+    },
+    {
+      "level": "year",
+      "start": "2023-10-01",
+      "end": "2024-09-30",
+      "source": 1,
+      "where": "PDF p. 109"
+    },
+    {
+      "level": "year",
+      "start": "2022-10-01",
+      "end": "2023-09-30",
+      "source": 2,
+      "where": "PDF p. 108"
+    }
+  ],
+  "validity": {
+    "from": "2022-10-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

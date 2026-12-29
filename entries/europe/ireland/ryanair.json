@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "ryanair",
+  "name": "Ryanair Holdings plc",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Ryanair Annual Report 2026",
+      "url": "https://investor.ryanair.com/wp-content/uploads/2026/06/Ryanair-2026-Annual-Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "19c79004fab6a707c69012d9cc752b944272bd59ac93cb6137b75d48e3bba306",
+      "quotes": [
+        {
+          "text": "YEAR ENDED MARCH 31, 2026",
+          "where": "PDF p. 11"
+        },
+        {
+          "text": "Year ended March 31, 2025",
+          "where": "PDF p. 170"
+        }
+      ]
+    },
+    {
+      "document": "Ryanair Annual Report 2025",
+      "url": "https://investor.ryanair.com/wp-content/uploads/2025/05/Ryanair-2025-Annual-Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "e007f5af975996dad15cf02320021c0fa375267a97a2bed5821d5975d2b0261f",
+      "quotes": [
+        {
+          "text": "year ended March 31, 2024",
+          "where": "PDF p. 14"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-03-31",
+      "source": 0,
+      "where": "PDF p. 11"
+    },
+    {
+      "level": "year",
+      "end": "2025-03-31",
+      "source": 0,
+      "where": "PDF p. 170"
+    },
+    {
+      "level": "year",
+      "end": "2024-03-31",
+      "source": 1,
+      "where": "PDF p. 14"
+    }
+  ],
+  "validity": {
+    "from": "2024-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

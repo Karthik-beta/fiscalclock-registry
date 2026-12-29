@@ -1,0 +1,32 @@
+{
+  "id": "astrazeneca",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "PY6ZZQWO2IZFZC3IOL08",
+  "name": "ASTRAZENECA PLC",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, PY6ZZQWO2IZFZC3IOL08-2025-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/PY6ZZQWO2IZFZC3IOL08/2025-12-31/ESEF/GB/0/PY6ZZQWO2IZFZC3IOL08-2025-12-31-T01.json",
+      "retrieved": "2026-12-29",
+      "sha256": "3c0c707542de03c43d61a92a0f01567074a001161241fb13c8a7246e46ac3e13"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

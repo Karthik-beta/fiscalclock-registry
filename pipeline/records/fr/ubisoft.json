@@ -1,0 +1,43 @@
+{
+  "id": "ubisoft",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "969500I7C8V1LBIMSM05",
+  "name": "UBISOFT ENTERTAINMENT",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 969500I7C8V1LBIMSM05-2026-03-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/969500I7C8V1LBIMSM05/2026-03-31/ESEF/FR/0/ubisoft-2026-03-31-1-fr.json",
+      "retrieved": "2026-12-29",
+      "sha256": "e8730f026e7a8c26c183d520963e72b5f13802828962c9db078f880e90ab56e3"
+    },
+    {
+      "document": "Annual report in ESEF format, 969500I7C8V1LBIMSM05-2025-03-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/969500I7C8V1LBIMSM05/2025-03-31/ESEF/FR/0/ubisoft-2025-03-31-fr.json",
+      "retrieved": "2026-12-29",
+      "sha256": "43f1a25ea4138427d378731d100f026a66fabf6e47129ac083365b4bdd26bf60"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-04-01T00:00:00/2025-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-04-01T00:00:00/2026-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-04-01T00:00:00/2024-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-04-01T00:00:00/2025-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

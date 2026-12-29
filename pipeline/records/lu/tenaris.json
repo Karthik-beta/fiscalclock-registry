@@ -1,0 +1,32 @@
+{
+  "id": "tenaris",
+  "country": "LU",
+  "adapter": "esef",
+  "key": "549300Y7C05BKC4HZB40",
+  "name": "TENARIS S.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300Y7C05BKC4HZB40-2025-05-06-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/549300Y7C05BKC4HZB40/2025-05-06/ESEF/IT/0/549300Y7C05BKC4HZB40-2024-12-31-0-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "ac12a4395ce66f840c2787451b5d545ce639eb3ef5f185a7b9d9bbd6b8c30a4f"
+    }
+  ],
+  "years": [
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

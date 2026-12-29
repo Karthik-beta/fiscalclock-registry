@@ -1,0 +1,44 @@
+{
+  "id": "deutsche-telekom",
+  "country": "DE",
+  "adapter": "document",
+  "key": "",
+  "name": "Deutsche Telekom",
+  "sources": [
+    {
+      "document": "Deutsche Telekom consolidated financial statements 2025",
+      "url": "https://report.telekom.com/annual-report-2025/_assets/downloads/cfs-financial-statements-dtag-ar25.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "e182d3a3455aa34b47abb1e23c31b1eee2232b11eaddf5325d56e48c3885c323"
+    },
+    {
+      "document": "Deutsche Telekom consolidated financial statements 2024",
+      "url": "https://report.telekom.com/annual-report-2024/_assets/downloads/cfs-financial-statements-dtag-ar24.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "399e8c4033a89a063e9ad3aee44a1fa3823db1edf5dc47c2fbda05e5578402cb"
+    },
+    {
+      "document": "Deutsche Telekom consolidated financial statements 2023",
+      "url": "https://report.telekom.com/annual-report-2023/_assets/downloads/cfs-financial-statements-dtag-ar23.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "b6df348ce1eeae37e4e099882b87bdb63a1aacdb13b9fa52fa764ac47f159f95"
+    }
+  ],
+  "years": [
+    {
+      "text": "year from January 1 to December 31, 2025",
+      "where": "PDF p. 136",
+      "source": 0
+    },
+    {
+      "text": "year from January 1 to December 31, 2024",
+      "where": "PDF p. 139",
+      "source": 1
+    },
+    {
+      "text": "year from 1 January to 31 December 2023",
+      "where": "PDF p. 128",
+      "source": 2
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "erste-group",
+  "country": "AT",
+  "adapter": "esef",
+  "key": "PQOH26KWDF7CG10L6792",
+  "name": "ERSTE GROUP BANK AG",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, PQOH26KWDF7CG10L6792-2025-12-31-ESEF-AT-0",
+      "url": "https://filings.xbrl.org/PQOH26KWDF7CG10L6792/2025-12-31/ESEF/AT/0/egb-2025-12-31-0-de.json",
+      "retrieved": "2026-12-29",
+      "sha256": "b7db05b31f31e9fa06efb724557164407c64fc212a04b5aa26d253f74c668663"
+    },
+    {
+      "document": "Annual report in ESEF format, PQOH26KWDF7CG10L6792-2024-12-31-ESEF-AT-0",
+      "url": "https://filings.xbrl.org/PQOH26KWDF7CG10L6792/2024-12-31/ESEF/AT/0/PQOH26KWDF7CG10L6792-2024-12-31-0-de.json",
+      "retrieved": "2026-12-29",
+      "sha256": "e62a9844d1768e978fbfa24792941438c7c57fe1859e87f80a5ec9d6136e3f71"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "arcelormittal",
+  "country": "LU",
+  "adapter": "esef",
+  "key": "2EULGUTUI56JI9SAL165",
+  "name": "ArcelorMittal",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 2EULGUTUI56JI9SAL165-2024-12-31-ESEF-LU-0",
+      "url": "https://filings.xbrl.org/2EULGUTUI56JI9SAL165/2024-12-31/ESEF/LU/0/mt-2024-12-31-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "7109661a89b4b00a3b42339690895d9ff4e083ff6dd034746a8a02b8c9008529"
+    }
+  ],
+  "years": [
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

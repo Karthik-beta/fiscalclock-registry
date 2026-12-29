@@ -1,0 +1,43 @@
+{
+  "id": "vestas",
+  "country": "DK",
+  "adapter": "esef",
+  "key": "549300DYMC8BGZZC8844",
+  "name": "VESTAS WIND SYSTEMS A/S",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300DYMC8BGZZC8844-2025-12-31-ESEF-DK-0",
+      "url": "https://filings.xbrl.org/549300DYMC8BGZZC8844/2025-12-31/ESEF/DK/0/VWS-2025-12-31-1-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "38d9837d1a6847e612cf8b32fb6be6a11e7c2e7f1985e93df26778908515c202"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300DYMC8BGZZC8844-2024-12-31-ESEF-DK-0",
+      "url": "https://filings.xbrl.org/549300DYMC8BGZZC8844/2024-12-31/ESEF/DK/0/VWS-2024-12-31-0-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "688e231057f1d5c3dd829032d4ce3361a9b0c6924e3c71100d2b3d048471ad5c"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

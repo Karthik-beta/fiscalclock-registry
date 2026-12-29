@@ -1,0 +1,113 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "basf",
+  "name": "BASF",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "BASF Report 2025",
+      "url": "https://report.basf.com/2025/en/_assets/downloads/full-basf-report-2025-basf-ar25.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "6fa0a9f60a3149e585a5b52f06efde1e0aaa5d1156da0d71a1fd40822df7f8b7",
+      "quotes": [
+        {
+          "text": "year from January 1 to December 31, 2025",
+          "where": "PDF p. 424"
+        }
+      ]
+    },
+    {
+      "document": "BASF Report 2024",
+      "url": "https://report.basf.com/2024/en/_assets/downloads/entire-full-report-basf-ar24.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "6e09f996af8866f1a4a30df24f8c8447083282526e4800c83885c245bb33cc1c",
+      "quotes": [
+        {
+          "text": "year from January 1 to December 31, 2024",
+          "where": "PDF p. 447"
+        }
+      ]
+    },
+    {
+      "document": "BASF Report 2023",
+      "url": "https://report.basf.com/2023/en/_assets/downloads/entire-basf-ar23.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "b48e49cb1209b0faf660f8432393a64c7669c2626ab19f55889d7278597b29ab",
+      "quotes": [
+        {
+          "text": "year from January 1 to December 31, 2023",
+          "where": "PDF p. 221"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 424"
+    },
+    {
+      "level": "year",
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "source": 1,
+      "where": "PDF p. 447"
+    },
+    {
+      "level": "year",
+      "start": "2023-01-01",
+      "end": "2023-12-31",
+      "source": 2,
+      "where": "PDF p. 221"
+    }
+  ],
+  "validity": {
+    "from": "2023-01-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

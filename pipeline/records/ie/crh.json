@@ -1,0 +1,32 @@
+{
+  "id": "crh",
+  "country": "IE",
+  "adapter": "document",
+  "key": "",
+  "name": "CRH plc",
+  "sources": [
+    {
+      "document": "CRH Form 10-K 2025",
+      "url": "https://www.crh.com/wp-content/uploads/2026/02/Form-10-K-2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "fc2a3d82835d9d016f126511096ec86731f96326196263db1795dd525c4f004b"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2025",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 35",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 35",
+      "source": 0
+    }
+  ]
+}

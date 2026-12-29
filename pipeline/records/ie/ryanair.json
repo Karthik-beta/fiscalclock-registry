@@ -1,0 +1,38 @@
+{
+  "id": "ryanair",
+  "country": "IE",
+  "adapter": "document",
+  "key": "",
+  "name": "Ryanair Holdings plc",
+  "sources": [
+    {
+      "document": "Ryanair Annual Report 2026",
+      "url": "https://investor.ryanair.com/wp-content/uploads/2026/06/Ryanair-2026-Annual-Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "19c79004fab6a707c69012d9cc752b944272bd59ac93cb6137b75d48e3bba306"
+    },
+    {
+      "document": "Ryanair Annual Report 2025",
+      "url": "https://investor.ryanair.com/wp-content/uploads/2025/05/Ryanair-2025-Annual-Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "e007f5af975996dad15cf02320021c0fa375267a97a2bed5821d5975d2b0261f"
+    }
+  ],
+  "years": [
+    {
+      "text": "YEAR ENDED MARCH 31, 2026",
+      "where": "PDF p. 11",
+      "source": 0
+    },
+    {
+      "text": "Year ended March 31, 2025",
+      "where": "PDF p. 170",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2024",
+      "where": "PDF p. 14",
+      "source": 1
+    }
+  ]
+}

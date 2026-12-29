@@ -1,0 +1,19 @@
+{
+  "name": "adidas",
+  "documents": [
+    {
+      "document": "adidas Annual Report 2025, notes",
+      "url": "https://report.adidas-group.com/2025/en/_assets/downloads/notes-adidas-ar25.pdf",
+      "years": [
+        "years ending December 31, 2025 and 2024"
+      ]
+    },
+    {
+      "document": "adidas Annual Report 2023, notes",
+      "url": "https://report.adidas-group.com/2023/en/_assets/downloads/notes-adidas-ar23.pdf",
+      "years": [
+        "years ending December 31, 2023 and 2022"
+      ]
+    }
+  ]
+}

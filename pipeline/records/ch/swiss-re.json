@@ -1,0 +1,33 @@
+{
+  "id": "swiss-re",
+  "country": "CH",
+  "adapter": "document",
+  "key": "",
+  "name": "Swiss Re",
+  "sources": [
+    {
+      "document": "Swiss Re Annual Report 2025, financial statements",
+      "url": "https://www.swissre.com/dam/jcr:ac057a57-915f-4769-91df-c32ff3e141e9/2025-annual-report-financial-statements.2026-03-12-05-19-07.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "aa4622573f220fa227a081f2de4a85b56db4cf66d62c654c5c8a4576f84e54fa"
+    },
+    {
+      "document": "Swiss Re Annual Report 2024, financial statements",
+      "url": "https://www.swissre.com/dam/jcr:2a7c343c-57fb-458d-b7a9-34455c8a30f6/2024-annual-report-financial-statements.2026-02-19-16-07-13.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "ad0f7eb0dff2933b46666d9355965fb3b3224d3454f7d50aa0c396321bcaf4a5"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 31 December 2025 and 2024",
+      "where": "PDF p. 22",
+      "source": 0
+    },
+    {
+      "text": "years ended 31 December 2024 and 2023",
+      "where": "PDF p. 90",
+      "source": 1
+    }
+  ]
+}

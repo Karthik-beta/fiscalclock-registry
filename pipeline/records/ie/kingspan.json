@@ -1,0 +1,38 @@
+{
+  "id": "kingspan",
+  "country": "IE",
+  "adapter": "document",
+  "key": "",
+  "name": "Kingspan",
+  "sources": [
+    {
+      "document": "Kingspan Annual Report 2025, financial statements",
+      "url": "https://annual-report.kingspan.com/wp-content/uploads/2026/03/KS_AR25_Financial_Statements.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "997748d8d634d1dd9b553181536c259955ee82b0d59daeb359b41cb9c4313a4c"
+    },
+    {
+      "document": "Kingspan Annual Report 2023, financial statements",
+      "url": "https://2023-annual-report.kingspan.com/wp-content/uploads/2024/02/Financial_Statements_23.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "b047292e3a968965d30bc53b65f28edd008e930d6093a59d0cd49c6685defc2e"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2025",
+      "where": "PDF p. 3",
+      "source": 0
+    },
+    {
+      "text": "YEAR ENDED 31 DECEMBER 2024",
+      "where": "PDF p. 15",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 3",
+      "source": 1
+    }
+  ]
+}

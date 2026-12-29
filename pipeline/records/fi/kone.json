@@ -1,0 +1,43 @@
+{
+  "id": "kone",
+  "country": "FI",
+  "adapter": "esef",
+  "key": "2138001CNF45JP5XZK38",
+  "name": "KONE OYJ",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 2138001CNF45JP5XZK38-2025-12-31-ESEF-FI-0",
+      "url": "https://filings.xbrl.org/2138001CNF45JP5XZK38/2025-12-31/ESEF/FI/0/2138001CNF45JP5XZK38-2025-12-31-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "537ad25799bffd962bd4417bd4b204fd40ab09cbd7518588fc936a10620b4918"
+    },
+    {
+      "document": "Annual report in ESEF format, 2138001CNF45JP5XZK38-2024-12-31-ESEF-FI-0",
+      "url": "https://filings.xbrl.org/2138001CNF45JP5XZK38/2024-12-31/ESEF/FI/0/KONE-2024-12-31-fi.json",
+      "retrieved": "2026-12-29",
+      "sha256": "064450cd5360b377a74075c80fa06a65e0efbcab9036ce61dbee122deab3f0a0"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

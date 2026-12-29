@@ -1,0 +1,33 @@
+{
+  "id": "adidas",
+  "country": "DE",
+  "adapter": "document",
+  "key": "",
+  "name": "adidas",
+  "sources": [
+    {
+      "document": "adidas Annual Report 2025, notes",
+      "url": "https://report.adidas-group.com/2025/en/_assets/downloads/notes-adidas-ar25.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "22badf6f433e21b57165ccc42a1096bc3c3477fc751c62fdd12be3858d5d8be4"
+    },
+    {
+      "document": "adidas Annual Report 2023, notes",
+      "url": "https://report.adidas-group.com/2023/en/_assets/downloads/notes-adidas-ar23.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "fe50ba9f5a3369e2191828e60fef34d1589674379b1281f12295abba5dabdc1b"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ending December 31, 2025 and 2024",
+      "where": "PDF p. 28",
+      "source": 0
+    },
+    {
+      "text": "years ending December 31, 2023 and 2022",
+      "where": "PDF p. 28",
+      "source": 1
+    }
+  ]
+}

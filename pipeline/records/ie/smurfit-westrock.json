@@ -1,0 +1,22 @@
+{
+  "id": "smurfit-westrock",
+  "country": "IE",
+  "adapter": "document",
+  "key": "",
+  "name": "Smurfit Westrock",
+  "sources": [
+    {
+      "document": "Smurfit Westrock Form 10-K 2025",
+      "url": "https://s203.q4cdn.com/463220948/files/doc_financials/2025/q4/SW-10K-December-31-2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "81570370f90f67d43a3e43925fba9546b1e89ae2b6e1737849046d0238ec0b31"
+    }
+  ],
+  "years": [
+    {
+      "text": "Years ended December 31, 2025 2024 2023",
+      "where": "PDF p. 72",
+      "source": 0
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "continental",
+  "country": "DE",
+  "adapter": "document",
+  "key": "",
+  "name": "Continental AG",
+  "sources": [
+    {
+      "document": "Continental Annual Report 2025",
+      "url": "https://annualreport.continental.com/2025/en/service/docs/annual-report-2025-data.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "62072f217d8a7a77f744a16ec6db313ce1c611b67b291719d82bc42d74a81923"
+    }
+  ],
+  "years": [
+    {
+      "text": "year from January 1 to December 31, 2025",
+      "where": "PDF p. 95",
+      "source": 0
+    }
+  ],
+  "rule": {
+    "text": "for the financial year from January 1 to December 31",
+    "where": "PDF p. 322",
+    "source": 0
+  }
+}

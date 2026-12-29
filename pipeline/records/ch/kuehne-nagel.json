@@ -1,0 +1,38 @@
+{
+  "id": "kuehne-nagel",
+  "country": "CH",
+  "adapter": "document",
+  "key": "",
+  "name": "Kuehne+Nagel",
+  "sources": [
+    {
+      "document": "Kuehne+Nagel Annual Report 2025, consolidated financial statements",
+      "url": "https://2025-annual-report.kuehne-nagel.com/fileadmin/user_upload/KN_Uploads/Secure/KN_2025_AR_consolidated_financial_statement.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "e1e9e5a4a2fc8a0d22ef23e3e46880aeec788e409dd7963b3310f53b868493ff"
+    },
+    {
+      "document": "Kuehne+Nagel Annual Report 2024",
+      "url": "https://assets.kuehne-nagel.com/f/331466/x/52cabfc6da/annual_report_2024.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "3f008db4fed3a16792e02136ab95aa3f232483d933b6415dcadeaf223785c65b"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2025",
+      "where": "PDF p. 10",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2024",
+      "where": "PDF p. 48",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 48",
+      "source": 1
+    }
+  ]
+}

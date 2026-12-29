@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "adidas",
+  "name": "adidas",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "adidas Annual Report 2025, notes",
+      "url": "https://report.adidas-group.com/2025/en/_assets/downloads/notes-adidas-ar25.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "22badf6f433e21b57165ccc42a1096bc3c3477fc751c62fdd12be3858d5d8be4",
+      "quotes": [
+        {
+          "text": "years ending December 31, 2025 and 2024",
+          "where": "PDF p. 28"
+        }
+      ]
+    },
+    {
+      "document": "adidas Annual Report 2023, notes",
+      "url": "https://report.adidas-group.com/2023/en/_assets/downloads/notes-adidas-ar23.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "fe50ba9f5a3369e2191828e60fef34d1589674379b1281f12295abba5dabdc1b",
+      "quotes": [
+        {
+          "text": "years ending December 31, 2023 and 2022",
+          "where": "PDF p. 28"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 28"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 28"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 28"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 28"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

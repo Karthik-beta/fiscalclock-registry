@@ -1,0 +1,15 @@
+{
+  "name": "Allianz",
+  "documents": [
+    {
+      "document": "Allianz Group Annual Report 2025",
+      "url": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/investor-relations/en/results-reports/annual-report/ar-2025/en-allianz-group-annual-report-2025.pdf",
+      "years": ["year ended 31 December 2025"]
+    },
+    {
+      "document": "Allianz Group Annual Report 2024",
+      "url": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/investor-relations/en/results-reports/annual-report/ar-2024/en-allianz-group-annual-report-2024.pdf",
+      "years": ["year ended 31 December 2024", "year ended 31 December 2023"]
+    }
+  ]
+}

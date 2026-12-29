@@ -1,0 +1,27 @@
+{
+  "id": "lufthansa",
+  "country": "DE",
+  "adapter": "document",
+  "key": "",
+  "name": "Deutsche Lufthansa",
+  "sources": [
+    {
+      "document": "Deutsche Lufthansa AG Financial Statements 2025",
+      "url": "https://report.lufthansagroup.com/ecomaXL/files/Financial_Statements_2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "8c11aab23b52ca48d69fdc18c50202446565f9931b01cb3266368175f93059ea"
+    }
+  ],
+  "years": [
+    {
+      "text": "year from 1 January to 31 December 2025",
+      "where": "PDF p. 42",
+      "source": 0
+    }
+  ],
+  "rule": {
+    "text": "for the fiscal year from 1 January to 31 December",
+    "where": "PDF p. 42",
+    "source": 0
+  }
+}

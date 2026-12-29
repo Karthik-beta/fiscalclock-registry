@@ -1,0 +1,38 @@
+{
+  "id": "givaudan",
+  "country": "CH",
+  "adapter": "document",
+  "key": "",
+  "name": "Givaudan",
+  "sources": [
+    {
+      "document": "Givaudan 2025 Governance, Compensation and Financial Report",
+      "url": "https://www.givaudan.com/file/1366756/download",
+      "retrieved": "2026-12-29",
+      "sha256": "25b1d1e9dbb3fd8c8d731676490d177350c5d65fe858b2e00a3425a12b74e669"
+    },
+    {
+      "document": "Givaudan 2023 Governance, Compensation and Financial Report",
+      "url": "https://www.givaudan.com/file/1318591/download",
+      "retrieved": "2026-12-29",
+      "sha256": "3a4d144f5315467b194322bc019ae4fce3341132b8a4423ab574dd2ae6b3c3de"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2025",
+      "where": "PDF p. 59",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2024",
+      "where": "PDF p. 67",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 50",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "givaudan",
+  "name": "Givaudan",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Givaudan 2025 Governance, Compensation and Financial Report",
+      "url": "https://www.givaudan.com/file/1366756/download",
+      "retrieved": "2026-12-29",
+      "sha256": "25b1d1e9dbb3fd8c8d731676490d177350c5d65fe858b2e00a3425a12b74e669",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2025",
+          "where": "PDF p. 59"
+        },
+        {
+          "text": "year ended 31 December 2024",
+          "where": "PDF p. 67"
+        }
+      ]
+    },
+    {
+      "document": "Givaudan 2023 Governance, Compensation and Financial Report",
+      "url": "https://www.givaudan.com/file/1318591/download",
+      "retrieved": "2026-12-29",
+      "sha256": "3a4d144f5315467b194322bc019ae4fce3341132b8a4423ab574dd2ae6b3c3de",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2023",
+          "where": "PDF p. 50"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 59"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 67"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 50"
+    }
+  ],
+  "validity": {
+    "from": "2023-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

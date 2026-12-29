@@ -1,0 +1,22 @@
+{
+  "id": "accenture",
+  "country": "IE",
+  "adapter": "document",
+  "key": "",
+  "name": "Accenture",
+  "sources": [
+    {
+      "document": "Accenture Form 10-K fiscal 2026",
+      "url": "https://www.accenture.com/content/dam/accenture/final/accenture-com/document-fy27/q1/Accenture-2026-10K.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "c19f8c647bba847a588e33754d3327a734b0bfe138bfbddc2abe1c6c17be02cc"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended August 31, 2026, 2025 and 2024",
+      "where": "PDF p. 51",
+      "source": 0
+    }
+  ]
+}

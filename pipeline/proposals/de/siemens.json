@@ -1,0 +1,26 @@
+{
+  "name": "Siemens",
+  "documents": [
+    {
+      "document": "Siemens Report for fiscal 2025",
+      "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:428ea18a-e7ab-4f93-a160-33908f1c3540/Siemens-Annual-Report-2025.pdf",
+      "years": [
+        "year from October 1, 2024 to September 30, 2025"
+      ]
+    },
+    {
+      "document": "Siemens Report for fiscal 2024",
+      "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:344347ec-a1bd-44cb-aaaa-711d1b3ec1b8/Siemens-Annual-Report-2024.pdf",
+      "years": [
+        "year from October 1, 2023 to September 30, 2024"
+      ]
+    },
+    {
+      "document": "Siemens Report for fiscal 2023",
+      "url": "https://assets.ctfassets.net/17si5cpawjzf/75NjPd0MkpOq6dkbksOUYX/2d0b2a1263c51e853fcdfc91025dda82/Siemens-Annual-Report-2023.pdf",
+      "years": [
+        "year from October 1, 2022 to September 30, 2023"
+      ]
+    }
+  ]
+}

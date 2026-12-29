@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "geberit",
+  "name": "Geberit",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Geberit Annual Report 2025",
+      "url": "https://reports.geberit.com/annual-report/2025/_assets/downloads/geberit-ar25-en-entire.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "befdc721cea42370f8ca53b2a1527aa931a01b3beaa174e8eea8331b6824dc56",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2025",
+          "where": "PDF p. 112"
+        },
+        {
+          "text": "year ended 31 December 2024",
+          "where": "PDF p. 112"
+        }
+      ]
+    },
+    {
+      "document": "Geberit Annual Report 2023",
+      "url": "https://reports.geberit.com/annual-report/2023/_assets/downloads/geberit-ar23-en-entire.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "9033d4a0f9c9278c070a2db33cf22385240991dc6fa8ec973075aa9078cdc64a",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2023",
+          "where": "PDF p. 102"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 112"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 112"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 102"
+    }
+  ],
+  "validity": {
+    "from": "2023-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": "lvmh",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "IOG4E947OATN0KJYSD45",
+  "name": "LVMH MOET HENNESSY LOUIS VUITTON",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/IOG4E947OATN0KJYSD45/2024-12-31/ESEF/FR/0/IOG4E947OATN0KJYSD45-2024-12-31-0-fr.json",
+      "retrieved": "2026-12-29",
+      "sha256": "1a6f5b1eba41cb7b95d7bbcf02e01ea1ac36e5a60c55abffc6e0c9887611f3b2"
+    }
+  ],
+  "years": [
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

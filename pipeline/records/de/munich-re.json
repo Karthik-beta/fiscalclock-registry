@@ -1,0 +1,44 @@
+{
+  "id": "munich-re",
+  "country": "DE",
+  "adapter": "document",
+  "key": "",
+  "name": "Munich Re",
+  "sources": [
+    {
+      "document": "Munich Re Group Annual Report 2025",
+      "url": "https://www.munichre.com/content/dam/munichre/mrwebsiteslaunches/2025-annual-report/MunichRe-Group-Annual-Report-2025-en.pdf/_jcr_content/renditions/original./MunichRe-Group-Annual-Report-2025-en.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "ef71c4a58ef99aed5ecf903fe0e2f6127b38a10c4950d7fc6f3541ceabb11e34"
+    },
+    {
+      "document": "Munich Re Group Annual Report 2024",
+      "url": "https://www.munichre.com/content/dam/munichre/mrwebsiteslaunches/2024-annual-report/MunichRe-Group-Annual-Report-2024-en.pdf/_jcr_content/renditions/original./MunichRe-Group-Annual-Report-2024-en.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "735171b63d7e20d81c76fdda07b3b8ba35e8fa2d5dd61e9a8346e914d1aa6c2d"
+    },
+    {
+      "document": "Munich Re Group Annual Report 2023",
+      "url": "https://www.munichre.com/content/dam/munichre/mrwebsiteslaunches/2023-annual-report/MunichRe-Group-Annual-Report-2023-en.pdf/_jcr_content/renditions/original./MunichRe-Group-Annual-Report-2023-en.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "b86cccaaa0a9f0c4b1cc56fd87db770a9ca84bfb0c0222662d7295b3014d3ec9"
+    }
+  ],
+  "years": [
+    {
+      "text": "year from 1 January 2025 to 31 December 2025",
+      "where": "PDF p. 387",
+      "source": 0
+    },
+    {
+      "text": "year from 1 January 2024 to 31 December 2024",
+      "where": "PDF p. 360",
+      "source": 1
+    },
+    {
+      "text": "year from 1 January 2023 to 31 December 2023",
+      "where": "PDF p. 318",
+      "source": 2
+    }
+  ]
+}

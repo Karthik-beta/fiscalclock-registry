@@ -1,0 +1,44 @@
+{
+  "id": "basf",
+  "country": "DE",
+  "adapter": "document",
+  "key": "",
+  "name": "BASF",
+  "sources": [
+    {
+      "document": "BASF Report 2025",
+      "url": "https://report.basf.com/2025/en/_assets/downloads/full-basf-report-2025-basf-ar25.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "6fa0a9f60a3149e585a5b52f06efde1e0aaa5d1156da0d71a1fd40822df7f8b7"
+    },
+    {
+      "document": "BASF Report 2024",
+      "url": "https://report.basf.com/2024/en/_assets/downloads/entire-full-report-basf-ar24.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "6e09f996af8866f1a4a30df24f8c8447083282526e4800c83885c245bb33cc1c"
+    },
+    {
+      "document": "BASF Report 2023",
+      "url": "https://report.basf.com/2023/en/_assets/downloads/entire-basf-ar23.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "b48e49cb1209b0faf660f8432393a64c7669c2626ab19f55889d7278597b29ab"
+    }
+  ],
+  "years": [
+    {
+      "text": "year from January 1 to December 31, 2025",
+      "where": "PDF p. 424",
+      "source": 0
+    },
+    {
+      "text": "year from January 1 to December 31, 2024",
+      "where": "PDF p. 447",
+      "source": 1
+    },
+    {
+      "text": "year from January 1 to December 31, 2023",
+      "where": "PDF p. 221",
+      "source": 2
+    }
+  ]
+}

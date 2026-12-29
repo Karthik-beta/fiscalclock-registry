@@ -1,0 +1,26 @@
+{
+  "name": "BASF",
+  "documents": [
+    {
+      "document": "BASF Report 2025",
+      "url": "https://report.basf.com/2025/en/_assets/downloads/full-basf-report-2025-basf-ar25.pdf",
+      "years": [
+        "year from January 1 to December 31, 2025"
+      ]
+    },
+    {
+      "document": "BASF Report 2024",
+      "url": "https://report.basf.com/2024/en/_assets/downloads/entire-full-report-basf-ar24.pdf",
+      "years": [
+        "year from January 1 to December 31, 2024"
+      ]
+    },
+    {
+      "document": "BASF Report 2023",
+      "url": "https://report.basf.com/2023/en/_assets/downloads/entire-basf-ar23.pdf",
+      "years": [
+        "year from January 1 to December 31, 2023"
+      ]
+    }
+  ]
+}

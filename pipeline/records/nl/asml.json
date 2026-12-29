@@ -1,0 +1,32 @@
+{
+  "id": "asml",
+  "country": "NL",
+  "adapter": "esef",
+  "key": "724500Y6DUVHQD6OXN27",
+  "name": "ASML Holding N.V.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 724500Y6DUVHQD6OXN27-2025-12-31-ESEF-NL-0",
+      "url": "https://filings.xbrl.org/724500Y6DUVHQD6OXN27/2025-12-31/ESEF/NL/0/asml-2025-12-31-1-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "764526c6d9fbb9406d64c9983bb93caf5ad6e00da63f6bc002d9e536c7eb79aa"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

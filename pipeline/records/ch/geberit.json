@@ -1,0 +1,38 @@
+{
+  "id": "geberit",
+  "country": "CH",
+  "adapter": "document",
+  "key": "",
+  "name": "Geberit",
+  "sources": [
+    {
+      "document": "Geberit Annual Report 2025",
+      "url": "https://reports.geberit.com/annual-report/2025/_assets/downloads/geberit-ar25-en-entire.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "befdc721cea42370f8ca53b2a1527aa931a01b3beaa174e8eea8331b6824dc56"
+    },
+    {
+      "document": "Geberit Annual Report 2023",
+      "url": "https://reports.geberit.com/annual-report/2023/_assets/downloads/geberit-ar23-en-entire.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "9033d4a0f9c9278c070a2db33cf22385240991dc6fa8ec973075aa9078cdc64a"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2025",
+      "where": "PDF p. 112",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2024",
+      "where": "PDF p. 112",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 102",
+      "source": 1
+    }
+  ]
+}

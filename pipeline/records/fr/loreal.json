@@ -1,0 +1,32 @@
+{
+  "id": "loreal",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "529900JI1GG6F7RKVI53",
+  "name": "L'OREAL",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900JI1GG6F7RKVI53-2025-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/529900JI1GG6F7RKVI53/2025-12-31/ESEF/FR/0/loreal-2025-12-31-1-fr.json",
+      "retrieved": "2026-12-29",
+      "sha256": "255dca3a54ebe0e4afd97574dc42ef753980192958ece1c58e608ec397f58838"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

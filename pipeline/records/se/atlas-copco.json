@@ -1,0 +1,43 @@
+{
+  "id": "atlas-copco",
+  "country": "SE",
+  "adapter": "esef",
+  "key": "213800T8PC8Q4FYJZR07",
+  "name": "ATLAS COPCO AKTIEBOLAG",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800T8PC8Q4FYJZR07-2025-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/213800T8PC8Q4FYJZR07/2025-12-31/ESEF/SE/0/atla-2025-12-31-1-sv.json",
+      "retrieved": "2026-12-29",
+      "sha256": "3f5d5b857739f78de1a0852c05013b76ec027c5b10333ba6944caa386c7169ed"
+    },
+    {
+      "document": "Annual report in ESEF format, 213800T8PC8Q4FYJZR07-2024-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/213800T8PC8Q4FYJZR07/2024-12-31/ESEF/SE/0/atla-2024-12-31-0-sv.json",
+      "retrieved": "2026-12-29",
+      "sha256": "0b12a627511d7976962a4e203564a0ad633d427a08d3dab8c16fd49ad4cde2e1"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

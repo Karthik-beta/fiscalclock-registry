@@ -1,0 +1,32 @@
+{
+  "id": "sanofi",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "549300E9PC51EN656011",
+  "name": "SANOFI",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300E9PC51EN656011-2025-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/549300E9PC51EN656011/2025-12-31/ESEF/FR/0/sny-2025-12-31-2-fr.json",
+      "retrieved": "2026-12-29",
+      "sha256": "cdf81d86543a40625afd8a9269433264998aaf7216e82fb0ebe439b0369b802d"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

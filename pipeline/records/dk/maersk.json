@@ -1,0 +1,43 @@
+{
+  "id": "maersk",
+  "country": "DK",
+  "adapter": "esef",
+  "key": "549300D2K6PKKKXVNN73",
+  "name": "A.P. MØLLER - MÆRSK A/S",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300D2K6PKKKXVNN73-2025-12-31-ESEF-DK-0",
+      "url": "https://filings.xbrl.org/549300D2K6PKKKXVNN73/2025-12-31/ESEF/DK/0/APMM-2025-12-31-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "6a420bb2e63377c51c48f6b902d0924bd854d1ad3df6849d9b4af2c71f9162f1"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300D2K6PKKKXVNN73-2024-12-31-ESEF-DK-0",
+      "url": "https://filings.xbrl.org/549300D2K6PKKKXVNN73/2024-12-31/ESEF/DK/0/APMM-2024-12-31-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "593708e8b3a9ca0d3f5142fe9db4e280c484dbeab59e0ecba6141e6c70cc72ff"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

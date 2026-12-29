@@ -1,0 +1,33 @@
+{
+  "id": "richemont",
+  "country": "CH",
+  "adapter": "document",
+  "key": "",
+  "name": "Richemont",
+  "sources": [
+    {
+      "document": "Richemont Annual Report and Accounts 2026",
+      "url": "https://www.richemont.com/media/045hlucv/richemont-fy26-annual-report-and-accounts.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "39f4e37ebd559969ad425978110755153980549a6f751fcd3ee7e49a9af5d2b8"
+    },
+    {
+      "document": "Richemont Annual Report and Accounts 2025",
+      "url": "https://www.richemont.com/media/ue1bjrjv/richemont-fy25-annual-report-en.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "61a117428037c4e7384a99d86df04d210b13d76420b7ac5fe8e34059d302134c"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 31 March 2026 and 2025",
+      "where": "PDF p. 35",
+      "source": 0
+    },
+    {
+      "text": "years ended 31 March 2025 and 2024",
+      "where": "PDF p. 108",
+      "source": 1
+    }
+  ]
+}

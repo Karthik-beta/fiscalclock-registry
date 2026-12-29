@@ -1,0 +1,43 @@
+{
+  "id": "colruyt",
+  "country": "BE",
+  "adapter": "esef",
+  "key": "5493000O0NZ1BCXO8K39",
+  "name": "Colruyt Group",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5493000O0NZ1BCXO8K39-2026-03-31-ESEF-BE-0",
+      "url": "https://filings.xbrl.org/5493000O0NZ1BCXO8K39/2026-03-31/ESEF/BE/0/5493000O0NZ1BCXO8K39-2026-03-31-1-nl.json",
+      "retrieved": "2026-12-29",
+      "sha256": "e3949b72a7ab5a5f6cfa89fbf5b14a982d2f810d227cd220cd2b550dacc2154b"
+    },
+    {
+      "document": "Annual report in ESEF format, 5493000O0NZ1BCXO8K39-2025-03-31-ESEF-BE-0",
+      "url": "https://filings.xbrl.org/5493000O0NZ1BCXO8K39/2025-03-31/ESEF/BE/0/5493000O0NZ1BCXO8K39-2025-03-31-0-nl.json",
+      "retrieved": "2026-12-29",
+      "sha256": "7f1fdb6bdba86ead9ef9ca39ae273720e3a3cd8210bdfd30f3f634c303a9d510"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-04-01T00:00:00/2025-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-04-01T00:00:00/2026-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-04-01T00:00:00/2024-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-04-01T00:00:00/2025-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

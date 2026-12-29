@@ -1,0 +1,43 @@
+{
+  "id": "coloplast",
+  "country": "DK",
+  "adapter": "esef",
+  "key": "529900NN7SOJ5QG82X67",
+  "name": "COLOPLAST A/S",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900NN7SOJ5QG82X67-2026-09-30-ESEF-DK-0",
+      "url": "https://filings.xbrl.org/529900NN7SOJ5QG82X67/2026-09-30/ESEF/DK/0/Coloplast-2026-09-30-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "acffdf9e3ac233eb60ac74ef78d297e425a9a07bed814e59cc11e3cc08f9534f"
+    },
+    {
+      "document": "Annual report in ESEF format, 529900NN7SOJ5QG82X67-2025-09-30-ESEF-DK-0",
+      "url": "https://filings.xbrl.org/529900NN7SOJ5QG82X67/2025-09-30/ESEF/DK/0/Coloplast-2025-09-30-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "a46a2093c4ea9071a25d99c2c70544ad6caa3640f235608b8f9efdf895d091d4"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-10-01T00:00:00/2025-10-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-10-01T00:00:00/2026-10-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-10-01T00:00:00/2024-10-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-10-01T00:00:00/2025-10-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

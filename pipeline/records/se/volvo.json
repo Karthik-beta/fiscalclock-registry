@@ -1,0 +1,43 @@
+{
+  "id": "volvo",
+  "country": "SE",
+  "adapter": "esef",
+  "key": "549300HGV012CNC8JD22",
+  "name": "Aktiebolaget Volvo",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300HGV012CNC8JD22-2025-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/549300HGV012CNC8JD22/2025-12-31/ESEF/SE/0/abvolvo-2025-12-31-1-sv.json",
+      "retrieved": "2026-12-29",
+      "sha256": "1187f2e785c7ebcc507b8a14956470dfee47b5022b0e725b3014e84cd8d2960f"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300HGV012CNC8JD22-2024-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/549300HGV012CNC8JD22/2024-12-31/ESEF/SE/0/abvolvo-2024-12-31-sv.json",
+      "retrieved": "2026-12-29",
+      "sha256": "0c94baf177aa73d6a0c1c172c5c7036e4a12e66ac2fbe0329003ff215853a6e1"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

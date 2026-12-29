@@ -1,0 +1,32 @@
+{
+  "id": "vodafone-group",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "213800TB53ELEUKM7Q61",
+  "name": "VODAFONE GROUP PUBLIC LIMITED COMPANY",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800TB53ELEUKM7Q61-2026-03-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/213800TB53ELEUKM7Q61/2026-03-31/ESEF/GB/0/213800TB53ELEUKM7Q61-2026-03-31-T01.json",
+      "retrieved": "2026-12-29",
+      "sha256": "1efd318a9750b3fa478a98897965654b8dea1551c180b1b07043661c03091e66"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-04-01T00:00:00/2024-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-04-01T00:00:00/2025-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-04-01T00:00:00/2026-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}
