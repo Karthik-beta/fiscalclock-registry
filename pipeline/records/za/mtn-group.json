@@ -1,0 +1,43 @@
+{
+  "id": "mtn-group",
+  "country": "ZA",
+  "adapter": "document",
+  "key": "",
+  "name": "MTN Group",
+  "sources": [
+    {
+      "document": "MTN Group annual financial results 2024",
+      "url": "https://www.mtn.com/wp-content/uploads/2025/04/MTN-Group-FY-24-Results-Booklet.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "47f8f203063238863305da7b14104bc62250155dc4bd887460eaacbdfc519fd1"
+    },
+    {
+      "document": "MTN Group annual financial results 2023",
+      "url": "https://www.mtn.com/wp-content/uploads/2024/03/MTN-Group-FY-23-results-SENS-1.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "57a4c687549a716c14e768ca29a91834c2a9e79b4c129dbee10b69552e598c15"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2024",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 29",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 1",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "PDF p. 13",
+      "source": 1
+    }
+  ]
+}

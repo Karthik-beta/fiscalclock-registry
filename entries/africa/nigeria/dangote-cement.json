@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "dangote-cement",
+  "name": "Dangote Cement",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Dangote Cement annual report and financial statements 2024",
+      "url": "https://cement.dangote.com/wp-content/uploads/2025/03/Dangote-Cement-Full-Year-2024-Account.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "e0ee8a959fd36e4ce3138a25a48635eb4a63d242a7d22aac0becb0c9ef0fc9e9",
+      "quotes": [
+        {
+          "text": "YEAR ENDED 31 DECEMBER 2024",
+          "where": "PDF p. 2"
+        },
+        {
+          "text": "year ended 31 December 2023",
+          "where": "PDF p. 61"
+        }
+      ]
+    },
+    {
+      "document": "Dangote Cement consolidated and separate financial statements 2022",
+      "url": "https://cement.dangote.com/wp-content/uploads/2023/02/DCP-FY-2022-Accounts.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "e3f0ec6d37c5606a363d384de03f8fe42236f86b80e4c0fc81cf52ea3b5bd63b",
+      "quotes": [
+        {
+          "text": "YEAR ENDED 31 DECEMBER 2022",
+          "where": "PDF p. 2"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 2"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 61"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 2"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

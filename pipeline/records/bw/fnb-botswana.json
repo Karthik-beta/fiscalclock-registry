@@ -1,0 +1,38 @@
+{
+  "id": "fnb-botswana",
+  "country": "BW",
+  "adapter": "document",
+  "key": "",
+  "name": "First National Bank of Botswana Limited",
+  "sources": [
+    {
+      "document": "FNB Botswana full year results 2025",
+      "url": "https://www.fnbbotswana.co.bw/downloads/fnbBotswana/annual/FNB_Botswana_Full_Year_Results_or_the_year_ended30June2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "1a68db4dd2d77a0e252f48413690d26ed98976018645a849c8641f6012ac4562"
+    },
+    {
+      "document": "FNB Botswana full year results 2023",
+      "url": "https://www.fnbbotswana.co.bw/downloads/fnbBotswana/annual/FNBB_Full_Year_Results_for_the_year_ended_30_June_2023.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "568e9d9b4bf6387421d74f1534fb3a570571a853bd44a1f06fbbe2ecfc2d2dad"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2025",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "Year ended 30 June 2024",
+      "where": "PDF p. 10",
+      "source": 0
+    },
+    {
+      "text": "YEAR ENDED 30 JUNE 2023",
+      "where": "PDF p. 1",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "gtco",
+  "name": "Guaranty Trust Holding Company",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "GTCO 2024 Annual Report",
+      "url": "https://gtco-plc.files.svdcdn.com/production/annual-reports/2024-annual-report/GTCO-FY-2024-Annual-Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "f8088935749a6b90fa284095a7ec3d4f8ccad7e056f857f87cb81b687a7fe792",
+      "quotes": [
+        {
+          "text": "years ended 31 December 2024",
+          "where": "PDF p. 54"
+        },
+        {
+          "text": "year ended 31 December 2023",
+          "where": "PDF p. 61"
+        }
+      ]
+    },
+    {
+      "document": "GTCO 2023 Annual Report",
+      "url": "https://gtbank-plc.files.svdcdn.com/production/financial-information/2023-Annual-Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "42b50218ad8722e569532f6b54c8812173b47c1f213189a59bb0bfa7d5c38a8d",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2023",
+          "where": "PDF p. 3"
+        },
+        {
+          "text": "year ended 31 December 2022",
+          "where": "PDF p. 94"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 54"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 61"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 94"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

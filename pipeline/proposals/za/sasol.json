@@ -1,0 +1,14 @@
+{
+  "name": "Sasol Limited",
+  "documents": [
+    {
+      "document": "Sasol Limited Annual Financial Statements 2025",
+      "url": "https://sasol.com/sites/default/files/2025-08/Annual%20Financial%20Statements%20for%20the%20year%20ended%2030%20June%202025.pdf",
+      "rule": "All references to years refer to the financial year ending 30 June",
+      "years": [
+        "year ended 30 June 2025",
+        "year ended 30 June 2024"
+      ]
+    }
+  ]
+}

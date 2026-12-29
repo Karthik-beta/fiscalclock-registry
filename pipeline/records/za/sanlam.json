@@ -1,0 +1,43 @@
+{
+  "id": "sanlam",
+  "country": "ZA",
+  "adapter": "document",
+  "key": "",
+  "name": "Sanlam Limited",
+  "sources": [
+    {
+      "document": "Sanlam Limited Annual Financial Statements 2024",
+      "url": "https://www.sanlam.com/downloads/integrated-report-and-annual-financial-statements/2024/Sanlam-AFS-2024-spreads.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "fc2487f72420917e9c52f78bc4a7800a1e4270781aa2117632f69680b4ca14da"
+    },
+    {
+      "document": "Sanlam Limited Annual Financial Statements 2023",
+      "url": "https://www.sanlam.com/downloads/integrated-report-and-annual-financial-statements/2023/Sanlam-AFS-2023-spreads.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "78a5c128a4655a76b8b77af9ecb7fbb9b382ad3ce4d2c4824235b26fc468538f"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2024",
+      "where": "PDF p. 4",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 130",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "pp. 2 and 3, PDF p. 3",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "pp. 282 and 283, PDF p. 143",
+      "source": 1
+    }
+  ]
+}

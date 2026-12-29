@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "abu-qir-fertilizers",
+  "name": "Abu Qir Fertilizers",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Abu Qir financial statements June 30 2025",
+      "url": "https://abuqir.net/wp-content/uploads/2025/11/Financial-statements-for-the-year-ended-June-30-2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "e4e19ff4b9dfed0484e976fc7f37d3672424326a94418b06a9c102917349c41d",
+      "quotes": [
+        {
+          "text": "year Ended June 30, 2025",
+          "where": "PDF p. 2"
+        }
+      ]
+    },
+    {
+      "document": "Abu Qir financial statements June 30 2024",
+      "url": "https://abuqir.net/wp-content/uploads/2025/11/Financial-statements-for-the-year-ended-June-30-2024.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "e4bcb7233cf020199707d703ece0a0373462c49889739f8e7e20fff63af68bc1",
+      "quotes": [
+        {
+          "text": "year Ended June 30, 2024",
+          "where": "PDF p. 2"
+        },
+        {
+          "text": "year ending June 30, 2023",
+          "where": "PDF p. 50"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-06-30",
+      "source": 0,
+      "where": "PDF p. 2"
+    },
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 1,
+      "where": "PDF p. 2"
+    },
+    {
+      "level": "year",
+      "end": "2023-06-30",
+      "source": 1,
+      "where": "PDF p. 50"
+    }
+  ],
+  "validity": {
+    "from": "2023-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

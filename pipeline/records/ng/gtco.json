@@ -1,0 +1,43 @@
+{
+  "id": "gtco",
+  "country": "NG",
+  "adapter": "document",
+  "key": "",
+  "name": "Guaranty Trust Holding Company",
+  "sources": [
+    {
+      "document": "GTCO 2024 Annual Report",
+      "url": "https://gtco-plc.files.svdcdn.com/production/annual-reports/2024-annual-report/GTCO-FY-2024-Annual-Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "f8088935749a6b90fa284095a7ec3d4f8ccad7e056f857f87cb81b687a7fe792"
+    },
+    {
+      "document": "GTCO 2023 Annual Report",
+      "url": "https://gtbank-plc.files.svdcdn.com/production/financial-information/2023-Annual-Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "42b50218ad8722e569532f6b54c8812173b47c1f213189a59bb0bfa7d5c38a8d"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 31 December 2024",
+      "where": "PDF p. 54",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 61",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 3",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "PDF p. 94",
+      "source": 1
+    }
+  ]
+}

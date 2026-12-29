@@ -1,0 +1,32 @@
+{
+  "id": "mtn-nigeria",
+  "country": "NG",
+  "adapter": "document",
+  "key": "",
+  "name": "MTN Nigeria Communications PLC",
+  "sources": [
+    {
+      "document": "MTN Nigeria Annual Report 2024",
+      "url": "https://eu-assets.contentstack.com/v3/assets/bltacf39601912ccb86/blte76eb08614ce3f4d/67fd29c8b15db33f19e846f3/MTN_Nigeria_Annual_Report_2024_.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "38369cbbd6a86eb94298a13518e2185d3b535ceb136fab7503928d51464944cf"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2024",
+      "where": "PDF p. 101",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 46",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "PDF p. 240",
+      "source": 0
+    }
+  ]
+}

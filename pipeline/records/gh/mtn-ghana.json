@@ -1,0 +1,38 @@
+{
+  "id": "mtn-ghana",
+  "country": "GH",
+  "adapter": "document",
+  "key": "",
+  "name": "Scancom PLC",
+  "sources": [
+    {
+      "document": "Scancom PLC (MTN Ghana) Annual Report 2024",
+      "url": "https://mtn.com.gh/wp-content/uploads/2025/03/MTNGH-2024-Annual-Report-vf.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "95f023b067538bbcdf14a5ddbf535b2f00e6ca48cd911c7d1384d8238744e0a5"
+    },
+    {
+      "document": "Scancom PLC (MTN Ghana) Annual Report 2025",
+      "url": "https://mtn.com.gh/wp-content/uploads/2026/04/2025-ANNUAL-REPORT.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "2be7ab9405fab4afdb4977886aa5efb204d6caacf3f28f16f1634957a4e7afca"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 6",
+      "source": 0
+    },
+    {
+      "text": "Year ended 31 December 2023",
+      "where": "PDF p. 100",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2025",
+      "where": "PDF p. 6",
+      "source": 1
+    }
+  ]
+}

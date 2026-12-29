@@ -1,0 +1,21 @@
+{
+  "name": "Nedbank",
+  "documents": [
+    {
+      "document": "Nedbank Group annual financial statements 2025",
+      "url": "https://group.nedbank.co.za/content/dam/group/pdf/20_financial-results/2025/annual-results/2025-annual-financial-statements-nedbank.pdf",
+      "years": [
+        "YEAR ENDED 31 DECEMBER 2025",
+        "year ended 31 December 2024"
+      ]
+    },
+    {
+      "document": "Nedbank Group annual financial statements 2023",
+      "url": "https://group.nedbank.co.za/content/dam/group/pdf/21_integrated-reports/2023/risk-reporting/2023-nedbank-group-consolidated-annual-financial-statements.pdf",
+      "years": [
+        "year ended 31 December 2023",
+        "year ended 31 December 2022"
+      ]
+    }
+  ]
+}

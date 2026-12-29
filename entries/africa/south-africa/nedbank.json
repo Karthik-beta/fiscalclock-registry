@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "nedbank",
+  "name": "Nedbank",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Nedbank Group annual financial statements 2025",
+      "url": "https://group.nedbank.co.za/content/dam/group/pdf/20_financial-results/2025/annual-results/2025-annual-financial-statements-nedbank.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "0e1ff2a259a4a09a062b8b5682ea99e08fc80e64b6fa1d88413196fa4dec9e9e",
+      "quotes": [
+        {
+          "text": "YEAR ENDED 31 DECEMBER 2025",
+          "where": "PDF p. 2"
+        },
+        {
+          "text": "year ended 31 December 2024",
+          "where": "PDF p. 31"
+        }
+      ]
+    },
+    {
+      "document": "Nedbank Group annual financial statements 2023",
+      "url": "https://group.nedbank.co.za/content/dam/group/pdf/21_integrated-reports/2023/risk-reporting/2023-nedbank-group-consolidated-annual-financial-statements.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "b230cefdc47ab9258ac432338d513c1f6d9485b5e292f98dc6c5f8327137dab1",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2023",
+          "where": "PDF p. 1"
+        },
+        {
+          "text": "year ended 31 December 2022",
+          "where": "PDF p. 33"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 2"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 31"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 1"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 33"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

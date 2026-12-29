@@ -1,0 +1,32 @@
+{
+  "id": "east-african-breweries",
+  "country": "KE",
+  "adapter": "document",
+  "key": "",
+  "name": "East African Breweries",
+  "sources": [
+    {
+      "document": "EABL Annual Report 2024",
+      "url": "https://www.eabl.com/~/media/Files/E/eabl/documents/investor/annual-reports/2024/eabl-2024-annual-report-interactive-version.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "ac8c1b2a1c89abc88be428cc97a46a19b524add7c48b6947b8dac22e3a6a6276"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2024",
+      "where": "PDF p. 2",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2023",
+      "where": "pp. 122 and 123, PDF p. 63",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2022",
+      "where": "pp. 124 and 125, PDF p. 64",
+      "source": 0
+    }
+  ]
+}

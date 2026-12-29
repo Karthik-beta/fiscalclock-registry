@@ -1,0 +1,43 @@
+{
+  "id": "vodacom-tanzania",
+  "country": "TZ",
+  "adapter": "document",
+  "key": "",
+  "name": "Vodacom Tanzania",
+  "sources": [
+    {
+      "document": "Vodacom Tanzania Annual Integrated Report 2025",
+      "url": "https://vodacom.co.tz/assets/uploads/Vodacom_Tanzania_PLC_Annual_Integrated_Report_2025_f75bdd1d49.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "35fbe8314856721c9b6fee2679dcc393d83e0ae5e30c06c32a866a1c01d73bf9"
+    },
+    {
+      "document": "Vodacom Tanzania Annual Integrated Report 2024",
+      "url": "https://vodacom.co.tz/uploads/Vodacom_Tanzania_PLC_Annual_Integrated_Report_2024_c9eb2195cf.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "8ba7cf5919616e23a9f786eb17237cb778c09a817fb41330f288bf0892a0eb30"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 March 2025",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 March 2024",
+      "where": "pp. 78 and 79, PDF p. 41",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 March 2024",
+      "where": "PDF p. 1",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 March 2023",
+      "where": "PDF p. 47",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "mtn-uganda",
+  "name": "MTN Uganda",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "MTN Uganda Annual Report 2025",
+      "url": "https://www.mtn.co.ug/wp-content/uploads/sites/7/2026/04/MTN-Uganda-Limited-FY2025-Annual-Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "98247799eb13b4f0577a32922b2f2e35a80c942622f1342b8aee0c8819eb370b",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2025",
+          "where": "PDF p. 5"
+        },
+        {
+          "text": "Year ended 31 December 2024",
+          "where": "PDF p. 118"
+        }
+      ]
+    },
+    {
+      "document": "MTN Uganda Annual Report 2024",
+      "url": "https://www.mtn.co.ug/wp-content/uploads/sites/7/2025/05/MTN-Uganda-Limited-FY-2024-Annual-Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "7a80b3fc2ae37dd2a5ed838ddb5a548e8540c3011796f9abca5581efdfc8c197",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2024",
+          "where": "pp. 8 and 9, PDF p. 5"
+        },
+        {
+          "text": "Year ended 31 December 2023",
+          "where": "pp. 136 and 137, PDF p. 69"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 5"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 118"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "pp. 136 and 137, PDF p. 69"
+    }
+  ],
+  "validity": {
+    "from": "2023-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

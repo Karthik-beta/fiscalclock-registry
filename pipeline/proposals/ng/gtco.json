@@ -1,0 +1,21 @@
+{
+  "name": "Guaranty Trust Holding Company",
+  "documents": [
+    {
+      "document": "GTCO 2024 Annual Report",
+      "url": "https://gtco-plc.files.svdcdn.com/production/annual-reports/2024-annual-report/GTCO-FY-2024-Annual-Report.pdf",
+      "years": [
+        "years ended 31 December 2024",
+        "year ended 31 December 2023"
+      ]
+    },
+    {
+      "document": "GTCO 2023 Annual Report",
+      "url": "https://gtbank-plc.files.svdcdn.com/production/financial-information/2023-Annual-Report.pdf",
+      "years": [
+        "year ended 31 December 2023",
+        "year ended 31 December 2022"
+      ]
+    }
+  ]
+}

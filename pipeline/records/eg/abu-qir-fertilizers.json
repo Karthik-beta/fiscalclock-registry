@@ -1,0 +1,38 @@
+{
+  "id": "abu-qir-fertilizers",
+  "country": "EG",
+  "adapter": "document",
+  "key": "",
+  "name": "Abu Qir Fertilizers",
+  "sources": [
+    {
+      "document": "Abu Qir financial statements June 30 2025",
+      "url": "https://abuqir.net/wp-content/uploads/2025/11/Financial-statements-for-the-year-ended-June-30-2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "e4e19ff4b9dfed0484e976fc7f37d3672424326a94418b06a9c102917349c41d"
+    },
+    {
+      "document": "Abu Qir financial statements June 30 2024",
+      "url": "https://abuqir.net/wp-content/uploads/2025/11/Financial-statements-for-the-year-ended-June-30-2024.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "e4bcb7233cf020199707d703ece0a0373462c49889739f8e7e20fff63af68bc1"
+    }
+  ],
+  "years": [
+    {
+      "text": "year Ended June 30, 2025",
+      "where": "PDF p. 2",
+      "source": 0
+    },
+    {
+      "text": "year Ended June 30, 2024",
+      "where": "PDF p. 2",
+      "source": 1
+    },
+    {
+      "text": "year ending June 30, 2023",
+      "where": "PDF p. 50",
+      "source": 1
+    }
+  ]
+}

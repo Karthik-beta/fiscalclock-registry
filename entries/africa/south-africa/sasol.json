@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "sasol",
+  "name": "Sasol Limited",
+  "evidence": "rule_quoted",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Sasol Limited Annual Financial Statements 2025",
+      "url": "https://sasol.com/sites/default/files/2025-08/Annual%20Financial%20Statements%20for%20the%20year%20ended%2030%20June%202025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "852c6ced064ba55c3c4bff998566cffb9375ecbbcfc08430a09c5f4731ee5fcc",
+      "quotes": [
+        {
+          "text": "All references to years refer to the financial year ending 30 June",
+          "where": "PDF p. 3"
+        },
+        {
+          "text": "year ended 30 June 2025",
+          "where": "PDF p. 1"
+        },
+        {
+          "text": "year ended 30 June 2024",
+          "where": "PDF p. 37"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-06-30",
+      "source": 0,
+      "where": "PDF p. 1"
+    },
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 0,
+      "where": "PDF p. 37"
+    }
+  ],
+  "validity": null,
+  "independently_reviewed_by": null
+}

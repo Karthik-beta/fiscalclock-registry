@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "co-operative-bank",
+  "name": "Co-operative Bank of Kenya",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Co-op Bank Integrated Report 2025",
+      "url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/05/2025-Co-op-Bank-Integrated-Report-Web.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "774239144fcd81ba98ed27bb5fd5de9aa78674bfe2e62f4e0ea2a0822e61bf44",
+      "quotes": [
+        {
+          "text": "year ended 31st December 2025",
+          "where": "PDF p. 5"
+        },
+        {
+          "text": "year ended 31 December 2024",
+          "where": "PDF p. 147"
+        }
+      ]
+    },
+    {
+      "document": "Co-op Bank Integrated Report 2023",
+      "url": "https://co-opbank.co.ke/wp-content/uploads/2024/05/CO-OP-BANK-2023-Integrated-Report-1.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "9224750a7c3893ca29db5e1d3c8f227f5776530d281c02ef36d4e29e0f01c719",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2023",
+          "where": "PDF p. 2"
+        },
+        {
+          "text": "year ended 31 December 2022",
+          "where": "PDF p. 146"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 5"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 147"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 2"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 146"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}
