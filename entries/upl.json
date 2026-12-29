@@ -1,0 +1,125 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "upl",
+  "name": "UPL Limited",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "start",
+          "templates": {
+            "year": "FY {yyyy}-{yy_next}",
+            "quarter": "Q{q} FY {yyyy}-{yy_next}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision.type": "The report prints quarter ends but no fiscal months.",
+    "subdivision.month_start_day": "The report prints quarter ends but no fiscal months.",
+    "naming": "The report writes FY 2025-26 and FY26, but no sentence ties either name to the first and last day of a period, and it does not number the quarters."
+  },
+  "sources": [
+    {
+      "document": "UPL Limited Annual Report 2025-26",
+      "url": "https://www.upl-ltd.com/financial_result_and_report_pdfs/UPL_AR26_Webupload%20final.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "99e27a00f08a230117d7de5dae041170248fa98350a582dbd76bd551e9cf711b",
+      "quotes": [
+        {
+          "text": "April 1 to March 31",
+          "where": "p. 166 (PDF p. 85), General Shareholder Information, the Financial Year row"
+        },
+        {
+          "text": "Results for quarter and year ending March 31, 2027",
+          "where": "p. 166 (PDF p. 85), Financial Calendar (Tentative)"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-03-31",
+      "source": 0,
+      "where": "p. 386 (PDF p. 195)"
+    },
+    {
+      "level": "year",
+      "end": "2025-03-31",
+      "source": 0,
+      "where": "p. 227 (PDF p. 115)"
+    },
+    {
+      "level": "year",
+      "start": "2025-04-01",
+      "end": "2026-03-31",
+      "source": 0,
+      "where": "p. 176 (PDF p. 90)"
+    },
+    {
+      "level": "year",
+      "end": "2027-03-31",
+      "source": 0,
+      "where": "p. 166 (PDF p. 85)"
+    },
+    {
+      "level": "quarter",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "p. 296 (PDF p. 150)"
+    },
+    {
+      "level": "quarter",
+      "end": "2026-06-30",
+      "source": 0,
+      "where": "p. 166 (PDF p. 85)"
+    },
+    {
+      "level": "quarter",
+      "end": "2026-09-30",
+      "source": 0,
+      "where": "p. 166 (PDF p. 85)"
+    },
+    {
+      "level": "quarter",
+      "end": "2026-12-31",
+      "source": 0,
+      "where": "p. 166 (PDF p. 85)"
+    },
+    {
+      "level": "quarter",
+      "end": "2027-03-31",
+      "source": 0,
+      "where": "p. 166 (PDF p. 85)"
+    }
+  ],
+  "validity": null,
+  "independently_reviewed_by": null
+}
