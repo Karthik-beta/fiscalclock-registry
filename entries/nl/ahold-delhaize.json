@@ -1,0 +1,99 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "ahold-delhaize",
+  "name": "Koninklijke Ahold Delhaize N.V.",
+  "evidence": "rule_quoted",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "week_based",
+      "anchor": {
+        "edge": "end",
+        "month": 12,
+        "day": "last",
+        "rule": "nearest"
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "week_pattern",
+      "periods": [
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        5
+      ],
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "extra_week": {
+        "period": 12
+      }
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "majority",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week.numbering": "No recorded source text numbers weeks.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Ahold Delhaize Annual Report 2024, financial statements",
+      "url": "https://www.aholddelhaize.com/media/bhwdqsls/annual-report-2024-ahold-delhaize-financial-statements.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "b2f96c0758a8bfc71b9afb890d7ed739810b2fce8644fffb094ca1af68e87d2e",
+      "quotes": [
+        {
+          "text": "Ahold Delhaize’s financial year is a 52- or 53-week period ending on the Sunday nearest to December 31 for the Company and our European operations",
+          "where": "PDF p. 9"
+        },
+        {
+          "text": "The financial year 2024 consisted of 52 weeks and ended on December 29, 2024. The comparative financial year 2023 consisted of 52 weeks and ended on December 31, 2023.",
+          "where": "PDF p. 9"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-29",
+      "source": 0,
+      "where": "PDF p. 9"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 9"
+    }
+  ],
+  "validity": null,
+  "independently_reviewed_by": null
+}

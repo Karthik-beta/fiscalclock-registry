@@ -1,0 +1,43 @@
+{
+  "id": "kesko",
+  "country": "FI",
+  "adapter": "esef",
+  "key": "743700OX6HSVMCAHPB95",
+  "name": "Kesko Oyj",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 743700OX6HSVMCAHPB95-2025-12-31-ESEF-FI-0",
+      "url": "https://filings.xbrl.org/743700OX6HSVMCAHPB95/2025-12-31/ESEF/FI/0/743700OX6HSVMCAHPB95-2025-12-31-0-fi.json",
+      "retrieved": "2026-12-29",
+      "sha256": "548c7527107a53ccea01a91b0d532d7e9c64be23ab574a53efddbcf5431655dd"
+    },
+    {
+      "document": "Annual report in ESEF format, 743700OX6HSVMCAHPB95-2024-12-31-ESEF-FI-0",
+      "url": "https://filings.xbrl.org/743700OX6HSVMCAHPB95/2024-12-31/ESEF/FI/0/743700OX6HSVMCAHPB95-2024-12-31-en.json",
+      "retrieved": "2026-12-29",
+      "sha256": "3bd513920c02e18c410048b214186f553acc2c7f66d3a616ab55ce49286d1a0e"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

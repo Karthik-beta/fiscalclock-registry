@@ -1,0 +1,22 @@
+{
+  "id": "coles-group",
+  "country": "AU",
+  "adapter": "document",
+  "key": "",
+  "name": "Coles Group Limited",
+  "sources": [
+    {
+      "document": "Coles Group 2025 Annual Report",
+      "url": "https://www.colesgroup.com.au/FormBuilder/_Resource/_module/ir5sKeTxxEOndzdh00hWJw/file/Annual_Report_2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "577b031328054340174f23db7b523a53ec2ae5431e8d15dd167a50ec3f1669d7"
+    }
+  ],
+  "years": [
+    {
+      "text": "For the 52 weeks ended 29 June 2025",
+      "where": "PDF p. 41",
+      "source": 0
+    }
+  ]
+}

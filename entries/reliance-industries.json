@@ -3,6 +3,7 @@
   "entry_version": 1,
   "id": "reliance-industries",
   "name": "Reliance Industries Limited",
+  "evidence": "rule_quoted",
   "definition": {
     "spec_version": 1,
     "year": {

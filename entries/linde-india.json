@@ -3,6 +3,7 @@
   "entry_version": 1,
   "id": "linde-india",
   "name": "Linde India Limited",
+  "evidence": "rule_quoted",
   "definition": {
     "spec_version": 1,
     "year": {

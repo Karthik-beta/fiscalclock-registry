@@ -2,7 +2,7 @@
 
 Fiscal calendars of companies and governments as data. Each entry holds a calendar definition for [fiscalclock](https://github.com/Karthik-beta/fiscalclock), the source text that states the calendar, and period dates that the source prints. A check confirms that the definition gives those dates.
 
-**No entry has had a second reviewer.** Each was written by one author, and nobody else has compared its quotes and dates with the sources. Check them yourself before you rely on an entry.
+**No entry has had a second reviewer.** The entries directly in `entries/` were each written by one author. Those in `entries/<country>/` were made by [`pipeline.py`](AGENTS.md), and no person has read them one by one. Check the quotes and dates yourself before you rely on an entry.
 
 ## What it is not
 
@@ -12,7 +12,7 @@ Fiscal calendars of companies and governments as data. Each entry holds a calend
 
 ## Use an entry
 
-Copy `definition` from a file in [`entries/`](entries/) into your project and pass it to fiscalclock (`pip install fiscalclock`). From the root of this repository:
+Copy `definition` from a file in [`entries/`](entries/), where most entries are in a folder named by the country's two-letter code, into your project and pass it to fiscalclock (`pip install fiscalclock`). From the root of this repository:
 
 ```python
 import json
@@ -23,11 +23,19 @@ calendar = fiscalclock.FiscalCalendar(entry["definition"])
 print(calendar.locate("2017-09-03").year.last_day)  # 2017-09-03
 ```
 
-Before you rely on it, read three fields:
+Before you rely on it, read four fields.
+
+- `evidence` says how the year rule is known:
+
+  | Value | What the sources say | What can still be wrong |
+  | --- | --- | --- |
+  | `rule_quoted` | The organisation's own document, or a law, states the rule in words. | The parts in `illustrative`. |
+  | `register` | An official register states the day and month on which the year ends. | No dated year end was compared, so a year of 52 or 53 weeks would not be noticed. |
+  | `observed` | At least three consecutive reported years fit the rule. No recorded source states it. | The rule itself. It is an inference from the dates in `reported`. |
 
 - `illustrative` lists the parts of the definition that no source states, by path, with the reason. The format requires a value there, so one was chosen. Set those parts to what you need.
 - `independently_reviewed_by` is null when nobody but the author has compared the entry with its source.
-- `validity` is set when the organisation changed its calendar. It gives the days for which the sources support the definition.
+- `validity` is set when the organisation changed its calendar, and for every `observed` entry. It gives the days for which the sources support the definition.
 
 Record the commit you copied from. A correction changes the file, and `calendar_id` shows whether two definitions are the same calendar.
 
@@ -50,10 +58,10 @@ On Windows the interpreter is `.venv\Scripts\python`. The check needs no network
 
 1. The file has the shape in [`schema/entry.schema.json`](schema/entry.schema.json), with at least one source and one quote in each source.
 2. fiscalclock accepts the definition, and every path in `illustrative` exists in it.
-3. Every date and label in `reported` is what the definition gives.
+3. Every date and label in `reported` is what the definition gives. An `observed` entry has at least three reported years.
 4. fiscalclock's `infer`, given the reported year and quarter ends, returns the definition. `infer` returns every definition it covers that fits the dates, and they are tied: dates alone cannot rank them. An entry passes when one of them equals its definition in every field that `infer` does not mark as undetermined. For a calendar that `infer` does not cover, the check prints the reason instead.
 
-It cannot confirm that a quote or date is in the source. A person does that.
+It cannot confirm that a quote or date is in the source. For an entry in `entries/<country>/`, `python pipeline.py recheck <id>` fetches the source again and compares, and a workflow does so for every entry once a quarter. For the others, a person does that.
 
 `--self-test` breaks a good entry in several ways and confirms that each one fails.
 

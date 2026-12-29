@@ -1,0 +1,27 @@
+{
+  "id": "lpp",
+  "country": "PL",
+  "adapter": "esef",
+  "key": "259400NUS7MKGPJL4752",
+  "name": "LPP SA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 259400NUS7MKGPJL4752-2023-01-31-ESEF-PL-0",
+      "url": "https://filings.xbrl.org/259400NUS7MKGPJL4752/2023-01-31/ESEF/PL/0/GK_LPP_2023-01-31_PL.json",
+      "retrieved": "2026-12-29",
+      "sha256": "935fa476929b91b12a1351db008c190ce575be2614cbb496e6f6162d76335f56"
+    }
+  ],
+  "years": [
+    {
+      "text": "2021-02-01T00:00:00/2022-02-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-02-01T00:00:00/2023-02-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

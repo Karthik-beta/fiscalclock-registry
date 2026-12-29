@@ -3,6 +3,7 @@
   "entry_version": 1,
   "id": "vishay",
   "name": "Vishay Intertechnology",
+  "evidence": "rule_quoted",
   "definition": {
     "spec_version": 1,
     "year": {

@@ -3,6 +3,7 @@
   "entry_version": 1,
   "id": "kroger",
   "name": "The Kroger Co.",
+  "evidence": "rule_quoted",
   "definition": {
     "spec_version": 1,
     "year": {

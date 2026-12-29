@@ -1,0 +1,44 @@
+# Compares one thirteenth of the generated entries with their sources each week.
+# It changes nothing: a run that finds a difference fails, and its summary lists what to refresh.
+name: recheck
+
+on:
+  schedule:
+    - cron: "23 4 * * 1"
+  workflow_dispatch:
+    inputs:
+      slice:
+        description: "0 to 12; empty means this week's"
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency: recheck
+
+jobs:
+  recheck:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Install the pinned fiscalclock and pdftotext
+        run: |
+          python -m pip install --require-hashes -r requirements.txt
+          sudo apt-get update
+          sudo apt-get install --yes --no-install-recommends poppler-utils
+      - name: Compare this week's entries with their sources
+        env:
+          SLICE: ${{ inputs.slice }}
+        run: |
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          status=0
+          python pipeline.py recheck --slice "${SLICE:-$(( $(date +%s) / 604800 % 13 ))}" > recheck.txt || status=$?
+          tee -a "$GITHUB_STEP_SUMMARY" < recheck.txt
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          exit "$status"

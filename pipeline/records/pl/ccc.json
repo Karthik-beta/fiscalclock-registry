@@ -1,0 +1,48 @@
+{
+  "id": "ccc",
+  "country": "PL",
+  "adapter": "esef",
+  "key": "259400NWPQ2HCSMZP970",
+  "name": "CCC SPÓŁKA AKCYJNA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 259400NWPQ2HCSMZP970-2023-01-31-ESEF-PL-0",
+      "url": "https://filings.xbrl.org/259400NWPQ2HCSMZP970/2023-01-31/ESEF/PL/0/CCC_2023-01-31_PL.json",
+      "retrieved": "2026-12-29",
+      "sha256": "135f0b24671f4665fc444ddd9569304b4f75ec8367a06aa5abf9d6a6c88c83d1"
+    },
+    {
+      "document": "Annual report in ESEF format, 259400NWPQ2HCSMZP970-2022-01-31-ESEF-PL-0",
+      "url": "https://filings.xbrl.org/259400NWPQ2HCSMZP970/2022-01-31/ESEF/PL/0/ccc-2022-01-31.json",
+      "retrieved": "2026-12-29",
+      "sha256": "5e0c6eb2c9d9daaa909cb12466803a9483e3128364f123d4d20c10dba2d3a75a"
+    }
+  ],
+  "years": [
+    {
+      "text": "2021-02-01T00:00:00/2022-02-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-02-01T00:00:00/2023-02-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2020-01-01T00:00:00/2021-02-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2020-02-01T00:00:00/2021-02-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2021-02-01T00:00:00/2022-02-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

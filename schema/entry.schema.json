@@ -4,12 +4,16 @@
   "description": "One calendar of one organisation, with the source that states it. validate.py reads this schema and supports only the keywords used here.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["$schema", "entry_version", "id", "name", "definition", "illustrative", "sources", "reported", "validity", "independently_reviewed_by"],
+  "required": ["$schema", "entry_version", "id", "name", "evidence", "definition", "illustrative", "sources", "reported", "validity", "independently_reviewed_by"],
   "properties": {
-    "$schema": { "enum": ["../schema/entry.schema.json"] },
+    "$schema": { "enum": ["../schema/entry.schema.json", "../../schema/entry.schema.json"] },
     "entry_version": { "description": "Version of this entry format.", "enum": [1] },
     "id": { "description": "The file name without .json. It does not change once merged.", "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
     "name": { "description": "The organisation's name as its source writes it.", "type": "string", "pattern": "\\S" },
+    "evidence": {
+      "description": "How the year rule is known. rule_quoted: the organisation's own document or a law states it in words. register: an official register states the day and month on which the year ends, and no dated year end was compared. observed: no source states a rule; at least three consecutive reported years fit it.",
+      "enum": ["rule_quoted", "register", "observed"]
+    },
     "definition": { "description": "A fiscalclock calendar definition, spec version 1. fiscalclock validates it.", "type": "object" },
     "illustrative": {
       "description": "The parts of the definition that no source states. Each key is a path in the definition, such as week.numbering or exceptions.history[0].subdivision, and covers everything below it. Each value says why the part is not stated.",
@@ -46,9 +50,8 @@
       }
     },
     "reported": {
-      "description": "Periods whose dates a source prints. Dates are inclusive. Never computed dates.",
+      "description": "Periods whose dates a source prints. Dates are inclusive. Never computed dates. Empty only when evidence is register.",
       "type": "array",
-      "minItems": 1,
       "items": {
         "type": "object",
         "additionalProperties": false,
@@ -64,7 +67,7 @@
       }
     },
     "validity": {
-      "description": "Null when no source reports a change of calendar. Otherwise the days for which the sources support the definition.",
+      "description": "The days for which the sources support the definition. Required when the calendar changed or evidence is observed; otherwise null.",
       "type": ["object", "null"],
       "additionalProperties": false,
       "required": ["from", "to"],

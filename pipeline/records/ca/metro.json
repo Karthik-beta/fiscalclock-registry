@@ -1,0 +1,27 @@
+{
+  "id": "metro",
+  "country": "CA",
+  "adapter": "document",
+  "key": "",
+  "name": "METRO INC.",
+  "sources": [
+    {
+      "document": "METRO INC. Annual Report 2024",
+      "url": "https://corpo.metro.ca/userfiles/file/PDF/Rapport-Annuel/2024/en/annual_report_2024_EN.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "8fff9e5bc9c75d1f86f079623909ffa80230acf6a558a9b31cba2f3b7db789c0"
+    }
+  ],
+  "years": [
+    {
+      "text": "The fiscal year ended September 28, 2024 included 52 weeks of operations and the fiscal year ended September 30, 2023 included 53 weeks of operations.",
+      "where": "PDF p. 56",
+      "source": 0
+    }
+  ],
+  "rule": {
+    "text": "The Corporation's fiscal year ends on the last Saturday of September.",
+    "where": "PDF p. 56",
+    "source": 0
+  }
+}

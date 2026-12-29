@@ -1,0 +1,27 @@
+{
+  "id": "woolworths-holdings",
+  "country": "ZA",
+  "adapter": "document",
+  "key": "37890095421E07184E97",
+  "name": "WOOLWORTHS HOLDINGS LIMITED",
+  "sources": [
+    {
+      "document": "Woolworths Holdings Limited Annual Financial Statements 2025",
+      "url": "https://www.woolworthsholdings.co.za/wp-content/uploads/2025/09/whlfy25.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "2d0ca83a4c687e40a6a9f1d84dacb480fb1cedb9dc1bcf3fbe678a8ef799da32"
+    }
+  ],
+  "years": [
+    {
+      "text": "The Group’s results reported for the 52 weeks ended 29 June 2025 are not directly comparable to that of the 53 weeks ended 30 June 2024",
+      "where": "PDF p. 15",
+      "source": 0
+    }
+  ],
+  "rule": {
+    "text": "which treats each financial year as having a 52-week period and a year-end which falls on the last Sunday of June.",
+    "where": "PDF p. 24",
+    "source": 0
+  }
+}
