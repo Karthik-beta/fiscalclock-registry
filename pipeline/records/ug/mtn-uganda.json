@@ -1,0 +1,43 @@
+{
+  "id": "mtn-uganda",
+  "country": "UG",
+  "adapter": "document",
+  "key": "",
+  "name": "MTN Uganda",
+  "sources": [
+    {
+      "document": "MTN Uganda Annual Report 2025",
+      "url": "https://www.mtn.co.ug/wp-content/uploads/sites/7/2026/04/MTN-Uganda-Limited-FY2025-Annual-Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "98247799eb13b4f0577a32922b2f2e35a80c942622f1342b8aee0c8819eb370b"
+    },
+    {
+      "document": "MTN Uganda Annual Report 2024",
+      "url": "https://www.mtn.co.ug/wp-content/uploads/sites/7/2025/05/MTN-Uganda-Limited-FY-2024-Annual-Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "7a80b3fc2ae37dd2a5ed838ddb5a548e8540c3011796f9abca5581efdfc8c197"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2025",
+      "where": "PDF p. 5",
+      "source": 0
+    },
+    {
+      "text": "Year ended 31 December 2024",
+      "where": "PDF p. 118",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2024",
+      "where": "pp. 8 and 9, PDF p. 5",
+      "source": 1
+    },
+    {
+      "text": "Year ended 31 December 2023",
+      "where": "pp. 136 and 137, PDF p. 69",
+      "source": 1
+    }
+  ]
+}

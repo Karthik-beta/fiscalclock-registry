@@ -1,0 +1,21 @@
+{
+  "name": "CRDB Bank",
+  "documents": [
+    {
+      "document": "CRDB Bank Integrated Report 2024",
+      "url": "https://crdbbank.co.tz/storage/app/media/Our%20Investors/Annual%20Reports/CRDB%20Bank%20IR%202024_Full%20Version.pdf",
+      "years": [
+        "year ended 31 December 2024",
+        "Year ended 31 December 2023"
+      ]
+    },
+    {
+      "document": "CRDB Bank Annual Report 2023",
+      "url": "https://www.crdbbank.co.tz/storage/app/media/2023%20Annual%20Report.pdf",
+      "years": [
+        "year ending on December 31, 2023",
+        "Year ended 31 December 2022"
+      ]
+    }
+  ]
+}

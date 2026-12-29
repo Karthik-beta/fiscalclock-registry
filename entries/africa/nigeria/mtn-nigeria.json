@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "mtn-nigeria",
+  "name": "MTN Nigeria Communications PLC",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "MTN Nigeria Annual Report 2024",
+      "url": "https://eu-assets.contentstack.com/v3/assets/bltacf39601912ccb86/blte76eb08614ce3f4d/67fd29c8b15db33f19e846f3/MTN_Nigeria_Annual_Report_2024_.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "38369cbbd6a86eb94298a13518e2185d3b535ceb136fab7503928d51464944cf",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2024",
+          "where": "PDF p. 101"
+        },
+        {
+          "text": "year ended 31 December 2023",
+          "where": "PDF p. 46"
+        },
+        {
+          "text": "year ended 31 December 2022",
+          "where": "PDF p. 240"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 101"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 46"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "PDF p. 240"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

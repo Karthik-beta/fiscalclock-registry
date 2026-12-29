@@ -1,0 +1,27 @@
+{
+  "id": "delta",
+  "country": "ZW",
+  "adapter": "document",
+  "key": "",
+  "name": "Delta Corporation Limited",
+  "sources": [
+    {
+      "document": "Delta Corporation Annual Report 2025",
+      "url": "https://delta.co.zw/wp-content/uploads/2025/07/Delta-Corporation-Annual-Report-2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "d0e31a59e87f565ac387ad347ba829d6d3ec7082a6d21d3a6a0cc6f86b5ac4f6"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 March 2025 2025 2024",
+      "where": "pp. 10 and 11, PDF p. 7",
+      "source": 0
+    }
+  ],
+  "rule": {
+    "text": "All Group companies’ financial year ends on 31 March with the exception of Schweppes Holdings Limited and Nampak",
+    "where": "pp. 84 and 85, PDF p. 44",
+    "source": 0
+  }
+}

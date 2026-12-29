@@ -1,0 +1,43 @@
+{
+  "id": "vodacom",
+  "country": "ZA",
+  "adapter": "document",
+  "key": "",
+  "name": "Vodacom Group",
+  "sources": [
+    {
+      "document": "Vodacom Group reviewed annual results 2026",
+      "url": "https://vodacom.com/pdf/sens/2026/vodacom-group-reviewed-annual-results-and-cash-dividend-distribution-for-the-year-ended-31-march-2026.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "c3efb6a1320f59a8dc2a90d4d98414cd5e410ce2dd29f0a0a0bcf1a2a93d567c"
+    },
+    {
+      "document": "Vodacom Group annual results 2025",
+      "url": "https://vodacom.com/pdf/sens/2025/fy25-sens.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "4cc752ad1e1956b92106e9f82c726a2ba6edba226820b8446841b932b15a3b2f"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 March 2026",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 March 2025",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 March 2025",
+      "where": "PDF p. 1",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 March 2024",
+      "where": "PDF p. 1",
+      "source": 1
+    }
+  ]
+}

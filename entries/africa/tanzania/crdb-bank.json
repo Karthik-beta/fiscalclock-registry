@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "crdb-bank",
+  "name": "CRDB Bank",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "CRDB Bank Integrated Report 2024",
+      "url": "https://crdbbank.co.tz/storage/app/media/Our%20Investors/Annual%20Reports/CRDB%20Bank%20IR%202024_Full%20Version.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "fd7d72a815edcc370103dfff7d20f45f59bf8232e6b095280745f674289b58d6",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2024",
+          "where": "pp. 32 and 33, PDF p. 18"
+        },
+        {
+          "text": "Year ended 31 December 2023",
+          "where": "PDF p. 171"
+        }
+      ]
+    },
+    {
+      "document": "CRDB Bank Annual Report 2023",
+      "url": "https://www.crdbbank.co.tz/storage/app/media/2023%20Annual%20Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "33c9b8fa96f0b1a54ee29fca0c4a1855f261b8af505e122eb046e6aeefba4937",
+      "quotes": [
+        {
+          "text": "year ending on December 31, 2023",
+          "where": "pp. 34 and 35, PDF p. 18"
+        },
+        {
+          "text": "Year ended 31 December 2022",
+          "where": "PDF p. 91"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "pp. 32 and 33, PDF p. 18"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 171"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 91"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

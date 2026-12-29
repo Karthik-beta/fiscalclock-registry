@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "mtn-group",
+  "name": "MTN Group",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "MTN Group annual financial results 2024",
+      "url": "https://www.mtn.com/wp-content/uploads/2025/04/MTN-Group-FY-24-Results-Booklet.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "47f8f203063238863305da7b14104bc62250155dc4bd887460eaacbdfc519fd1",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2024",
+          "where": "PDF p. 1"
+        },
+        {
+          "text": "year ended 31 December 2023",
+          "where": "PDF p. 29"
+        }
+      ]
+    },
+    {
+      "document": "MTN Group annual financial results 2023",
+      "url": "https://www.mtn.com/wp-content/uploads/2024/03/MTN-Group-FY-23-results-SENS-1.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "57a4c687549a716c14e768ca29a91834c2a9e79b4c129dbee10b69552e598c15",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2023",
+          "where": "PDF p. 1"
+        },
+        {
+          "text": "year ended 31 December 2022",
+          "where": "PDF p. 13"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 1"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 29"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 13"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

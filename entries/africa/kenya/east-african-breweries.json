@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "east-african-breweries",
+  "name": "East African Breweries",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "EABL Annual Report 2024",
+      "url": "https://www.eabl.com/~/media/Files/E/eabl/documents/investor/annual-reports/2024/eabl-2024-annual-report-interactive-version.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "ac8c1b2a1c89abc88be428cc97a46a19b524add7c48b6947b8dac22e3a6a6276",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2024",
+          "where": "PDF p. 2"
+        },
+        {
+          "text": "year ended 30 June 2023",
+          "where": "pp. 122 and 123, PDF p. 63"
+        },
+        {
+          "text": "year ended 30 June 2022",
+          "where": "pp. 124 and 125, PDF p. 64"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 0,
+      "where": "PDF p. 2"
+    },
+    {
+      "level": "year",
+      "end": "2023-06-30",
+      "source": 0,
+      "where": "pp. 122 and 123, PDF p. 63"
+    },
+    {
+      "level": "year",
+      "end": "2022-06-30",
+      "source": 0,
+      "where": "pp. 124 and 125, PDF p. 64"
+    }
+  ],
+  "validity": {
+    "from": "2022-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

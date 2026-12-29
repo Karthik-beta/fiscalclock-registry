@@ -1,0 +1,32 @@
+{
+  "id": "sasol",
+  "country": "ZA",
+  "adapter": "document",
+  "key": "",
+  "name": "Sasol Limited",
+  "sources": [
+    {
+      "document": "Sasol Limited Annual Financial Statements 2025",
+      "url": "https://sasol.com/sites/default/files/2025-08/Annual%20Financial%20Statements%20for%20the%20year%20ended%2030%20June%202025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "852c6ced064ba55c3c4bff998566cffb9375ecbbcfc08430a09c5f4731ee5fcc"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2025",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "PDF p. 37",
+      "source": 0
+    }
+  ],
+  "rule": {
+    "text": "All references to years refer to the financial year ending 30 June",
+    "where": "PDF p. 3",
+    "source": 0
+  }
+}

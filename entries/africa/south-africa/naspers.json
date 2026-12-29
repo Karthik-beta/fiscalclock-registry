@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "naspers",
+  "name": "Naspers",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Naspers summary from the integrated annual report 2026",
+      "url": "https://www.naspers.com/~/media/Files/N/Naspers-Corp-V2/results-reports-and-events-archive/latest-results/fy-2026/fy2026-summary-consolidated-financial-statement.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "8acdf6c4f01ba8883d9364bf0b35fa7600e658649f06cc0e5fdcacdc22fd56bf",
+      "quotes": [
+        {
+          "text": "YEAR ENDED 31 MARCH 2026",
+          "where": "PDF p. 1"
+        },
+        {
+          "text": "year ended 31 March 2025",
+          "where": "PDF p. 3"
+        }
+      ]
+    },
+    {
+      "document": "Naspers summary from the integrated annual report 2025",
+      "url": "https://www.naspers.com/~/media/Files/N/Naspers-Corp-V2/results-reports-and-events-archive/latest-results/fy-2025/fy2025-summary-consolidated-financial-statement.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "d695012d4df2b8046520ef0af5f178bd41e961dc36f2c20540430acd02b6e0cf",
+      "quotes": [
+        {
+          "text": "YEAR ENDED 31 MARCH 2025",
+          "where": "PDF p. 1"
+        },
+        {
+          "text": "Year ended 31 March 2024",
+          "where": "PDF p. 17"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-03-31",
+      "source": 0,
+      "where": "PDF p. 1"
+    },
+    {
+      "level": "year",
+      "end": "2025-03-31",
+      "source": 0,
+      "where": "PDF p. 3"
+    },
+    {
+      "level": "year",
+      "end": "2024-03-31",
+      "source": 1,
+      "where": "PDF p. 17"
+    }
+  ],
+  "validity": {
+    "from": "2024-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

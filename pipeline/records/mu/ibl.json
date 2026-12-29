@@ -1,0 +1,32 @@
+{
+  "id": "ibl",
+  "country": "MU",
+  "adapter": "document",
+  "key": "",
+  "name": "IBL Ltd",
+  "sources": [
+    {
+      "document": "IBL Integrated Report 2025",
+      "url": "https://iblgroup.com/storage/2025/10/IR2025.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "139e6bb540f3e6341dd2d8b06431578660b078f56725f84669ea7bc59adadf4a"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2025",
+      "where": "pp. 112 and 113, PDF p. 58",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "pp. 272 and 273, PDF p. 138",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2023",
+      "where": "pp. 274 and 275, PDF p. 139",
+      "source": 0
+    }
+  ]
+}

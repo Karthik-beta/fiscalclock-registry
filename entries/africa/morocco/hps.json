@@ -1,0 +1,107 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "hps",
+  "name": "Hightech Payment Systems",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "HPS Annual Report 2025",
+      "url": "https://www.hps-worldwide.com/sites/default/files/investor/HPS%202025%20Annual%20Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "c24b124524c58a5eb48e65c959d844f52fcef232a10a45606db30819b8762f56",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2025",
+          "where": "pp. 126 and 127, PDF p. 64"
+        },
+        {
+          "text": "year ended 31 December 2024",
+          "where": "pp. 76 and 77, PDF p. 39"
+        }
+      ]
+    },
+    {
+      "document": "HPS Annual Financial Report",
+      "url": "https://www.hps-worldwide.com/sites/default/files/investor/Annual%20Financial%20Report%20HPS%201_0.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "5bf5bcd15104113f034fbf540ac35600eb823905420e5992251f8ccbdbbe3a08",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2023",
+          "where": "PDF p. 47"
+        },
+        {
+          "text": "YEAR FROM 1 JANUARY TO 31 DECEMBER 2024",
+          "where": "PDF p. 81"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "pp. 126 and 127, PDF p. 64"
+    },
+    {
+      "level": "year",
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "source": 1,
+      "where": "PDF p. 81"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 47"
+    }
+  ],
+  "validity": {
+    "from": "2023-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

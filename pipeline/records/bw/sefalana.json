@@ -1,0 +1,37 @@
+{
+  "id": "sefalana",
+  "country": "BW",
+  "adapter": "document",
+  "key": "",
+  "name": "Sefalana",
+  "sources": [
+    {
+      "document": "Sefalana annual report 2025",
+      "url": "https://sefalana.com/data/f1763374004original.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "56979f5cbc234dd9a20c95e3effc53aa710fa9c8f2beaa4fc6e1e2392453416f"
+    }
+  ],
+  "years": [
+    {
+      "text": "52 week period ended 27 April 2025",
+      "where": "PDF p. 33",
+      "source": 0
+    },
+    {
+      "text": "52 week period ended 28 April 2024",
+      "where": "PDF p. 33",
+      "source": 0
+    },
+    {
+      "text": "53 week period ended 30 April 2023",
+      "where": "PDF p. 33",
+      "source": 0
+    },
+    {
+      "text": "52 week period ended 24 April 2022",
+      "where": "PDF p. 33",
+      "source": 0
+    }
+  ]
+}

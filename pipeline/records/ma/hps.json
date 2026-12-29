@@ -1,0 +1,43 @@
+{
+  "id": "hps",
+  "country": "MA",
+  "adapter": "document",
+  "key": "",
+  "name": "Hightech Payment Systems",
+  "sources": [
+    {
+      "document": "HPS Annual Report 2025",
+      "url": "https://www.hps-worldwide.com/sites/default/files/investor/HPS%202025%20Annual%20Report.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "c24b124524c58a5eb48e65c959d844f52fcef232a10a45606db30819b8762f56"
+    },
+    {
+      "document": "HPS Annual Financial Report",
+      "url": "https://www.hps-worldwide.com/sites/default/files/investor/Annual%20Financial%20Report%20HPS%201_0.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "5bf5bcd15104113f034fbf540ac35600eb823905420e5992251f8ccbdbbe3a08"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2025",
+      "where": "pp. 126 and 127, PDF p. 64",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2024",
+      "where": "pp. 76 and 77, PDF p. 39",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 47",
+      "source": 1
+    },
+    {
+      "text": "YEAR FROM 1 JANUARY TO 31 DECEMBER 2024",
+      "where": "PDF p. 81",
+      "source": 1
+    }
+  ]
+}

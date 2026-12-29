@@ -1,0 +1,38 @@
+{
+  "id": "dangote-cement",
+  "country": "NG",
+  "adapter": "document",
+  "key": "",
+  "name": "Dangote Cement",
+  "sources": [
+    {
+      "document": "Dangote Cement annual report and financial statements 2024",
+      "url": "https://cement.dangote.com/wp-content/uploads/2025/03/Dangote-Cement-Full-Year-2024-Account.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "e0ee8a959fd36e4ce3138a25a48635eb4a63d242a7d22aac0becb0c9ef0fc9e9"
+    },
+    {
+      "document": "Dangote Cement consolidated and separate financial statements 2022",
+      "url": "https://cement.dangote.com/wp-content/uploads/2023/02/DCP-FY-2022-Accounts.pdf",
+      "retrieved": "2026-12-29",
+      "sha256": "e3f0ec6d37c5606a363d384de03f8fe42236f86b80e4c0fc81cf52ea3b5bd63b"
+    }
+  ],
+  "years": [
+    {
+      "text": "YEAR ENDED 31 DECEMBER 2024",
+      "where": "PDF p. 2",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 61",
+      "source": 0
+    },
+    {
+      "text": "YEAR ENDED 31 DECEMBER 2022",
+      "where": "PDF p. 2",
+      "source": 1
+    }
+  ]
+}
