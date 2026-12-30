@@ -1,0 +1,125 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "pandora",
+  "name": "Pandora A/S",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5299007OWYZ6I1E46843-2025-12-31-ESEF-DK-0",
+      "url": "https://filings.xbrl.org/5299007OWYZ6I1E46843/2025-12-31/ESEF/DK/0/PAND-2025-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "b55cc1a9a9b12242dce77b13d7d2c7453bd0002e6cbd666150011206f5d6a86f",
+      "quotes": [
+        {
+          "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2024-10-01T00:00:00/2025-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2025-10-01T00:00:00/2026-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    },
+    {
+      "document": "Annual report in ESEF format, 5299007OWYZ6I1E46843-2024-12-31-ESEF-DK-0",
+      "url": "https://filings.xbrl.org/5299007OWYZ6I1E46843/2024-12-31/ESEF/DK/0/PAND-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "ea1a8f2eb2140ddccf22cc22a50dbecb35d9717f029aa0cf38606eaee8050941",
+      "quotes": [
+        {
+          "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2023-10-01T00:00:00/2024-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2024-10-01T00:00:00/2025-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2023-01-01",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    }
+  ],
+  "validity": {
+    "from": "2023-01-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

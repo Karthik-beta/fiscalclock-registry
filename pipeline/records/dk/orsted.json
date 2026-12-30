@@ -1,0 +1,43 @@
+{
+  "id": "orsted",
+  "country": "DK",
+  "adapter": "esef",
+  "key": "W9NG6WMZIYEU8VEDOG48",
+  "name": "ØRSTED A/S",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, W9NG6WMZIYEU8VEDOG48-2025-12-31-ESEF-DK-0",
+      "url": "https://filings.xbrl.org/W9NG6WMZIYEU8VEDOG48/2025-12-31/ESEF/DK/0/Orsted-2025-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "074fecb85795516cdb4d3b13db0769108409199a1fd4ce86befc365e2599664a"
+    },
+    {
+      "document": "Annual report in ESEF format, W9NG6WMZIYEU8VEDOG48-2024-12-31-ESEF-DK-0",
+      "url": "https://filings.xbrl.org/W9NG6WMZIYEU8VEDOG48/2024-12-31/ESEF/DK/0/Orsted-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "a224dd5e39a5732b3ac79ab445a7fe8e07e1fcbf456d2e876b8f007c4f0d45bb"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "salmar",
+  "country": "NO",
+  "adapter": "esef",
+  "key": "5967007LIEEXZXGDBK67",
+  "name": "SALMAR ASA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5967007LIEEXZXGDBK67-2025-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/5967007LIEEXZXGDBK67/2025-12-31/ESEF/NO/0/salmar-2025-12-31-1-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "85522a16854abf8014ce54ba93a4c0f036cd1365de35513876a14cc086633ce8"
+    },
+    {
+      "document": "Annual report in ESEF format, 5967007LIEEXZXGDBK67-2024-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/5967007LIEEXZXGDBK67/2024-12-31/ESEF/NO/0/salmar-2024-12-31-0-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "5dbc1ab11dbab8c747334ddcf935578512f1d768d38ab2ea587579ff1dfa771c"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

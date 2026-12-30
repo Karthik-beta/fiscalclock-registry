@@ -1,0 +1,63 @@
+{
+  "id": "pandora",
+  "country": "DK",
+  "adapter": "esef",
+  "key": "5299007OWYZ6I1E46843",
+  "name": "Pandora A/S",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5299007OWYZ6I1E46843-2025-12-31-ESEF-DK-0",
+      "url": "https://filings.xbrl.org/5299007OWYZ6I1E46843/2025-12-31/ESEF/DK/0/PAND-2025-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "b55cc1a9a9b12242dce77b13d7d2c7453bd0002e6cbd666150011206f5d6a86f"
+    },
+    {
+      "document": "Annual report in ESEF format, 5299007OWYZ6I1E46843-2024-12-31-ESEF-DK-0",
+      "url": "https://filings.xbrl.org/5299007OWYZ6I1E46843/2024-12-31/ESEF/DK/0/PAND-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "ea1a8f2eb2140ddccf22cc22a50dbecb35d9717f029aa0cf38606eaee8050941"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-10-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-10-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-10-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-10-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

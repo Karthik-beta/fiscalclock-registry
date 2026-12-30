@@ -1,0 +1,43 @@
+{
+  "id": "fortum",
+  "country": "FI",
+  "adapter": "esef",
+  "key": "635400IUIZZIUJSAMF76",
+  "name": "Fortum Oyj",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 635400IUIZZIUJSAMF76-2025-12-31-ESEF-FI-0",
+      "url": "https://filings.xbrl.org/635400IUIZZIUJSAMF76/2025-12-31/ESEF/FI/0/635400IUIZZIUJSAMF76-2025-12-31-fi.json",
+      "retrieved": "2026-12-30",
+      "sha256": "158cdaaf62229333479f0222a7facc24a4bd6d75ed5a2f6978c8355ad57a1fd8"
+    },
+    {
+      "document": "Annual report in ESEF format, 635400IUIZZIUJSAMF76-2024-12-31-ESEF-FI-0",
+      "url": "https://filings.xbrl.org/635400IUIZZIUJSAMF76/2024-12-31/ESEF/FI/0/635400IUIZZIUJSAMF76-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "4fa77441f34bdc2a8f777fd0e81ba75e154bf8e58134f281fa487987c1dfb580"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

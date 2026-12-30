@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "stora-enso",
+  "name": "Stora Enso Oyj",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 7437000ZP669LKUTZ738-2025-12-31-ESEF-FI-0",
+      "url": "https://filings.xbrl.org/7437000ZP669LKUTZ738/2025-12-31/ESEF/FI/0/7437000ZP669LKUTZ738-2025-12-31-fi.json",
+      "retrieved": "2026-12-30",
+      "sha256": "36729c45206f84c0ea8f375ac1ca5923fd151d7750986a1915855a3e36e122aa",
+      "quotes": [
+        {
+          "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    },
+    {
+      "document": "Annual report in ESEF format, 7437000ZP669LKUTZ738-2024-12-31-ESEF-FI-0",
+      "url": "https://filings.xbrl.org/7437000ZP669LKUTZ738/2024-12-31/ESEF/FI/0/7437000ZP669LKUTZ738-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "4d0f82c6bb796410db2717bde97d4c31e8f8ec78db9d9bd4a8eb0cf731989496",
+      "quotes": [
+        {
+          "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2023-01-01",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    }
+  ],
+  "validity": {
+    "from": "2023-01-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

@@ -1,0 +1,43 @@
+{
+  "id": "kongsberg-gruppen",
+  "country": "NO",
+  "adapter": "esef",
+  "key": "5967007LIEEXZXJ9HK73",
+  "name": "KONGSBERG GRUPPEN ASA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5967007LIEEXZXJ9HK73-2025-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/5967007LIEEXZXJ9HK73/2025-12-31/ESEF/NO/0/kongsberg-2025-12-31-1-nb.json",
+      "retrieved": "2026-12-30",
+      "sha256": "9486dd4e43a9551dc0256441d5ed00b3f3c5d150171b9bba51939299a3810cef"
+    },
+    {
+      "document": "Annual report in ESEF format, 5967007LIEEXZXJ9HK73-2024-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/5967007LIEEXZXJ9HK73/2024-12-31/ESEF/NO/0/kongsberg-2024-12-31-0-nb.json",
+      "retrieved": "2026-12-30",
+      "sha256": "7dd745736d3fa45981563707ff5082602e16fe398a1d539a90f9a12a0e654fe7"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

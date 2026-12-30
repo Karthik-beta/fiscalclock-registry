@@ -1,0 +1,43 @@
+{
+  "id": "apranga",
+  "country": "LT",
+  "adapter": "esef",
+  "key": "529900XX7EU9F4GJTY86",
+  "name": "Akcinė prekybos bendrovė \"APRANGA\"",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900XX7EU9F4GJTY86-2025-12-31-ESEF-LT-0",
+      "url": "https://filings.xbrl.org/529900XX7EU9F4GJTY86/2025-12-31/ESEF/LT/0/apbapranga-2025-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "002042acd15b2e84a9634018f4d0333b68c9e42df90c27f4c385cea2b86c2486"
+    },
+    {
+      "document": "Annual report in ESEF format, 529900XX7EU9F4GJTY86-2024-12-31-ESEF-LT-0",
+      "url": "https://filings.xbrl.org/529900XX7EU9F4GJTY86/2024-12-31/ESEF/LT/0/apbapranga-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "847eb8d95ef8fc06834387bd2fd95e3b3458b68b4717113cc9418f26d84ba3fd"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "marel",
+  "country": "IS",
+  "adapter": "esef",
+  "key": "5299008YTLEN09WTHW26",
+  "name": "Marel hf.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5299008YTLEN09WTHW26-2023-12-31-ESEF-IS-0",
+      "url": "https://filings.xbrl.org/5299008YTLEN09WTHW26/2023-12-31/ESEF/IS/0/5299008YTLEN09WTHW26-2023-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "3be176017fd228cd1c1972547c216eb33e777b67e8dfe0330cde9236e3755f08"
+    },
+    {
+      "document": "Annual report in ESEF format, 5299008YTLEN09WTHW26-2022-12-31-ESEF-IS-0",
+      "url": "https://filings.xbrl.org/5299008YTLEN09WTHW26/2022-12-31/ESEF/IS/0/5299008YTLEN09WTHW26-2022-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "3f521c20b1eeb751a197fe6d354c7916302c0f09fdd534decbad07a99fadbe1c"
+    }
+  ],
+  "years": [
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

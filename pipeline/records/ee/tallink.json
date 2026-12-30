@@ -1,0 +1,43 @@
+{
+  "id": "tallink",
+  "country": "EE",
+  "adapter": "esef",
+  "key": "529900QRMWAKKR3L9W75",
+  "name": "Aktsiaselts Tallink Grupp",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900QRMWAKKR3L9W75-2022-12-31-ESEF-EE-0",
+      "url": "https://filings.xbrl.org/529900QRMWAKKR3L9W75/2022-12-31/ESEF/EE/0/529900QRMWAKKR3L9W75-2022-12-31-et.json",
+      "retrieved": "2026-12-30",
+      "sha256": "a897ac71d7fd77fc514a1fe31eca2b004f3ca6b75b9fab44e8ed054afb11b105"
+    },
+    {
+      "document": "Annual report in ESEF format, 529900QRMWAKKR3L9W75-2021-12-31-ESEF-EE-0",
+      "url": "https://filings.xbrl.org/529900QRMWAKKR3L9W75/2021-12-31/ESEF/EE/0/529900QRMWAKKR3L9W75-2021-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "43a0d20ba8b3e0d2393b0c626097e349062aaa3f8aaf0567c4859c225d32fd27"
+    }
+  ],
+  "years": [
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

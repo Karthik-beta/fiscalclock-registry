@@ -1,0 +1,43 @@
+{
+  "id": "nordea",
+  "country": "FI",
+  "adapter": "esef",
+  "key": "529900ODI3047E2LIV03",
+  "name": "Nordea Bank Abp",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900ODI3047E2LIV03-2025-12-31-ESEF-FI-0",
+      "url": "https://filings.xbrl.org/529900ODI3047E2LIV03/2025-12-31/ESEF/FI/0/nordea-2025-12-31-1-sv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "cb25c12ba040c1b01da223d40075ae11017b9d11126ce749a8d09329e9d80614"
+    },
+    {
+      "document": "Annual report in ESEF format, 529900ODI3047E2LIV03-2024-12-31-ESEF-FI-0",
+      "url": "https://filings.xbrl.org/529900ODI3047E2LIV03/2024-12-31/ESEF/FI/0/nordea-2024-12-31-0-sv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "0758f6772a29538b5a247f70307a17581a1d7d3eb2a97e175b82f61b845ee766"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

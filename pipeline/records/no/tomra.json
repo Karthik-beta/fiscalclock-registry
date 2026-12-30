@@ -1,0 +1,43 @@
+{
+  "id": "tomra",
+  "country": "NO",
+  "adapter": "esef",
+  "key": "549300J726JCFJU3VT89",
+  "name": "TOMRA SYSTEMS ASA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300J726JCFJU3VT89-2025-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/549300J726JCFJU3VT89/2025-12-31/ESEF/NO/0/549300J726JCFJU3VT89-2025-12-31-1-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "4e4a8510d6150878092e815dd487547437820e09963bfcfe749827eea5dd7972"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300J726JCFJU3VT89-2024-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/549300J726JCFJU3VT89/2024-12-31/ESEF/NO/0/549300J726JCFJU3VT89-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "17685248d5c2a1899ef326ef694f5b1abcbd5537f54386a9a21b7941e4c091aa"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

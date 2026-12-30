@@ -1,0 +1,43 @@
+{
+  "id": "skf",
+  "country": "SE",
+  "adapter": "esef",
+  "key": "894500JU9WRAJQOVBI12",
+  "name": "SKF Group",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 894500JU9WRAJQOVBI12-2025-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/894500JU9WRAJQOVBI12/2025-12-31/ESEF/SE/0/skf-2025-12-31-1-sv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "d464bcdd9341e707f1fa1f61763b2906f29a6e21b7dae1790d07524b243e46a3"
+    },
+    {
+      "document": "Annual report in ESEF format, 894500JU9WRAJQOVBI12-2024-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/894500JU9WRAJQOVBI12/2024-12-31/ESEF/SE/0/skf-2024-12-31-0-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "7306f25b55cfc122cf8672a8b262d140837affd1e4c4bd4507db1b1f0290d0d6"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

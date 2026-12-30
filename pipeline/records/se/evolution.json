@@ -1,0 +1,43 @@
+{
+  "id": "evolution",
+  "country": "SE",
+  "adapter": "esef",
+  "key": "549300SUH6ZR1RF6TA88",
+  "name": "Evolution AB (publ)",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300SUH6ZR1RF6TA88-2025-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/549300SUH6ZR1RF6TA88/2025-12-31/ESEF/SE/0/EVO-2025-12-31-1-sv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "23a5f19ffa6a8e72f9039de65779f783847929a087cfc6ff5f83546cdc0f5ee9"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300SUH6ZR1RF6TA88-2024-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/549300SUH6ZR1RF6TA88/2024-12-31/ESEF/SE/0/EVO-2024-12-31-0-sv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "3e28de7c5a3119b123b25538c740bb50b51960d1b3f4a6e9a93aef37eea4314a"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

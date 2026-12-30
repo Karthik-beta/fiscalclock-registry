@@ -1,0 +1,43 @@
+{
+  "id": "mowi",
+  "country": "NO",
+  "adapter": "esef",
+  "key": "549300W1OGQF5LZIH349",
+  "name": "MOWI ASA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300W1OGQF5LZIH349-2025-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/549300W1OGQF5LZIH349/2025-12-31/ESEF/NO/0/mowi-2025-12-31-1-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "fa449afdb90c8838d1fd660e7965104600da940839e287a94ad48c61d160af81"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300W1OGQF5LZIH349-2024-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/549300W1OGQF5LZIH349/2024-12-31/ESEF/NO/0/mowi-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "46c38561f6ae178b7a7134b4c9ef50b143b622506a43f98a3714f323a9a67304"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

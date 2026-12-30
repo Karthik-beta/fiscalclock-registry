@@ -1,0 +1,43 @@
+{
+  "id": "alfa-laval",
+  "country": "SE",
+  "adapter": "esef",
+  "key": "549300UCKT2UK88AG251",
+  "name": "Alfa Laval AB",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300UCKT2UK88AG251-2025-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/549300UCKT2UK88AG251/2025-12-31/ESEF/SE/0/549300UCKT2UK88AG251-2025-12-31-1-sv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "d1be582b69384732f7fd95dd5168a09c9163a41ce152b9ed8eade80574dd3048"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300UCKT2UK88AG251-2024-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/549300UCKT2UK88AG251/2024-12-31/ESEF/SE/0/549300UCKT2UK88AG251-2024-12-31-0-sv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "1f2d129af71c1996bb44a439d9fb0e33d88463d1f238ba7799a46af4f611b17f"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

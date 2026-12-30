@@ -1,0 +1,43 @@
+{
+  "id": "yara",
+  "country": "NO",
+  "adapter": "esef",
+  "key": "213800WKOUWXWFJ5Z514",
+  "name": "YARA INTERNATIONAL ASA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800WKOUWXWFJ5Z514-2025-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/213800WKOUWXWFJ5Z514/2025-12-31/ESEF/NO/0/213800WKOUWXWFJ5Z514-2025-12-31-1-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "62683f1a3cfff78e8920330c4aaddc1d063b506b0fc581edb99bd012c46ababf"
+    },
+    {
+      "document": "Annual report in ESEF format, 213800WKOUWXWFJ5Z514-2024-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/213800WKOUWXWFJ5Z514/2024-12-31/ESEF/NO/0/yarainternationalasa-2024-12-31-1-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "58b37d8b494bc47ac71e91923670727790b7e87b464f9ec91a2c31985abedc06"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

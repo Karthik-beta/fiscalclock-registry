@@ -1,0 +1,43 @@
+{
+  "id": "assa-abloy",
+  "country": "SE",
+  "adapter": "esef",
+  "key": "549300YECS8HKCIMMB67",
+  "name": "ASSA ABLOY AB",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300YECS8HKCIMMB67-2025-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/549300YECS8HKCIMMB67/2025-12-31/ESEF/SE/0/ASSAABLOY-2025-12-31-1-sv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "d4ccf0a9ca90045df16a18888e0c8ba5a7ea0fa9bf16788da73253fdc4f6f8be"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300YECS8HKCIMMB67-2024-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/549300YECS8HKCIMMB67/2024-12-31/ESEF/SE/0/ASSAABLOY-2024-12-31-0-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "4dd9fbe745a37f48e4b18e85d7e88d700f47314e17cc107e7203cf2aba8f13c2"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

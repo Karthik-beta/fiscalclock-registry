@@ -1,0 +1,43 @@
+{
+  "id": "boliden",
+  "country": "SE",
+  "adapter": "esef",
+  "key": "21380059QU7IM1ONDJ56",
+  "name": "BOLIDEN AB",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 21380059QU7IM1ONDJ56-2025-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/21380059QU7IM1ONDJ56/2025-12-31/ESEF/SE/0/bolidenab-2025-12-31-1-sv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "a3d1270328c731b468f591176436d945749794bcfce2042e094de7a4383a2225"
+    },
+    {
+      "document": "Annual report in ESEF format, 21380059QU7IM1ONDJ56-2024-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/21380059QU7IM1ONDJ56/2024-12-31/ESEF/NO/0/bolidenab-2024-12-31-0-sv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "8a969c6e31c86851c3cf389af331a2fe0d79a5411dc54f8da21c32278de9e23e"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}
