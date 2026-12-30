@@ -6,6 +6,7 @@ import json
 import os
 import unittest
 from pathlib import Path
+from unittest import mock
 
 from phileas import plan
 from phileas.plan import Candidate, State, Target
@@ -39,16 +40,17 @@ class Registry:
     """The effects around plan.py, in memory: what phileas.yml and the maintainer do."""
 
     def __init__(self):
-        self.main, self.recorded, self.turn = set(), set(), 0
+        self.main, self.recorded = set(), set()
         self.open = {s: (set(), set()) for s in OFFERS}
         self.running = {s: [] for s in OFFERS}
 
-    def plan(self):
+    def plan(self, first):
+        """first: the companies that the model tries again. Any order is right, so the code gets the model's."""
         state = State(targets=tuple(sorted(self.main, key=lambda t: t.id)), recorded=frozenset(t.id for t in self.recorded),
                       open=tuple(t for targets, _ in self.open.values() for t in targets))
         offers = {s: [Candidate("AA", f"Firm {n}", str(n)) for n in numbers] for s, numbers in OFFERS.items()}
-        self.running = {s: [] for s in OFFERS} | plan.choose(offers, dict.fromkeys(OFFERS, 3), state, self.turn)
-        self.turn += 1
+        with mock.patch.object(plan, "shuffled", lambda lost, _: sorted(lost, key=lambda t: t not in first)):
+            self.running = {s: [] for s in OFFERS} | plan.choose(offers, dict.fromkeys(OFFERS, 3), state)
 
     def finish(self, source, served):
         batch, self.running[source] = self.running[source], []
@@ -76,8 +78,10 @@ class Replay(unittest.TestCase):
                 for number, raw in enumerate(json.loads(path.read_text(encoding="utf-8"))["states"]):
                     want = value(raw)
                     did, source, served = (want["last"][k] for k in ("did", "source", "served"))
-                    if did != "init":
-                        getattr(registry, did)(*[source][:did != "plan"], *[served][:did == "finish"])
+                    if did == "plan":
+                        registry.plan(set().union(*map(as_set, want["running"].values())))
+                    elif did != "init":
+                        getattr(registry, did)(source, *[served][:did == "finish"])
                     done.add(did)
                     with self.subTest(trace=path.name, step=number, did=did):
                         self.assertEqual(registry.main, as_set(want["main"]))
