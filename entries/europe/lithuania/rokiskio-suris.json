@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "rokiskio-suris",
+  "name": "Akcinė bendrovė \"ROKIŠKIO SŪRIS\"",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 48510000PW42N5W74S87-2025-12-31-ESEF-LT-0",
+      "url": "https://filings.xbrl.org/48510000PW42N5W74S87/2025-12-31/ESEF/LT/0/abrokiskiosuris-2025-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "fe81e8ac9ee985f360ea454461edfa921576bd9800010de4f7647aa6cba63ea5",
+      "quotes": [
+        {
+          "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    },
+    {
+      "document": "Annual report in ESEF format, 48510000PW42N5W74S87-2024-12-31-ESEF-LT-0",
+      "url": "https://filings.xbrl.org/48510000PW42N5W74S87/2024-12-31/ESEF/LT/0/abrokiskiosuris-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "a0f727cb0e41815a0d32d5a3bad4d41394c7712c67bce7d0200d57dde146bf41",
+      "quotes": [
+        {
+          "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2023-01-01",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    }
+  ],
+  "validity": {
+    "from": "2023-01-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

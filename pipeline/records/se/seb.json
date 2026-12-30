@@ -1,0 +1,43 @@
+{
+  "id": "seb",
+  "country": "SE",
+  "adapter": "esef",
+  "key": "F3JS33DEI6XQ4ZBPTN86",
+  "name": "Skandinaviska Enskilda Banken AB",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, F3JS33DEI6XQ4ZBPTN86-2025-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/F3JS33DEI6XQ4ZBPTN86/2025-12-31/ESEF/SE/0/SEB-2025-12-31-1-sv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "50abcf6523e8758a590953dcf2d5b5718c9abb25d82aa9c2a714171e29293ce9"
+    },
+    {
+      "document": "Annual report in ESEF format, F3JS33DEI6XQ4ZBPTN86-2024-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/F3JS33DEI6XQ4ZBPTN86/2024-12-31/ESEF/SE/0/SEB-2024-12-31-0-sv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "db0a3c82df9599991987b1366832104b4a0f5b76287a8e8b5f21fd78c472e41b"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

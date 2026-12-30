@@ -1,0 +1,43 @@
+{
+  "id": "iss",
+  "country": "DK",
+  "adapter": "esef",
+  "key": "213800LEZA58SZNCBN19",
+  "name": "ISS A/S",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800LEZA58SZNCBN19-2025-12-31-ESEF-DK-0",
+      "url": "https://filings.xbrl.org/213800LEZA58SZNCBN19/2025-12-31/ESEF/DK/0/ISS-2025-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "a13304c001b80b250f6cebef3556ef3d0db01cf67b4a369ec5020e69d28a8832"
+    },
+    {
+      "document": "Annual report in ESEF format, 213800LEZA58SZNCBN19-2024-12-31-ESEF-DK-0",
+      "url": "https://filings.xbrl.org/213800LEZA58SZNCBN19/2024-12-31/ESEF/DK/0/ISS-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "9ca90d66423c93d7f174ca0e6336574893bdf50cdfbe4d3ed54375d4ad426375"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

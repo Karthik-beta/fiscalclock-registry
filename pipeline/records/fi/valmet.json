@@ -1,0 +1,43 @@
+{
+  "id": "valmet",
+  "country": "FI",
+  "adapter": "esef",
+  "key": "213800D9O7FUQDH83V62",
+  "name": "VALMET OYJ",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800D9O7FUQDH83V62-2025-12-31-ESEF-FI-0",
+      "url": "https://filings.xbrl.org/213800D9O7FUQDH83V62/2025-12-31/ESEF/FI/0/213800D9O7FUQDH83V62-2025-12-31-fi.json",
+      "retrieved": "2026-12-30",
+      "sha256": "48e065879e0e5df67c9ccecc84efe729ea182367a391f189470f0c398e04569f"
+    },
+    {
+      "document": "Annual report in ESEF format, 213800D9O7FUQDH83V62-2024-12-31-ESEF-FI-0",
+      "url": "https://filings.xbrl.org/213800D9O7FUQDH83V62/2024-12-31/ESEF/FI/0/213800D9O7FUQDH83V62-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "d2598671de69ea1c1abc7db4c8fd682e64ccf62a7134607140c467db8a366427"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

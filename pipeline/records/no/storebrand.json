@@ -1,0 +1,43 @@
+{
+  "id": "storebrand",
+  "country": "NO",
+  "adapter": "esef",
+  "key": "5967007LIEEXZX7NA051",
+  "name": "STOREBRAND ASA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5967007LIEEXZX7NA051-2025-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/5967007LIEEXZX7NA051/2025-12-31/ESEF/NO/0/storebrandasa-2025-12-31-1-nb.json",
+      "retrieved": "2026-12-30",
+      "sha256": "901c4155bf66d7237448c3647c4207e3b755f1187acdf11e0a2e31e4dd2007b1"
+    },
+    {
+      "document": "Annual report in ESEF format, 5967007LIEEXZX7NA051-2024-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/5967007LIEEXZX7NA051/2024-12-31/ESEF/NO/0/storebrandasa-2024-12-31-0-nb.json",
+      "retrieved": "2026-12-30",
+      "sha256": "fe75714d06018371c782a370e710704f175f4355784a7499fe5df04fad41d732"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

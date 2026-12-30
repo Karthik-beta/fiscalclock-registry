@@ -1,0 +1,27 @@
+{
+  "id": "tallinna-kaubamaja",
+  "country": "EE",
+  "adapter": "esef",
+  "key": "529900785KF1K0EEW940",
+  "name": "Tallinna Kaubamaja Grupp AS",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900785KF1K0EEW940-2020-12-31-ESEF-EE-0",
+      "url": "https://filings.xbrl.org/529900785KF1K0EEW940/2020-12-31/ESEF/EE/0/529900785KF1K0EEW940-2020-12-31AR.json",
+      "retrieved": "2026-12-30",
+      "sha256": "8c225d913d823fd645198fbd0f2896de5f864c4454e1ec479403f0b3ffeca7f2"
+    }
+  ],
+  "years": [
+    {
+      "text": "2019-01-01T00:00:00/2020-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

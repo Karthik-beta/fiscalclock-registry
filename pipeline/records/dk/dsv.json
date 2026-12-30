@@ -1,0 +1,43 @@
+{
+  "id": "dsv",
+  "country": "DK",
+  "adapter": "esef",
+  "key": "529900X41C0BSLK67H70",
+  "name": "DSV A/S",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900X41C0BSLK67H70-2025-12-31-ESEF-DK-0",
+      "url": "https://filings.xbrl.org/529900X41C0BSLK67H70/2025-12-31/ESEF/DK/0/DSV-2025-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "f19a37afb05a15465652361427a2e5a6932cb57cbcc79fa66ae353e89f41231f"
+    },
+    {
+      "document": "Annual report in ESEF format, 529900X41C0BSLK67H70-2024-12-31-ESEF-DK-0",
+      "url": "https://filings.xbrl.org/529900X41C0BSLK67H70/2024-12-31/ESEF/DK/0/DSV-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "702a85c8752a3fe01341ede9260ff2557b4136cc16f0cb4b10bc08614b37c9ac"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

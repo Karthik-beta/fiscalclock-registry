@@ -1,0 +1,43 @@
+{
+  "id": "securitas",
+  "country": "SE",
+  "adapter": "esef",
+  "key": "635400TTYKE8EIWDS617",
+  "name": "Securitas AB",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 635400TTYKE8EIWDS617-2025-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/635400TTYKE8EIWDS617/2025-12-31/ESEF/SE/0/Securitas-2025-12-31-1-sv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "c30f6ebbddb2d75034c263721d09a7784b1797ed60aaf8f20de3dc5fb5fe9f83"
+    },
+    {
+      "document": "Annual report in ESEF format, 635400TTYKE8EIWDS617-2024-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/635400TTYKE8EIWDS617/2024-12-31/ESEF/SE/0/Securitas-2024-12-31-0-sv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "10ad2128d88f0629ae85f0e744290b34388bb7c55b322e536c62b74e01192c5b"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

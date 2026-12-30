@@ -1,0 +1,43 @@
+{
+  "id": "finnair",
+  "country": "FI",
+  "adapter": "esef",
+  "key": "213800SB6EOB8SSK9W63",
+  "name": "FINNAIR OYJ",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800SB6EOB8SSK9W63-2025-12-31-ESEF-FI-0",
+      "url": "https://filings.xbrl.org/213800SB6EOB8SSK9W63/2025-12-31/ESEF/FI/0/213800SB6EOB8SSK9W63-2025-12-31-1-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "4a1b7b73e8f399d05b350d5943a8eb481e96d515325c0cbfe4a4828316198adf"
+    },
+    {
+      "document": "Annual report in ESEF format, 213800SB6EOB8SSK9W63-2024-12-31-ESEF-FI-0",
+      "url": "https://filings.xbrl.org/213800SB6EOB8SSK9W63/2024-12-31/ESEF/FI/0/213800SB6EOB8SSK9W63-2024-12-31-0-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "84f6b1c9ebf42e73a27303d268c0819755df364b9c4b232d34a751de23fb5941"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

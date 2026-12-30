@@ -1,0 +1,43 @@
+{
+  "id": "sandvik",
+  "country": "SE",
+  "adapter": "esef",
+  "key": "5299008ZUAXN43LVZF54",
+  "name": "Sandvik Aktiebolag",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5299008ZUAXN43LVZF54-2025-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/5299008ZUAXN43LVZF54/2025-12-31/ESEF/SE/0/sand-2025-12-31-0-sv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "a5d6ff0c6b70ef8d9925333b053a0f132f6d3d27e3fb0910f9a5a2e309c81254"
+    },
+    {
+      "document": "Annual report in ESEF format, 5299008ZUAXN43LVZF54-2024-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/5299008ZUAXN43LVZF54/2024-12-31/ESEF/SE/0/sand-2024-12-31-0-sv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "8cf3e802fa5e5ca13ded81d719e4d118d67cdc7b6730ac394153295be3714cec"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

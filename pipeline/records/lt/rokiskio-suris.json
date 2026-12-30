@@ -1,0 +1,43 @@
+{
+  "id": "rokiskio-suris",
+  "country": "LT",
+  "adapter": "esef",
+  "key": "48510000PW42N5W74S87",
+  "name": "Akcinė bendrovė \"ROKIŠKIO SŪRIS\"",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 48510000PW42N5W74S87-2025-12-31-ESEF-LT-0",
+      "url": "https://filings.xbrl.org/48510000PW42N5W74S87/2025-12-31/ESEF/LT/0/abrokiskiosuris-2025-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "fe81e8ac9ee985f360ea454461edfa921576bd9800010de4f7647aa6cba63ea5"
+    },
+    {
+      "document": "Annual report in ESEF format, 48510000PW42N5W74S87-2024-12-31-ESEF-LT-0",
+      "url": "https://filings.xbrl.org/48510000PW42N5W74S87/2024-12-31/ESEF/LT/0/abrokiskiosuris-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "a0f727cb0e41815a0d32d5a3bad4d41394c7712c67bce7d0200d57dde146bf41"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

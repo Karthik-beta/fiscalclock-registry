@@ -1,0 +1,59 @@
+{
+  "id": "hagar",
+  "country": "IS",
+  "adapter": "esef",
+  "key": "635400TICHH43JJTNP54",
+  "name": "Hagar hf.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 635400TICHH43JJTNP54-2026-02-28-ESEF-IS-0",
+      "url": "https://filings.xbrl.org/635400TICHH43JJTNP54/2026-02-28/ESEF/IS/0/635400TICHH43JJTNP54-2026-02-28-1-is.json",
+      "retrieved": "2026-12-30",
+      "sha256": "4c67ba023ee1267f752d4462014bb7dae7ad53a0d5354b64dbb895f73331c614"
+    },
+    {
+      "document": "Annual report in ESEF format, 635400TICHH43JJTNP54-2025-02-28-ESEF-IS-0",
+      "url": "https://filings.xbrl.org/635400TICHH43JJTNP54/2025-02-28/ESEF/IS/0/635400TICHH43JJTNP54-2025-02-28-0-is.json",
+      "retrieved": "2026-12-30",
+      "sha256": "5b92068a29136647383719e7bce8af1a769d27aff480d37fc7c8600242ee95cf"
+    },
+    {
+      "document": "Annual report in ESEF format, 635400TICHH43JJTNP54-2024-02-29-ESEF-IS-0",
+      "url": "https://filings.xbrl.org/635400TICHH43JJTNP54/2024-02-29/ESEF/IS/0/635400TICHH43JJTNP54-2024-02-29-is.json",
+      "retrieved": "2026-12-30",
+      "sha256": "9da52590c80e1b0d939adf86a2c34aba9439628668378d7387356c6472deae97"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-03-01T00:00:00/2025-03-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-03-01T00:00:00/2026-03-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-03-01T00:00:00/2024-02-29T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-03-01T00:00:00/2025-03-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2022-03-01T00:00:00/2023-03-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 2
+    },
+    {
+      "text": "2023-03-01T00:00:00/2024-03-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 2
+    }
+  ]
+}

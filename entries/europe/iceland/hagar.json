@@ -1,0 +1,132 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "hagar",
+  "name": "Hagar hf.",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 3,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 635400TICHH43JJTNP54-2026-02-28-ESEF-IS-0",
+      "url": "https://filings.xbrl.org/635400TICHH43JJTNP54/2026-02-28/ESEF/IS/0/635400TICHH43JJTNP54-2026-02-28-1-is.json",
+      "retrieved": "2026-12-30",
+      "sha256": "4c67ba023ee1267f752d4462014bb7dae7ad53a0d5354b64dbb895f73331c614",
+      "quotes": [
+        {
+          "text": "2024-03-01T00:00:00/2025-03-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2025-03-01T00:00:00/2026-03-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    },
+    {
+      "document": "Annual report in ESEF format, 635400TICHH43JJTNP54-2025-02-28-ESEF-IS-0",
+      "url": "https://filings.xbrl.org/635400TICHH43JJTNP54/2025-02-28/ESEF/IS/0/635400TICHH43JJTNP54-2025-02-28-0-is.json",
+      "retrieved": "2026-12-30",
+      "sha256": "5b92068a29136647383719e7bce8af1a769d27aff480d37fc7c8600242ee95cf",
+      "quotes": [
+        {
+          "text": "2023-03-01T00:00:00/2024-02-29T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2024-03-01T00:00:00/2025-03-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    },
+    {
+      "document": "Annual report in ESEF format, 635400TICHH43JJTNP54-2024-02-29-ESEF-IS-0",
+      "url": "https://filings.xbrl.org/635400TICHH43JJTNP54/2024-02-29/ESEF/IS/0/635400TICHH43JJTNP54-2024-02-29-is.json",
+      "retrieved": "2026-12-30",
+      "sha256": "9da52590c80e1b0d939adf86a2c34aba9439628668378d7387356c6472deae97",
+      "quotes": [
+        {
+          "text": "2022-03-01T00:00:00/2023-03-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2023-03-01T00:00:00/2024-03-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2025-03-01",
+      "end": "2026-02-28",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2024-03-01",
+      "end": "2025-02-28",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2023-03-01",
+      "end": "2024-02-29",
+      "source": 2,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2022-03-01",
+      "end": "2023-02-28",
+      "source": 2,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    }
+  ],
+  "validity": {
+    "from": "2022-03-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

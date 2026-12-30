@@ -1,0 +1,48 @@
+{
+  "id": "latvijas-gaze",
+  "country": "LV",
+  "adapter": "esef",
+  "key": "097900BGMO0000055872",
+  "name": "Akciju sabiedriba \"Latvijas Gaze\"",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 097900BGMO0000055872-2022-12-31-ESEF-LV-0",
+      "url": "https://filings.xbrl.org/097900BGMO0000055872/2022-12-31/ESEF/LV/0/097900BGMO0000055872-2022-12-31-lv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "e3be98e55cef1bbfa3f1953157c4f35d1d1ea7e007bd1995b481b8bf428d1c1f"
+    },
+    {
+      "document": "Annual report in ESEF format, 097900BGMO0000055872-2020-12-31-ESEF-LV-0",
+      "url": "https://filings.xbrl.org/097900BGMO0000055872/2020-12-31/ESEF/LV/0/latvijasgze-2020-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "c7f08ce642e3a5425fd004de938d293c364f5bbdcd8bbfcd6d4cea19fd7fad61"
+    }
+  ],
+  "years": [
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2018-01-01T00:00:00/2019-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2019-01-01T00:00:00/2020-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

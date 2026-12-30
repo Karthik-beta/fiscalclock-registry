@@ -1,0 +1,43 @@
+{
+  "id": "orkla",
+  "country": "NO",
+  "adapter": "esef",
+  "key": "549300PZS8G8RG6RVZ52",
+  "name": "ORKLA ASA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300PZS8G8RG6RVZ52-2025-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/549300PZS8G8RG6RVZ52/2025-12-31/ESEF/NO/0/Orklaasa-2025-12-31-1-no.json",
+      "retrieved": "2026-12-30",
+      "sha256": "2d601b83a7dceec8f3bc2063b43a0233e215003af7b192e622f603338351ef19"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300PZS8G8RG6RVZ52-2024-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/549300PZS8G8RG6RVZ52/2024-12-31/ESEF/NO/0/Orklaasa-2024-12-31-0-no.json",
+      "retrieved": "2026-12-30",
+      "sha256": "9d5a6f986ea064d82bf97a2ee32bf40348bceb52f414533d5070927d6abe8ad0"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

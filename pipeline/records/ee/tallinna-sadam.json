@@ -1,0 +1,43 @@
+{
+  "id": "tallinna-sadam",
+  "country": "EE",
+  "adapter": "esef",
+  "key": "25490093MDYISEP1Y539",
+  "name": "aktsiaselts TALLINNA SADAM",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 25490093MDYISEP1Y539-2024-12-31-ESEF-EE-0",
+      "url": "https://filings.xbrl.org/25490093MDYISEP1Y539/2024-12-31/ESEF/EE/0/25490093MDYISEP1Y539-2024-12-31-0-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "db1e12d7d7f6694dc8332ab5df14606412e9c1ee4010c05747906b3934c645b2"
+    },
+    {
+      "document": "Annual report in ESEF format, 25490093MDYISEP1Y539-2023-12-31-ESEF-EE-0",
+      "url": "https://filings.xbrl.org/25490093MDYISEP1Y539/2023-12-31/ESEF/EE/0/25490093MDYISEP1Y539-2023-12-31-et.json",
+      "retrieved": "2026-12-30",
+      "sha256": "76e36ae56e1defa82e63da3c612ece7b5d9bc7606525d8880eb020e373e15543"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

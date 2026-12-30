@@ -1,0 +1,43 @@
+{
+  "id": "rockwool",
+  "country": "DK",
+  "adapter": "esef",
+  "key": "213800QRC7LNX935OZ09",
+  "name": "ROCKWOOL A/S",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800QRC7LNX935OZ09-2025-12-31-ESEF-DK-0",
+      "url": "https://filings.xbrl.org/213800QRC7LNX935OZ09/2025-12-31/ESEF/DK/0/ROCK-2025-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "748aa95a30bffa7a27776d88b2640628af5f7c054b35c86b628cc185b3ba84db"
+    },
+    {
+      "document": "Annual report in ESEF format, 213800QRC7LNX935OZ09-2024-12-31-ESEF-DK-0",
+      "url": "https://filings.xbrl.org/213800QRC7LNX935OZ09/2024-12-31/ESEF/DK/0/ROCK-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "ad09c747d6225b5ab948187c24eabfaebd3cea56649692bf2ec8043ce11731b2"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

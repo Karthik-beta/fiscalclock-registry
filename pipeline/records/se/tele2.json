@@ -1,0 +1,43 @@
+{
+  "id": "tele2",
+  "country": "SE",
+  "adapter": "esef",
+  "key": "213800EKD193RVI9HL76",
+  "name": "TELE2 AB",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800EKD193RVI9HL76-2025-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/213800EKD193RVI9HL76/2025-12-31/ESEF/SE/0/Tele2-2025-12-31-1-sv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "6de53f3358ef5f11d0528060e316194d400fc1ed04adf39f47cf43546275ef7b"
+    },
+    {
+      "document": "Annual report in ESEF format, 213800EKD193RVI9HL76-2024-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/213800EKD193RVI9HL76/2024-12-31/ESEF/SE/0/Tele2-2024-12-31-0-sv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "bf7ea805ff0f318e80068368cda4d08e1032de124aa567df083d641d6c165e51"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

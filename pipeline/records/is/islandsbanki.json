@@ -1,0 +1,43 @@
+{
+  "id": "islandsbanki",
+  "country": "IS",
+  "adapter": "esef",
+  "key": "549300PZMFIQR79Q0T97",
+  "name": "Íslandsbanki hf.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300PZMFIQR79Q0T97-2025-12-31-ESEF-IS-0",
+      "url": "https://filings.xbrl.org/549300PZMFIQR79Q0T97/2025-12-31/ESEF/IS/0/549300PZMFIQR79Q0T97-2025-12-31-1-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "ee755344c201f2edfa7b2af6c7606e30635e7937191c958a198473cb483f1709"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300PZMFIQR79Q0T97-2024-12-31-ESEF-IS-0",
+      "url": "https://filings.xbrl.org/549300PZMFIQR79Q0T97/2024-12-31/ESEF/IS/0/549300PZMFIQR79Q0T97-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "49cda3d9ae13914b2b5ff94a7de23fe2470d601e00729033f5e57b9c2573cec5"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "danske-bank",
+  "country": "DK",
+  "adapter": "esef",
+  "key": "MAES062Z21O4RZ2U7M96",
+  "name": "DANSKE BANK A/S",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, MAES062Z21O4RZ2U7M96-2025-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/MAES062Z21O4RZ2U7M96/2025-12-31/ESEF/NO/0/DanskeBank-2025-12-31-0-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "2b0c8accf6d98053725d43b08fa177843418187d6a7712564d44af466b3524b1"
+    },
+    {
+      "document": "Annual report in ESEF format, MAES062Z21O4RZ2U7M96-2024-12-31-ESEF-DK-0",
+      "url": "https://filings.xbrl.org/MAES062Z21O4RZ2U7M96/2024-12-31/ESEF/DK/0/DanskeBank-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "4b71d89239c5fe2958cbececbef5380fc6f205ce4d330c475bce08cb9dd30d42"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

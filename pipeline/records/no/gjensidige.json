@@ -1,0 +1,43 @@
+{
+  "id": "gjensidige",
+  "country": "NO",
+  "adapter": "esef",
+  "key": "5967007LIEEXZX6FAO47",
+  "name": "Gjensidige Forsikring ASA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5967007LIEEXZX6FAO47-2024-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/5967007LIEEXZX6FAO47/2024-12-31/ESEF/NO/0/gjensidigeforsikring-2024-12-31-0-no.json",
+      "retrieved": "2026-12-30",
+      "sha256": "998a3963cd8dfa917f5c4c4ec82ec2d7a79288dc933f55b274d7af14a4ab7ebc"
+    },
+    {
+      "document": "Annual report in ESEF format, 5967007LIEEXZX6FAO47-2023-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/5967007LIEEXZX6FAO47/2023-12-31/ESEF/NO/0/gjensidigeforsikring-2023-12-31-no.json",
+      "retrieved": "2026-12-30",
+      "sha256": "064b24b86b91249cc4821c2c2bd3a6a289a8e336efb02e7082e0521b424b824e"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

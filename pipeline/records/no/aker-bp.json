@@ -1,0 +1,43 @@
+{
+  "id": "aker-bp",
+  "country": "NO",
+  "adapter": "esef",
+  "key": "549300NFTY73920OYK69",
+  "name": "AKER BP ASA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300NFTY73920OYK69-2025-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/549300NFTY73920OYK69/2025-12-31/ESEF/NO/0/549300NFTY73920OYK69-2025-12-31-1-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "02f4f6c71df8583ec771a056bef9bbc8c092540e1299b386afd6f16e361d2406"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300NFTY73920OYK69-2024-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/549300NFTY73920OYK69/2024-12-31/ESEF/NO/0/549300NFTY73920OYK69-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "8543c818afb2f95511b8dafafccdcff7a37bd325e815d76b2899b749c2a7f52c"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

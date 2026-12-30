@@ -1,0 +1,43 @@
+{
+  "id": "saab",
+  "country": "SE",
+  "adapter": "esef",
+  "key": "549300ZHO4JCQQI13M69",
+  "name": "SAAB Aktiebolag",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300ZHO4JCQQI13M69-2025-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/549300ZHO4JCQQI13M69/2025-12-31/ESEF/SE/0/saab-2025-12-31-1-sv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "81afd364303c1608a2c78d124500f8fe62c1e84399f593fcc891fc6e0e3794b3"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300ZHO4JCQQI13M69-2024-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/549300ZHO4JCQQI13M69/2024-12-31/ESEF/SE/0/saab-2024-12-31-0-sv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "02e57a8d231f6365cc18fffccca0478abb58668d23bbc5a3f7baee003c324b0b"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

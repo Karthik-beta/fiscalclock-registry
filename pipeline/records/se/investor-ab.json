@@ -1,0 +1,43 @@
+{
+  "id": "investor-ab",
+  "country": "SE",
+  "adapter": "esef",
+  "key": "549300VEBQPHRZBKUX38",
+  "name": "Investor Aktiebolag",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300VEBQPHRZBKUX38-2025-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/549300VEBQPHRZBKUX38/2025-12-31/ESEF/SE/0/investor-2025-12-31-1-sv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "801023dff5eeed0815f65258fd3674fea22d6fb247cb360087c10e77d734df53"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300VEBQPHRZBKUX38-2024-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/549300VEBQPHRZBKUX38/2024-12-31/ESEF/SE/0/investor-2024-12-31-0-sv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "4bc93c9309441e85b18c5d1c3631631b593819e3030adad9f3367d0ec3dc1262"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

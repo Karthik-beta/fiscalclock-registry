@@ -1,0 +1,27 @@
+{
+  "id": "lhv",
+  "country": "EE",
+  "adapter": "esef",
+  "key": "529900JG015JC10LED24",
+  "name": "AS LHV Group",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900JG015JC10LED24-2021-12-31-ESEF-EE-0",
+      "url": "https://filings.xbrl.org/529900JG015JC10LED24/2021-12-31/ESEF/EE/0/529900JG015JC10LED24-2021-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "e69a66bb3671d0018ec2e1a4e46a18d76e7340cc3c0b2a8a7ba30acdb2348a86"
+    }
+  ],
+  "years": [
+    {
+      "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

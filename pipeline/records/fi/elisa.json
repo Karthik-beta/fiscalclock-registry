@@ -1,0 +1,43 @@
+{
+  "id": "elisa",
+  "country": "FI",
+  "adapter": "esef",
+  "key": "743700TU2S3DXWGU7H32",
+  "name": "Elisa Oyj",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 743700TU2S3DXWGU7H32-2025-12-31-ESEF-FI-0",
+      "url": "https://filings.xbrl.org/743700TU2S3DXWGU7H32/2025-12-31/ESEF/FI/0/743700TU2S3DXWGU7H32-2025-12-31-1-fi.json",
+      "retrieved": "2026-12-30",
+      "sha256": "c7f8bf8fe7cd155cafea6156d617c70011f930aec71d635a5aabc4466a87056b"
+    },
+    {
+      "document": "Annual report in ESEF format, 743700TU2S3DXWGU7H32-2024-12-31-ESEF-FI-0",
+      "url": "https://filings.xbrl.org/743700TU2S3DXWGU7H32/2024-12-31/ESEF/FI/0/743700TU2S3DXWGU7H32-2024-12-31-0-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "b7c07dc1627251330f1cfcd0726d203fea71ba954cb7bfa80bf0eaf2d1cf778f"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

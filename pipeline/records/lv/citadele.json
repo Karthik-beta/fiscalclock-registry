@@ -1,0 +1,27 @@
+{
+  "id": "citadele",
+  "country": "LV",
+  "adapter": "esef",
+  "key": "2138009Y59EAR7H1UO97",
+  "name": "CITADELE BANKA, AKCIJU SABIEDRĪBA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 2138009Y59EAR7H1UO97-2022-12-31-ESEF-LV-0",
+      "url": "https://filings.xbrl.org/2138009Y59EAR7H1UO97/2022-12-31/ESEF/LV/0/citadele_banka-2022-12-31-lv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "712fe38a71e3cdf4aa11386c8188a3d89843cbb63737cb8b3bc01beac55c1feb"
+    }
+  ],
+  "years": [
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

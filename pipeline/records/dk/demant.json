@@ -1,0 +1,43 @@
+{
+  "id": "demant",
+  "country": "DK",
+  "adapter": "esef",
+  "key": "213800RM6L9LN78BVA56",
+  "name": "DEMANT A/S",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800RM6L9LN78BVA56-2025-12-31-ESEF-DK-0",
+      "url": "https://filings.xbrl.org/213800RM6L9LN78BVA56/2025-12-31/ESEF/DK/0/DEMANT-2025-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "43af46ed038649ede7a70f104f9b116c3e7c1495e7b8d82edde6834ce3f47087"
+    },
+    {
+      "document": "Annual report in ESEF format, 213800RM6L9LN78BVA56-2024-12-31-ESEF-DK-0",
+      "url": "https://filings.xbrl.org/213800RM6L9LN78BVA56/2024-12-31/ESEF/DK/0/DEMANT-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "220e42647eaa2907817c3a3e8906f9539be872236ea2cee3d9eac0d596a526c0"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

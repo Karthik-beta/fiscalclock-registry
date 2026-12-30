@@ -1,0 +1,43 @@
+{
+  "id": "handelsbanken",
+  "country": "SE",
+  "adapter": "esef",
+  "key": "NHBDILHZTYCNBV5UYZ31",
+  "name": "Svenska Handelsbanken AB",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, NHBDILHZTYCNBV5UYZ31-2025-12-31-ESEF-NO-0",
+      "url": "https://filings.xbrl.org/NHBDILHZTYCNBV5UYZ31/2025-12-31/ESEF/NO/0/hand-2025-12-31-0-sv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "a73e1b0a2fa82df8062dc3971d620b9aa67c6cf32aa3b510b227ded4af410bd3"
+    },
+    {
+      "document": "Annual report in ESEF format, NHBDILHZTYCNBV5UYZ31-2024-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/NHBDILHZTYCNBV5UYZ31/2024-12-31/ESEF/SE/0/hand-2024-12-31-0-sv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "bf497502e51b220b7c19819fbe2dabc05666065ca39848eac55fdc006bedba80"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

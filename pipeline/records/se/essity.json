@@ -1,0 +1,32 @@
+{
+  "id": "essity",
+  "country": "SE",
+  "adapter": "esef",
+  "key": "549300G8E6YUVJ1DA153",
+  "name": "Essity Aktiebolag (publ)",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300G8E6YUVJ1DA153-2025-12-31-ESEF-SE-0",
+      "url": "https://filings.xbrl.org/549300G8E6YUVJ1DA153/2025-12-31/ESEF/SE/0/essi-2025-12-31-1-sv.json",
+      "retrieved": "2026-12-30",
+      "sha256": "56d0dcfd3526cf0391cded8feb11e53d853805c8fb85fdc0f206948250d59158"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}
