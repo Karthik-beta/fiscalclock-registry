@@ -18,6 +18,7 @@ of that text, so the same records always give the same entries. Quoted PDFs need
 import argparse
 import calendar
 import csv
+import functools
 import hashlib
 import http.client
 import io
@@ -504,6 +505,7 @@ def find_quote(pages, quote):
     raise Reject(f"quote_not_found: {quote!r}")
 
 
+@functools.lru_cache(maxsize=8)  # Phileas opens a report to find quotes and again to check them
 def open_pdf(url):
     """(pages, sha256) of a report."""
     if not allowed(url):
