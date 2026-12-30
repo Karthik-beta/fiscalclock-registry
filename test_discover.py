@@ -1,8 +1,12 @@
 """Tests the choice of companies in discover.py."""
 
+import contextlib
+import io
 import unittest
+from unittest import mock
 
 import discover
+import pipeline
 
 
 def filing(entity, end, country="SE", url="/x.json"):
@@ -34,6 +38,24 @@ class Discover(unittest.TestCase):
         targets = [{"id": "a", "key": "K1"}, {"id": "rejected", "key": "K2"}]
         found = [("SE", "Other name", "K1"), ("SE", "Rejected AB", "K3"), ("SE", "By Name AB", "K4"), ("SE", "New AB", "K5"), ("SE", "New", "K6")]
         self.assertEqual([t["key"] for t in discover.new_targets(found, "esef", targets, ["By Name"])], ["K5"])
+
+    def test_europe_asks_the_countries_with_the_fewest_records_and_skips_one_that_is_down(self):
+        asked, written = [], {}
+
+        def pages(country):
+            asked.append(country)
+            if country == "LV":
+                raise pipeline.Reject("network: down")
+            return [{"included": [{"id": "1", "attributes": {"identifier": country, "name": f"Firm{country} AB"}}],
+                     "data": [filing("1", e, country) for e in ("2021-12-31", "2022-12-31", "2023-12-31")]}]
+
+        with (mock.patch.object(discover, "filing_pages", pages), mock.patch.object(pipeline, "load_targets", lambda: []),
+              mock.patch.object(pipeline, "FOLDERS", {"EE": "europe/estonia", "JP": "asia/japan", "LV": "europe/latvia", "SE": "europe/sweden", "UA": "europe/ukraine"}),
+              mock.patch.object(pipeline, "write", lambda path, text: written.update({path.name: text})),
+              contextlib.redirect_stdout(io.StringIO()) as out, contextlib.redirect_stderr(io.StringIO())):
+            discover.pick("esef", 2)
+        self.assertEqual((asked, out.getvalue()), (["EE", "LV", "SE"], "firmee firmse\n"))
+        self.assertTrue(written["se.csv"].endswith("firmse,esef,SE\n"))
 
 
 if __name__ == "__main__":

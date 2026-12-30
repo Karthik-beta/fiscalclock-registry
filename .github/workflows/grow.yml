@@ -39,9 +39,15 @@ jobs:
           python discover.py pick "$SOURCE" "$COUNT" > ids
           test -s ids
           python pipeline.py fetch $(cat ids) | tee fetched
-          # A source that was down for a moment gets one more try.
-          again=$(grep -E '^failed .*(network|http_429|http_5)' fetched | awk '{print $2}' || true)
-          if [ -n "$again" ]; then python pipeline.py fetch --refresh $again; fi
+          # A source that was down gets one more try. A company that it still did not
+          # serve is not rejected: without a record it waits for the next batch.
+          down='^failed .*(network|http_429|http_5)'
+          again=$(grep -E "$down" fetched | awk '{print $2}' || true)
+          if [ -n "$again" ]; then
+            sleep 300
+            python pipeline.py fetch --refresh $again | tee fetched
+            for id in $(grep -E "$down" fetched | awk '{print $2}'); do rm pipeline/records/*/"$id".json; done
+          fi
           python pipeline.py build
         env:
           SOURCE: ${{ inputs.source }}

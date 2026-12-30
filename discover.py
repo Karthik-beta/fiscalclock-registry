@@ -14,6 +14,7 @@ import argparse
 import json
 import re
 import sys
+import time
 import unicodedata
 from collections import Counter, defaultdict
 
@@ -21,6 +22,7 @@ import pipeline
 import validate
 
 LIMITS = {"edinet": 50, "esef": 100}  # AGENTS.md, rule 8
+EACH = 10  # new companies of one European country in a batch
 FILINGS = "https://filings.xbrl.org/api/filings"
 LETTERS = str.maketrans("øØłŁđĐæÆßıİ", "oOlLdDaAsiI")
 LEGAL = set("ab aktiebolag aktiebolaget ag as asa a/s bhd bv co company corp corporation dd gmbh inc incorporated kk limited ltd nv nyrt oy oyj plc "
@@ -46,11 +48,23 @@ def listed_in_japan(rows):
     return [("JP", r["提出者名（英字）"], r["ＥＤＩＮＥＴコード"]) for r in found]
 
 
-def filing_pages():
+def patient(url):
+    """The JSON at url. filings.xbrl.org can drop connections for minutes at a time."""
+    for left in range(3, -1, -1):
+        try:
+            return json.loads(pipeline.get(url))
+        except pipeline.Reject as reason:
+            if not left:
+                raise
+            print(reason, file=sys.stderr, flush=True)
+            time.sleep(60)
+
+
+def filing_pages(country):
     number, last = 1, 1
     while number <= last:
-        page = json.loads(pipeline.get(f"{FILINGS}?page%5Bsize%5D=500&page%5Bnumber%5D={number}&include=entity"))
-        last = -(-page["meta"]["count"] // 500)
+        page = patient(f"{FILINGS}?filter%5Bcountry%5D={country}&page%5Bsize%5D=100&page%5Bnumber%5D={number}&include=entity")
+        last = -(-page["meta"]["count"] // 100)
         number += 1
         yield page
 
@@ -87,13 +101,26 @@ def pick(adapter, count):
     if not 0 < count <= LIMITS[adapter]:
         sys.exit(f"a batch from {adapter} has 1 to {LIMITS[adapter]} companies")
     targets = pipeline.load_targets()
-    found = listed_in_japan(pipeline.edinet_rows()) if adapter == "edinet" else filers_in_europe(filing_pages())
     names = [validate.load(p)["name"] for p in (pipeline.ROOT / "entries").rglob("*.json")]
     done = {t["id"] for t in targets if pipeline.record_path(t).exists()}
-    new = new_targets(found, adapter, targets, names)
-    known = [t for t in targets if t["id"] in done]
-    chosen = pipeline.select(known + new, done, count)
+    waiting = [t for t in targets if t["adapter"] == adapter and t["id"] not in done]
+    if adapter == "edinet":
+        new = new_targets(listed_in_japan(pipeline.edinet_rows()), adapter, targets, names)
+    else:
+        # Only as many countries as the batch needs, so that the source has little to send.
+        records = Counter(t["country"] for t in targets if t["id"] in done)
+        new = []
+        for country in sorted((c for c, f in pipeline.FOLDERS.items() if f.startswith("europe/")), key=lambda c: (records[c], c)):
+            if len(waiting) + len(new) >= count:
+                break
+            try:
+                new += new_targets(filers_in_europe(filing_pages(country)), adapter, targets + new, names)[:EACH]
+            except pipeline.Reject as reason:
+                print(f"{country} is left out of this batch: {reason}", file=sys.stderr, flush=True)
+    chosen = pipeline.select([t for t in targets if t["id"] in done] + waiting + new, done, count)
     for one in chosen:
+        if one in waiting:
+            continue
         path = pipeline.DATA / "targets" / f"{one['country'].lower()}.csv"
         text = path.read_text(encoding="utf-8") if path.exists() else "id,adapter,key\n"
         pipeline.write(path, f"{text}{one['id']},{one['adapter']},{one['key']}\n")
@@ -103,7 +130,7 @@ def pick(adapter, count):
 def describe(ids):
     entries, rejected = defaultdict(list), []
     for target in pipeline.load_targets():
-        if target["id"] in ids:
+        if target["id"] in ids and pipeline.record_path(target).exists():
             path = pipeline.entry_path(target)
             if path.exists():
                 entries[path.parent.name].append(validate.load(path))
