@@ -1,0 +1,66 @@
+# Makes one batch of new entries without an AI agent: chooses the companies (discover.py),
+# reads their sources, builds, checks, and pushes a branch. AGENTS.md says how to open its
+# pull request, which needs a person's approval like every other.
+name: grow
+
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        type: choice
+        options: [edinet, esef]
+        required: true
+      count:
+        description: "At most 50 from edinet, 100 from esef"
+        required: true
+
+permissions: {}
+
+# Two batches at once would choose the same companies.
+concurrency: grow-${{ inputs.source }}
+
+jobs:
+  grow:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    permissions:
+      contents: write # the batch's branch
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Install the pinned fiscalclock
+        run: python -m pip install --require-hashes -r requirements.txt
+      - name: Choose, fetch and build
+        run: |
+          python discover.py pick "$SOURCE" "$COUNT" > ids
+          test -s ids
+          python pipeline.py fetch $(cat ids) | tee fetched
+          # A source that was down for a moment gets one more try.
+          again=$(grep -E '^failed .*(network|http_429|http_5)' fetched | awk '{print $2}' || true)
+          if [ -n "$again" ]; then python pipeline.py fetch --refresh $again; fi
+          python pipeline.py build
+        env:
+          SOURCE: ${{ inputs.source }}
+          COUNT: ${{ inputs.count }}
+      - name: Every new entry passes, and its source says the same again
+        run: |
+          python validate.py | tail -1
+          python pipeline.py build --check
+          python pipeline.py status | awk '$3 == "entry" {print $2}' | sort > entries.txt
+          python pipeline.py recheck $(tr ' ' '\n' < ids | sort | comm -12 - entries.txt)
+      - name: Push the branch
+        run: |
+          python discover.py describe $(cat ids) > message
+          cat message >> "$GITHUB_STEP_SUMMARY"
+          git fetch -q --depth=1 origin main
+          git switch -qc "$BRANCH" FETCH_HEAD
+          git add pipeline/targets pipeline/records entries
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qF message --cleanup=verbatim
+          git push -q "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "$BRANCH"
+        env:
+          BRANCH: batch/${{ inputs.source }}-${{ github.run_id }}
+          GH_TOKEN: ${{ github.token }}
