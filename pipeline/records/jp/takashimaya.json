@@ -1,0 +1,20 @@
+{
+  "id": "takashimaya",
+  "country": "JP",
+  "adapter": "edinet",
+  "key": "E03013",
+  "name": "Takashimaya Company,Limited",
+  "sources": [
+    {
+      "document": "EDINET code list, Financial Services Agency of Japan (PDL 1.0)",
+      "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
+      "retrieved": "2026-12-30"
+    }
+  ],
+  "rule": {
+    "text": "2月末日",
+    "where": "EdinetcodeDlInfo.csv, row E03013, column 決算日",
+    "source": 0
+  },
+  "years": []
+}
