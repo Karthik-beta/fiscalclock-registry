@@ -53,7 +53,7 @@ A lead that gives no entry leaves nothing in the registry, and the run's log say
 | A wrong lead leaves nothing behind, and a report with mixed year ends gives no entry | Unit tests |
 | `plan.py` does what the model says | [Replay](tests/test_replay.py) of 2,000 new model traces in CI, state by state |
 
-The model has seven companies, two sources and batches of three. In CI, Quint samples a million random runs of it, and Apalache checks every run of up to eight steps. Two broken versions of the model must fail, so that the properties are known to say something. None of this shows that a company's own report is right, that the Python is right where no test looks, or that longer runs or more companies behave the same.
+The model has seven companies, two sources and batches of three. In CI, Quint samples a million random runs of it, and Apalache checks every run of up to six steps. Two broken versions of the model must fail, so that the properties are known to say something. None of this shows that a company's own report is right, that the Python is right where no test looks, or that longer runs or more companies behave the same.
 
 ## Work on it
 
