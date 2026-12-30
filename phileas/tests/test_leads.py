@@ -121,6 +121,14 @@ class Make(unittest.TestCase):
         entry = pipeline.build_entry(json.loads((self.root / "pipeline/records/ke/kakuzi.json").read_text(encoding="utf-8")))
         self.assertEqual((entry["evidence"], entry["definition"]["year"]["start"], len(entry["reported"])), ("observed", {"month": 1, "day": 1}, 3))
 
+    def test_the_name_is_spelled_as_every_report_prints_it(self):
+        text = "{} for the years ended December 31, 2025, 2024 and 2023"
+        self.reports = {"https://example.com/a.pdf": pages(text.format("KAKUZI PLC"), "Kakuzi PLC"), "https://example.com/b.pdf": pages(text.format("KAKUZI PLC"), "Kakuzi PLC")}
+        self.assertEqual(leads.propose(lead("Kakuzi Plc", "KE", "a", "b"))["name"], "Kakuzi PLC")
+        self.reports["https://example.com/b.pdf"] = pages(text.format("KAKUZI PLC"))
+        self.assertEqual(leads.propose(lead("Kakuzi Plc", "KE", "a", "b"))["name"], "KAKUZI PLC")
+        self.assertEqual(leads.propose(lead("Sasini (K.)", "KE", "a"))["name"], "Sasini (K.)", "a name that is not there is left for pipeline.py to reject")
+
     def test_companies_without_a_key_are_told_apart_by_their_ids(self):
         self.state = State(targets=(Target("kakuzi", "KE", "document", ""),), recorded=frozenset({"kakuzi"}))
         with mock.patch.object(run, "closed_branches", lambda: set()), mock.patch.object(run, "read_state", lambda _: self.state), \
