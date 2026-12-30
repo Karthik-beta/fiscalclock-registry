@@ -9,8 +9,8 @@ from pathlib import Path
 from unittest import mock
 
 import pipeline
-from grow import __main__ as run
-from grow.plan import Target
+from phileas import __main__ as run
+from phileas.plan import Target
 
 GOOD = {"name": "Firm", "sources": [], "years": []}
 

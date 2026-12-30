@@ -27,11 +27,11 @@ On Windows the interpreter is `.venv/Scripts/python`.
 
 ## Batches that need no agent
 
-The [`grow`](grow/README.md) workflow makes a batch from each source that lists companies, every week. Do not choose or fetch these companies yourself. To start it by hand:
+The [`phileas`](phileas/README.md) workflow makes a batch from each source that lists companies, every week. Do not choose or fetch these companies yourself. To start it by hand:
 
 ```sh
-gh workflow run grow.yml                             # every source that has no open batch
-gh workflow run grow.yml -f source=latvia -f count=20
+gh workflow run phileas.yml                             # every source that has no open batch
+gh workflow run phileas.yml -f source=latvia -f count=20
 ```
 
 While a batch is open, its source gets no new one. If you close a batch without merging it, its companies are free again, and a later run can choose them.

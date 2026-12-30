@@ -1,4 +1,4 @@
-// The rules of grow/plan.py: what a run chooses, and what happens to it until the
+// The rules of phileas/plan.py: what a run chooses, and what happens to it until the
 // maintainer merges or closes the batch. tests/test_replay.py runs traces of this
 // model against the Python code and compares every state.
 //
@@ -132,6 +132,6 @@ module queue {
   val neverRetried = not(SOURCES.exists(s => running.get(s).intersect(main) != Set()))
 }
 
-module grow { import queue(PLAN_TOGETHER = true, OUTAGE_IS_NO_ANSWER = true).* }
+module phileas { import queue(PLAN_TOGETHER = true, OUTAGE_IS_NO_ANSWER = true).* }
 module planned_apart { import queue(PLAN_TOGETHER = false, OUTAGE_IS_NO_ANSWER = true).* }
 module outage_recorded { import queue(PLAN_TOGETHER = true, OUTAGE_IS_NO_ANSWER = false).* }

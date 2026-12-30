@@ -1,4 +1,4 @@
-"""python -m grow plan | make ADAPTER | report. grow.yml runs them; see README.md in this folder."""
+"""python -m phileas plan | make ADAPTER | report. phileas.yml runs them; see README.md in this folder."""
 
 import argparse
 import json
@@ -124,7 +124,7 @@ def message(adapter, rows, recorded):
 
 ## What changed
 
-The `grow` workflow chose these companies and built their entries from the source `{adapter}`. Evidence: {levels or 'none'}.
+The `phileas` workflow chose these companies and built their entries from the source `{adapter}`. Evidence: {levels or 'none'}.
 
 {listed or 'No entries.'}
 
@@ -162,7 +162,7 @@ def report():
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    parser = argparse.ArgumentParser(prog="python -m grow", description=__doc__)
+    parser = argparse.ArgumentParser(prog="python -m phileas", description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
     sub = commands.add_parser("plan", help="choose the next batches and print them as JSON")
     sub.add_argument("--source", choices=("all", *SOURCES), default="all")

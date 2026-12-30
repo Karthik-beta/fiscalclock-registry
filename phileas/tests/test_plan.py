@@ -5,8 +5,8 @@ import unittest
 from hypothesis import given, settings
 from hypothesis import strategies as st
 
-from grow import plan
-from grow.plan import Candidate, State, Target
+from phileas import plan
+from phileas.plan import Candidate, State, Target
 
 ADAPTERS = ("one", "two", "three")
 COUNTRIES = ("AA", "BB", "CC")

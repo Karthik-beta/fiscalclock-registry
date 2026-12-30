@@ -1,6 +1,6 @@
-# grow
+# Phileas
 
-`grow` adds companies to the registry without an AI agent. Every Tuesday, and when you start it by hand, the [workflow](../.github/workflows/grow.yml):
+Phileas adds companies to the registry without an AI agent. Every Tuesday, and when you start it by hand, the [workflow](../.github/workflows/phileas.yml):
 
 1. asks each source for its companies, the most prominent first where the source gives a size;
 2. chooses a batch for every source that has no open batch;
@@ -10,6 +10,8 @@
 The maintainer merges or closes each batch. Nothing else puts an entry on `main`.
 
 A workflow can open a pull request only if the setting "Allow GitHub Actions to create and approve pull requests" is on. While it is off, the run shows a link that opens the pull request with the text of the commit.
+
+It is named after Phileas Fogg, who went around the world in 80 days in Jules Verne's novel, and won his bet because he had crossed the date line.
 
 ## Sources
 
@@ -39,7 +41,7 @@ The model has seven companies, two sources and batches of three. In CI, Quint sa
 
 ```sh
 python -m pip install --require-hashes -r requirements.txt -r requirements-test.txt
-python -m unittest discover -s grow/tests -t .
-npx @informalsystems/quint@0.35.1 run grow/model/queue.qnt --main=grow --invariant=safe
-python -m grow plan --source latvia --count 5   # prints the choice and changes nothing
+python -m unittest discover -s phileas/tests -t .
+npx @informalsystems/quint@0.35.1 run phileas/model/queue.qnt --main=phileas --invariant=safe
+python -m phileas plan --source latvia --count 5   # prints the choice and changes nothing
 ```

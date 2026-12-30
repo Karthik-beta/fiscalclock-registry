@@ -1,14 +1,14 @@
 """Runs traces of model/queue.qnt against plan.py and compares every state.
 
-traces/ has a few. GROW_TRACES names a folder with more, which CI makes anew for each run."""
+traces/ has a few. PHILEAS_TRACES names a folder with more, which CI makes anew for each run."""
 
 import json
 import os
 import unittest
 from pathlib import Path
 
-from grow import plan
-from grow.plan import Candidate, State, Target
+from phileas import plan
+from phileas.plan import Candidate, State, Target
 
 HERE = Path(__file__).parent
 OFFERS = {"a": range(1, 6), "b": range(3, 8)}
@@ -36,7 +36,7 @@ def as_set(raw):
 
 
 class Registry:
-    """The effects around plan.py, in memory: what grow.yml and the maintainer do."""
+    """The effects around plan.py, in memory: what phileas.yml and the maintainer do."""
 
     def __init__(self):
         self.main, self.recorded, self.turn = set(), set(), 0
@@ -67,7 +67,7 @@ class Registry:
 
 class Replay(unittest.TestCase):
     def test_the_code_takes_every_step_of_the_model(self):
-        folders = [HERE / "traces", *map(Path, filter(None, [os.environ.get("GROW_TRACES")]))]
+        folders = [HERE / "traces", *map(Path, filter(None, [os.environ.get("PHILEAS_TRACES")]))]
         for folder in folders:
             paths = sorted(folder.glob("*.itf.json"))
             self.assertTrue(paths, f"no traces in {folder}")

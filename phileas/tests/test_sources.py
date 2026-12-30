@@ -7,8 +7,8 @@ import unittest
 from unittest import mock
 
 import pipeline
-from grow import sources
-from grow.plan import Candidate, State, Target
+from phileas import sources
+from phileas.plan import Candidate, State, Target
 
 ENDS = ("2021-12-31", "2022-12-31", "2023-12-31")
 

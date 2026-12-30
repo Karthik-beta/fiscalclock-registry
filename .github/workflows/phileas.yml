@@ -1,7 +1,7 @@
-# Makes batches of new entries without an AI agent (grow/README.md). It chooses for every
+# Makes batches of new entries without an AI agent (phileas/README.md). It chooses for every
 # source at once, then makes one branch for each source, side by side. Nothing reaches main
 # without the maintainer: a source with an open batch gets no new one.
-name: grow
+name: phileas
 
 on:
   schedule:
@@ -19,7 +19,7 @@ on:
 permissions: {}
 
 # Two runs at once would choose the same companies.
-concurrency: grow
+concurrency: phileas
 
 env:
   PYTHON: "3.13"
@@ -46,10 +46,10 @@ jobs:
         id: plan
         run: |
           git fetch -q origin '+refs/heads/batch/*:refs/remotes/origin/batch/*'
-          python -m grow plan --source "${SOURCE:-all}" --count "${COUNT:-0}" --turn "$GITHUB_RUN_NUMBER" > plan.json
+          python -m phileas plan --source "${SOURCE:-all}" --count "${COUNT:-0}" --turn "$GITHUB_RUN_NUMBER" > plan.json
           jq -c 'keys' plan.json | sed 's/^/sources=/' >> "$GITHUB_OUTPUT"
           jq -r 'to_entries[] | "- `\(.key)`: \(.value | length) companies chosen"' plan.json >> "$GITHUB_STEP_SUMMARY"
-          { echo; echo "## Coverage of main"; echo; python -m grow report; } >> "$GITHUB_STEP_SUMMARY"
+          { echo; echo "## Coverage of main"; echo; python -m phileas report; } >> "$GITHUB_STEP_SUMMARY"
         env:
           SOURCE: ${{ inputs.source }}
           COUNT: ${{ inputs.count }}
@@ -87,9 +87,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
       - name: Fetch and build
         run: |
-          python -m grow make "$SOURCE" --plan plan.json > ids
+          python -m phileas make "$SOURCE" --plan plan.json > ids
           python pipeline.py build
-          python -m grow message "$SOURCE" --plan plan.json > message
+          python -m phileas message "$SOURCE" --plan plan.json > message
           cat message >> "$GITHUB_STEP_SUMMARY"
         env:
           SOURCE: ${{ matrix.source }}

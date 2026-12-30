@@ -4,7 +4,7 @@ on:
   pull_request:
   push:
     branches: [main]
-  workflow_dispatch: # grow.yml starts it for a batch, because a push by a workflow starts nothing
+  workflow_dispatch: # phileas.yml starts it for a batch, because a push by a workflow starts nothing
 
 permissions:
   contents: read
