@@ -44,16 +44,23 @@ A lead that gives no entry leaves nothing in the registry, and the run's log say
 
 | Property | Check |
 | --- | --- |
-| No company is on `main`, in an open batch and in a running batch twice | [Quint model](model/queue.qnt); property tests |
-| An outage never becomes a rejection: the company is tried again | Quint model; fault tests |
-| A source has at most one open batch | Quint model; property tests |
-| Companies that a source never serves take at most half of a batch while there are new ones, and each gets its try | Quint model; property tests |
+| No company is on `main`, in an open batch and in a running batch twice | [Quint model](model/queue.qnt); [Lean proof](model/Queue.lean); property tests |
+| An outage never becomes a rejection: the company is tried again | Quint model; Lean proof; fault tests |
+| A source has at most one open batch | Quint model; Lean proof; property tests |
+| Companies that a source never serves take at most half of a batch while there are new ones | Quint model; property tests |
+| Each of them gets its try, also when other sources use some of the runs | Property tests of 300 turns: the order looks random, so there is no guarantee for a fixed number of runs |
 | A run that is killed can run again | Fault tests |
 | Two open batches never change the same file | Fault tests |
 | A wrong lead leaves nothing behind, and a report with mixed year ends gives no entry | Unit tests |
 | `plan.py` does what the model says | [Replay](tests/test_replay.py) of 2,000 new model traces in CI, state by state |
 
-The model has seven companies, two sources and batches of three. In CI, Quint samples a million random runs of it, and Apalache checks every run of up to six steps. Two broken versions of the model must fail, so that the properties are known to say something. None of this shows that a company's own report is right, that the Python is right where no test looks, or that longer runs or more companies behave the same.
+The model has seven companies, two sources and batches of three. In CI, Quint samples a million random runs of it, and Apalache checks every run of up to five steps. Two broken versions of the model must fail, so that the properties are known to say something.
+
+The Lean proof covers any number of companies, sources and steps. It takes these as given: that a plan keeps the promises in `Allowed`, that one run happens at a time, and that merging and closing do what the model says. The property tests check the promises on `plan.py`.
+
+Mutation testing makes one small mistake at a time in `plan.py` and `leads.py` and reports those that no test notices. CI fails above 10%.
+
+None of this shows that a company's own report is right, that the Python is right where no test looks, or that retries leave room in longer runs than the model had.
 
 ## Work on it
 

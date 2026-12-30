@@ -34,11 +34,16 @@ class Read(unittest.TestCase):
         good = [lead(), lead("Naspers", "ZA", "c")]
         self.assertEqual(leads.read(json.dumps(good)), good)
 
+    def test_the_limits_themselves_are_allowed(self):
+        self.assertEqual(len(leads.read(json.dumps([lead(f"Firm {i}") for i in range(50)]))), 50)
+        self.assertEqual(len(leads.read(json.dumps([lead("Firm", "KE", *"abcde")]))[0]["reports"]), 5)
+
     def test_everything_else_is_refused_with_its_number(self):
         def changed(**fields):
             return {**lead(), **fields}
 
         for bad in (changed(country="XX"), changed(country=["KE"]), changed(name="ΟΠΑΠ"), changed(name=None), changed(reports=[]), changed(reports="a"),
+                    {"country": "KE", "name": "Firm"}, lead("Firm", "KE", *"abcdef"), changed(reports=[{"title": "A", "url": "https://example.com/a", "year": 2023}]),
                     changed(extra=1), changed(year_end="31 December"), [], "x", None, changed(reports=[{"title": "", "url": "https://example.com/a"}]),
                     *(changed(reports=[{"title": "A", "url": url}]) for url in
                       ("http://example.com/a", "file:///etc/passwd", "https://localhost/a", "https://me@example.com/a", "https://[::1", 5))):
@@ -81,6 +86,17 @@ class YearQuotes(unittest.TestCase):
     def test_a_calendar_of_whole_weeks_is_refused(self):
         with self.assertRaisesRegex(pipeline.Reject, "mixed_years"):
             leads.year_quotes([years("July 26, 2025", "July 27, 2024", "July 29, 2023")], TODAY)
+
+    def test_no_other_day_gets_into_the_years(self):
+        for main, other in (("31 March", "31 December"), ("31 December", "31 March"), ("31 January", "28 February")):
+            with self.subTest(main=main, other=other):
+                own = [f"year ended {main} {y}" for y in (2024, 2023, 2022)]
+                found = leads.year_quotes([pages(*own * 10, *[f"year ended {other} {y}" for y in (2025, 2024, 2023)], f"year ending {main} 2025")], TODAY)
+                self.assertEqual(found, [own])
+
+    def test_five_years_are_enough_and_a_year_that_ends_today_counts(self):
+        found = leads.year_quotes([years(*(f"30 December {y}" for y in range(2026, 2018, -1)))], TODAY)
+        self.assertEqual(found, [[f"year ended 30 December {y}" for y in range(2026, 2021, -1)]])
 
     def test_the_end_of_february_is_one_day(self):
         found = leads.year_quotes([years("28 February 2025", "29 February 2024", "28 February 2023")], TODAY)
@@ -155,7 +171,16 @@ class Make(unittest.TestCase):
         brief = leads.ask(state, 7)
         self.assertIn("Find 7 companies", brief)
         self.assertIn("- KE kenya (has kakuzi)", brief)
+        self.assertIn("at most 5 from one country", brief)
         self.assertNotIn("- JP ", brief)
+        self.assertNotIn("- FR ", brief)
+        self.assertIn("- TZ tanzania\n", brief)
+        self.assertEqual(brief.count("kakuzi"), 1)
+        full = State(targets=tuple(Target(f"t{i}", "KE", "document", "") for i in range(5)), recorded=frozenset(f"t{i}" for i in range(5)))
+        self.assertNotIn("- KE ", leads.ask(full, 7))
+        one = leads.ask(full, 7, "KE")
+        self.assertIn("at most 50 from one country", one)
+        self.assertEqual([line for line in one.splitlines() if line.startswith("- ")], ["- KE kenya (has t0, t1, t2, t3, t4)"])
         self.assertEqual(leads.read(leads.FORM.replace("https://...", "https://example.com/a.pdf"))[0]["country"], "KE")
 
 

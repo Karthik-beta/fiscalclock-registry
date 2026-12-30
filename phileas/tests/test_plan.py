@@ -33,6 +33,9 @@ class Plan(unittest.TestCase):
         }.items():
             self.assertEqual(plan.slug(name), want)
 
+    def test_a_source_key_falls_back_to_the_id(self):
+        self.assertEqual([Target("a", "KE", "document", key).source_key for key in ("", "LEI")], [("document", "a"), ("document", "LEI")])
+
     @given(st.text())
     def test_a_slug_is_a_valid_id_or_empty_and_does_not_change_again(self, name):
         found = plan.slug(name)

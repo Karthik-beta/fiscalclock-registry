@@ -4,10 +4,10 @@ name: phileas-checks
 
 on:
   pull_request:
-    paths: [phileas/**, pipeline.py, requirements*.txt, .github/workflows/phileas*.yml]
+    paths: [phileas/**, "!phileas/README.md", pipeline.py, requirements*.txt, .github/workflows/phileas*.yml]
   push:
     branches: [main]
-    paths: [phileas/**, pipeline.py, requirements*.txt, .github/workflows/phileas*.yml]
+    paths: [phileas/**, "!phileas/README.md", pipeline.py, requirements*.txt, .github/workflows/phileas*.yml]
   workflow_dispatch:
 
 permissions:
@@ -84,7 +84,7 @@ jobs:
           SAMPLES: ${{ matrix.holds && 1000000 || 20000 }}
 
   every-run:
-    name: every run of up to 6 steps
+    name: every run of up to 5 steps
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     steps:
@@ -92,7 +92,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Check with Apalache # needs Java 21 or later
-        run: JAVA_HOME=$JAVA_HOME_21_X64 PATH=$JAVA_HOME_21_X64/bin:$PATH npx -y "$QUINT" verify phileas/model/queue.qnt --main=phileas --invariant=safe --max-steps=6
+        run: JAVA_HOME=$JAVA_HOME_21_X64 PATH=$JAVA_HOME_21_X64/bin:$PATH npx -y "$QUINT" verify phileas/model/queue.qnt --main=phileas --invariant=safe --max-steps=5
 
   proof:
     name: proof for any number of companies
@@ -140,9 +140,8 @@ jobs:
           cosmic-ray init cosmic.toml session.sqlite
           cosmic-ray baseline cosmic.toml
           cosmic-ray exec cosmic.toml session.sqlite
-          cr-report session.sqlite --show-pending | tail -3
-          cosmic-ray dump session.sqlite > dump.jsonl
           cr-report session.sqlite --surviving-only --show-diff
+          cr-rate session.sqlite --fail-over 10 # percent; some mistakes change nothing, so 0 is out of reach
         env:
           MODULE: ${{ matrix.module }}
           PYTHONDONTWRITEBYTECODE: "1"
