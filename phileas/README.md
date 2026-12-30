@@ -36,7 +36,7 @@ gh workflow run phileas.yml -f leads="$(cat leads.json)"
 
 Any agent that can search the web can answer the brief. The workflow calls no AI service and needs no key.
 
-The script opens each report, looks for the name, and takes the year ends from the report's sentences. At least 90% of the dates must fall on one day of the year. For a sample of 61 reports with known entries, that gave the right day for all 59 companies with a fixed date, and refused the 2 with a 52/53-week year. Those need a proposal with a quoted rule, as [AGENTS.md](../AGENTS.md#run-one-batch-from-company-reports) describes.
+The script opens each report, looks for the name, and takes the year ends from the report's sentences. At least 90% of the dates must fall on one day of the year. A year that a report only plans for is not used. For a sample of 61 reports with known entries, that gave the right day for all 59 companies with a fixed date, and refused the 2 with a 52/53-week year. Those need a proposal with a quoted rule, as [AGENTS.md](../AGENTS.md#run-one-batch-from-company-reports) describes.
 
 A lead that gives no entry leaves nothing in the registry, and the run's log says why, so that the agent can send a better link.
 

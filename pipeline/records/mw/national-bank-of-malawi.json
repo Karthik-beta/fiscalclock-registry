@@ -30,6 +30,11 @@
       "source": 0
     },
     {
+      "text": "year ended 31 December 2020",
+      "where": "pp. 122 and 123, PDF p. 62",
+      "source": 0
+    },
+    {
       "text": "year ended 31 December 2024",
       "where": "pp. 8 and 9, PDF p. 6",
       "source": 1
@@ -37,11 +42,6 @@
     {
       "text": "year ended 31 December 2023",
       "where": "pp. 10 and 11, PDF p. 7",
-      "source": 1
-    },
-    {
-      "text": "year ending 31 December 2025",
-      "where": "pp. 16 and 17, PDF p. 10",
       "source": 1
     }
   ]

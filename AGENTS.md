@@ -115,7 +115,7 @@ A row in `pipeline/targets/<country>.csv` is an id, an adapter and the adapter's
 | `edinet` | EDINET code | The EDINET code list, Japan |
 | `esef` | LEI | Annual reports in filings.xbrl.org |
 | `supersociedades` | NIT | Supersociedades open data, Colombia. Do not add targets yet: the maintainer has not decided whether its CC BY-SA 4.0 licence fits entries under CC0. |
-| `document` | LEI if known, or empty | A PDF named by a proposal |
+| `document` | LEI if known, the id, or empty | A PDF named by a proposal |
 
 ## Check a change to the scripts
 

@@ -64,6 +64,14 @@ class YearQuotes(unittest.TestCase):
         found = leads.year_quotes([years("31 December 2026", "31 December 2025", "31 December 2024")], TODAY)
         self.assertEqual(found, [["year ended 31 December 2025", "year ended 31 December 2024"]])
 
+    def test_a_forecast_is_not_a_reported_year(self):
+        past = [f"year ended 31 December {y}" for y in (2024, 2023, 2022)]
+        self.assertEqual(leads.year_quotes([pages("the budget for the year ending 31 December 2025", *past)], TODAY), [past])
+        ending = [text.replace("ended", "ending") for text in past]
+        self.assertEqual(leads.year_quotes([pages(past[0], *ending[1:])], TODAY), [[past[0], *ending[1:]]], "some reports say ending for a year that is over")
+        old, new = pages("year ending 31 December 2023", past[2]), pages(past[0], past[1])
+        self.assertEqual(leads.year_quotes([old, new], TODAY), [past[2:], past[:2]], "the plan of an older report is not used either")
+
     def test_a_subsidiary_with_another_year_is_ignored_but_a_mixture_is_refused(self):
         main = years("31 March 2026", "31 March 2025", "31 March 2024", times=6)
         self.assertEqual(sum(map(len, leads.year_quotes([main + years("31 December 2025", times=2)], TODAY))), 3)
