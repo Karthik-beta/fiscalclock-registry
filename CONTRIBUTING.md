@@ -20,7 +20,7 @@ The rules below are for an entry written by hand, one at a time. [Generated entr
 6. **Save it as `entries/<continent>/<country>/<id>.json`**, with `evidence` set to `rule_quoted`. [The Kroger entry](entries/north-america/united-states/kroger.json) is an example, and the [schema](schema/entry.schema.json) describes every field. Leave `independently_reviewed_by` as null.
 7. **Run `python validate.py`** ([README](README.md#check-the-entries)). The dates in the entry are its test, so there is no separate test file.
 
-If a check fails, look for the mistake in the definition or in your reading of the source. Never change a quote or a date to make it pass.
+If a check fails, look for the mistake in the definition or in your reading of the source. Never change a quote or a date to make it pass. A bot comments on your pull request with what the check rejected.
 
 If an organisation changes its calendar, extend its entry with `exceptions.history` and set `validity`; do not add a second entry unless the format cannot express the change.
 
