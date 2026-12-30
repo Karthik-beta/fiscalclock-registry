@@ -4,6 +4,8 @@
 name: grow
 
 on:
+  push:
+    branches: [ci/grow]
   workflow_dispatch:
     inputs:
       source:
@@ -17,12 +19,15 @@ on:
 permissions: {}
 
 # Two batches at once would choose the same companies.
-concurrency: grow-${{ inputs.source }}
 
 jobs:
   grow:
     runs-on: ubuntu-24.04
     timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        include: [{source: edinet, count: 50}, {source: esef, count: 100}]
     permissions:
       contents: write # the batch's branch
     steps:
@@ -44,8 +49,8 @@ jobs:
           if [ -n "$again" ]; then python pipeline.py fetch --refresh $again; fi
           python pipeline.py build
         env:
-          SOURCE: ${{ inputs.source }}
-          COUNT: ${{ inputs.count }}
+          SOURCE: ${{ matrix.source }}
+          COUNT: ${{ matrix.count }}
       - name: Every new entry passes, and its source says the same again
         run: |
           python validate.py | tail -1
@@ -62,5 +67,5 @@ jobs:
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qF message --cleanup=verbatim
           git push -q "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "$BRANCH"
         env:
-          BRANCH: batch/${{ inputs.source }}-${{ github.run_id }}
+          BRANCH: batch/${{ matrix.source }}-${{ github.run_id }}
           GH_TOKEN: ${{ github.token }}
