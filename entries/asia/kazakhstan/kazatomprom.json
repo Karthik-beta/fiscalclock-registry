@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "kazatomprom",
+  "name": "Kazatomprom",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Integrated annual report 2022",
+      "url": "https://www.kazatomprom.kz/storage/93/kazatomprom_iar_2022_eng.pdf",
+      "retrieved": "2026-12-30",
+      "sha256": "c719fbd81bac371a86d7ef44c85e0272733bfe5405e2f6153d54fbc38e712288",
+      "quotes": [
+        {
+          "text": "years ended 31 December 2022 and 2021",
+          "where": "pp. 88 and 89, PDF p. 46"
+        }
+      ]
+    },
+    {
+      "document": "Integrated annual report 2024",
+      "url": "https://www.kazatomprom.kz/storage/f6/eng_kap_ar2024_07_14.pdf",
+      "retrieved": "2026-12-30",
+      "sha256": "d1463543879424581268b51ae37d1d6d27f42e2732cdc4db4ca866792fc9351c",
+      "quotes": [
+        {
+          "text": "years ended 31 December 2024 and 2023",
+          "where": "PDF p. 47"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 1,
+      "where": "PDF p. 47"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 47"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "pp. 88 and 89, PDF p. 46"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 0,
+      "where": "pp. 88 and 89, PDF p. 46"
+    }
+  ],
+  "validity": {
+    "from": "2021-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

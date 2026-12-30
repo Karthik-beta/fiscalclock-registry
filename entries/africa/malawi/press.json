@@ -1,0 +1,122 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "press",
+  "name": "Press Corporation plc",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://presscorp.com/download/press-corporation-plc-annual-report-2022/?wpdmdl=621",
+      "retrieved": "2026-12-30",
+      "sha256": "4481be79a78fe9f3e1ecd4da3d7395fbdd45fc41ef45e17bc32e62dd4214a61e",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2022",
+          "where": "PDF p. 54"
+        },
+        {
+          "text": "year ended 31 December 2021",
+          "where": "PDF p. 55"
+        },
+        {
+          "text": "year ending 31 December 2023",
+          "where": "PDF p. 56"
+        }
+      ]
+    },
+    {
+      "document": "Integrated annual report 2024",
+      "url": "https://presscorp.com/download/pcl-2024-integrated-annual-report/?wpdmdl=636",
+      "retrieved": "2026-12-30",
+      "sha256": "a3f979182cf3f29694a0f5baee9f9551005506af27d8055b31269b5dda474981",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2024",
+          "where": "PDF p. 49"
+        },
+        {
+          "text": "year ending 31 December 2025",
+          "where": "PDF p. 52"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 1,
+      "where": "PDF p. 52"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 1,
+      "where": "PDF p. 49"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 56"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "PDF p. 54"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 0,
+      "where": "PDF p. 55"
+    }
+  ],
+  "validity": {
+    "from": "2021-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

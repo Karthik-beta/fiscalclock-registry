@@ -1,0 +1,48 @@
+{
+  "id": "national-bank-of-malawi",
+  "country": "MW",
+  "adapter": "document",
+  "key": "national-bank-of-malawi",
+  "name": "National Bank of Malawi plc",
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://natbank.co.mw/publications/annual-reports/309-annual-report-2022/file.pdf",
+      "retrieved": "2026-12-30",
+      "sha256": "29a6cbce95037d578a8619c53414294d369d2bd981875d7a1a12d5d97d82418f"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://natbank.co.mw/publications/annual-reports/510-annual-report-2024/file.pdf",
+      "retrieved": "2026-12-30",
+      "sha256": "060db291d7fb2c58c8c09aadc2980832681994160ac04db415f89be34e354924"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2022",
+      "where": "pp. 10 and 11, PDF p. 6",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2021",
+      "where": "pp. 10 and 11, PDF p. 6",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2024",
+      "where": "pp. 8 and 9, PDF p. 6",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "pp. 10 and 11, PDF p. 7",
+      "source": 1
+    },
+    {
+      "text": "year ending 31 December 2025",
+      "where": "pp. 16 and 17, PDF p. 10",
+      "source": 1
+    }
+  ]
+}

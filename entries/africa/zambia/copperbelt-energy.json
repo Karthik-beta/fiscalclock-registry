@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "copperbelt-energy",
+  "name": "Copperbelt Energy Corporation PLC",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://www.luse.co.zm/wp-content/uploads/2024/02/CEC-2022-annual-report.pdf",
+      "retrieved": "2026-12-30",
+      "sha256": "41a6660d0afcab63319d90a13d56733141f6577ab503bca85deaba075ce9a3a6",
+      "quotes": [
+        {
+          "text": "year ended 31st December 2022",
+          "where": "PDF p. 1"
+        },
+        {
+          "text": "Year ended 31 December 2021",
+          "where": "PDF p. 87"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://luse.co.zm/wp-content/uploads/2024/05/CEC-2023-Annual-Report.pdf",
+      "retrieved": "2026-12-30",
+      "sha256": "a322de34ccb79d7ef9922f337f723037167bba413e3f8672710f02eda079aa27",
+      "quotes": [
+        {
+          "text": "year ended 31st December 2023",
+          "where": "PDF p. 8"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 8"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "PDF p. 1"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 0,
+      "where": "PDF p. 87"
+    }
+  ],
+  "validity": {
+    "from": "2021-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}
