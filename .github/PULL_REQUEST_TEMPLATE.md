@@ -18,5 +18,5 @@ Closes #
 
 ## Checklist for a generated batch
 
-- [ ] A person read every entry that the `validate` run drew, and compared each quote and date with its source.
+- [ ] `python pipeline.py recheck` printed `same` for every entry in the batch.
 - [ ] Every rejected company is listed with its reason.

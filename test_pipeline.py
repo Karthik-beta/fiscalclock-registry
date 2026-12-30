@@ -166,12 +166,12 @@ class Batches(unittest.TestCase):
         self.assertEqual(p.differences(old, replaced), ["file changed, recorded text unchanged: https://example.com/r.pdf"])
         self.assertEqual(p.differences(old, {"error": "http_404"}), ["cannot fetch: http_404"])
 
-    def test_sample_depends_on_the_whole_batch(self):
-        batch = {f"company-{i}": f"entry {i}" for i in range(20)}
-        chosen = p.sample(batch)
-        self.assertEqual(len(chosen), 5)
-        self.assertEqual(chosen, p.sample(dict(reversed(batch.items()))))
-        self.assertNotEqual(chosen, p.sample({**batch, "company-0": "entry 0, changed"}))
+    def test_sample_depends_on_every_entry(self):
+        entries = {f"company-{i}": f"entry {i}" for i in range(200)}
+        chosen = p.sample(entries)
+        self.assertEqual(len(chosen), 59)
+        self.assertEqual(chosen, p.sample(dict(reversed(entries.items()))))
+        self.assertNotEqual(chosen, p.sample({**entries, "company-0": "entry 0, changed"}))
         self.assertEqual(sorted(p.sample({"b": "1", "a": "2"})), ["a", "b"])
 
     def test_every_target_is_in_one_weekly_slice(self):

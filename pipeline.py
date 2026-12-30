@@ -9,7 +9,7 @@
     python pipeline.py status                    every target and why it has no entry
     python pipeline.py recheck ID ...            compare the sources today with the records
     python pipeline.py recheck --slice N         the same for one of 13 parts of the entries
-    python pipeline.py sample BASE               the entries changed since a commit that a person must read
+    python pipeline.py sample                    the entries that a person reads for the quarterly sample
 
 A record holds only text copied from a source. The build step alone reads dates and rules out
 of that text, so the same records always give the same entries. Quoted PDFs need pdftotext.
@@ -44,7 +44,7 @@ CACHE = ROOT / ".cache"
 AGENT = "fiscalclock-registry-pipeline/0"
 DELAY = 3  # seconds between two requests to one host
 SLICES = 13  # one a week, so each entry is rechecked once a quarter
-SAMPLE = 5  # entries of a batch that a person reads
+SAMPLE = 59  # no error in 59 random entries: 95% confidence that under 5% are wrong (0.95**59 < 0.05)
 DAY = timedelta(days=1)
 MONTHS = [m.lower() for m in calendar.month_name[1:]]
 WEEKDAYS = [d.lower() for d in calendar.day_name]
@@ -636,25 +636,20 @@ def slice_of(target_id):
     return int(hashlib.sha256(target_id.encode()).hexdigest(), 16) % SLICES
 
 
-def sample(batch):
-    """The ids that a person reads, from {id: entry text}. Any change to the batch draws again,
+def sample(entries):
+    """The ids that a person reads, from {id: entry text}. Any change to an entry draws again,
     so the ids cannot be known before the entries are final."""
-    seed = "".join(batch[i] for i in sorted(batch))
-    return sorted(batch, key=lambda i: hashlib.sha256((seed + i).encode()).hexdigest())[:SAMPLE]
+    seed = "".join(entries[i] for i in sorted(entries))
+    return sorted(entries, key=lambda i: hashlib.sha256((seed + i).encode()).hexdigest())[:SAMPLE]
 
 
-def print_sample(base):
+def print_sample():
     """A Markdown checklist of the sampled entries, with everything to compare."""
-    run = subprocess.run(
-        ["git", "diff", "--name-only", "--no-renames", "--diff-filter=AM", base, "HEAD", "--", "entries"],
-        cwd=ROOT, capture_output=True, check=True, text=True, encoding="utf-8",
-    )
-    changed = {ROOT / line for line in run.stdout.splitlines()}
-    generated = {t["id"]: entry_path(t) for t in load_targets()}
-    batch = {i: path.read_text(encoding="utf-8") for i, path in generated.items() if path in changed}
-    chosen = sample(batch)
-    print(f"## Read these {len(chosen)} of {len(batch)} generated entries\n" if batch else "No generated entry changed.")
-    for entry in (json.loads(batch[i]) for i in chosen):
+    paths = {t["id"]: entry_path(t) for t in load_targets()}
+    generated = {i: path.read_text(encoding="utf-8") for i, path in paths.items() if path.exists()}
+    chosen = sample(generated)
+    print(f"## Read these {len(chosen)} of {len(generated)} generated entries\n")
+    for entry in (json.loads(generated[i]) for i in chosen):
         print(f"### {entry['name']} (`{entry['id']}`, {entry['evidence']})\n")
         for number, found in enumerate(entry["sources"]):
             url = found["url"]
@@ -687,7 +682,7 @@ def main():
     sub = commands.add_parser("recheck")
     sub.add_argument("ids", nargs="*")
     sub.add_argument("--slice", type=int, choices=range(SLICES))
-    commands.add_parser("sample").add_argument("base")
+    commands.add_parser("sample")
     commands.add_parser("quotes").add_argument("url")
     args = parser.parse_args()
 
@@ -705,7 +700,7 @@ def main():
     done = {t["id"] for t in targets if record_path(t).exists()}
 
     if args.command == "sample":
-        print_sample(args.base)
+        print_sample()
         return 0
     if args.command == "select":
         pool = [t for t in targets if args.country in (None, t["country"])]

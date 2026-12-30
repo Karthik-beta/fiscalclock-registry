@@ -72,7 +72,7 @@ git diff --cached --stat
 git commit -m "feat: add the first batch of Kenyan companies"
 ```
 
-`recheck` must print `same` for each id. The pull request gives the number of entries by evidence level, and every rejection with its reason. Its `validate` run draws the entries that a person must read; ask the maintainer to read them, and never tick that box yourself.
+`recheck` must print `same` for each id. The pull request gives the number of entries by evidence level, and every rejection with its reason. Nobody reads the entries of one batch: a person reads the quarterly sample that [CONTRIBUTING.md](CONTRIBUTING.md#generated-entries) describes. Never report that sample as read yourself.
 
 ## Update entries
 
