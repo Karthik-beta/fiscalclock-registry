@@ -238,6 +238,7 @@ PARSERS = {  # adapter: (rule reader, year reader)
     "document": (parse_rule, parse_quoted_year),
     "edinet": (parse_register_day, None),
     "esef": (None, parse_xbrl_period),
+    "latvia": (None, lambda text: [(*(date.fromisoformat(part[:10]) for part in text.split("/")), None)]),
     "supersociedades": (None, lambda text: [(None, date.fromisoformat(text[:10]), None)]),
 }
 NO_WEEKS = "No source describes weeks; the format requires the block."
@@ -554,9 +555,32 @@ def fetch_document(_, path):
     return record
 
 
+LATVIA = {"reports": "27fcc5ec-c63b-4bfd-bb08-01f073a52d04", "register": "25e80bf3-f107-4ab4-89ef-251b5b9374e9"}
+
+
+def latvian_url(table, filters, **rest):
+    query = {"resource_id": LATVIA[table], "filters": json.dumps(filters, separators=(",", ":")), **rest}
+    return f"https://data.gov.lv/dati/api/3/action/datastore_search?{urllib.parse.urlencode(query)}"
+
+
+def fetch_latvia(key, _):
+    """The dates of a company's annual reports. No hash is recorded, because the answer has more than these rows."""
+    register, reports = (
+        (url, json.loads(get(url))["result"]["records"]) for url in
+        (latvian_url("register", {"regcode": key}), latvian_url("reports", {"legal_entity_registration_number": key}, sort="year desc")))
+    if not register[1]:
+        raise Reject(f"not_in_source: {key}")
+    dates = dict.fromkeys(f"{r['year_started_on']}/{r['year_ended_on']}" for r in reports[1] if r["year_started_on"] and r["year_ended_on"])
+    return {
+        "name": register[1][0]["name"],
+        "sources": [source("Annual report data, Enterprise Register of Latvia (CC0 1.0); the name is from its register of enterprises", reports[0])],
+        "years": [{"text": text, "where": "year_started_on and year_ended_on of one report", "source": 0} for text in list(dates)[:5]],
+    }
+
+
 FETCHERS = {
     "document": fetch_document, "edinet": fetch_edinet,
-    "esef": fetch_esef, "supersociedades": fetch_supersociedades,
+    "esef": fetch_esef, "latvia": fetch_latvia, "supersociedades": fetch_supersociedades,
 }
 shared = {}
 
@@ -591,7 +615,7 @@ def write(path, text):
 
 def load_targets():
     targets = []
-    for path in sorted((DATA / "targets").glob("*.csv")):
+    for path in sorted((DATA / "targets").rglob("*.csv")):
         with path.open(encoding="utf-8", newline="") as f:
             targets += [{**row, "country": path.stem.upper()} for row in csv.DictReader(f)]
     if repeated := [i for i, n in Counter(t["id"] for t in targets).items() if n > 1]:

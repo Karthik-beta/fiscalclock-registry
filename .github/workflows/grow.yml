@@ -1,72 +1,115 @@
-# Makes one batch of new entries without an AI agent: chooses the companies (discover.py),
-# reads their sources, builds, checks, and pushes a branch. AGENTS.md says how to open its
-# pull request, which needs a person's approval like every other.
+# Makes batches of new entries without an AI agent (grow/README.md). It chooses for every
+# source at once, then makes one branch for each source, side by side. Nothing reaches main
+# without the maintainer: a source with an open batch gets no new one.
 name: grow
 
 on:
+  schedule:
+    - cron: "17 3 * * 2"
   workflow_dispatch:
     inputs:
       source:
         type: choice
-        options: [edinet, esef]
-        required: true
+        options: [all, edinet, esef, latvia]
+        default: all
       count:
-        description: "At most 50 from edinet, 100 from esef"
-        required: true
+        description: "Companies in a batch; empty means the source's limit"
+        default: ""
 
 permissions: {}
 
-# Two batches at once would choose the same companies.
-concurrency: grow-${{ inputs.source }}
+# Two runs at once would choose the same companies.
+concurrency: grow
+
+env:
+  PYTHON: "3.13"
 
 jobs:
-  grow:
+  plan:
     runs-on: ubuntu-24.04
-    timeout-minutes: 180
+    timeout-minutes: 90
     permissions:
-      contents: write # the batch's branch
+      contents: read
+      pull-requests: read # which batches were closed
+    outputs:
+      sources: ${{ steps.plan.outputs.sources }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
-          python-version: "3.13"
+          python-version: ${{ env.PYTHON }}
       - name: Install the pinned fiscalclock
         run: python -m pip install --require-hashes -r requirements.txt
-      - name: Choose, fetch and build
+      - name: Choose the companies
+        id: plan
         run: |
-          python discover.py pick "$SOURCE" "$COUNT" > ids
-          test -s ids
-          python pipeline.py fetch $(cat ids) | tee fetched
-          # A source that was down gets one more try. A company that it still did not
-          # serve is not rejected: without a record it waits for the next batch.
-          down='^failed .*(network|http_429|http_5)'
-          again=$(grep -E "$down" fetched | awk '{print $2}' || true)
-          if [ -n "$again" ]; then
-            sleep 300
-            python pipeline.py fetch --refresh $again | tee fetched
-            for id in $(grep -E "$down" fetched | awk '{print $2}'); do rm pipeline/records/*/"$id".json; done
-          fi
-          python pipeline.py build
+          git fetch -q origin '+refs/heads/batch/*:refs/remotes/origin/batch/*'
+          python -m grow plan --source "${SOURCE:-all}" --count "${COUNT:-0}" --turn "$GITHUB_RUN_NUMBER" > plan.json
+          jq -c 'keys' plan.json | sed 's/^/sources=/' >> "$GITHUB_OUTPUT"
+          jq -r 'to_entries[] | "- `\(.key)`: \(.value | length) companies chosen"' plan.json >> "$GITHUB_STEP_SUMMARY"
+          { echo; echo "## Coverage of main"; echo; python -m grow report; } >> "$GITHUB_STEP_SUMMARY"
         env:
           SOURCE: ${{ inputs.source }}
           COUNT: ${{ inputs.count }}
-      - name: Every new entry passes, and its source says the same again
+          GH_TOKEN: ${{ github.token }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: plan
+          path: plan.json
+
+  make:
+    needs: plan
+    if: needs.plan.outputs.sources != '[]'
+    strategy:
+      fail-fast: false
+      matrix:
+        source: ${{ fromJSON(needs.plan.outputs.sources) }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    permissions:
+      actions: write # start validate for the branch
+      contents: write # the batch's branch
+      pull-requests: write # its pull request, if the repository's settings allow it
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ env.PYTHON }}
+      - name: Install the pinned fiscalclock
+        run: python -m pip install --require-hashes -r requirements.txt
+      - name: Get the plan
+        run: gh run download "$GITHUB_RUN_ID" --repo "$GITHUB_REPOSITORY" --name plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Fetch and build
+        run: |
+          python -m grow make "$SOURCE" --plan plan.json > ids
+          python pipeline.py build
+          python -m grow message "$SOURCE" --plan plan.json > message
+          cat message >> "$GITHUB_STEP_SUMMARY"
+        env:
+          SOURCE: ${{ matrix.source }}
+      - name: Every entry passes, and its source says the same again
         run: |
           python validate.py | tail -1
           python pipeline.py build --check
           python pipeline.py status | awk '$3 == "entry" {print $2}' | sort > entries.txt
-          python pipeline.py recheck $(tr ' ' '\n' < ids | sort | comm -12 - entries.txt)
-      - name: Push the branch
+          tr ' ' '\n' < ids | sort | comm -12 - entries.txt > made.txt
+          if [ -s made.txt ]; then python pipeline.py recheck $(cat made.txt); fi # none if every company was rejected
+      - name: Push the branch and ask for a review
         run: |
-          python discover.py describe $(cat ids) > message
-          cat message >> "$GITHUB_STEP_SUMMARY"
-          git fetch -q --depth=1 origin main
-          git switch -qc "$BRANCH" FETCH_HEAD
+          git switch -qc "$BRANCH"
           git add pipeline/targets pipeline/records entries
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qF message --cleanup=verbatim
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -q --cleanup=verbatim -F message
           git push -q "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "$BRANCH"
+          gh workflow run validate.yml --ref "$BRANCH"
+          tail -n +3 message > body
+          gh pr create --base main --head "$BRANCH" --title "$(head -1 message)" --body-file body ||
+            echo "::notice title=Open the pull request::$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/main...$BRANCH?expand=1"
         env:
-          BRANCH: batch/${{ inputs.source }}-${{ github.run_id }}
+          BRANCH: batch/${{ matrix.source }}-${{ github.run_id }}
           GH_TOKEN: ${{ github.token }}
