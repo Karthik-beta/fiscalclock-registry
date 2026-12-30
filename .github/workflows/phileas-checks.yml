@@ -1,0 +1,95 @@
+# Checks the program behind phileas.yml (phileas/README.md lists what each check shows). It runs
+# only when the program changes, so a batch of entries does not wait for it.
+name: phileas-checks
+
+on:
+  pull_request:
+    paths: [phileas/**, pipeline.py, requirements*.txt, .github/workflows/phileas*.yml]
+  push:
+    branches: [main]
+    paths: [phileas/**, pipeline.py, requirements*.txt, .github/workflows/phileas*.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  QUINT: "@informalsystems/quint@0.35.1"
+  EVALUATOR: v0.8.0 # the version that this quint asks for
+  EVALUATOR_SHA256: 774020b648a887f511d040fd564a8223c62a996b80f8dc50ea24d8630235be51
+
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - run: python -m pip install --require-hashes -r requirements.txt -r requirements-test.txt
+      # quint would ask GitHub's API without a token, which fails when the runner's address is over its limit.
+      - name: Install quint's evaluator
+        run: |
+          curl -fsSL --retry 3 -o evaluator.tar.gz "https://github.com/quint-co/quint/releases/download/evaluator/$EVALUATOR/quint_evaluator-x86_64-unknown-linux-gnu.tar.gz"
+          echo "$EVALUATOR_SHA256  evaluator.tar.gz" | sha256sum --check
+          mkdir -p "$HOME/.quint/rust-evaluator-$EVALUATOR"
+          tar -xzf evaluator.tar.gz -C "$HOME/.quint/rust-evaluator-$EVALUATOR"
+      - name: Make new traces of the model
+        run: |
+          mkdir traces
+          cd phileas/model
+          npx -y "$QUINT" run queue.qnt --main=phileas --seed="$GITHUB_RUN_ID" --max-samples=2000 --n-traces=2000 --max-steps=40 --out-itf='../../traces/{seq}.itf.json' > /dev/null
+      - name: Unit, property, fault and replay tests
+        run: python -m unittest discover -s phileas/tests -t .
+        env:
+          PHILEAS_TRACES: traces
+
+  model:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {main: phileas, invariant: safe, holds: true}
+          # Broken on purpose. If one of them passes, the property above says nothing.
+          - {main: planned_apart, invariant: safe, holds: false}
+          - {main: outage_recorded, invariant: safe, holds: false}
+          # Reachable states. If one of them "holds", the model never gets that far.
+          - {main: phileas, invariant: neverAllRecorded, holds: false}
+          - {main: phileas, invariant: neverRetried, holds: false}
+    name: model (${{ matrix.main }}, ${{ matrix.invariant }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # quint would ask GitHub's API without a token, which fails when the runner's address is over its limit.
+      - name: Install quint's evaluator
+        run: |
+          curl -fsSL --retry 3 -o evaluator.tar.gz "https://github.com/quint-co/quint/releases/download/evaluator/$EVALUATOR/quint_evaluator-x86_64-unknown-linux-gnu.tar.gz"
+          echo "$EVALUATOR_SHA256  evaluator.tar.gz" | sha256sum --check
+          mkdir -p "$HOME/.quint/rust-evaluator-$EVALUATOR"
+          tar -xzf evaluator.tar.gz -C "$HOME/.quint/rust-evaluator-$EVALUATOR"
+      - name: Search the model's runs
+        run: |
+          npx -y "$QUINT" run phileas/model/queue.qnt --main="$MAIN" --invariant="$INVARIANT" --max-samples="$SAMPLES" --max-steps=40 | tee found || true
+          if [ "$HOLDS" = true ]; then grep -q '\[ok\]' found; else grep -q '\[violation\]' found; fi
+        env:
+          MAIN: ${{ matrix.main }}
+          INVARIANT: ${{ matrix.invariant }}
+          HOLDS: ${{ matrix.holds }}
+          SAMPLES: ${{ matrix.holds && 1000000 || 20000 }}
+
+  every-run:
+    name: every run of up to 6 steps
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check with Apalache # needs Java 21 or later
+        run: JAVA_HOME=$JAVA_HOME_21_X64 PATH=$JAVA_HOME_21_X64/bin:$PATH npx -y "$QUINT" verify phileas/model/queue.qnt --main=phileas --invariant=safe --max-steps=6

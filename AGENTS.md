@@ -25,20 +25,28 @@ python -m venv .venv
 
 On Windows the interpreter is `.venv/Scripts/python`.
 
-## Add Japanese and European companies without an agent
+## Batches that need no agent
 
-The `grow` workflow chooses, fetches, builds and checks a batch, then pushes a branch. Do not choose or fetch these companies yourself. Merge one batch before you start the next from the same source.
-
-```sh
-gh workflow run grow.yml -f source=edinet -f count=50   # Japan, the largest share capital first
-gh workflow run grow.yml -f source=esef -f count=100    # Europe, the countries with the fewest entries first
-```
-
-When the run has finished, open the pull request with the text it wrote:
+The [`phileas`](phileas/README.md) workflow makes a batch from each source that lists companies, every week. Do not choose or fetch these companies yourself. To start it by hand:
 
 ```sh
-git fetch origin && git switch batch/esef-<run id> && gh pr create --fill
+gh workflow run phileas.yml                             # every source that has no open batch
+gh workflow run phileas.yml -f source=latvia -f count=20
 ```
+
+While a batch is open, its source gets no new one. If you close a batch without merging it, its companies are free again, and a later run can choose them.
+
+## Find companies for Phileas
+
+This is the cheapest way to add companies from a country without an official source. You find names and links, and the workflow reads the dates. You need no PDF reader and no branch.
+
+```sh
+.venv/bin/python -m phileas ask --count 20 > brief.txt   # or --country KE
+```
+
+Do what the brief says, and write the answer to `leads.json`. With the maintainer's approval, send it with the command at the end of the brief. Read the reasons for left-out companies with `gh run view <run id> --log | grep "left out"`, correct those leads and send them again after the open batch is merged.
+
+Use the next section only for a company with a 52/53-week year or another rule that has to be quoted.
 
 ## Run one batch from company reports
 

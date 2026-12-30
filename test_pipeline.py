@@ -3,6 +3,8 @@
 """Tests of pipeline.py's logic. No network: python -m unittest test_pipeline"""
 
 import json
+import http.client
+import subprocess
 import unittest
 from unittest import mock
 from datetime import date
@@ -188,6 +190,22 @@ class Batches(unittest.TestCase):
         self.assertEqual(p.verdict(old, moved), "THE CALENDAR CHANGES")
         broken = record("supersociedades", ["2021-12-31", "2022-12-31", "2023-12-31", "2024-06-30"])
         self.assertIn("NO ENTRY ANY MORE: needs_rule", p.verdict(old, broken))
+
+
+class Broken(unittest.TestCase):
+    """A source can break in ways that are not an OSError. Each must be a rejection, or it ends the whole batch."""
+
+    def test_a_download_that_stops_halfway_is_tried_again_and_then_rejected(self):
+        answer = mock.MagicMock()
+        answer.__enter__.return_value.read.side_effect = [http.client.IncompleteRead(b"a", 9), b"all of it"] + [http.client.IncompleteRead(b"a", 9)] * 4
+        with mock.patch("urllib.request.urlopen", return_value=answer), mock.patch("time.sleep"):
+            self.assertEqual(p.get("https://example.com/a"), b"all of it")
+            with self.assertRaisesRegex(p.Reject, "^network: "):
+                p.get("https://example.com/a")
+
+    def test_a_pdf_that_pdftotext_cannot_read_is_rejected(self):
+        with mock.patch("subprocess.run", side_effect=subprocess.CalledProcessError(1, "pdftotext")), self.assertRaisesRegex(p.Reject, "^unreadable_pdf"):
+            p.pdf_pages("x.pdf")
 
 
 if __name__ == "__main__":

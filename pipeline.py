@@ -18,7 +18,9 @@ of that text, so the same records always give the same entries. Quoted PDFs need
 import argparse
 import calendar
 import csv
+import functools
 import hashlib
+import http.client
 import io
 import json
 import re
@@ -238,6 +240,7 @@ PARSERS = {  # adapter: (rule reader, year reader)
     "document": (parse_rule, parse_quoted_year),
     "edinet": (parse_register_day, None),
     "esef": (None, parse_xbrl_period),
+    "latvia": (None, lambda text: [(*(date.fromisoformat(part[:10]) for part in text.split("/")), None)]),
     "supersociedades": (None, lambda text: [(None, date.fromisoformat(text[:10]), None)]),
 }
 NO_WEEKS = "No source describes weeks; the format requires the block."
@@ -351,7 +354,7 @@ def get(url):
             if e.code != 429 and e.code < 500:
                 raise Reject(f"http_{e.code}: {url}") from None
             problem = f"http_{e.code}"
-        except OSError as e:
+        except (OSError, http.client.HTTPException) as e:
             problem = f"network: {e}"
         finally:
             last_request[host] = time.monotonic()
@@ -483,7 +486,10 @@ def pdf_pages(path):
     """(place, text) of each page: reading order and layout order, with whitespace collapsed."""
     pages, places = [], []
     for mode in (["-layout"], []):
-        run = subprocess.run(["pdftotext", *mode, "-enc", "UTF-8", str(path), "-"], capture_output=True, check=True)
+        try:
+            run = subprocess.run(["pdftotext", *mode, "-enc", "UTF-8", str(path), "-"], capture_output=True, check=True)
+        except subprocess.CalledProcessError as e:
+            raise Reject(f"unreadable_pdf: pdftotext exit {e.returncode}") from None
         for i, text in enumerate(run.stdout.decode("utf-8", "replace").split("\f")):
             pages += [""] * (i + 1 - len(pages))
             pages[i] += squash(text) + "\n"
@@ -499,36 +505,51 @@ def find_quote(pages, quote):
     raise Reject(f"quote_not_found: {quote!r}")
 
 
-def print_quotes(url):
-    """What an agent can copy into a proposal: only text that the build step can read."""
+@functools.lru_cache(maxsize=8)  # Phileas opens a report to find quotes and again to check them
+def open_pdf(url):
+    """(pages, sha256) of a report."""
     if not allowed(url):
         raise Reject(f"robots: {url}")
     data, digest = saved(url)
     if not data.startswith(b"%PDF"):
         raise Reject(f"not_a_pdf: {url}")
-    pages = pdf_pages(CACHE / digest)
+    return pdf_pages(CACHE / digest), digest
+
+
+READABLE = {
+    "rule": (parse_rule, rf"[^.;:\n]{{0,80}}(?:\blast {WEEKDAY} (?:in|of) {MONTH}|{WEEKDAY} (?:that is )?(?:nearest|closest)|\byear from \w+ \w+ to|\byear (?:ends|ending) (?:on )?(?:\d+ {MONTH}|{MONTH} \d+))[^.;:\n]{{0,60}}"),
+    "years": (parse_quoted_year, rf"(?:5[23][- ]weeks? (?:period )?|\byears? )(?:ended|ending) (?:on )?(?:\d{{1,2}}(?:st|nd|rd|th)? {MONTH}|{MONTH} \d{{1,2}}),? \d{{4}}(?:,? (?:and )?\d{{4}}\b)*|\byear from [\w, ]{{5,20}} to [\w, ]{{5,20}}\d{{4}}"),
+}
+
+
+def readable(pages, kind):
+    """(what it says, quote, place) of every text in a report that the build step can read."""
+    read, pattern = READABLE[kind]
+    for place, text in pages:
+        for m in re.finditer(pattern, text, re.I):
+            # whole words only: the pattern can start or stop inside one
+            quote = text[m.start():m.end()]
+            if m.start() and re.match(r"\w\w", text[m.start() - 1:m.start() + 1]):
+                quote = quote.partition(" ")[2]
+            if re.match(r"\w\w", text[m.end() - 1:m.end() + 1]):
+                quote = quote.rpartition(" ")[0]
+            quote = quote.strip()
+            try:
+                yield read(quote), quote, place
+            except (Reject, ValueError):  # ValueError: a misprint such as 31 June
+                continue
+
+
+def print_quotes(url):
+    """What an agent can copy into a proposal."""
+    pages, _ = open_pdf(url)
     print(f"{len(pages)} pages; the first two start:")
     for _, text in pages[:2]:
         print(f"     {text[:200]!r}")
-    patterns = {
-        "rule": (parse_rule, rf"[^.;:\n]{{0,80}}(?:\blast {WEEKDAY} (?:in|of) {MONTH}|{WEEKDAY} (?:that is )?(?:nearest|closest)|\byear from \w+ \w+ to|\byear (?:ends|ending) (?:on )?(?:\d+ {MONTH}|{MONTH} \d+))[^.;:\n]{{0,60}}"),
-        "years": (parse_quoted_year, rf"(?:5[23][- ]weeks? (?:period )?|\byears? )(?:ended|ending) (?:on )?(?:\d{{1,2}}(?:st|nd|rd|th)? {MONTH}|{MONTH} \d{{1,2}}),? \d{{4}}(?:,? (?:and )?\d{{4}}\b)*|\byear from [\w, ]{{5,20}} to [\w, ]{{5,20}}\d{{4}}"),
-    }
-    for kind, (read, pattern) in patterns.items():
+    for kind in READABLE:
         seen = {}
-        for place, text in pages:
-            for m in re.finditer(pattern, text, re.I):
-                # whole words only: the pattern can start or stop inside one
-                quote = text[m.start():m.end()]
-                if m.start() and re.match(r"\w\w", text[m.start() - 1:m.start() + 1]):
-                    quote = quote.partition(" ")[2]
-                if re.match(r"\w\w", text[m.end() - 1:m.end() + 1]):
-                    quote = quote.rpartition(" ")[0]
-                quote = quote.strip()
-                try:
-                    seen.setdefault(str(read(quote)), f"{kind}: {quote!r} ({place})")
-                except Reject:
-                    continue
+        for found, quote, place in readable(pages, kind):
+            seen.setdefault(str(found), f"{kind}: {quote!r} ({place})")
         print("\n".join(list(seen.values())[:6]) or f"{kind}: none found")
 
 
@@ -539,24 +560,41 @@ def fetch_document(_, path):
     proposal = validate.load(path)
     record = {"name": proposal["name"], "sources": [], "years": []}
     for number, item in enumerate(proposal["documents"]):
-        url = item["url"]
-        if not allowed(url):
-            raise Reject(f"robots: {url}")
-        data, digest = saved(url)
-        if not data.startswith(b"%PDF"):
-            raise Reject(f"not_a_pdf: {url}")
-        pages = pdf_pages(CACHE / digest)
+        pages, digest = open_pdf(item["url"])
         find_quote(pages, proposal["name"])
         if "rule" in item:
             record["rule"] = {**find_quote(pages, item["rule"]), "source": number}
         record["years"] += [{**find_quote(pages, q), "source": number} for q in item["years"]]
-        record["sources"].append(source(item["document"], url, digest))
+        record["sources"].append(source(item["document"], item["url"], digest))
     return record
+
+
+LATVIA = {"reports": "27fcc5ec-c63b-4bfd-bb08-01f073a52d04", "register": "25e80bf3-f107-4ab4-89ef-251b5b9374e9"}
+
+
+def latvian_url(table, filters, **rest):
+    query = {"resource_id": LATVIA[table], "filters": json.dumps(filters, separators=(",", ":")), **rest}
+    return f"https://data.gov.lv/dati/api/3/action/datastore_search?{urllib.parse.urlencode(query)}"
+
+
+def fetch_latvia(key, _):
+    """The dates of a company's annual reports. No hash is recorded, because the answer has more than these rows."""
+    register, reports = (
+        (url, json.loads(get(url))["result"]["records"]) for url in
+        (latvian_url("register", {"regcode": key}), latvian_url("reports", {"legal_entity_registration_number": key}, sort="year desc")))
+    if not register[1]:
+        raise Reject(f"not_in_source: {key}")
+    dates = dict.fromkeys(f"{r['year_started_on']}/{r['year_ended_on']}" for r in reports[1] if r["year_started_on"] and r["year_ended_on"])
+    return {
+        "name": register[1][0]["name"],
+        "sources": [source("Annual report data, Enterprise Register of Latvia (CC0 1.0); the name is from its register of enterprises", reports[0])],
+        "years": [{"text": text, "where": "year_started_on and year_ended_on of one report", "source": 0} for text in list(dates)[:5]],
+    }
 
 
 FETCHERS = {
     "document": fetch_document, "edinet": fetch_edinet,
-    "esef": fetch_esef, "supersociedades": fetch_supersociedades,
+    "esef": fetch_esef, "latvia": fetch_latvia, "supersociedades": fetch_supersociedades,
 }
 shared = {}
 
@@ -591,7 +629,7 @@ def write(path, text):
 
 def load_targets():
     targets = []
-    for path in sorted((DATA / "targets").glob("*.csv")):
+    for path in sorted((DATA / "targets").rglob("*.csv")):
         with path.open(encoding="utf-8", newline="") as f:
             targets += [{**row, "country": path.stem.upper()} for row in csv.DictReader(f)]
     if repeated := [i for i, n in Counter(t["id"] for t in targets).items() if n > 1]:

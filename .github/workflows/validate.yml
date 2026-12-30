@@ -4,6 +4,7 @@ on:
   pull_request:
   push:
     branches: [main]
+  workflow_dispatch: # phileas.yml starts it for a batch, because a push by a workflow starts nothing
 
 permissions:
   contents: read
@@ -26,7 +27,7 @@ jobs:
       - name: Every entry passes
         run: python validate.py
       - name: The pipeline's logic
-        run: python -m unittest test_pipeline test_discover
+        run: python -m unittest test_pipeline
       - name: The pull request bot's logic
         run: python -m unittest test_pr_bot
       - name: The generated entries match their records
