@@ -99,7 +99,7 @@ def latvia(state, year):
 
 @dataclass(frozen=True)
 class Source:
-    candidates: Callable
+    candidates: Callable | None  # None if someone has to find the companies (leads.py)
     limit: int  # AGENTS.md, rule 8: 50 of one country, 100 of a continent
     place: str
 
@@ -108,4 +108,5 @@ SOURCES = {
     "edinet": Source(japan, 50, "Japan"),
     "esef": Source(europe, 100, "Europe"),
     "latvia": Source(latvia, 50, "Latvia"),
+    "document": Source(None, 100, "company reports"),
 }

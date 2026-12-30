@@ -1,4 +1,4 @@
-"""python -m phileas plan | make ADAPTER | report. phileas.yml runs them; see README.md in this folder."""
+"""python -m phileas ask | plan | make ADAPTER | message ADAPTER | report. phileas.yml runs them; see README.md in this folder."""
 
 import argparse
 import json
@@ -6,14 +6,14 @@ import subprocess
 import sys
 import time
 from collections import Counter, defaultdict
-from dataclasses import asdict
+from dataclasses import asdict, replace
 from datetime import datetime, timezone
 from pathlib import Path
 
 import pipeline
 import validate
 
-from . import plan
+from . import leads, plan
 from .sources import SOURCES
 
 
@@ -29,7 +29,7 @@ def open_batches(main, closed):
     """The targets of every batch branch that are not on main, but not of branches whose pull request was closed.
 
     A merged branch adds nothing, because all of its targets are on main."""
-    known = {(t.adapter, t.key) for t in main}
+    known = {t.source_key for t in main}
     found = []
     for ref in git("for-each-ref", "--format=%(refname)", "refs/remotes/origin/batch").split():
         if ref.removeprefix("refs/remotes/origin/") in closed:
@@ -37,8 +37,9 @@ def open_batches(main, closed):
         for path in git("ls-tree", "-r", "--name-only", ref, "pipeline/targets").split():
             for line in git("show", f"{ref}:{path}").splitlines()[1:]:
                 name, adapter, key = line.split(",")
-                if (adapter, key) not in known:
-                    found.append(plan.Target(name, Path(path).stem.upper(), adapter, key))
+                one = plan.Target(name, Path(path).stem.upper(), adapter, key)
+                if one.source_key not in known:
+                    found.append(one)
     return tuple(found)
 
 
@@ -77,6 +78,49 @@ def make_plan(chosen, count, turn, year):
     return {name: [asdict(t) for t in batch] for name, batch in plan.choose(offers, limits, state, turn).items()}
 
 
+def plan_leads(found):
+    """The batch for the leads of found, as {"document": rows}, each row with its reports."""
+    state = read_state(closed_branches())
+    if "document" in state.busy():
+        sys.exit("a batch of company reports is waiting for the maintainer; send the leads after it is merged or closed")
+    # A company without a record waits for a proposal by hand (AGENTS.md), so it is not tried again here.
+    state = replace(state, recorded=state.recorded | {t.id for t in state.targets})
+    batch = plan.choose({"document": leads.candidates(found)}, {"document": SOURCES["document"].limit}, state).get("document", [])
+    given = {plan.slug(lead["name"]): lead for lead in reversed(found)}
+    for lead in found:
+        if plan.slug(lead["name"]) not in {t.id for t in batch}:
+            print(f"{lead['name']}: left out, the registry has it or it is waiting", file=sys.stderr)
+    return {"document": [{**asdict(t), "lead": given[t.id]} for t in batch]} if batch else {}
+
+
+def add_target(one):
+    # One file for a source and country, so that two open batches never change the same file.
+    path = pipeline.DATA / "targets" / one.adapter / f"{one.country.lower()}.csv"
+    text = path.read_text(encoding="utf-8") if path.exists() else "id,adapter,key\n"
+    pipeline.write(path, f"{text}{one.id},{one.adapter},{one.key}\n")
+
+
+def make_from_leads(rows):
+    """Like make, but a lead that gives no entry leaves nothing behind: the link was wrong, not the company."""
+    done, known = [], {t["id"] for t in pipeline.load_targets()}
+    for row in rows:
+        one = as_targets([row])[0]
+        proposal = pipeline.record_path(row, "proposals")
+        try:
+            pipeline.write(proposal, pipeline.dump(leads.propose(row["lead"])))
+            record = pipeline.fetch(asdict(one))
+            pipeline.build_entry(record)
+        except pipeline.Reject as reason:
+            proposal.unlink(missing_ok=True)
+            print(f"{one.id}: left out, {reason}", file=sys.stderr, flush=True)
+            continue
+        if one.id not in known:
+            add_target(one)
+        pipeline.write(pipeline.record_path(asdict(one)), pipeline.dump(record))
+        done.append(one.id)
+    return done
+
+
 def make(adapter, rows, sleep=time.sleep):
     """Adds the batch's targets and records to the working tree, and returns the ids that have a record."""
     batch, results = as_targets(rows), {}
@@ -89,10 +133,7 @@ def make(adapter, rows, sleep=time.sleep):
     known = {t["id"] for t in pipeline.load_targets()}
     for one in batch:
         if one.id not in known:
-            # One file for a source and country, so that two open batches never change the same file.
-            path = pipeline.DATA / "targets" / adapter / f"{one.country.lower()}.csv"
-            text = path.read_text(encoding="utf-8") if path.exists() else "id,adapter,key\n"
-            pipeline.write(path, f"{text}{one.id},{one.adapter},{one.key}\n")
+            add_target(one)
         if one.id in records:
             pipeline.write(pipeline.record_path(asdict(one)), pipeline.dump(records[one.id]))
     return [t.id for t in batch if t.id in records]
@@ -120,11 +161,16 @@ def message(adapter, rows, recorded):
     lost = [f"`{row['id']}`" for row in rows if row["id"] not in recorded]
     place = SOURCES[adapter].place
     title = f"feat: add {len(every)} companies from {place}" if every else f"chore: record {len(rejected)} rejected companies from {place}"
+    missing = "Not served by the source, and tried again in a later batch"
+    chosen = "a script chose the companies and read their year ends. An AI coding tool wrote the script."
+    if adapter == "document":
+        missing = "Left out, for the reason in the run's log"
+        chosen = "a script read the year ends. An AI coding tool wrote the script, and an AI agent may have found the companies and their reports."
     return f"""{title}
 
 ## What changed
 
-The `phileas` workflow chose these companies and built their entries from the source `{adapter}`. Evidence: {levels or 'none'}.
+The `phileas` workflow built these entries from the source `{adapter}`. Evidence: {levels or 'none'}.
 
 {listed or 'No entries.'}
 
@@ -132,13 +178,13 @@ Rejected:
 
 {chr(10).join(rejected) or "None."}
 
-Not served by the source, and tried again in a later batch: {", ".join(lost) or "none"}.
+{missing}: {", ".join(lost) or "none"}.
 
 An `observed` entry rests on reported year ends, not on a stated rule.
 
 ## AI assistance
 
-None in this batch: a script chose the companies and read their year ends. An AI coding tool wrote the script. No person has read the entries.
+In this batch, {chosen} No person has read the entries.
 
 ## Checklist for a generated batch
 
@@ -165,7 +211,8 @@ def main():
     parser = argparse.ArgumentParser(prog="python -m phileas", description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
     sub = commands.add_parser("plan", help="choose the next batches and print them as JSON")
-    sub.add_argument("--source", choices=("all", *SOURCES), default="all")
+    sub.add_argument("--source", choices=("all", *(name for name, source in SOURCES.items() if source.candidates)), default="all")
+    sub.add_argument("--leads", type=Path, help="a file with leads, to plan them in place of the sources")
     sub.add_argument("--count", type=int, default=0, help="companies in a batch; by default, and at most, the source's limit")
     sub.add_argument("--turn", type=int, default=0, help="a number that grows with each run")
     sub = commands.add_parser("make", help="fetch one batch of the plan and write its records")
@@ -174,16 +221,23 @@ def main():
     sub = commands.add_parser("message", help="print the text of the batch's pull request")
     sub.add_argument("adapter", choices=SOURCES)
     sub.add_argument("--plan", type=Path, required=True)
+    sub = commands.add_parser("ask", help="print what an AI agent should look for next")
+    sub.add_argument("--count", type=int, default=20)
+    sub.add_argument("--country", type=str.upper, choices=pipeline.FOLDERS, metavar="CODE")
     commands.add_parser("report", help="print how much of the world the registry covers")
     args = parser.parse_args()
-    if args.command == "plan":
-        print(json.dumps(make_plan([*SOURCES] if args.source == "all" else [args.source], args.count, args.turn, datetime.now(timezone.utc).year)))
+    if args.command == "ask":
+        print(leads.ask(read_state(closed_branches()), args.count, args.country))
+    elif args.command == "plan" and args.leads:
+        print(json.dumps(plan_leads(leads.read(args.leads.read_text(encoding="utf-8")))))
+    elif args.command == "plan":
+        print(json.dumps(make_plan([name for name in SOURCES if SOURCES[name].candidates] if args.source == "all" else [args.source], args.count, args.turn, datetime.now(timezone.utc).year)))
     elif args.command == "report":
         print(report())
     else:
         rows = json.loads(args.plan.read_text(encoding="utf-8"))[args.adapter]
         if args.command == "make":
-            print(" ".join(make(args.adapter, rows)))
+            print(" ".join(make_from_leads(rows) if args.adapter == "document" else make(args.adapter, rows)))
         else:
             recorded = {row["id"] for row in rows if pipeline.record_path(row).exists()}
             text = message(args.adapter, rows, recorded)

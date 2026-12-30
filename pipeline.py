@@ -500,36 +500,50 @@ def find_quote(pages, quote):
     raise Reject(f"quote_not_found: {quote!r}")
 
 
-def print_quotes(url):
-    """What an agent can copy into a proposal: only text that the build step can read."""
+def open_pdf(url):
+    """(pages, sha256) of a report."""
     if not allowed(url):
         raise Reject(f"robots: {url}")
     data, digest = saved(url)
     if not data.startswith(b"%PDF"):
         raise Reject(f"not_a_pdf: {url}")
-    pages = pdf_pages(CACHE / digest)
+    return pdf_pages(CACHE / digest), digest
+
+
+READABLE = {
+    "rule": (parse_rule, rf"[^.;:\n]{{0,80}}(?:\blast {WEEKDAY} (?:in|of) {MONTH}|{WEEKDAY} (?:that is )?(?:nearest|closest)|\byear from \w+ \w+ to|\byear (?:ends|ending) (?:on )?(?:\d+ {MONTH}|{MONTH} \d+))[^.;:\n]{{0,60}}"),
+    "years": (parse_quoted_year, rf"(?:5[23][- ]weeks? (?:period )?|\byears? )(?:ended|ending) (?:on )?(?:\d{{1,2}}(?:st|nd|rd|th)? {MONTH}|{MONTH} \d{{1,2}}),? \d{{4}}(?:,? (?:and )?\d{{4}}\b)*|\byear from [\w, ]{{5,20}} to [\w, ]{{5,20}}\d{{4}}"),
+}
+
+
+def readable(pages, kind):
+    """(what it says, quote, place) of every text in a report that the build step can read."""
+    read, pattern = READABLE[kind]
+    for place, text in pages:
+        for m in re.finditer(pattern, text, re.I):
+            # whole words only: the pattern can start or stop inside one
+            quote = text[m.start():m.end()]
+            if m.start() and re.match(r"\w\w", text[m.start() - 1:m.start() + 1]):
+                quote = quote.partition(" ")[2]
+            if re.match(r"\w\w", text[m.end() - 1:m.end() + 1]):
+                quote = quote.rpartition(" ")[0]
+            quote = quote.strip()
+            try:
+                yield read(quote), quote, place
+            except (Reject, ValueError):  # ValueError: a misprint such as 31 June
+                continue
+
+
+def print_quotes(url):
+    """What an agent can copy into a proposal."""
+    pages, _ = open_pdf(url)
     print(f"{len(pages)} pages; the first two start:")
     for _, text in pages[:2]:
         print(f"     {text[:200]!r}")
-    patterns = {
-        "rule": (parse_rule, rf"[^.;:\n]{{0,80}}(?:\blast {WEEKDAY} (?:in|of) {MONTH}|{WEEKDAY} (?:that is )?(?:nearest|closest)|\byear from \w+ \w+ to|\byear (?:ends|ending) (?:on )?(?:\d+ {MONTH}|{MONTH} \d+))[^.;:\n]{{0,60}}"),
-        "years": (parse_quoted_year, rf"(?:5[23][- ]weeks? (?:period )?|\byears? )(?:ended|ending) (?:on )?(?:\d{{1,2}}(?:st|nd|rd|th)? {MONTH}|{MONTH} \d{{1,2}}),? \d{{4}}(?:,? (?:and )?\d{{4}}\b)*|\byear from [\w, ]{{5,20}} to [\w, ]{{5,20}}\d{{4}}"),
-    }
-    for kind, (read, pattern) in patterns.items():
+    for kind in READABLE:
         seen = {}
-        for place, text in pages:
-            for m in re.finditer(pattern, text, re.I):
-                # whole words only: the pattern can start or stop inside one
-                quote = text[m.start():m.end()]
-                if m.start() and re.match(r"\w\w", text[m.start() - 1:m.start() + 1]):
-                    quote = quote.partition(" ")[2]
-                if re.match(r"\w\w", text[m.end() - 1:m.end() + 1]):
-                    quote = quote.rpartition(" ")[0]
-                quote = quote.strip()
-                try:
-                    seen.setdefault(str(read(quote)), f"{kind}: {quote!r} ({place})")
-                except Reject:
-                    continue
+        for found, quote, place in readable(pages, kind):
+            seen.setdefault(str(found), f"{kind}: {quote!r} ({place})")
         print("\n".join(list(seen.values())[:6]) or f"{kind}: none found")
 
 
@@ -540,18 +554,12 @@ def fetch_document(_, path):
     proposal = validate.load(path)
     record = {"name": proposal["name"], "sources": [], "years": []}
     for number, item in enumerate(proposal["documents"]):
-        url = item["url"]
-        if not allowed(url):
-            raise Reject(f"robots: {url}")
-        data, digest = saved(url)
-        if not data.startswith(b"%PDF"):
-            raise Reject(f"not_a_pdf: {url}")
-        pages = pdf_pages(CACHE / digest)
+        pages, digest = open_pdf(item["url"])
         find_quote(pages, proposal["name"])
         if "rule" in item:
             record["rule"] = {**find_quote(pages, item["rule"]), "source": number}
         record["years"] += [{**find_quote(pages, q), "source": number} for q in item["years"]]
-        record["sources"].append(source(item["document"], url, digest))
+        record["sources"].append(source(item["document"], item["url"], digest))
     return record
 
 

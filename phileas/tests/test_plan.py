@@ -19,7 +19,7 @@ offers = st.dictionaries(st.sampled_from(ADAPTERS), candidates, max_size=3)
 def states(draw):
     """A registry that plan.py could have made: no id or key twice on main and in the open batches together."""
     rows = draw(st.lists(st.builds(Target, st.integers(0, 14).map("firm-{}".format), st.sampled_from(COUNTRIES), st.sampled_from(ADAPTERS),
-                                   st.integers(0, 15).map(str)), max_size=12, unique_by=(lambda t: t.id, lambda t: (t.adapter, t.key))))
+                                   st.integers(0, 15).map(str)), max_size=12, unique_by=(lambda t: t.id, lambda t: t.source_key)))
     where = draw(st.lists(st.sampled_from(["recorded", "lost", "open"]), min_size=len(rows), max_size=len(rows)))
     return State(targets=tuple(t for t, w in zip(rows, where) if w != "open"), recorded=frozenset(t.id for t, w in zip(rows, where) if w == "recorded"),
                  open=tuple(t for t, w in zip(rows, where) if w == "open"), names=frozenset(draw(st.lists(NAMES, max_size=2))))
@@ -49,7 +49,7 @@ class Plan(unittest.TestCase):
         new = [t for t in chosen if t not in lost]
         everything = [*state.targets, *state.open, *new]
         self.assertEqual(len({t.id for t in everything}), len(everything), "an id twice")
-        self.assertEqual(len({(t.adapter, t.key) for t in everything}), len(everything), "a key twice")
+        self.assertEqual(len({t.source_key for t in everything}), len(everything), "a key twice")
         self.assertEqual(len(set(chosen)), len(chosen), "a company twice in one plan")
         self.assertFalse({plan.slug(n) for n in state.names} & {t.id for t in new}, "a company that has an entry")
         self.assertFalse(batches.keys() & state.busy(), "a second batch of one source")

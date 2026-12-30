@@ -23,6 +23,23 @@ It is named after Phileas Fogg, who went around the world in 80 days in Jules Ve
 
 A source is one function in [`sources.py`](sources.py) and one adapter in [`pipeline.py`](../pipeline.py). It must be official or built from official filings, need no account, and allow automated use and reuse of its facts.
 
+## Leads: work with an AI agent
+
+Most countries have no official list that gives companies' years. There, someone has to find each company's own report, and a script is bad at that: a crawler of company sites found a usable report for 2 of 37 companies in eight countries. An AI agent is good at it: 187 of the 191 companies whose reports agents had proposed to this registry by December 2026 became entries. The two figures are not a strict comparison, because agents did not record the companies that they gave up on.
+
+So the agent finds, and the script reads. A lead has a name and links to reports, and no dates:
+
+```sh
+python -m phileas ask --count 20                # what to look for next, as a brief for any agent
+gh workflow run phileas.yml -f leads="$(cat leads.json)"
+```
+
+Any agent that can search the web can answer the brief. The workflow calls no AI service and needs no key.
+
+The script opens each report, looks for the name, and takes the year ends from the report's sentences. At least 90% of the dates must fall on one day of the year. For a sample of 61 reports with known entries, that gave the right day for all 59 companies with a fixed date, and refused the 2 with a 52/53-week year. Those need a proposal with a quoted rule, as [AGENTS.md](../AGENTS.md#run-one-batch-from-company-reports) describes.
+
+A lead that gives no entry leaves nothing in the registry, and the run's log says why, so that the agent can send a better link.
+
 ## What is checked, and how
 
 | Property | Check |
@@ -33,6 +50,7 @@ A source is one function in [`sources.py`](sources.py) and one adapter in [`pipe
 | Companies that a source never serves take at most half of a batch while there are new ones, and each gets its try | Quint model; property tests |
 | A run that is killed can run again | Fault tests |
 | Two open batches never change the same file | Fault tests |
+| A wrong lead leaves nothing behind, and a report with mixed year ends gives no entry | Unit tests |
 | `plan.py` does what the model says | [Replay](tests/test_replay.py) of 2,000 new model traces in CI, state by state |
 
 The model has seven companies, two sources and batches of three. In CI, Quint samples a million random runs of it, and Apalache checks every run of up to eight steps. Two broken versions of the model must fail, so that the properties are known to say something. None of this shows that a company's own report is right, that the Python is right where no test looks, or that longer runs or more companies behave the same.

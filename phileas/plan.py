@@ -31,6 +31,11 @@ class Target:
     adapter: str
     key: str
 
+    @property
+    def source_key(self):
+        """What the source calls it. A company of the adapter "document" may have no key."""
+        return self.adapter, self.key or self.id
+
 
 def slug(name):
     """A company's id: its name in plain letters, without the legal form. Empty if it has no Latin letters."""
@@ -67,7 +72,7 @@ class State:
         """The candidates that are new, as Targets, in their order. taken has Targets chosen in this run."""
         known = [*self.targets, *self.open, *taken]
         ids = {t.id for t in known} | {slug(n) for n in self.names}
-        keys = {(t.adapter, t.key) for t in known}
+        keys = {t.source_key for t in known}
         found = []
         for one in candidates:
             name = slug(one.name)

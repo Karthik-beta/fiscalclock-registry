@@ -82,6 +82,6 @@ jobs:
           INVARIANT: ${{ matrix.invariant }}
           HOLDS: ${{ matrix.holds }}
           SAMPLES: ${{ matrix.holds && 1000000 || 20000 }}
-      - name: Check every run of up to 8 steps with Apalache
+      - name: Check every run of up to 8 steps with Apalache # needs Java 21 or later
         if: matrix.holds
-        run: npx -y "$QUINT" verify phileas/model/queue.qnt --main=phileas --invariant=safe --max-steps=8
+        run: JAVA_HOME=$JAVA_HOME_21_X64 PATH=$JAVA_HOME_21_X64/bin:$PATH npx -y "$QUINT" verify phileas/model/queue.qnt --main=phileas --invariant=safe --max-steps=8
