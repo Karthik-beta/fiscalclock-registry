@@ -1,0 +1,48 @@
+{
+  "id": "zambeef-products",
+  "country": "ZM",
+  "adapter": "document",
+  "key": "zambeef-products",
+  "name": "Zambeef Products PLC",
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://luse.co.zm/wp-content/uploads/2024/05/2022-Zambeef-Annual-Report.pdf",
+      "retrieved": "2026-12-30",
+      "sha256": "b3b34eb7b68c3ca68ba15123c7ab35e9a9ce07db7fc0eef1ba1c0b8717cf0c35"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://zambeefplc.com/wp-content/uploads/2024/12/Zambeef-Products-Plc-Annual-Report-2024.pdf",
+      "retrieved": "2026-12-30",
+      "sha256": "0477ad8cff7b8f206b59d8491cad1fb8674f9d68a6a4dbaf8a49fac925c31abe"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ending 30th September 2022",
+      "where": "PDF p. 8",
+      "source": 0
+    },
+    {
+      "text": "Year ended 30 September 2021",
+      "where": "PDF p. 40",
+      "source": 0
+    },
+    {
+      "text": "year ending 30 September 2023",
+      "where": "PDF p. 107",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 September 2024",
+      "where": "PDF p. 10",
+      "source": 1
+    },
+    {
+      "text": "year ending 30 September 2025",
+      "where": "PDF p. 128",
+      "source": 1
+    }
+  ]
+}

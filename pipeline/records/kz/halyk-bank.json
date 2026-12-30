@@ -1,0 +1,38 @@
+{
+  "id": "halyk-bank",
+  "country": "KZ",
+  "adapter": "document",
+  "key": "halyk-bank",
+  "name": "Halyk Bank",
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://kase.kz/files/emitters/HSBK/hsbkp_2023_eng.pdf",
+      "retrieved": "2026-12-30",
+      "sha256": "727e7298209af15f70e0d781a1c94dceea7f941e2d44e44e0eb80801648356e5"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://kase.kz/files/emitters/HSBK/8871-halykbank-ar2024.pdf",
+      "retrieved": "2026-12-30",
+      "sha256": "56e6729fa7cb88834791917535ec2eb9ec27b4b9565520412d90bc0235d9526d"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 31 December 2023 and 2022",
+      "where": "PDF p. 111",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2021",
+      "where": "PDF p. 153",
+      "source": 0
+    },
+    {
+      "text": "years ended 31 December 2024 and 2023",
+      "where": "PDF p. 126",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "zambeef-products",
+  "name": "Zambeef Products PLC",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 10,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://luse.co.zm/wp-content/uploads/2024/05/2022-Zambeef-Annual-Report.pdf",
+      "retrieved": "2026-12-30",
+      "sha256": "b3b34eb7b68c3ca68ba15123c7ab35e9a9ce07db7fc0eef1ba1c0b8717cf0c35",
+      "quotes": [
+        {
+          "text": "year ending 30th September 2022",
+          "where": "PDF p. 8"
+        },
+        {
+          "text": "Year ended 30 September 2021",
+          "where": "PDF p. 40"
+        },
+        {
+          "text": "year ending 30 September 2023",
+          "where": "PDF p. 107"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://zambeefplc.com/wp-content/uploads/2024/12/Zambeef-Products-Plc-Annual-Report-2024.pdf",
+      "retrieved": "2026-12-30",
+      "sha256": "0477ad8cff7b8f206b59d8491cad1fb8674f9d68a6a4dbaf8a49fac925c31abe",
+      "quotes": [
+        {
+          "text": "year ended 30 September 2024",
+          "where": "PDF p. 10"
+        },
+        {
+          "text": "year ending 30 September 2025",
+          "where": "PDF p. 128"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-09-30",
+      "source": 1,
+      "where": "PDF p. 128"
+    },
+    {
+      "level": "year",
+      "end": "2024-09-30",
+      "source": 1,
+      "where": "PDF p. 10"
+    },
+    {
+      "level": "year",
+      "end": "2023-09-30",
+      "source": 0,
+      "where": "PDF p. 107"
+    },
+    {
+      "level": "year",
+      "end": "2022-09-30",
+      "source": 0,
+      "where": "PDF p. 8"
+    },
+    {
+      "level": "year",
+      "end": "2021-09-30",
+      "source": 0,
+      "where": "PDF p. 40"
+    }
+  ],
+  "validity": {
+    "from": "2021-09-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

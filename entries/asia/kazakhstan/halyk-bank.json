@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "halyk-bank",
+  "name": "Halyk Bank",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://kase.kz/files/emitters/HSBK/hsbkp_2023_eng.pdf",
+      "retrieved": "2026-12-30",
+      "sha256": "727e7298209af15f70e0d781a1c94dceea7f941e2d44e44e0eb80801648356e5",
+      "quotes": [
+        {
+          "text": "years ended 31 December 2023 and 2022",
+          "where": "PDF p. 111"
+        },
+        {
+          "text": "year ended 31 December 2021",
+          "where": "PDF p. 153"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://kase.kz/files/emitters/HSBK/8871-halykbank-ar2024.pdf",
+      "retrieved": "2026-12-30",
+      "sha256": "56e6729fa7cb88834791917535ec2eb9ec27b4b9565520412d90bc0235d9526d",
+      "quotes": [
+        {
+          "text": "years ended 31 December 2024 and 2023",
+          "where": "PDF p. 126"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 1,
+      "where": "PDF p. 126"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 111"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "PDF p. 111"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 0,
+      "where": "PDF p. 153"
+    }
+  ],
+  "validity": {
+    "from": "2021-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}
