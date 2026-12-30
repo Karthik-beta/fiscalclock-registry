@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "dino-polska",
+  "name": "Dino Polska S.A.",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 259400H4L81SMPRTW956-2022-12-31-ESEF-PL-0",
+      "url": "https://filings.xbrl.org/259400H4L81SMPRTW956/2022-12-31/ESEF/PL/0/259400H4L81SMPRTW956-2022-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "1ce39fb25c21246087fa4bc008c456c05ae389cb1fc445aaff53f92298de8af4",
+      "quotes": [
+        {
+          "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    },
+    {
+      "document": "Annual report in ESEF format, 259400H4L81SMPRTW956-2021-12-31-ESEF-PL-0",
+      "url": "https://filings.xbrl.org/259400H4L81SMPRTW956/2021-12-31/ESEF/PL/0/ESEF_SSF_Dino_Polska-2021-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "25b4ba1edb74e731972a7efcea4d245052eb2c24942b8a9c9732cbb9c23ade03",
+      "quotes": [
+        {
+          "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2022-01-01",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2021-01-01",
+      "end": "2021-12-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2020-01-01",
+      "end": "2020-12-31",
+      "source": 1,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    }
+  ],
+  "validity": {
+    "from": "2020-01-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

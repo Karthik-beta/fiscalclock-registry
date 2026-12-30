@@ -1,0 +1,43 @@
+{
+  "id": "richter-gedeon",
+  "country": "HU",
+  "adapter": "esef",
+  "key": "549300J6ZJW5IH4WEE46",
+  "name": "RICHTER GEDEON VEGYÉSZETI GYÁR NYILVÁNOSAN MŰKÖDŐ RT.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300J6ZJW5IH4WEE46-2023-12-31-ESEF-HU-0",
+      "url": "https://filings.xbrl.org/549300J6ZJW5IH4WEE46/2023-12-31/ESEF/HU/0/549300J6ZJW5IH4WEE46-2023-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "f0e46a9c7f4dab30e3de43542b0d258b8493d899eb5869962e93517c1b738167"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300J6ZJW5IH4WEE46-2022-12-31-ESEF-HU-0",
+      "url": "https://filings.xbrl.org/549300J6ZJW5IH4WEE46/2022-12-31/ESEF/HU/0/549300J6ZJW5IH4WEE46-2022-12-31-hu.json",
+      "retrieved": "2026-12-30",
+      "sha256": "458d5e2695a0676520996ac7ebb2ff9770d11c19fc9b74cebdd4f51bff5320d2"
+    }
+  ],
+  "years": [
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

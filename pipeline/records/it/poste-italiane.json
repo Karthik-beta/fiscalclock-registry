@@ -1,0 +1,43 @@
+{
+  "id": "poste-italiane",
+  "country": "IT",
+  "adapter": "esef",
+  "key": "815600354DEDBD0BA991",
+  "name": "POSTE ITALIANE - SOCIETA' PER AZIONI",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 815600354DEDBD0BA991-2024-12-31-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/815600354DEDBD0BA991/2024-12-31/ESEF/IT/0/815600354DEDBD0BA991-2024-12-31-0-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "af151a079f0643e1873f69f4a434135f999df2172418e6c161af20736c52dfe0"
+    },
+    {
+      "document": "Annual report in ESEF format, 815600354DEDBD0BA991-2023-12-31-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/815600354DEDBD0BA991/2023-12-31/ESEF/IT/0/815600354DEDBD0BA991-2023-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "65ac152260ee59746645db95074d0e271822fe61d460712a542000c827672d7b"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

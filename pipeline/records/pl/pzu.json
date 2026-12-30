@@ -1,0 +1,43 @@
+{
+  "id": "pzu",
+  "country": "PL",
+  "adapter": "esef",
+  "key": "QLPCKOOKVX32FUELX240",
+  "name": "Powszechny Zakład Ubezpieczeń Spółka Akcyjna",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, QLPCKOOKVX32FUELX240-2021-12-31-ESEF-PL-0",
+      "url": "https://filings.xbrl.org/QLPCKOOKVX32FUELX240/2021-12-31/ESEF/PL/0/pzu-2021-12-31-pl.json",
+      "retrieved": "2026-12-30",
+      "sha256": "677a9f864dca11339cdf843ab9918721042a1d2b5badfd0209a1eca11403aa23"
+    },
+    {
+      "document": "Annual report in ESEF format, QLPCKOOKVX32FUELX240-2020-12-31-ESEF-PL-0",
+      "url": "https://filings.xbrl.org/QLPCKOOKVX32FUELX240/2020-12-31/ESEF/PL/0/pzu-2020-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "924e22f5cb433f2c28d529758b2f2fdf0804b237ca8f45cb4ef726b37ee3341a"
+    }
+  ],
+  "years": [
+    {
+      "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2019-01-01T00:00:00/2020-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

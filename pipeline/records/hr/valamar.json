@@ -1,0 +1,43 @@
+{
+  "id": "valamar",
+  "country": "HR",
+  "adapter": "esef",
+  "key": "529900DUWS1DGNEK4C68",
+  "name": "Valamar Riviera dioničko društvo za turizam",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900DUWS1DGNEK4C68-2024-12-31-ESEF-HR-0",
+      "url": "https://filings.xbrl.org/529900DUWS1DGNEK4C68/2024-12-31/ESEF/HR/0/529900DUWS1DGNEK4C68-2024-12-31-0-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "753851d6e77e50714c44cc0c3260db9906a32982429251cd1389d8f836acd5af"
+    },
+    {
+      "document": "Annual report in ESEF format, 529900DUWS1DGNEK4C68-2022-12-31-ESEF-HR-0",
+      "url": "https://filings.xbrl.org/529900DUWS1DGNEK4C68/2022-12-31/ESEF/HR/0/%5BValamar_Riviera_%20dionicko_drustvo_za_turizam_hrv_2022%5D.json",
+      "retrieved": "2026-12-30",
+      "sha256": "8a697b2bce3eefffd537cfda39ed22ff81b4c72840b537f1ed29877b6de7f61d"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

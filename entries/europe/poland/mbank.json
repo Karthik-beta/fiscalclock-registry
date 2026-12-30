@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "mbank",
+  "name": "mBank Spółka Akcyjna",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 259400DZXF7UJKK2AY35-2022-12-31-ESEF-PL-0",
+      "url": "https://filings.xbrl.org/259400DZXF7UJKK2AY35/2022-12-31/ESEF/PL/0/mBank-SSF-2022-12-31-pl.json",
+      "retrieved": "2026-12-30",
+      "sha256": "2099ea9d1c83f3943a9b5311cc5d222d5639105d178b26b44aae2dfa70829541",
+      "quotes": [
+        {
+          "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    },
+    {
+      "document": "Annual report in ESEF format, 259400DZXF7UJKK2AY35-2021-12-31-ESEF-PL-0",
+      "url": "https://filings.xbrl.org/259400DZXF7UJKK2AY35/2021-12-31/ESEF/PL/0/mBank-SSF-2021-12-31-pl.json",
+      "retrieved": "2026-12-30",
+      "sha256": "b4a29ce5fd95799e703af30579641f83fac5d3816069d183ce9d793e800dbec3",
+      "quotes": [
+        {
+          "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2022-01-01",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2021-01-01",
+      "end": "2021-12-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2020-01-01",
+      "end": "2020-12-31",
+      "source": 1,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    }
+  ],
+  "validity": {
+    "from": "2020-01-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

@@ -1,0 +1,43 @@
+{
+  "id": "opus-global",
+  "country": "HU",
+  "adapter": "esef",
+  "key": "529900RAN1AMTYFPCG62",
+  "name": "OPUS GLOBAL Nyilvánosan Működő Részvénytársaság",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900RAN1AMTYFPCG62-2025-12-31-ESEF-HU-0",
+      "url": "https://filings.xbrl.org/529900RAN1AMTYFPCG62/2025-12-31/ESEF/HU/0/529900RAN1AMTYFPCG62-2025-12-31-1-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "5d66134120d123debc1e7acf260fd386f0fceb73a788d01ac186c60f69a04f50"
+    },
+    {
+      "document": "Annual report in ESEF format, 529900RAN1AMTYFPCG62-2024-12-31-ESEF-HU-0",
+      "url": "https://filings.xbrl.org/529900RAN1AMTYFPCG62/2024-12-31/ESEF/HU/0/529900RAN1AMTYFPCG62-2024-12-31-0-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "c1fc22aafd6020c612fe0faa9756896b6568608055f4cad99f19960129b18fb7"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

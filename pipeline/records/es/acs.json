@@ -1,0 +1,43 @@
+{
+  "id": "acs",
+  "country": "ES",
+  "adapter": "esef",
+  "key": "95980020140005558665",
+  "name": "ACS ACTIVIDADES DE CONSTRUCCION Y SERVICIOS, S.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 95980020140005558665-2025-12-31-ESEF-ES-0",
+      "url": "https://filings.xbrl.org/95980020140005558665/2025-12-31/ESEF/ES/0/95980020140005558665-2025-12-31-1-es.json",
+      "retrieved": "2026-12-30",
+      "sha256": "a7aac75f0e6047bf0bfcb50bdcdcda89f3e3decfa59fdba7abdd65f5c5005429"
+    },
+    {
+      "document": "Annual report in ESEF format, 95980020140005558665-2024-12-31-ESEF-ES-0",
+      "url": "https://filings.xbrl.org/95980020140005558665/2024-12-31/ESEF/ES/0/95980020140005558665-20241231-es.json",
+      "retrieved": "2026-12-30",
+      "sha256": "d7fa3d4b87ab879a1d810715fca585d2fabc771ed37e58c473d9993a09b3ae00"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

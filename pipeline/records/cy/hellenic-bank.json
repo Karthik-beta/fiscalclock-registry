@@ -1,0 +1,27 @@
+{
+  "id": "hellenic-bank",
+  "country": "CY",
+  "adapter": "esef",
+  "key": "CXUHEGU3MADZ2CEV7C11",
+  "name": "HELLENIC BANK PUBLIC COMPANY LIMITED",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, CXUHEGU3MADZ2CEV7C11-2021-12-31-ESEF-CY-0",
+      "url": "https://filings.xbrl.org/CXUHEGU3MADZ2CEV7C11/2021-12-31/ESEF/CY/0/CXUHEGU3MADZ2CEV7C11-2021-12-31-el.json",
+      "retrieved": "2026-12-30",
+      "sha256": "af6268aa740810e92b98257f1138f7a223344133c93654285789679973185e4a"
+    }
+  ],
+  "years": [
+    {
+      "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "banca-transilvania",
+  "country": "RO",
+  "adapter": "esef",
+  "key": "549300RG3H390KEL8896",
+  "name": "Banca Transilvania SA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300RG3H390KEL8896-2022-12-31-ESEF-RO-0",
+      "url": "https://filings.xbrl.org/549300RG3H390KEL8896/2022-12-31/ESEF/RO/0/549300RG3H390KEL8896-2022-12-31-ro.json",
+      "retrieved": "2026-12-30",
+      "sha256": "12309950b8e008484c91dd11f6cdc031fdfcaf1ba3899ec0eb662290bd127c22"
+    }
+  ],
+  "years": [
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

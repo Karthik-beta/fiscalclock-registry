@@ -1,0 +1,43 @@
+{
+  "id": "telecom-italia",
+  "country": "IT",
+  "adapter": "esef",
+  "key": "549300W384M3RI3VXU42",
+  "name": "TELECOM ITALIA SPA O TIM S.P.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300W384M3RI3VXU42-2025-12-31-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/549300W384M3RI3VXU42/2025-12-31/ESEF/IT/0/tim-2025-12-31-it.json",
+      "retrieved": "2026-12-30",
+      "sha256": "ce9608ac117501a52c5f22d5f8446095b0d7b3cffaa0fb7f338b29bfb5f1dc0e"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300W384M3RI3VXU42-2024-12-31-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/549300W384M3RI3VXU42/2024-12-31/ESEF/IT/0/tim-2024-12-31-it.json",
+      "retrieved": "2026-12-30",
+      "sha256": "6620b9c8efac58f37e7f5ee8e9fd2e78f944b85039e4fdf2b43ea0a243e47c23"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

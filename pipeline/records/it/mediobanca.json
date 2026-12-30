@@ -1,0 +1,43 @@
+{
+  "id": "mediobanca",
+  "country": "IT",
+  "adapter": "esef",
+  "key": "PSNL19R2RXX5U3QWHI44",
+  "name": "MEDIOBANCA - BANCA DI CREDITO FINANZIARIO S.P.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, PSNL19R2RXX5U3QWHI44-2025-12-31-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/PSNL19R2RXX5U3QWHI44/2025-12-31/ESEF/IT/0/PSNL19R2RXX5U3QWHI44-2025-12-31-1-it.json",
+      "retrieved": "2026-12-30",
+      "sha256": "06aedabd8922efdf2d057fe0532a4fa68594966317879ce457e2508a15e8c6c4"
+    },
+    {
+      "document": "Annual report in ESEF format, PSNL19R2RXX5U3QWHI44-2022-06-30-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/PSNL19R2RXX5U3QWHI44/2022-06-30/ESEF/IT/0/PSNL19R2RXX5U3QWHI44-2022-06-30-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "e01c00e09744ceba56f585dc3172f1bf7096131c1d64232c49ac29f3ae68bd9a"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-07-01T00:00:00/2025-07-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-07-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2020-07-01T00:00:00/2021-07-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2021-07-01T00:00:00/2022-07-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

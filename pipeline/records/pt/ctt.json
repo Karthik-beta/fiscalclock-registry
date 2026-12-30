@@ -1,0 +1,63 @@
+{
+  "id": "ctt",
+  "country": "PT",
+  "adapter": "esef",
+  "key": "529900G4A1IKOKC22K56",
+  "name": "CTT - CORREIOS DE PORTUGAL S.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900G4A1IKOKC22K56-2025-12-31-ESEF-PT-0",
+      "url": "https://filings.xbrl.org/529900G4A1IKOKC22K56/2025-12-31/ESEF/PT/0/002367-2025-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "e01ea92f950bb4fe1f4e7aad68e88d5fcf62a532eb147362521a1d172bc22579"
+    },
+    {
+      "document": "Annual report in ESEF format, 529900G4A1IKOKC22K56-2024-12-31-ESEF-PT-0",
+      "url": "https://filings.xbrl.org/529900G4A1IKOKC22K56/2024-12-31/ESEF/PT/0/002367-2024-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "89c5fb483a3e8bdb71a287f9394c72d5146e263a97aaeb6bb68ac9c2d8c0a473"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-10-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-10-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-10-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-10-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "nos",
+  "name": "NOS, SGPS, S.A.",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5493004DM8FGIY6QKF37-2025-12-31-ESEF-PT-0",
+      "url": "https://filings.xbrl.org/5493004DM8FGIY6QKF37/2025-12-31/ESEF/PT/0/23002-2025-12-31-pt.json",
+      "retrieved": "2026-12-30",
+      "sha256": "b84630c4e388616f92ac8ffb3c9bd5188e0db6df0e7e777ee310ac4be68a3f16",
+      "quotes": [
+        {
+          "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2024-10-01T00:00:00/2025-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2025-10-01T00:00:00/2026-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    },
+    {
+      "document": "Annual report in ESEF format, 5493004DM8FGIY6QKF37-2024-12-31-ESEF-PT-0",
+      "url": "https://filings.xbrl.org/5493004DM8FGIY6QKF37/2024-12-31/ESEF/PT/0/023002-2024-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "1d428185aa0e283fe6084c8d98e56661289802d4a2926a9cc43801228c41cccc",
+      "quotes": [
+        {
+          "text": "2022-10-01T00:00:00/2023-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2023-10-01T00:00:00/2024-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    },
+    {
+      "document": "Annual report in ESEF format, 5493004DM8FGIY6QKF37-2023-12-31-ESEF-PT-0",
+      "url": "https://filings.xbrl.org/5493004DM8FGIY6QKF37/2023-12-31/ESEF/PT/0/023002-2023-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "82785e6be6629f7665ce40835d82bc6fb6e6c78b989e2b7f9442e501538994b8",
+      "quotes": [
+        {
+          "text": "2021-10-01T00:00:00/2022-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2022-10-01T00:00:00/2023-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    },
+    {
+      "document": "Annual report in ESEF format, 5493004DM8FGIY6QKF37-2022-12-31-ESEF-PT-0",
+      "url": "https://filings.xbrl.org/5493004DM8FGIY6QKF37/2022-12-31/ESEF/PT/0/023002-2022-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "c8f086c88567764cb2dfae7cd80f5e750248df36d478630ca7ff2666cb99970e",
+      "quotes": [
+        {
+          "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2021-10-01T00:00:00/2022-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2022-10-01T00:00:00/2023-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2023-01-01",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2022-01-01",
+      "end": "2022-12-31",
+      "source": 2,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2021-01-01",
+      "end": "2021-12-31",
+      "source": 3,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    }
+  ],
+  "validity": {
+    "from": "2021-01-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

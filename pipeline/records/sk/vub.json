@@ -1,0 +1,43 @@
+{
+  "id": "vub",
+  "country": "SK",
+  "adapter": "esef",
+  "key": "549300JB1P61FUTPEZ75",
+  "name": "Všeobecná úverová banka, a.s.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300JB1P61FUTPEZ75-2025-12-31-ESEF-SK-0",
+      "url": "https://filings.xbrl.org/549300JB1P61FUTPEZ75/2025-12-31/ESEF/SK/0/549300JB1P61FUTPEZ75-2025-12-31-1-sk.json",
+      "retrieved": "2026-12-30",
+      "sha256": "547cca5910d6da30cb40d47153d6fcf58f1d44763b0118a85268b12fcd5d8f79"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300JB1P61FUTPEZ75-2024-12-31-ESEF-SK-0",
+      "url": "https://filings.xbrl.org/549300JB1P61FUTPEZ75/2024-12-31/ESEF/SK/0/549300JB1P61FUTPEZ75-2024-12-31-0-sk.json",
+      "retrieved": "2026-12-30",
+      "sha256": "03eff0a6beeacd133723f2922cb8ea830ac9621a07c5dada3bda43763930387d"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

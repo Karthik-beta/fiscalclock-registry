@@ -1,0 +1,43 @@
+{
+  "id": "nova-ljubljanska-banka",
+  "country": "SI",
+  "adapter": "esef",
+  "key": "5493001BABFV7P27OW30",
+  "name": "NOVA LJUBLJANSKA BANKA d.d., Ljubljana",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5493001BABFV7P27OW30-2025-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/5493001BABFV7P27OW30/2025-12-31/ESEF/GB/0/5493001BABFV7P27OW30-2025-12-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "cee625c5dbfd260497d9b67727b30a48471877bd1da1427e6b34da53c5309fec"
+    },
+    {
+      "document": "Annual report in ESEF format, 5493001BABFV7P27OW30-2024-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/5493001BABFV7P27OW30/2024-12-31/ESEF/GB/0/5493001BABFV7P27OW30-2024-12-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "7f209ef9372db48daf8ce1e21f5d89f5aca50d222778129fbc748e622dba1240"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

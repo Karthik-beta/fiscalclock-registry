@@ -1,0 +1,43 @@
+{
+  "id": "orange-polska",
+  "country": "PL",
+  "adapter": "esef",
+  "key": "259400TOMPUOLS65II22",
+  "name": "ORANGE POLSKA S.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 259400TOMPUOLS65II22-2022-12-31-ESEF-PL-0",
+      "url": "https://filings.xbrl.org/259400TOMPUOLS65II22/2022-12-31/ESEF/PL/0/OPLGrupaMSSF-2022-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "3cf6d6ae53e2420b6cf2237523428a6e236bb1db24c05dd149b180df443ed5fb"
+    },
+    {
+      "document": "Annual report in ESEF format, 259400TOMPUOLS65II22-2021-12-31-ESEF-PL-0",
+      "url": "https://filings.xbrl.org/259400TOMPUOLS65II22/2021-12-31/ESEF/PL/0/OPLGrupaMSSF-2021-12-31-PL.json",
+      "retrieved": "2026-12-30",
+      "sha256": "d69a1b6c7b91a7edc6220cfd7ec4c7814290f3e2cc145f5a208485c14295b908"
+    }
+  ],
+  "years": [
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

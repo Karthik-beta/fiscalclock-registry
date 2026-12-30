@@ -1,0 +1,53 @@
+{
+  "id": "pirelli",
+  "country": "IT",
+  "adapter": "esef",
+  "key": "815600A0C9AFC1F2A709",
+  "name": "PIRELLI & C. S.P.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 815600A0C9AFC1F2A709-2025-12-31-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/815600A0C9AFC1F2A709/2025-12-31/ESEF/IT/0/815600A0C9AFC1F2A709-2025-12-31-1-it.json",
+      "retrieved": "2026-12-30",
+      "sha256": "1a37977e5ceb66d28d3cf458e7171c900c7b0d8358ca0ef88b521858d303e652"
+    },
+    {
+      "document": "Annual report in ESEF format, 815600A0C9AFC1F2A709-2024-12-31-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/815600A0C9AFC1F2A709/2024-12-31/ESEF/IT/0/815600A0C9AFC1F2A709-2024-12-31-it.json",
+      "retrieved": "2026-12-30",
+      "sha256": "f75d8919ab34d5ca64641240af629e10397b479a92e0dcf94a1d43b0b9e000f4"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-12-31T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-12-31T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

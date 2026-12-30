@@ -1,0 +1,43 @@
+{
+  "id": "brd",
+  "country": "RO",
+  "adapter": "esef",
+  "key": "5493008QRHH0XCLJ4238",
+  "name": "BRD - GROUPE SOCIETE GENERALE SA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5493008QRHH0XCLJ4238-2022-12-31-ESEF-RO-0",
+      "url": "https://filings.xbrl.org/5493008QRHH0XCLJ4238/2022-12-31/ESEF/RO/0/brd-2022-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "288588463e6e38d79e2668c1e033a5dce8f1acb3949ab8d25f14696d8ba063fa"
+    },
+    {
+      "document": "Annual report in ESEF format, 5493008QRHH0XCLJ4238-2021-12-31-ESEF-RO-0",
+      "url": "https://filings.xbrl.org/5493008QRHH0XCLJ4238/2021-12-31/ESEF/RO/0/BRD_IFRS_December_2021_EN_ESEF.json",
+      "retrieved": "2026-12-30",
+      "sha256": "caa1f7192119f909c774143ad305d88d9303759df732ac640c22e3b147e33c5f"
+    }
+  ],
+  "years": [
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

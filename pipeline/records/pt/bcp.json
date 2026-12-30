@@ -1,0 +1,43 @@
+{
+  "id": "bcp",
+  "country": "PT",
+  "adapter": "esef",
+  "key": "JU1U6S0DG9YLT7N8ZV32",
+  "name": "BANCO COMERCIAL PORTUGUÊS S.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, JU1U6S0DG9YLT7N8ZV32-2025-12-31-ESEF-PT-0",
+      "url": "https://filings.xbrl.org/JU1U6S0DG9YLT7N8ZV32/2025-12-31/ESEF/PT/0/000432-2025-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "9d9fa80d9c19306e3424b4e7661f3e4e50d7710cefc6cf83d80cc58517189c0b"
+    },
+    {
+      "document": "Annual report in ESEF format, JU1U6S0DG9YLT7N8ZV32-2024-12-31-ESEF-PT-0",
+      "url": "https://filings.xbrl.org/JU1U6S0DG9YLT7N8ZV32/2024-12-31/ESEF/PT/0/000432-2024-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "ee34b1149daef40b34895b91be0b124c5cef7a2530e50ee01a12c105daedc52f"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

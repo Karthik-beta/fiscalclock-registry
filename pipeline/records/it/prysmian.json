@@ -1,0 +1,43 @@
+{
+  "id": "prysmian",
+  "country": "IT",
+  "adapter": "esef",
+  "key": "529900X0H1IO3RS1A464",
+  "name": "PRYSMIAN S.P.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900X0H1IO3RS1A464-2024-12-31-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/529900X0H1IO3RS1A464/2024-12-31/ESEF/IT/0/529900X0H1IO3RS1A464-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "a0c105a765052b4383ef0c5bb224c0961d6ac1d9d2de6a8fe8620867933d4013"
+    },
+    {
+      "document": "Annual report in ESEF format, 529900X0H1IO3RS1A464-2022-12-31-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/529900X0H1IO3RS1A464/2022-12-31/ESEF/IT/0/529900X0H1IO3RS1A464-2022-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "3aa178406c5affb0de128040501c374fd9bb7f4b4ae667a5b6de0cc0b8f16733"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "intesa-sanpaolo",
+  "country": "IT",
+  "adapter": "esef",
+  "key": "2W8N8UU78PMDQKZENC08",
+  "name": "INTESA SANPAOLO SPA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 2W8N8UU78PMDQKZENC08-2022-12-31-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/2W8N8UU78PMDQKZENC08/2022-12-31/ESEF/IT/0/2W8N8UU78PMDQKZENC08-2022-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "eb02e3877fd3b4be33a7eebf5c32ac8293e8f22006a25000e3c74b403d149373"
+    },
+    {
+      "document": "Annual report in ESEF format, 2W8N8UU78PMDQKZENC08-2021-12-31-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/2W8N8UU78PMDQKZENC08/2021-12-31/ESEF/IT/0/2W8N8UU78PMDQKZENC08-2021-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "90c2aa0dc6c8a7e35a087f8fc5aece72f7514db5cbfb998f7ad815c21b117a51"
+    }
+  ],
+  "years": [
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

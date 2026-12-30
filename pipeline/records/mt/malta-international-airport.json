@@ -1,0 +1,43 @@
+{
+  "id": "malta-international-airport",
+  "country": "MT",
+  "adapter": "esef",
+  "key": "2138008EKXNMKZRXCT63",
+  "name": "MALTA INTERNATIONAL AIRPORT P.L.C.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 2138008EKXNMKZRXCT63-2025-12-31-ESEF-MT-0",
+      "url": "https://filings.xbrl.org/2138008EKXNMKZRXCT63/2025-12-31/ESEF/MT/0/2138008EKXNMKZRXCT63-2025-12-31-1-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "5c7024c56796bb53047bd503005c1da841c01847ac5eb0f5e7512369143b7d28"
+    },
+    {
+      "document": "Annual report in ESEF format, 2138008EKXNMKZRXCT63-2024-12-31-ESEF-MT-0",
+      "url": "https://filings.xbrl.org/2138008EKXNMKZRXCT63/2024-12-31/ESEF/MT/0/2138008EKXNMKZRXCT63-2024-12-31-5-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "5c950685229edb7b90e8531086449f04c7f786098fb2344646dcc146b790c016"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "brd",
+  "name": "BRD - GROUPE SOCIETE GENERALE SA",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5493008QRHH0XCLJ4238-2022-12-31-ESEF-RO-0",
+      "url": "https://filings.xbrl.org/5493008QRHH0XCLJ4238/2022-12-31/ESEF/RO/0/brd-2022-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "288588463e6e38d79e2668c1e033a5dce8f1acb3949ab8d25f14696d8ba063fa",
+      "quotes": [
+        {
+          "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    },
+    {
+      "document": "Annual report in ESEF format, 5493008QRHH0XCLJ4238-2021-12-31-ESEF-RO-0",
+      "url": "https://filings.xbrl.org/5493008QRHH0XCLJ4238/2021-12-31/ESEF/RO/0/BRD_IFRS_December_2021_EN_ESEF.json",
+      "retrieved": "2026-12-30",
+      "sha256": "caa1f7192119f909c774143ad305d88d9303759df732ac640c22e3b147e33c5f",
+      "quotes": [
+        {
+          "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2022-01-01",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2021-01-01",
+      "end": "2021-12-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2020-01-01",
+      "end": "2020-12-31",
+      "source": 1,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    }
+  ],
+  "validity": {
+    "from": "2020-01-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

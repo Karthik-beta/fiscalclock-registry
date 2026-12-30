@@ -1,0 +1,43 @@
+{
+  "id": "telekom-slovenije",
+  "country": "SI",
+  "adapter": "esef",
+  "key": "5493003GE7UJGPQAMN79",
+  "name": "TELEKOM SLOVENIJE, d.d.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5493003GE7UJGPQAMN79-2023-12-31-ESEF-SI-0",
+      "url": "https://filings.xbrl.org/5493003GE7UJGPQAMN79/2023-12-31/ESEF/SI/0/5493003GE7UJGPQAMN79-2023-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "f29f851a8a0b310525820b4ddba99cb25055dd33813635440e1412a5f502eac3"
+    },
+    {
+      "document": "Annual report in ESEF format, 5493003GE7UJGPQAMN79-2022-12-31-ESEF-SI-0",
+      "url": "https://filings.xbrl.org/5493003GE7UJGPQAMN79/2022-12-31/ESEF/SI/0/5493003GE7UJGPQAMN79-2022-12-31-sl.json",
+      "retrieved": "2026-12-30",
+      "sha256": "83009fcc57c51a20f6af7aef71c94ce7dd289fee5c5d66f9933600472515bb4c"
+    }
+  ],
+  "years": [
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

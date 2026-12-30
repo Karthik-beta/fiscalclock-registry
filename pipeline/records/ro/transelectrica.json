@@ -1,0 +1,43 @@
+{
+  "id": "transelectrica",
+  "country": "RO",
+  "adapter": "esef",
+  "key": "254900OLXCOUQC90M036",
+  "name": "COMPANIA NATIONALA DE TRANSPORT AL ENERGIEI ELECTRICE \"TRANSELECTRICA\" SA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 254900OLXCOUQC90M036-2022-12-31-ESEF-RO-0",
+      "url": "https://filings.xbrl.org/254900OLXCOUQC90M036/2022-12-31/ESEF/RO/0/254900OLXCOUQC90M036-2022-12-31-ro.json",
+      "retrieved": "2026-12-30",
+      "sha256": "4afec590d9726f660e0741c52e75cb7a2ea34a2502a8714c335b2280f41d7a25"
+    },
+    {
+      "document": "Annual report in ESEF format, 254900OLXCOUQC90M036-2021-12-31-ESEF-RO-0",
+      "url": "https://filings.xbrl.org/254900OLXCOUQC90M036/2021-12-31/ESEF/RO/0/254900OLXCOUQC90M036-2021-12-31-ro.json",
+      "retrieved": "2026-12-30",
+      "sha256": "37c33229d968d9d59fa2617bf039c4e4ec0279648c6f243d0c7883e61bb46d1a"
+    }
+  ],
+  "years": [
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

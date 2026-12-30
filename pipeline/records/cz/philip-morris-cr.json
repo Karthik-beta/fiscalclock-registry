@@ -1,0 +1,27 @@
+{
+  "id": "philip-morris-cr",
+  "country": "CZ",
+  "adapter": "esef",
+  "key": "315700LNPHNXCMNLQC73",
+  "name": "Philip Morris ČR a.s.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 315700LNPHNXCMNLQC73-2020-12-31-ESEF-CZ-0",
+      "url": "https://filings.xbrl.org/315700LNPHNXCMNLQC73/2020-12-31/ESEF/CZ/0/315700LNPHNXCMNLQC73-2020-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "249b1bc5b22712f285e0677c5ef8e7720c985f6f794d5cddac3f408bcf4f53ff"
+    }
+  ],
+  "years": [
+    {
+      "text": "2019-01-01T00:00:00/2020-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "navigator",
+  "country": "PT",
+  "adapter": "esef",
+  "key": "549300UNIB7M2AXUXS35",
+  "name": "THE NAVIGATOR COMPANY, S.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300UNIB7M2AXUXS35-2025-12-31-ESEF-PT-0",
+      "url": "https://filings.xbrl.org/549300UNIB7M2AXUXS35/2025-12-31/ESEF/PT/0/007394-2025-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "50b1c4f1252a4334613cd213e212b40dd411def6aaf2b440206f337b9bc5fbe5"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300UNIB7M2AXUXS35-2024-12-31-ESEF-PT-0",
+      "url": "https://filings.xbrl.org/549300UNIB7M2AXUXS35/2024-12-31/ESEF/PT/0/007394-2024-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "3453310761a2bee0fa9b3f6e62b9f0326da0f8c1326566d30f7bed2b2f57aeed"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}
