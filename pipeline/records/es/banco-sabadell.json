@@ -1,0 +1,43 @@
+{
+  "id": "banco-sabadell",
+  "country": "ES",
+  "adapter": "esef",
+  "key": "SI5RG2M0WQQLZCXKRM20",
+  "name": "BANCO DE SABADELL S.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, SI5RG2M0WQQLZCXKRM20-2025-12-31-ESEF-ES-0",
+      "url": "https://filings.xbrl.org/SI5RG2M0WQQLZCXKRM20/2025-12-31/ESEF/ES/0/SI5RG2M0WQQLZCXKRM20-2025-12-31-1-es.json",
+      "retrieved": "2026-12-30",
+      "sha256": "d83b491b240a9bd9c68684e36ba28829295d300ef6f81c2de7bb0446c6f854fa"
+    },
+    {
+      "document": "Annual report in ESEF format, SI5RG2M0WQQLZCXKRM20-2024-12-31-ESEF-ES-0",
+      "url": "https://filings.xbrl.org/SI5RG2M0WQQLZCXKRM20/2024-12-31/ESEF/ES/0/SI5RG2M0WQQLZCXKRM20-20241231-0-es.json",
+      "retrieved": "2026-12-30",
+      "sha256": "43bcd3b35e004e0431e7faabac007e2c6970dd2515269d99d5dbc357a7c89a32"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

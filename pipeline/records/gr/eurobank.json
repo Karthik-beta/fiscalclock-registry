@@ -1,0 +1,43 @@
+{
+  "id": "eurobank",
+  "country": "GR",
+  "adapter": "esef",
+  "key": "JEUVK5RWVJEN8W0C9M24",
+  "name": "EUROBANK ERGASIAS ΥΠΗΡΕΣΙΩΝ ΚΑΙ ΣΥΜΜΕΤΟΧΩΝ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, JEUVK5RWVJEN8W0C9M24-2024-12-31-ESEF-GR-1",
+      "url": "https://filings.xbrl.org/JEUVK5RWVJEN8W0C9M24/2024-12-31/ESEF/GR/1/JEUVK5RWVJEN8W0C9M24-2024-12-31-el.json",
+      "retrieved": "2026-12-30",
+      "sha256": "5ffe6df114538dd34c95d348d4ec7b441811917ed61939a31eb87c344238571b"
+    },
+    {
+      "document": "Annual report in ESEF format, JEUVK5RWVJEN8W0C9M24-2023-12-31-ESEF-GR-0",
+      "url": "https://filings.xbrl.org/JEUVK5RWVJEN8W0C9M24/2023-12-31/ESEF/GR/0/JEUVK5RWVJEN8W0C9M24-2023-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "aec47ba97b2c1bb8fa2a2c585c5d0c41e83eef7dfe95516e5e3cb03ccb982cf2"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

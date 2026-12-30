@@ -1,0 +1,43 @@
+{
+  "id": "hrvatski-telekom",
+  "country": "HR",
+  "adapter": "esef",
+  "key": "097900BFHJ0000029454",
+  "name": "Hrvatski Telekom d.d.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 097900BFHJ0000029454-2024-12-31-ESEF-HR-0",
+      "url": "https://filings.xbrl.org/097900BFHJ0000029454/2024-12-31/ESEF/HR/0/097900BFHJ0000029454-2024-12-31-0-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "122c823ec9d4ff2ffa9f2f455cc4e1cc77da85978876c5f652712f65d4ddc89f"
+    },
+    {
+      "document": "Annual report in ESEF format, 097900BFHJ0000029454-2021-12-31-ESEF-HR-0",
+      "url": "https://filings.xbrl.org/097900BFHJ0000029454/2021-12-31/ESEF/HR/0/Financial%20statements%202021%20HT%20Group%20ENG_v10%20-%20final.json",
+      "retrieved": "2026-12-30",
+      "sha256": "ce049ce1cfb682bb9484aa5bc6b2c66043eb6d54cb3d355bbfbc8059acfd7515"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

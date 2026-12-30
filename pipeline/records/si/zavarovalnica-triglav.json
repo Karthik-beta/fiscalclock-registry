@@ -1,0 +1,43 @@
+{
+  "id": "zavarovalnica-triglav",
+  "country": "SI",
+  "adapter": "esef",
+  "key": "549300KGI78MKHO38N42",
+  "name": "ZAVAROVALNICA TRIGLAV, d.d.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300KGI78MKHO38N42-2025-12-31-ESEF-SI-0",
+      "url": "https://filings.xbrl.org/549300KGI78MKHO38N42/2025-12-31/ESEF/SI/0/549300KGI78MKHO38N42-2025-12-31-1-sl.json",
+      "retrieved": "2026-12-30",
+      "sha256": "0065c443ef4a31f8281d3742ae737ad13fafc9ed96730eb91bb164e6a117197b"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300KGI78MKHO38N42-2024-12-31-ESEF-SI-0",
+      "url": "https://filings.xbrl.org/549300KGI78MKHO38N42/2024-12-31/ESEF/SI/0/549300KGI78MKHO38N42-2024-12-31-sl.json",
+      "retrieved": "2026-12-30",
+      "sha256": "d834976a746332d6b361c0b94dbd2d37abe5f693f2da6e2a0a3a3945d6881689"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

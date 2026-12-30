@@ -1,0 +1,43 @@
+{
+  "id": "bank-of-cyprus",
+  "country": "CY",
+  "adapter": "esef",
+  "key": "635400L14KNHZXPUZM19",
+  "name": "BANK OF CYPRUS HOLDINGS PUBLIC LIMITED COMPANY",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 635400L14KNHZXPUZM19-2025-12-31-ESEF-GR-0",
+      "url": "https://filings.xbrl.org/635400L14KNHZXPUZM19/2025-12-31/ESEF/GR/0/635400L14KNHZXPUZM19-2025-12-31-1-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "cc0da5c83a8882be9416cd1c4bd3a74bd18d5b03dfbba6863f8d594cfb479932"
+    },
+    {
+      "document": "Annual report in ESEF format, 635400L14KNHZXPUZM19-2024-12-31-ESEF-GR-0",
+      "url": "https://filings.xbrl.org/635400L14KNHZXPUZM19/2024-12-31/ESEF/GR/0/635400L14KNHZXPUZM19-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "97823d959eccaf079101f6b82b759ffa2c184cd2b6234f32db7608cb11102ab4"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

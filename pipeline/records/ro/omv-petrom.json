@@ -1,0 +1,43 @@
+{
+  "id": "omv-petrom",
+  "country": "RO",
+  "adapter": "esef",
+  "key": "549300UKYDM6L8HEPU79",
+  "name": "OMV PETROM SA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300UKYDM6L8HEPU79-2022-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/549300UKYDM6L8HEPU79/2022-12-31/ESEF/GB/0/549300UKYDM6L8HEPU79-2022-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "3bbfd2d45dc5ca7d519c3fdd2016d774f550468392b2bfc4a0616bc05609bbdd"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300UKYDM6L8HEPU79-2021-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/549300UKYDM6L8HEPU79/2021-12-31/ESEF/GB/0/549300UKYDM6L8HEPU79-2021-12-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "29f4fc75397919e312c15f8e2605c86d1a8bd96d50a70e248b20bb9a6cdca07d"
+    }
+  ],
+  "years": [
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

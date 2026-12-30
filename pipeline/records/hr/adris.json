@@ -1,0 +1,27 @@
+{
+  "id": "adris",
+  "country": "HR",
+  "adapter": "esef",
+  "key": "3157003OO9IA06S5FS61",
+  "name": "ADRIS GRUPA dioničko društvo za upravljanje i ulaganje",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 3157003OO9IA06S5FS61-2022-12-31-ESEF-HR-0",
+      "url": "https://filings.xbrl.org/3157003OO9IA06S5FS61/2022-12-31/ESEF/HR/0/adris-2022-12-31-hr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "4c51b83c345e9da7a81d33bdc8b9b6e065912aec748298a6352a5940b943212d"
+    }
+  ],
+  "years": [
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

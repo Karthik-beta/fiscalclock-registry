@@ -1,0 +1,115 @@
+{
+  "id": "nos",
+  "country": "PT",
+  "adapter": "esef",
+  "key": "5493004DM8FGIY6QKF37",
+  "name": "NOS, SGPS, S.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5493004DM8FGIY6QKF37-2025-12-31-ESEF-PT-0",
+      "url": "https://filings.xbrl.org/5493004DM8FGIY6QKF37/2025-12-31/ESEF/PT/0/23002-2025-12-31-pt.json",
+      "retrieved": "2026-12-30",
+      "sha256": "b84630c4e388616f92ac8ffb3c9bd5188e0db6df0e7e777ee310ac4be68a3f16"
+    },
+    {
+      "document": "Annual report in ESEF format, 5493004DM8FGIY6QKF37-2024-12-31-ESEF-PT-0",
+      "url": "https://filings.xbrl.org/5493004DM8FGIY6QKF37/2024-12-31/ESEF/PT/0/023002-2024-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "1d428185aa0e283fe6084c8d98e56661289802d4a2926a9cc43801228c41cccc"
+    },
+    {
+      "document": "Annual report in ESEF format, 5493004DM8FGIY6QKF37-2023-12-31-ESEF-PT-0",
+      "url": "https://filings.xbrl.org/5493004DM8FGIY6QKF37/2023-12-31/ESEF/PT/0/023002-2023-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "82785e6be6629f7665ce40835d82bc6fb6e6c78b989e2b7f9442e501538994b8"
+    },
+    {
+      "document": "Annual report in ESEF format, 5493004DM8FGIY6QKF37-2022-12-31-ESEF-PT-0",
+      "url": "https://filings.xbrl.org/5493004DM8FGIY6QKF37/2022-12-31/ESEF/PT/0/023002-2022-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "c8f086c88567764cb2dfae7cd80f5e750248df36d478630ca7ff2666cb99970e"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-10-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-10-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-10-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-10-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2021-10-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 2
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 2
+    },
+    {
+      "text": "2022-10-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 2
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 2
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 3
+    },
+    {
+      "text": "2021-10-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 3
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 3
+    },
+    {
+      "text": "2022-10-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 3
+    }
+  ]
+}

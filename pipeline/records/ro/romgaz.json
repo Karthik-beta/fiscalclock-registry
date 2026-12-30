@@ -1,0 +1,43 @@
+{
+  "id": "romgaz",
+  "country": "RO",
+  "adapter": "esef",
+  "key": "2549009R7KJ38D9RW354",
+  "name": "SOCIETATEA NATIONALA DE GAZE NATURALE \"ROMGAZ\" SA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 2549009R7KJ38D9RW354-2023-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/2549009R7KJ38D9RW354/2023-12-31/ESEF/GB/0/2549009R7KJ38D9RW354-2023-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "4fadd9dce54f5ba2e6e49b675c2fe087403dde43a58d336002609c8af4982232"
+    },
+    {
+      "document": "Annual report in ESEF format, 2549009R7KJ38D9RW354-2022-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/2549009R7KJ38D9RW354/2022-12-31/ESEF/GB/0/2549009R7KJ38D9RW354-2022-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "415f5db1e3e2648e7a596cfc8350f40b7fad52de7e5de6eaef24d3793f121c07"
+    }
+  ],
+  "years": [
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

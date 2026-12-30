@@ -1,0 +1,43 @@
+{
+  "id": "ren",
+  "country": "PT",
+  "adapter": "esef",
+  "key": "549300FR1FN48IGHR915",
+  "name": "REN - REDES ENERGÉTICAS NACIONAIS, SGPS, S.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300FR1FN48IGHR915-2025-12-31-ESEF-PT-0",
+      "url": "https://filings.xbrl.org/549300FR1FN48IGHR915/2025-12-31/ESEF/PT/0/009892-2025-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "cfa329e1f2353e7d8449de723f0d68eefb2cb75ae23b41998550dbef77d3b4e1"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300FR1FN48IGHR915-2024-12-31-ESEF-PT-0",
+      "url": "https://filings.xbrl.org/549300FR1FN48IGHR915/2024-12-31/ESEF/PT/0/009892-2024-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "fab8e8c7cb80909852ab5a16bdcbf6bff807e5c2d4ca51c5901662d38044b1e2"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

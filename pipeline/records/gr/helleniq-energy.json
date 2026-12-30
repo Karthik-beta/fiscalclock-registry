@@ -1,0 +1,43 @@
+{
+  "id": "helleniq-energy",
+  "country": "GR",
+  "adapter": "esef",
+  "key": "213800YUBJMZYR1SNG35",
+  "name": "HELLENIQ ENERGY ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ ΣΥΜΜΕΤΟΧΩΝ",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800YUBJMZYR1SNG35-2025-12-31-ESEF-GR-0",
+      "url": "https://filings.xbrl.org/213800YUBJMZYR1SNG35/2025-12-31/ESEF/GR/0/213800YUBJMZYR1SNG35-2025-12-31-1-el.json",
+      "retrieved": "2026-12-30",
+      "sha256": "823de0ff6c2c4ebc21db7a05e0975f5a576bfdc11db6acaaa6bc134ae11e1672"
+    },
+    {
+      "document": "Annual report in ESEF format, 213800YUBJMZYR1SNG35-2024-12-31-ESEF-GR-0",
+      "url": "https://filings.xbrl.org/213800YUBJMZYR1SNG35/2024-12-31/ESEF/GR/0/213800YUBJMZYR1SNG35-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "189aa221210ca5fe60fcfd3cf1baf7e6062a2e163b16c9725f5017c412556707"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

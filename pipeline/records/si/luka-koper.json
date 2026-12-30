@@ -1,0 +1,43 @@
+{
+  "id": "luka-koper",
+  "country": "SI",
+  "adapter": "esef",
+  "key": "549300H1GO5N7BK34P37",
+  "name": "LUKA KOPER, pristaniški in logistični sistem, delniška družba",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300H1GO5N7BK34P37-2024-12-31-ESEF-SI-0",
+      "url": "https://filings.xbrl.org/549300H1GO5N7BK34P37/2024-12-31/ESEF/SI/0/549300H1GO5N7BK34P37-2024-12-31-0-sl.json",
+      "retrieved": "2026-12-30",
+      "sha256": "98bc83906c91a8566702fbc5978b26f7366b682c7861ccd50a1ef60f675fd7ce"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300H1GO5N7BK34P37-2023-12-31-ESEF-SI-0",
+      "url": "https://filings.xbrl.org/549300H1GO5N7BK34P37/2023-12-31/ESEF/SI/0/549300H1GO5N7BK34P37-2023-12-31-sl.json",
+      "retrieved": "2026-12-30",
+      "sha256": "cc43491f5105984c18b74e3d2e737a7d3bc57ef7a316525722b8ecb390045b02"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

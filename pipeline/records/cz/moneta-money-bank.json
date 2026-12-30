@@ -1,0 +1,27 @@
+{
+  "id": "moneta-money-bank",
+  "country": "CZ",
+  "adapter": "esef",
+  "key": "I6USJ58BDV2BO5KP3C31",
+  "name": "MONETA Money Bank, a.s.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, I6USJ58BDV2BO5KP3C31-2020-12-31-ESEF-CZ-0",
+      "url": "https://filings.xbrl.org/I6USJ58BDV2BO5KP3C31/2020-12-31/ESEF/CZ/0/I6USJ58BDV2BO5KP3C31-2020-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "3936fd9cee50e7960366b48c0d790e0f226f118744a502e49a53ba53d56fc29f"
+    }
+  ],
+  "years": [
+    {
+      "text": "2019-01-01T00:00:00/2020-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

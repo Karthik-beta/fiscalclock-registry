@@ -1,0 +1,32 @@
+{
+  "id": "caixabank",
+  "country": "ES",
+  "adapter": "esef",
+  "key": "7CUNS533WID6K7DGFI87",
+  "name": "CAIXABANK SA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 7CUNS533WID6K7DGFI87-2025-12-31-ESEF-ES-0",
+      "url": "https://filings.xbrl.org/7CUNS533WID6K7DGFI87/2025-12-31/ESEF/ES/0/7CUNS533WID6K7DGFI87-2025-12-31-1-es.json",
+      "retrieved": "2026-12-30",
+      "sha256": "3c990f761b3e5368a0248fb52b8d6681f92ada8834b6d1de03260eae9a13c3a6"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

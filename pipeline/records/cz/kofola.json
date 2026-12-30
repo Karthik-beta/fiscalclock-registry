@@ -1,0 +1,27 @@
+{
+  "id": "kofola",
+  "country": "CZ",
+  "adapter": "esef",
+  "key": "3157005DO9L5OWHBQ359",
+  "name": "Kofola ČeskoSlovensko a.s.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 3157005DO9L5OWHBQ359-2020-12-31-ESEF-CZ-0",
+      "url": "https://filings.xbrl.org/3157005DO9L5OWHBQ359/2020-12-31/ESEF/CZ/0/3157005DO9L5OWHBQ359-2020-12-31_en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "baf28619718409f3b9710080ff1775eba9b271846bd061f01c2b90883fa6c5a6"
+    }
+  ],
+  "years": [
+    {
+      "text": "2019-01-01T00:00:00/2020-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

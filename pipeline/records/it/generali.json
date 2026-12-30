@@ -1,0 +1,43 @@
+{
+  "id": "generali",
+  "country": "IT",
+  "adapter": "esef",
+  "key": "549300X5UKJVE386ZB61",
+  "name": "ASSICURAZIONI GENERALI SOCIETA' PER AZIONI",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300X5UKJVE386ZB61-2025-12-31-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/549300X5UKJVE386ZB61/2025-12-31/ESEF/IT/0/549300X5UKJVE386ZB61-2025-12-31-1-it.json",
+      "retrieved": "2026-12-30",
+      "sha256": "972aa4b6d04c19bbe5d2d009f314e3b28967e88f45dfec7c4a3dea5ab3239ce4"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300X5UKJVE386ZB61-2024-12-31-ESEF-IT-0",
+      "url": "https://filings.xbrl.org/549300X5UKJVE386ZB61/2024-12-31/ESEF/IT/0/549300X5UKJVE386ZB61-2024-12-31-0-it.json",
+      "retrieved": "2026-12-30",
+      "sha256": "65f69b8fb401e98aadaac9c70bd450a2f698e7a1625bd88d718f8fdfe6b4715d"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

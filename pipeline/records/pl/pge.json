@@ -1,0 +1,43 @@
+{
+  "id": "pge",
+  "country": "PL",
+  "adapter": "esef",
+  "key": "259400MP9VXR0E69MJ89",
+  "name": "PGE POLSKA GRUPA ENERGETYCZNA S.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 259400MP9VXR0E69MJ89-2022-12-31-ESEF-PL-0",
+      "url": "https://filings.xbrl.org/259400MP9VXR0E69MJ89/2022-12-31/ESEF/PL/0/SkonsolidowaneSFGKPGE2022-12-31-pl.json",
+      "retrieved": "2026-12-30",
+      "sha256": "b08821275070a2e622a7afe70a90606bf6ee01c294cef2b9f085e352f87d2804"
+    },
+    {
+      "document": "Annual report in ESEF format, 259400MP9VXR0E69MJ89-2021-12-31-ESEF-PL-0",
+      "url": "https://filings.xbrl.org/259400MP9VXR0E69MJ89/2021-12-31/ESEF/PL/0/PGE-2021-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "a4a1f9da80232b28621b4eab67b7843f5f2c189cf7d40ff2942ada17628f5334"
+    }
+  ],
+  "years": [
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

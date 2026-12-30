@@ -1,0 +1,43 @@
+{
+  "id": "sonae",
+  "country": "PT",
+  "adapter": "esef",
+  "key": "549300847SOBT7HY7R50",
+  "name": "SONAE - SGPS, S.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300847SOBT7HY7R50-2025-12-31-ESEF-PT-0",
+      "url": "https://filings.xbrl.org/549300847SOBT7HY7R50/2025-12-31/ESEF/PT/0/000187-2025-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "e0dd2fa6ad2d5b09dc77a536a6522dbab8e6d67c7bc89b58e5bd10206c503c5c"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300847SOBT7HY7R50-2024-12-31-ESEF-PT-0",
+      "url": "https://filings.xbrl.org/549300847SOBT7HY7R50/2024-12-31/ESEF/PT/0/549300847SOBT7HY7R50-2024-12-31-pt.json",
+      "retrieved": "2026-12-30",
+      "sha256": "eb3782f5e4ea5a910d150252660dbabf005c1d83806cf09e13471fb9f4df4e38"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "mytilineos",
+  "country": "GR",
+  "adapter": "esef",
+  "key": "213800KT8MEUJEJ2KW41",
+  "name": "METLEN ENERGY & METALS ΜΟΝΟΠΡΟΣΩΠΗ Α.Ε.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800KT8MEUJEJ2KW41-2025-12-31-ESEF-GR-0",
+      "url": "https://filings.xbrl.org/213800KT8MEUJEJ2KW41/2025-12-31/ESEF/GR/0/213800KT8MEUJEJ2KW41-2025-12-31-1-el.json",
+      "retrieved": "2026-12-30",
+      "sha256": "b5e07af1a63cf84690db755e38803f52ee9fbc62d5821764d8ab6cfbf45af3f5"
+    },
+    {
+      "document": "Annual report in ESEF format, 213800KT8MEUJEJ2KW41-2024-12-31-ESEF-GR-0",
+      "url": "https://filings.xbrl.org/213800KT8MEUJEJ2KW41/2024-12-31/ESEF/GR/0/213800KT8MEUJEJ2KW41-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "9fccf2656564dd7645b77a3d04fcf31b39d71b10a59672a313698b2d3fef91d9"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

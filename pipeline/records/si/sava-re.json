@@ -1,0 +1,43 @@
+{
+  "id": "sava-re",
+  "country": "SI",
+  "adapter": "esef",
+  "key": "549300P6F1BDSFSW5T72",
+  "name": "Pozavarovalnica Sava, d.d.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300P6F1BDSFSW5T72-2023-12-31-ESEF-SI-0",
+      "url": "https://filings.xbrl.org/549300P6F1BDSFSW5T72/2023-12-31/ESEF/SI/0/549300P6F1BDSFSW5T72-2023-12-31-sl.json",
+      "retrieved": "2026-12-30",
+      "sha256": "5ed408ebeaf1168f619ae6fbad598cf639a3e7f7e09418b1ab634bbde863a423"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300P6F1BDSFSW5T72-2021-12-31-ESEF-SI-0",
+      "url": "https://filings.xbrl.org/549300P6F1BDSFSW5T72/2021-12-31/ESEF/SI/0/549300P6F1BDSFSW5T72-2021-12-31-sl.json",
+      "retrieved": "2026-12-30",
+      "sha256": "d53db015cc5f04ec96816147f65b3393b739bc5e934905b565842ba0f3713248"
+    }
+  ],
+  "years": [
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

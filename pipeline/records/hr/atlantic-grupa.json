@@ -1,0 +1,43 @@
+{
+  "id": "atlantic-grupa",
+  "country": "HR",
+  "adapter": "esef",
+  "key": "3157002G3ENYCZEB1A25",
+  "name": "ATLANTIC GRUPA dioničko društvo za unutarnju i vanjsku trgovinu",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 3157002G3ENYCZEB1A25-2024-12-31-ESEF-HR-0",
+      "url": "https://filings.xbrl.org/3157002G3ENYCZEB1A25/2024-12-31/ESEF/HR/0/3157002G3ENYCZEB1A25-2024-12-31-0-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "dc22ad14bf6c379a7e907b55e5d003a98f8d332f4531f04ad163cf8666fc9f3d"
+    },
+    {
+      "document": "Annual report in ESEF format, 3157002G3ENYCZEB1A25-2022-12-31-ESEF-HR-0",
+      "url": "https://filings.xbrl.org/3157002G3ENYCZEB1A25/2022-12-31/ESEF/HR/0/3157002G3ENYCZEB1A25-2022-12-31-hr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "522337202bdcb77170d7299cea73c51de1c8c11be8d087b678adf70fc6b807f9"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

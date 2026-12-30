@@ -1,0 +1,43 @@
+{
+  "id": "naturgy",
+  "country": "ES",
+  "adapter": "esef",
+  "key": "TL2N6M87CW970S5SV098",
+  "name": "NATURGY ENERGY GROUP SA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, TL2N6M87CW970S5SV098-2025-12-31-ESEF-ES-0",
+      "url": "https://filings.xbrl.org/TL2N6M87CW970S5SV098/2025-12-31/ESEF/ES/0/TL2N6M87CW970S5SV098-2025-12-31-es.json",
+      "retrieved": "2026-12-30",
+      "sha256": "c1a0cbe7000843300f1c62b722150aa770f9827d47d80ee2acd5d11c4b0a298e"
+    },
+    {
+      "document": "Annual report in ESEF format, TL2N6M87CW970S5SV098-2024-12-31-ESEF-ES-0",
+      "url": "https://filings.xbrl.org/TL2N6M87CW970S5SV098/2024-12-31/ESEF/ES/0/TL2N6M87CW970S5SV098-20241231-es.json",
+      "retrieved": "2026-12-30",
+      "sha256": "3604bd8edd2689230e9affc8cbd30e52a9ae3d6bba20e8ff0c5f776ce887f2ad"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

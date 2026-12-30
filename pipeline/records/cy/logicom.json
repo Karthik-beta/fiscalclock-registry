@@ -1,0 +1,32 @@
+{
+  "id": "logicom",
+  "country": "CY",
+  "adapter": "esef",
+  "key": "549300IPBYXB0HYPIC28",
+  "name": "LOGICOM PUBLIC LIMITED",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300IPBYXB0HYPIC28-2021-12-31-ESEF-CY-0",
+      "url": "https://filings.xbrl.org/549300IPBYXB0HYPIC28/2021-12-31/ESEF/CY/0/549300IPBYXB0HYPIC28-2021-12-31_el.json",
+      "retrieved": "2026-12-30",
+      "sha256": "9bc7dd1da1cce4194090168846eb19ad249419a62f318e45c3ee8dc621946ef0"
+    }
+  ],
+  "years": [
+    {
+      "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2020-12-31T00:00:00/2021-12-31T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

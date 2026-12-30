@@ -1,0 +1,43 @@
+{
+  "id": "dino-polska",
+  "country": "PL",
+  "adapter": "esef",
+  "key": "259400H4L81SMPRTW956",
+  "name": "Dino Polska S.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 259400H4L81SMPRTW956-2022-12-31-ESEF-PL-0",
+      "url": "https://filings.xbrl.org/259400H4L81SMPRTW956/2022-12-31/ESEF/PL/0/259400H4L81SMPRTW956-2022-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "1ce39fb25c21246087fa4bc008c456c05ae389cb1fc445aaff53f92298de8af4"
+    },
+    {
+      "document": "Annual report in ESEF format, 259400H4L81SMPRTW956-2021-12-31-ESEF-PL-0",
+      "url": "https://filings.xbrl.org/259400H4L81SMPRTW956/2021-12-31/ESEF/PL/0/ESEF_SSF_Dino_Polska-2021-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "25b4ba1edb74e731972a7efcea4d245052eb2c24942b8a9c9732cbb9c23ade03"
+    }
+  ],
+  "years": [
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

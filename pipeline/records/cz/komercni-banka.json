@@ -1,0 +1,27 @@
+{
+  "id": "komercni-banka",
+  "country": "CZ",
+  "adapter": "esef",
+  "key": "IYKCAVNFR8QGF00HV840",
+  "name": "Komerční banka, a.s.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, IYKCAVNFR8QGF00HV840-2020-12-31-ESEF-CZ-0",
+      "url": "https://filings.xbrl.org/IYKCAVNFR8QGF00HV840/2020-12-31/ESEF/CZ/0/kb-2020-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "01f5b60653cce767f01191e2d9ab2fe4dda9b28b3455ab17badfc43430cfbf8b"
+    }
+  ],
+  "years": [
+    {
+      "text": "2019-01-01T00:00:00/2020-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

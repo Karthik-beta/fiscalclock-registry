@@ -1,0 +1,32 @@
+{
+  "id": "bbva",
+  "country": "ES",
+  "adapter": "esef",
+  "key": "K8MS7FD7N5Z2WQ51AZ71",
+  "name": "BANCO BILBAO VIZCAYA ARGENTARIA SOCIEDAD ANONIMA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, K8MS7FD7N5Z2WQ51AZ71-2025-12-31-ESEF-ES-0",
+      "url": "https://filings.xbrl.org/K8MS7FD7N5Z2WQ51AZ71/2025-12-31/ESEF/ES/0/K8MS7FD7N5Z2WQ51AZ71-2025-12-31-1-es.json",
+      "retrieved": "2026-12-30",
+      "sha256": "3a6f6b093fba0b24c28c70ebca099b6ba948a7da15dd26ffbbc77692fe0fc060"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

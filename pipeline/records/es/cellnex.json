@@ -1,0 +1,43 @@
+{
+  "id": "cellnex",
+  "country": "ES",
+  "adapter": "esef",
+  "key": "5493008T4YG3AQUI7P67",
+  "name": "CELLNEX TELECOM SA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5493008T4YG3AQUI7P67-2025-12-31-ESEF-ES-0",
+      "url": "https://filings.xbrl.org/5493008T4YG3AQUI7P67/2025-12-31/ESEF/ES/0/5493008T4YG3AQUI7P67-2025-12-31-1-es.json",
+      "retrieved": "2026-12-30",
+      "sha256": "e80847b6b84e93ecb7e5fb3d4d1ddd2425c961b3635da46bbc7378b1c7dba698"
+    },
+    {
+      "document": "Annual report in ESEF format, 5493008T4YG3AQUI7P67-2024-12-31-ESEF-ES-0",
+      "url": "https://filings.xbrl.org/5493008T4YG3AQUI7P67/2024-12-31/ESEF/ES/0/5493008T4YG3AQUI7P67-20241231-es.json",
+      "retrieved": "2026-12-30",
+      "sha256": "154e7230ed11198e5855a47260f1102cf7ec559bfd260b7c1a24c0d1ca5dd50f"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

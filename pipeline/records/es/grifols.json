@@ -1,0 +1,32 @@
+{
+  "id": "grifols",
+  "country": "ES",
+  "adapter": "esef",
+  "key": "959800HSSNXWRKBK4N60",
+  "name": "GRIFOLS S.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 959800HSSNXWRKBK4N60-2025-12-31-ESEF-ES-0",
+      "url": "https://filings.xbrl.org/959800HSSNXWRKBK4N60/2025-12-31/ESEF/ES/0/959800HSSNXWRKBK4N60-2025-12-31-1-es.json",
+      "retrieved": "2026-12-30",
+      "sha256": "0b14c8d2453c4655e25d91eb2e536f1269acec4daf346582207e2d57c89a8592"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "amadeus",
+  "country": "ES",
+  "adapter": "esef",
+  "key": "9598004A3FTY3TEHHN09",
+  "name": "AMADEUS IT GROUP SOCIEDAD ANONIMA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 9598004A3FTY3TEHHN09-2025-12-31-ESEF-ES-0",
+      "url": "https://filings.xbrl.org/9598004A3FTY3TEHHN09/2025-12-31/ESEF/ES/0/9598004A3FTY3TEHHN09-2025-12-31-1-es.json",
+      "retrieved": "2026-12-30",
+      "sha256": "bce031e6336959946b5afea79a6d3a56a88d62015a2d29848d646908ad9ee7bf"
+    },
+    {
+      "document": "Annual report in ESEF format, 9598004A3FTY3TEHHN09-2024-12-31-ESEF-ES-0",
+      "url": "https://filings.xbrl.org/9598004A3FTY3TEHHN09/2024-12-31/ESEF/ES/0/9598004A3FTY3TEHHN09-20241231-es.json",
+      "retrieved": "2026-12-30",
+      "sha256": "498a8108fca838159c0c53fb3fd034e08d84e980ede138cd3c1e318f4de1be83"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}
