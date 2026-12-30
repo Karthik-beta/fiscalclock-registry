@@ -386,18 +386,24 @@ def source(document, url, digest=None):
     return {**found, "sha256": digest} if digest else found
 
 
-def fetch_edinet(key, _):
-    """The company's row. No hash is recorded, because the list is rebuilt on every download."""
-    url = "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip"
+EDINET = "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip"
+
+
+def edinet_rows():
     if "edinet" not in shared:
-        shared["edinet"] = saved(url)
+        shared["edinet"] = saved(EDINET)
     data, _ = shared["edinet"]
     text = zipfile.ZipFile(io.BytesIO(data)).read("EdinetcodeDlInfo.csv").decode("cp932")
-    for row in csv.DictReader(io.StringIO(text.split("\n", 1)[1])):
+    return csv.DictReader(io.StringIO(text.split("\n", 1)[1]))
+
+
+def fetch_edinet(key, _):
+    """The company's row. No hash is recorded, because the list is rebuilt on every download."""
+    for row in edinet_rows():
         if row["ＥＤＩＮＥＴコード"] == key:
             return {
                 "name": row["提出者名（英字）"] or row["提出者名"],
-                "sources": [source("EDINET code list, Financial Services Agency of Japan (PDL 1.0)", url)],
+                "sources": [source("EDINET code list, Financial Services Agency of Japan (PDL 1.0)", EDINET)],
                 "rule": {"text": row["決算日"], "where": f"EdinetcodeDlInfo.csv, row {key}, column 決算日", "source": 0},
                 "years": [],
             }

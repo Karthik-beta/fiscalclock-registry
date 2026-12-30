@@ -26,7 +26,7 @@ jobs:
       - name: Every entry passes
         run: python validate.py
       - name: The pipeline's logic
-        run: python -m unittest test_pipeline
+        run: python -m unittest test_pipeline test_discover
       - name: The pull request bot's logic
         run: python -m unittest test_pr_bot
       - name: The generated entries match their records

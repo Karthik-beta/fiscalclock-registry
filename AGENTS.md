@@ -25,7 +25,22 @@ python -m venv .venv
 
 On Windows the interpreter is `.venv/Scripts/python`.
 
-## Run one batch
+## Add Japanese and European companies without an agent
+
+The `grow` workflow chooses, fetches, builds and checks a batch, then pushes a branch. Do not choose or fetch these companies yourself. Merge one batch before you start the next from the same source.
+
+```sh
+gh workflow run grow.yml -f source=edinet -f count=50   # Japan, the largest share capital first
+gh workflow run grow.yml -f source=esef -f count=100    # Europe, the countries with the fewest entries first
+```
+
+When the run has finished, open the pull request with the text it wrote:
+
+```sh
+git fetch origin && git switch batch/esef-<run id> && gh pr create --fill
+```
+
+## Run one batch from company reports
 
 Replace `ke` with the country's code and `1` with the batch number.
 
