@@ -1,0 +1,20 @@
+{
+  "id": "kawasaki-heavy-industries",
+  "country": "JP",
+  "adapter": "edinet",
+  "key": "E02127",
+  "name": "Kawasaki Heavy Industries,Ltd.",
+  "sources": [
+    {
+      "document": "EDINET code list, Financial Services Agency of Japan (PDL 1.0)",
+      "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
+      "retrieved": "2026-12-30"
+    }
+  ],
+  "rule": {
+    "text": "3月31日",
+    "where": "EdinetcodeDlInfo.csv, row E02127, column 決算日",
+    "source": 0
+  },
+  "years": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "sumitomo-mitsui-financial",
+  "country": "JP",
+  "adapter": "edinet",
+  "key": "E03614",
+  "name": "Sumitomo Mitsui Financial Group, Inc.",
+  "sources": [
+    {
+      "document": "EDINET code list, Financial Services Agency of Japan (PDL 1.0)",
+      "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
+      "retrieved": "2026-12-30"
+    }
+  ],
+  "rule": {
+    "text": "3月31日",
+    "where": "EdinetcodeDlInfo.csv, row E03614, column 決算日",
+    "source": 0
+  },
+  "years": []
+}
