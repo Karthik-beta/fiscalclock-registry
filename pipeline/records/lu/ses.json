@@ -1,0 +1,43 @@
+{
+  "id": "ses",
+  "country": "LU",
+  "adapter": "esef",
+  "key": "5493008JPA4HYMH1HX51",
+  "name": "SES",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5493008JPA4HYMH1HX51-2024-12-31-ESEF-LU-0",
+      "url": "https://filings.xbrl.org/5493008JPA4HYMH1HX51/2024-12-31/ESEF/LU/0/SES%20Annual%20report%20-2024-12-31-0-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "93e2d40ad146ee97c5bc8b47417510ab453429420a7f4e882862484699bacfa5"
+    },
+    {
+      "document": "Annual report in ESEF format, 5493008JPA4HYMH1HX51-2023-12-31-ESEF-LU-0",
+      "url": "https://filings.xbrl.org/5493008JPA4HYMH1HX51/2023-12-31/ESEF/LU/0/SES%20Annual%20report%20-2023-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "195f2ce43fe49b4dc24e039d01c3723d512a5ee48beada4d41b5517966a7f07f"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "aperam",
+  "country": "LU",
+  "adapter": "esef",
+  "key": "5493001136GE6L4R7M63",
+  "name": "APERAM",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5493001136GE6L4R7M63-2021-12-31-ESEF-LU-0",
+      "url": "https://filings.xbrl.org/5493001136GE6L4R7M63/2021-12-31/ESEF/LU/0/aperam-2021-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "6f4042ed56a9c08a8efce08d372beb6e8c47093bd1e5fe7dfe618125c7eb189d"
+    }
+  ],
+  "years": [
+    {
+      "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

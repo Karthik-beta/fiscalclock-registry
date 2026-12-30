@@ -1,0 +1,43 @@
+{
+  "id": "proximus",
+  "country": "BE",
+  "adapter": "esef",
+  "key": "549300CWRXC5EP004533",
+  "name": "PROXIMUS",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300CWRXC5EP004533-2024-12-31-ESEF-BE-0",
+      "url": "https://filings.xbrl.org/549300CWRXC5EP004533/2024-12-31/ESEF/BE/0/549300CWRXC5EP004533-2024-12-31-0-nl.json",
+      "retrieved": "2026-12-30",
+      "sha256": "8a8b0252379a8e4b781a87fe6b8129dad67c65038e82d6d8741c8996022d0b47"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300CWRXC5EP004533-2023-12-31-ESEF-BE-0",
+      "url": "https://filings.xbrl.org/549300CWRXC5EP004533/2023-12-31/ESEF/BE/0/549300CWRXC5EP004533-2023-12-31-nl.json",
+      "retrieved": "2026-12-30",
+      "sha256": "b2ed7b33b85942d7dae23b2d0eb3e9878821020d303264f0e86942a52ece2aa7"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

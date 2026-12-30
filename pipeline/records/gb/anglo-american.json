@@ -1,0 +1,43 @@
+{
+  "id": "anglo-american",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "549300S9XF92D1X8ME43",
+  "name": "ANGLO AMERICAN PLC",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300S9XF92D1X8ME43-2025-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/549300S9XF92D1X8ME43/2025-12-31/ESEF/GB/0/549300S9XF92D1X8ME43-2025-12-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "97dd5183afbce9aaa73f9a2f540339573abdb134cc141f0ca1bf08ac6b5db23e"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300S9XF92D1X8ME43-2024-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/549300S9XF92D1X8ME43/2024-12-31/ESEF/GB/0/549300S9XF92D1X8ME43-2024-12-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "6cda304c0e6373bd6752d07a104f13a44538cd3bafab7403dbc5d66a50db9fae"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

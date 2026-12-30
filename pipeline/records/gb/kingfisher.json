@@ -1,0 +1,43 @@
+{
+  "id": "kingfisher",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "213800KBMEV7I92FY281",
+  "name": "KINGFISHER PLC",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800KBMEV7I92FY281-2026-01-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/213800KBMEV7I92FY281/2026-01-31/ESEF/GB/0/213800KBMEV7I92FY281-2026-01-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "79bcb7652c52edaf7bc9ff8fb1595741abfd9aa914edfe834260c467b0744944"
+    },
+    {
+      "document": "Annual report in ESEF format, 213800KBMEV7I92FY281-2025-01-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/213800KBMEV7I92FY281/2025-01-31/ESEF/GB/0/213800KBMEV7I92FY281-2025-01-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "00cefdc6ff7d3731bcf2b6e90d0d99971a3704ea5258dbe35b35588c977e00e3"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-02-01T00:00:00/2025-02-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-02-01T00:00:00/2026-02-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-02-01T00:00:00/2024-02-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-02-01T00:00:00/2025-02-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

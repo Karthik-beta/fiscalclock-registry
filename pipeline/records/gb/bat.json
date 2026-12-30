@@ -1,0 +1,32 @@
+{
+  "id": "bat",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "213800FKA5MF17RJKT63",
+  "name": "BRITISH AMERICAN TOBACCO P.L.C.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800FKA5MF17RJKT63-2025-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/213800FKA5MF17RJKT63/2025-12-31/ESEF/GB/0/213800FKA5MF17RJKT63-2025-12-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "97a002260f7d9e8376ab97f876578aff91d561da855a6d974087e72826ed7a1f"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

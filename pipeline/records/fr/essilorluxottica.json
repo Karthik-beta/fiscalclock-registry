@@ -1,0 +1,43 @@
+{
+  "id": "essilorluxottica",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "549300M3VH1A3ER1TB49",
+  "name": "ESSILORLUXOTTICA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300M3VH1A3ER1TB49-2024-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/549300M3VH1A3ER1TB49/2024-12-31/ESEF/FR/0/el-2024-12-31-0-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "43397dfab2fd7fdcff9988cd0a10e2cc8975c0112dd1a26577c20588c224ba71"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300M3VH1A3ER1TB49-2023-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/549300M3VH1A3ER1TB49/2023-12-31/ESEF/FR/0/el-2023-12-31-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "47b28b1b93817e9969f03f254634afaf38c4e95991ce428d2b02f1bec0e0a030"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

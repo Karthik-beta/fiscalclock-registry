@@ -1,0 +1,43 @@
+{
+  "id": "engie",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "LAXUQCHT4FH58LRZDY46",
+  "name": "ENGIE",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, LAXUQCHT4FH58LRZDY46-2025-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/LAXUQCHT4FH58LRZDY46/2025-12-31/ESEF/FR/0/engie-2025-12-31-1-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "8190c4cdb6f44e2303a2237c80d0dfbbd8f62bbc23727bbbd557996351b87860"
+    },
+    {
+      "document": "Annual report in ESEF format, LAXUQCHT4FH58LRZDY46-2024-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/LAXUQCHT4FH58LRZDY46/2024-12-31/ESEF/FR/0/LAXUQCHT4FH58LRZDY46-2024-12-31-0-FR.json",
+      "retrieved": "2026-12-30",
+      "sha256": "c236d7bc29253eed92f95c7179e749645626e078c53f2971ae9c5552bf97cb4f"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

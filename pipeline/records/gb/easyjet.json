@@ -1,0 +1,43 @@
+{
+  "id": "easyjet",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "2138001S47XKWIB7TH90",
+  "name": "EASYJET PLC",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 2138001S47XKWIB7TH90-2026-09-30-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/2138001S47XKWIB7TH90/2026-09-30/ESEF/GB/0/2138001S47XKWIB7TH90-2026-09-30-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "d523f34ed9b2dbfe6951f531a16cecb7c43bec25e0da798e42643e86c9bcf1e9"
+    },
+    {
+      "document": "Annual report in ESEF format, 2138001S47XKWIB7TH90-2025-09-30-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/2138001S47XKWIB7TH90/2025-09-30/ESEF/GB/0/2138001S47XKWIB7TH90-2025-09-30-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "eec96713983753c1cb78a34c8665e5a2629b9c473224c05c5c88de1596f514aa"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-10-01T00:00:00/2025-10-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-10-01T00:00:00/2026-10-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-10-01T00:00:00/2024-10-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-10-01T00:00:00/2025-10-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

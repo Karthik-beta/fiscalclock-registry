@@ -1,0 +1,43 @@
+{
+  "id": "next",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "213800WQD8ECPZP9PH98",
+  "name": "NEXT PLC",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800WQD8ECPZP9PH98-2026-01-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/213800WQD8ECPZP9PH98/2026-01-31/ESEF/GB/0/213800WQD8ECPZP9PH98-2026-01-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "c09b71a8cb9c6b56d6d8f4adf3817effcac1c8aff3b9ea12c071be9ec35fda9d"
+    },
+    {
+      "document": "Annual report in ESEF format, 213800WQD8ECPZP9PH98-2025-01-25-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/213800WQD8ECPZP9PH98/2025-01-25/ESEF/GB/0/213800WQD8ECPZP9PH98-2025-01-25-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "a9b9a8bd355bb7cedad8cc1c862739ffb9b7335e27aa354e46563467489cc0fe"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-28T00:00:00/2025-01-26T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-26T00:00:00/2026-02-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-29T00:00:00/2024-01-28T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-28T00:00:00/2025-01-26T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

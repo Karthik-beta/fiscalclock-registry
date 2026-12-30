@@ -1,0 +1,43 @@
+{
+  "id": "credit-agricole",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "969500TJ5KRTCJQWXH05",
+  "name": "CREDIT AGRICOLE SA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 969500TJ5KRTCJQWXH05-2025-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/969500TJ5KRTCJQWXH05/2025-12-31/ESEF/FR/0/969500TJ5KRTCJQWXH05-2025-12-31-1-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "3f0409e9298811ee4562f2387878775399b96432dbd637309579a5b1dcc34716"
+    },
+    {
+      "document": "Annual report in ESEF format, 969500TJ5KRTCJQWXH05-2024-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/969500TJ5KRTCJQWXH05/2024-12-31/ESEF/FR/0/969500TJ5KRTCJQWXH05-2024-12-31-1-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "069a6e5fd346bd40aa5d748fabbbe382034ba4c6b249b0dfb23ed7cba21295c4"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "capgemini",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "96950077L0TN7BAROX36",
+  "name": "CAPGEMINI",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 96950077L0TN7BAROX36-2024-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/96950077L0TN7BAROX36/2024-12-31/ESEF/FR/0/capg-2024-12-31-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "0b3032b437989183f93debef83489182291198a92e5c0ec253d51220fcc2a80f"
+    },
+    {
+      "document": "Annual report in ESEF format, 96950077L0TN7BAROX36-2022-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/96950077L0TN7BAROX36/2022-12-31/ESEF/FR/0/capg-2022-12-31-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "8515c4a01833bbf91749547f99998c23c3639d1faa0ab9f09877a101463f80ef"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "compass-group",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "2138008M6MH9OZ6U2T68",
+  "name": "COMPASS GROUP PLC",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 2138008M6MH9OZ6U2T68-2026-09-30-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/2138008M6MH9OZ6U2T68/2026-09-30/ESEF/GB/0/2138008M6MH9OZ6U2T68-2026-09-30-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "d6605b5659f1ffdfc288e3e62943ec3ec5a8587d9a568338c2a1321ad314c441"
+    },
+    {
+      "document": "Annual report in ESEF format, 2138008M6MH9OZ6U2T68-2025-09-30-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/2138008M6MH9OZ6U2T68/2025-09-30/ESEF/GB/0/2138008M6MH9OZ6U2T68-2025-09-30-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "bd0236a961fdae726bc766c38875ab316830e8d578acf91b724f2df5e26f2086"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-10-01T00:00:00/2025-10-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-10-01T00:00:00/2026-10-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-10-01T00:00:00/2024-10-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-10-01T00:00:00/2025-10-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

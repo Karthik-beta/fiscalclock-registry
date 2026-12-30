@@ -1,0 +1,43 @@
+{
+  "id": "sse",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "549300KI75VYLLMSK856",
+  "name": "SSE PLC",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300KI75VYLLMSK856-2026-03-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/549300KI75VYLLMSK856/2026-03-31/ESEF/GB/0/549300KI75VYLLMSK856-2026-03-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "a3105cb18eac180e9adb9b5cdf50651b25f2f0c1c3ef39b81c6ebfe194ffe10c"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300KI75VYLLMSK856-2025-03-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/549300KI75VYLLMSK856/2025-03-31/ESEF/GB/0/549300KI75VYLLMSK856-2025-03-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "8cfa23eb27c604ea8a3db7eac6638ae91731870772d6bd024f0b1bef6ab6a1e8"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-04-01T00:00:00/2025-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-04-01T00:00:00/2026-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-04-01T00:00:00/2024-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-04-01T00:00:00/2025-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

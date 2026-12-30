@@ -1,0 +1,43 @@
+{
+  "id": "wolters-kluwer",
+  "country": "NL",
+  "adapter": "esef",
+  "key": "724500TEM53I0U077B74",
+  "name": "Wolters Kluwer N.V.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 724500TEM53I0U077B74-2025-12-31-ESEF-NL-0",
+      "url": "https://filings.xbrl.org/724500TEM53I0U077B74/2025-12-31/ESEF/NL/0/wolt-2025-12-31-0-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "d41c311cc571b09e859624aa45a89fc903d77685a37ae62fcb7d87de349474c8"
+    },
+    {
+      "document": "Annual report in ESEF format, 724500TEM53I0U077B74-2024-12-31-ESEF-NL-0",
+      "url": "https://filings.xbrl.org/724500TEM53I0U077B74/2024-12-31/ESEF/NL/0/wolt-2024-12-31-0-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "13a4609b417879580ca1af44e99b6442053491d742c72883dbd40106feedb618"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

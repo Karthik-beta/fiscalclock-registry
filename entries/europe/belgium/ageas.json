@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "ageas",
+  "name": "AGEAS SA/NV",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5493005DJBML6LY3RV36-2022-12-31-ESEF-BE-0",
+      "url": "https://filings.xbrl.org/5493005DJBML6LY3RV36/2022-12-31/ESEF/BE/0/5493005DJBML6LY3RV36-2022-12-31-nl.json",
+      "retrieved": "2026-12-30",
+      "sha256": "8aa21c7a736eb32b532ebe7f310fd668c004a40666b4fd709cfccfdc3d21d9a5",
+      "quotes": [
+        {
+          "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    },
+    {
+      "document": "Annual report in ESEF format, 5493005DJBML6LY3RV36-2021-12-31-ESEF-BE-0",
+      "url": "https://filings.xbrl.org/5493005DJBML6LY3RV36/2021-12-31/ESEF/BE/0/5493005DJBML6LY3RV36-2021-12-31-nl.json",
+      "retrieved": "2026-12-30",
+      "sha256": "779976f2b2259573d0061ec81d2c3a507a27a60003609be0861b76a2b26b80b3",
+      "quotes": [
+        {
+          "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2022-01-01",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2021-01-01",
+      "end": "2021-12-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2020-01-01",
+      "end": "2020-12-31",
+      "source": 1,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    }
+  ],
+  "validity": {
+    "from": "2020-01-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

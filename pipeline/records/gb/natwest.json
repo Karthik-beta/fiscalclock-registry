@@ -1,0 +1,32 @@
+{
+  "id": "natwest",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "2138005O9XJIJN4JPN90",
+  "name": "NATWEST GROUP PLC",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 2138005O9XJIJN4JPN90-2026-01-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/2138005O9XJIJN4JPN90/2026-01-31/ESEF/GB/0/2138005O9XJIJN4JPN90-2025-12-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "3c7432b8387668c3fd34c39573c4b5d11f4c9eb550c11fefd53f0ea91caa5ee1"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

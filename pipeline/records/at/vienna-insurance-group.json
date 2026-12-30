@@ -1,0 +1,43 @@
+{
+  "id": "vienna-insurance-group",
+  "country": "AT",
+  "adapter": "esef",
+  "key": "549300JCRU23I1THU176",
+  "name": "VIENNA INSURANCE GROUP AG Wiener Versicherung Gruppe",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300JCRU23I1THU176-2025-12-31-ESEF-AT-0",
+      "url": "https://filings.xbrl.org/549300JCRU23I1THU176/2025-12-31/ESEF/AT/0/549300JCRU23I1THU176-2025-12-31-1-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "d25c0f0249bc6f9e60b5ad5ea30bdcd5e658d58a289a53ae3a5b2d738f8ab833"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300JCRU23I1THU176-2024-12-31-ESEF-AT-0",
+      "url": "https://filings.xbrl.org/549300JCRU23I1THU176/2024-12-31/ESEF/AT/0/549300JCRU23I1THU176-2024-12-31-2-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "d797831081bb7612ffe697ccbd4e2618bf415532169ad2405a496314ced5b5cd"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

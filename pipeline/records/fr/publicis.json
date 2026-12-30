@@ -1,0 +1,43 @@
+{
+  "id": "publicis",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "2138004KW8BV57III342",
+  "name": "PUBLICIS GROUPE SA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 2138004KW8BV57III342-2024-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/2138004KW8BV57III342/2024-12-31/ESEF/FR/0/publicis-2024-12-31-2-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "a3a1d4ab3bd62092f7dbb2e24769804898d458a662ace12cadf61ce4c63cec40"
+    },
+    {
+      "document": "Annual report in ESEF format, 2138004KW8BV57III342-2023-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/2138004KW8BV57III342/2023-12-31/ESEF/FR/0/publicis-2021-12-31-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "541a155700ae4494126a8a2914bd377f74af07976c3881312f2a2e2a832c43b0"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "rolls-royce",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "213800EC7997ZBLZJH69",
+  "name": "ROLLS-ROYCE HOLDINGS PLC",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800EC7997ZBLZJH69-2025-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/213800EC7997ZBLZJH69/2025-12-31/ESEF/GB/0/213800EC7997ZBLZJH69-2025-12-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "10984b3311d8d8c8a380361f1f98788cef91ca837f533d5f43a392baaa43c9cf"
+    },
+    {
+      "document": "Annual report in ESEF format, 213800EC7997ZBLZJH69-2024-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/213800EC7997ZBLZJH69/2024-12-31/ESEF/GB/0/213800EC7997ZBLZJH69-2024-12-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "76651950fac7c4a297834d0bf20412067894b078ef158642d5a9f3b8316f1585"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

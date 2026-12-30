@@ -1,0 +1,43 @@
+{
+  "id": "bae-systems",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "8SVCSVKSGDWMW2QHOH83",
+  "name": "BAE SYSTEMS PLC",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 8SVCSVKSGDWMW2QHOH83-2025-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/8SVCSVKSGDWMW2QHOH83/2025-12-31/ESEF/GB/0/8SVCSVKSGDWMW2QHOH83-2025-12-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "24bc0c8f6f7c19ced4a12efc2777b044c022c70643d8e44cbcb2e93f363d2528"
+    },
+    {
+      "document": "Annual report in ESEF format, 8SVCSVKSGDWMW2QHOH83-2024-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/8SVCSVKSGDWMW2QHOH83/2024-12-31/ESEF/GB/0/8SVCSVKSGDWMW2QHOH83-2024-12-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "391ede93eb32e9fea4203f67923f19f1b0d506761052e19cc4b496f48731ff7f"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

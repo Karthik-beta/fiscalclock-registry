@@ -1,0 +1,43 @@
+{
+  "id": "alstom",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "96950032TUYMW11FB530",
+  "name": "ALSTOM",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 96950032TUYMW11FB530-2026-03-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/96950032TUYMW11FB530/2026-03-31/ESEF/FR/0/Alstom-2026-03-31-1-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "d47026af8201cdf527a857183b7d1f6b8a1314f27a0c582bb24d2a2ef710f65a"
+    },
+    {
+      "document": "Annual report in ESEF format, 96950032TUYMW11FB530-2025-03-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/96950032TUYMW11FB530/2025-03-31/ESEF/FR/0/Alstom-2025-03-31-0-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "8970bfb68f80ecd49cb775ae070145209464117f0ab93be11c23810b83649617"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-04-01T00:00:00/2025-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-04-01T00:00:00/2026-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-04-01T00:00:00/2024-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-04-01T00:00:00/2025-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

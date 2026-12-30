@@ -1,0 +1,43 @@
+{
+  "id": "bt-group",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "213800LRO7NS5CYQMN21",
+  "name": "BT GROUP PLC",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800LRO7NS5CYQMN21-2026-03-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/213800LRO7NS5CYQMN21/2026-03-31/ESEF/GB/0/213800LRO7NS5CYQMN21-2026-03-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "2976f7141ba8c0e61f459c8696a0ba613e02d70c221c6b1c588aabb438aa40a0"
+    },
+    {
+      "document": "Annual report in ESEF format, 213800LRO7NS5CYQMN21-2025-03-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/213800LRO7NS5CYQMN21/2025-03-31/ESEF/GB/0/213800LRO7NS5CYQMN21-2025-03-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "d419346834102d0a6a067a4b02b1eca4c5fcf746487dac9c993211103f7f77f0"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-04-01T00:00:00/2025-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-04-01T00:00:00/2026-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-04-01T00:00:00/2024-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-04-01T00:00:00/2025-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

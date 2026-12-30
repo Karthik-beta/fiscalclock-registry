@@ -1,0 +1,43 @@
+{
+  "id": "renault",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "969500F7JLTX36OUI695",
+  "name": "RENAULT",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 969500F7JLTX36OUI695-2025-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/969500F7JLTX36OUI695/2025-12-31/ESEF/FR/0/renault-2025-12-31-0-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "4aa0e2385ddb38ec14105534df0253f7dddd59a6bed2d886779f21d1f4695e70"
+    },
+    {
+      "document": "Annual report in ESEF format, 969500F7JLTX36OUI695-2024-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/969500F7JLTX36OUI695/2024-12-31/ESEF/FR/0/969500F7JLTX36OUI695-2024-12-31-0-FR.json",
+      "retrieved": "2026-12-30",
+      "sha256": "826535dc5a7364330ec8ee1af7f84753a7e54b8bdee880215532d68909b54c31"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

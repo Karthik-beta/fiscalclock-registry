@@ -1,0 +1,48 @@
+{
+  "id": "burberry",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "213800PE1KEFCNFR1R50",
+  "name": "BURBERRY GROUP PLC",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800PE1KEFCNFR1R50-2026-03-28-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/213800PE1KEFCNFR1R50/2026-03-28/ESEF/GB/0/213800PE1KEFCNFR1R50-2026-03-28-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "e8f83e5f8cbdea8229bf992a86f37db39e2b62c05f107eb44fd8bb023c924b13"
+    },
+    {
+      "document": "Annual report in ESEF format, 213800PE1KEFCNFR1R50-2025-03-29-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/213800PE1KEFCNFR1R50/2025-03-29/ESEF/GB/0/213800PE1KEFCNFR1R50-2025-03-29-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "5e7ffc2b26f9129cc681184e780fc0b816fd46e3ad21778e8b9cafc5d85dfa49"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-03-31T00:00:00/2025-03-30T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-03-30T00:00:00/2026-03-29T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-04-01T00:00:00/2024-03-31T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-04-02T00:00:00/2024-03-31T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-03-31T00:00:00/2025-03-30T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

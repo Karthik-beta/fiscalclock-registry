@@ -1,0 +1,32 @@
+{
+  "id": "stellantis",
+  "country": "NL",
+  "adapter": "esef",
+  "key": "549300LKT9PW7ZIBDF31",
+  "name": "STELLANTIS N.V.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300LKT9PW7ZIBDF31-2025-12-31-ESEF-NL-0",
+      "url": "https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2025-12-31/ESEF/NL/0/stellantis-2025-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "3e2ba2d67c41399d194f7458f80c258aea78dd2a6566ca1705f6a52ebe8e9a6a"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

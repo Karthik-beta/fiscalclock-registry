@@ -1,0 +1,32 @@
+{
+  "id": "national-grid",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "8R95QZMKZLJX5Q2XR704",
+  "name": "NATIONAL GRID PLC",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 8R95QZMKZLJX5Q2XR704-2026-03-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/8R95QZMKZLJX5Q2XR704/2026-03-31/ESEF/GB/0/8R95QZMKZLJX5Q2XR704-2026-03-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "8571a98e1d47dd3af72a228089d6f1b2ecdb65acf8034b8270815a9b9187608f"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-04-01T00:00:00/2024-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-04-01T00:00:00/2025-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-04-01T00:00:00/2026-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

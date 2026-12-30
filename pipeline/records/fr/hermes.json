@@ -1,0 +1,43 @@
+{
+  "id": "hermes",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "969500Y4IJGHJE2MTJ13",
+  "name": "HERMES INTERNATIONAL",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 969500Y4IJGHJE2MTJ13-2026-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/969500Y4IJGHJE2MTJ13/2026-12-31/ESEF/FR/0/hermes-2025-12-31-1-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "80ec3ebf822474f09f59490de54f03a25e3b3e2a5327bb0cd92218e8c9fb1e60"
+    },
+    {
+      "document": "Annual report in ESEF format, 969500Y4IJGHJE2MTJ13-2024-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/969500Y4IJGHJE2MTJ13/2024-12-31/ESEF/FR/0/hermes-2024-12-31-0-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "8d03bbca5a016ec89ddc769514f80b615376c797d8efdd1fd50283153db9aa7c"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

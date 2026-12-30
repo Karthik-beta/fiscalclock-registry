@@ -1,0 +1,43 @@
+{
+  "id": "axa",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "F5WCUMTUM4RKZ1MAIE39",
+  "name": "AXA",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, F5WCUMTUM4RKZ1MAIE39-2025-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/F5WCUMTUM4RKZ1MAIE39/2025-12-31/ESEF/FR/0/axa-2025-12-31-1-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "19006765fc96efc9be14a09a4541a92e3b9e615cb41c9da0a3014cc466da6747"
+    },
+    {
+      "document": "Annual report in ESEF format, F5WCUMTUM4RKZ1MAIE39-2024-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/F5WCUMTUM4RKZ1MAIE39/2024-12-31/ESEF/FR/0/axa-2024-12-31-0-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "644f524a68f96c408a29b4eb8eea20ba63b3448fd126cf95894404818bee88a8"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

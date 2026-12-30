@@ -1,0 +1,43 @@
+{
+  "id": "carrefour",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "549300B8P6MUJ1YWTS08",
+  "name": "CARREFOUR",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300B8P6MUJ1YWTS08-2026-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/549300B8P6MUJ1YWTS08/2026-12-31/ESEF/FR/0/549300b8p6muj1ywts08-2025-12-31-1-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "7dc4ef1204d002387429ff1969208a67ad800ea405df95c3d9c77af6652f21d0"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300B8P6MUJ1YWTS08-2024-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/549300B8P6MUJ1YWTS08/2024-12-31/ESEF/FR/0/549300B8P6MUJ1YWTS08-2024-12-31-0-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "8dd98186feb31a3d85c1d223dbb2c1b80c575c67f91cdba59637178f42f43668"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

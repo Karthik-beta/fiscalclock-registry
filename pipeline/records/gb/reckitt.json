@@ -1,0 +1,43 @@
+{
+  "id": "reckitt",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "5493003JFSMOJG48V108",
+  "name": "RECKITT BENCKISER GROUP PLC",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5493003JFSMOJG48V108-2025-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/5493003JFSMOJG48V108/2025-12-31/ESEF/GB/0/5493003JFSMOJG48V108-2025-12-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "5cdba9540b321919ee02d31e8f0b0af315d89db77047138d84e3f39f7310a3d6"
+    },
+    {
+      "document": "Annual report in ESEF format, 5493003JFSMOJG48V108-2024-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/5493003JFSMOJG48V108/2024-12-31/ESEF/GB/0/5493003JFSMOJG48V108-2024-12-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "c7affdde4fb0ab85bfa4f4d4ae7e6a875bf224012ed20e6d90f772ab4e74f177"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "umicore",
+  "country": "BE",
+  "adapter": "esef",
+  "key": "529900F3AIQECS8ZSV61",
+  "name": "UMICORE",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900F3AIQECS8ZSV61-2024-12-31-ESEF-BE-0",
+      "url": "https://filings.xbrl.org/529900F3AIQECS8ZSV61/2024-12-31/ESEF/BE/0/UMIC-2024-12-31-nl.json",
+      "retrieved": "2026-12-30",
+      "sha256": "f8a7de6b890963b2639abb527aa4a214ed9a0ed1da2b6a5497ae64dbc9a925e9"
+    },
+    {
+      "document": "Annual report in ESEF format, 529900F3AIQECS8ZSV61-2023-12-31-ESEF-BE-0",
+      "url": "https://filings.xbrl.org/529900F3AIQECS8ZSV61/2023-12-31/ESEF/BE/0/UMIC-2023-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "deb2d2bdb2ffbf195cdc119265f99409bcbaf5c13ef5d2fc1ff6b62bc7d551c2"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

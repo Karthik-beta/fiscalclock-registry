@@ -1,0 +1,32 @@
+{
+  "id": "rio-tinto",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "213800YOEO5OQ72G2R82",
+  "name": "RIO TINTO PLC",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800YOEO5OQ72G2R82-2025-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/213800YOEO5OQ72G2R82/2025-12-31/ESEF/GB/0/213800YOEO5OQ72G2R82-2025-12-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "6b7fc8e8a90490915b46b4e5aabb1a8194908bb409e2635be75ca3014976d29a"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

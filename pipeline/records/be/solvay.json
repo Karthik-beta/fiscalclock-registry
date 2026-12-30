@@ -1,0 +1,43 @@
+{
+  "id": "solvay",
+  "country": "BE",
+  "adapter": "esef",
+  "key": "549300MMVL80RTBP3O28",
+  "name": "SOLVAY",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300MMVL80RTBP3O28-2024-12-31-ESEF-BE-0",
+      "url": "https://filings.xbrl.org/549300MMVL80RTBP3O28/2024-12-31/ESEF/BE/0/549300MMVL80RTBP3O28-2024-12-31-0-NL.json",
+      "retrieved": "2026-12-30",
+      "sha256": "b15432319008e9d457d6fd2e93ad0b396fb27cc259ee9e7445c79cb99045610e"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300MMVL80RTBP3O28-2023-12-31-ESEF-BE-0",
+      "url": "https://filings.xbrl.org/549300MMVL80RTBP3O28/2023-12-31/ESEF/BE/0/549300MMVL80RTBP3O28-2023-12-31-nl.json",
+      "retrieved": "2026-12-30",
+      "sha256": "ec90c681abe27242c807a7ed15c26d0a1121e3ec59272adbd538e22c19d047f4"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

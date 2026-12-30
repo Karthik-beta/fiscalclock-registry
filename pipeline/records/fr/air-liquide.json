@@ -1,0 +1,43 @@
+{
+  "id": "air-liquide",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "969500MMPQVHK671GT54",
+  "name": "L'AIR LIQUIDE SOCIETE ANONYME POUR L'ETUDE ET L'EXPLOITATION DES PROCEDES GEORGES CLAUDE",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 969500MMPQVHK671GT54-2024-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/969500MMPQVHK671GT54/2024-12-31/ESEF/FR/0/airliquide-2024-12-31-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "550b7e7a54f36b3164e64e1ae6f2146b8b63f02e281050ed0d8ba404803a11ba"
+    },
+    {
+      "document": "Annual report in ESEF format, 969500MMPQVHK671GT54-2023-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/969500MMPQVHK671GT54/2023-12-31/ESEF/FR/0/airliquide-2023-12-31-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "479a0f81c47e19309a91b12cf9455d77bb930d431c4f2f7ad99bac7651d64dbf"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

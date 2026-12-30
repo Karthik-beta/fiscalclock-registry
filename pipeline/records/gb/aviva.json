@@ -1,0 +1,43 @@
+{
+  "id": "aviva",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "YF0Y5B0IB8SM0ZFG9G81",
+  "name": "AVIVA PLC",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, YF0Y5B0IB8SM0ZFG9G81-2026-03-02-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/YF0Y5B0IB8SM0ZFG9G81/2026-03-02/ESEF/GB/0/YF0Y5B0IB8SM0ZFG9G81-2025-12-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "22a7b59030fae24d22c52e2bba9bb12fbe900b32664eb5db34f92c4906375600"
+    },
+    {
+      "document": "Annual report in ESEF format, YF0Y5B0IB8SM0ZFG9G81-2024-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/YF0Y5B0IB8SM0ZFG9G81/2024-12-31/ESEF/GB/0/YF0Y5B0IB8SM0ZFG9G81-2024-12-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "6b5ebd6f1b8db3301ba6a70f971676666c2bdd5d213456838808dbcd6649b52d"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

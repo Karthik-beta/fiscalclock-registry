@@ -1,0 +1,43 @@
+{
+  "id": "accor",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "969500QZC2Q0TK11NV07",
+  "name": "ACCOR",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 969500QZC2Q0TK11NV07-2025-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/969500QZC2Q0TK11NV07/2025-12-31/ESEF/FR/0/accor-2025-12-31-1-FR.json",
+      "retrieved": "2026-12-30",
+      "sha256": "5a2a3a47be5a60a5d63b55e0b2eb79fd1aa979e98e08ddc1465ed9de2cbd63e3"
+    },
+    {
+      "document": "Annual report in ESEF format, 969500QZC2Q0TK11NV07-2024-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/969500QZC2Q0TK11NV07/2024-12-31/ESEF/FR/0/969500QZC2Q0TK11NV07-2024-12-31-0-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "78409faab77a04a64554e0d69127832ac6e2c69c9c8e036aca151e565468c014"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

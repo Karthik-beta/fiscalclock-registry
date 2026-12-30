@@ -1,0 +1,43 @@
+{
+  "id": "exor",
+  "country": "NL",
+  "adapter": "esef",
+  "key": "5493002ENHZ6NYET7405",
+  "name": "EXOR N.V.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5493002ENHZ6NYET7405-2025-12-31-ESEF-NL-0",
+      "url": "https://filings.xbrl.org/5493002ENHZ6NYET7405/2025-12-31/ESEF/NL/0/exor-2025-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "4af77a877b88bb8a28c81b430637dd5a44c44e228446e380d1207af53c6f3f30"
+    },
+    {
+      "document": "Annual report in ESEF format, 5493002ENHZ6NYET7405-2024-12-31-ESEF-NL-0",
+      "url": "https://filings.xbrl.org/5493002ENHZ6NYET7405/2024-12-31/ESEF/NL/0/exor-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "be95682124f4032265857e1120087e3e271c25df3a66fb6b9d3e831cbebdd3ab"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

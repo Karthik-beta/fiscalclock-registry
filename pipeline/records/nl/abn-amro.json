@@ -1,0 +1,43 @@
+{
+  "id": "abn-amro",
+  "country": "NL",
+  "adapter": "esef",
+  "key": "BFXS5XCH7N0Y05NIXW11",
+  "name": "ABN AMRO Bank N.V.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, BFXS5XCH7N0Y05NIXW11-2025-12-31-ESEF-NL-0",
+      "url": "https://filings.xbrl.org/BFXS5XCH7N0Y05NIXW11/2025-12-31/ESEF/NL/0/abn-2025-12-31-1-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "39feb6cbf4457c7e09aacc91b66d76d47f7b0aebf246a321e762969e6f131ac1"
+    },
+    {
+      "document": "Annual report in ESEF format, BFXS5XCH7N0Y05NIXW11-2024-12-31-ESEF-NL-0",
+      "url": "https://filings.xbrl.org/BFXS5XCH7N0Y05NIXW11/2024-12-31/ESEF/NL/0/abn-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "e16db5e80ad18713c45ea2ceb8d47112b9f84c55bb18b7dcb16f10dada87a22b"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

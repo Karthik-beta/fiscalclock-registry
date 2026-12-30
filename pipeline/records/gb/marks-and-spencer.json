@@ -1,0 +1,43 @@
+{
+  "id": "marks-and-spencer",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "213800EJP14A79ZG1X44",
+  "name": "MARKS AND SPENCER GROUP P.L.C.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800EJP14A79ZG1X44-2026-03-28-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/213800EJP14A79ZG1X44/2026-03-28/ESEF/GB/0/213800EJP14A79ZG1X44-2026-03-28-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "ec4555254b1275a45bdd002dc9bb4b96dac9d3a6024f6123a9d1ac9f925649e2"
+    },
+    {
+      "document": "Annual report in ESEF format, 213800EJP14A79ZG1X44-2025-03-29-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/213800EJP14A79ZG1X44/2025-03-29/ESEF/GB/0/213800EJP14A79ZG1X44-2025-03-29-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "1bdadbb7d220e65851b1ae129948385452001caeba9da44fa9e2645c284d70a2"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-03-31T00:00:00/2025-03-30T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-03-30T00:00:00/2026-03-29T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-04-02T00:00:00/2024-03-31T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-03-31T00:00:00/2025-03-30T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}
