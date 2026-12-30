@@ -39,8 +39,8 @@ The entries that have a record in `pipeline/records/` are written by `pipeline.p
 
 - **Evidence.** A quoted rule is not required. An official register's day and month, or at least three consecutive reported years on the same day of the year, is enough. `evidence` says which one an entry has, and the [README](README.md#use-an-entry) says what can still be wrong.
 - **Quotes.** The script finds each quote in the source. No person compares all of them.
-- **Sample.** The `validate` run of a pull request draws five entries, or all if there are fewer, and lists them in its summary. The draw depends on the text of every entry in the batch, so nobody can choose them. A person opens the sources of those five and compares every quote and date. One wrong entry stops the batch until its cause is fixed for every entry that it can affect.
-- **Approval.** The maintainer approves the batch, not each entry. `independently_reviewed_by` stays null.
+- **Sample.** A batch is merged without a person reading its entries. Once a quarter, a person reads 59 entries drawn from all the generated ones: `python pipeline.py sample` lists them with everything to compare. The draw depends on the text of every generated entry, so nobody can choose them. The person opens the sources and compares every quote and date. If all 59 are right, fewer than 5% of the generated entries are wrong, with 95% confidence. One wrong entry stops new batches until its cause is fixed for every entry that it can affect. The [README](README.md#use-an-entry) gives the commit and result of the last sample. The first is due by 31 March 2027.
+- **Approval.** The maintainer approves the batch, not each entry, after `validate` passes. `independently_reviewed_by` stays null.
 - **Updates.** The `recheck` workflow compares each entry with its sources once a quarter, and fails when one has changed. It never edits an entry.
 
 ## The review marker

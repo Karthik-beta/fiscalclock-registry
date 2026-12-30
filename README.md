@@ -39,6 +39,8 @@ Before you rely on it, read four fields.
 
 An organisation is in the country of its headquarters. Continents follow the United Nations' [M49 regions](https://unstats.un.org/unsd/methodology/m49/), with the Americas split in two and Mexico, Central America and the Caribbean in the north.
 
+Most entries are [generated](CONTRIBUTING.md#generated-entries) from their sources by a script, and no person has read them. A person reads a random sample once a quarter. As of 30 December 2026 the first sample has not been read, so the share of wrong entries is not known.
+
 Record the commit you copied from. A correction changes the file, and `calendar_id` shows whether two definitions are the same calendar.
 
 ## Entries that changed calendar
