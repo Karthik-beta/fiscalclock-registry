@@ -3,6 +3,7 @@
 model/queue.qnt describes the same rules, and tests/test_replay.py runs its traces against this file.
 """
 
+import hashlib
 import re
 import unicodedata
 from collections import Counter, defaultdict, deque
@@ -99,13 +100,22 @@ def spread(targets, count, records):
     return chosen
 
 
+def shuffled(lost, turn):
+    """lost in an order that looks random and is the same for the same turn.
+
+    Taking turns by position is not fair here: a source has only some of the turns, and with
+    every second turn, say, some positions never come first.
+    """
+    return sorted(lost, key=lambda t: hashlib.sha256(f"{turn} {t.id}".encode()).digest())
+
+
 def choose(offers, limits, state, turn=0):
     """{adapter: Targets} for the next batches, one for each adapter that has no open batch.
 
     offers has each source's candidates, the most prominent first. A target on main without a
     record was lost to an outage and is tried again. Such retries fill at most half of a batch
     while there are new companies, so a source that is down for good for some of them cannot
-    stop the rest, and turn, which grows with each run, gives every one of them its try.
+    stop the rest. turn is another number in each run, and decides which of them come first.
     """
     batches, taken = {}, []
     for adapter in sorted(offers):
@@ -115,8 +125,7 @@ def choose(offers, limits, state, turn=0):
         fresh = state.fresh(adapter, offers[adapter], taken)
         lost = [t for t in state.targets if t.adapter == adapter and t.id not in state.recorded]
         again = min(len(lost), max(count // 2, count - len(fresh)))
-        first = turn * max(1, count // 2) % len(lost) if lost else 0
-        batch = (lost[first:] + lost[:first])[:again]
+        batch = shuffled(lost, turn)[:again]
         batch += spread(fresh, count - len(batch), state.records())
         if batch:
             batches[adapter] = batch

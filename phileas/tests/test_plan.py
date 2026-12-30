@@ -33,6 +33,9 @@ class Plan(unittest.TestCase):
         }.items():
             self.assertEqual(plan.slug(name), want)
 
+    def test_a_source_key_falls_back_to_the_id(self):
+        self.assertEqual([Target("a", "KE", "document", key).source_key for key in ("", "LEI")], [("document", "a"), ("document", "LEI")])
+
     @given(st.text())
     def test_a_slug_is_a_valid_id_or_empty_and_does_not_change_again(self, name):
         found = plan.slug(name)
@@ -70,12 +73,12 @@ class Plan(unittest.TestCase):
         if len(fresh) >= limit:
             self.assertLessEqual(len(set(batch) & set(lost)), limit // 2)
 
-    @given(st.integers(1, 20), st.integers(2, 6))
-    def test_every_lost_company_gets_its_try(self, count, limit):
+    @given(st.integers(1, 20), st.integers(2, 6), st.integers(1, 12), st.integers(0, 1000))
+    def test_every_lost_company_gets_its_try(self, count, limit, gap, start):
+        """gap: the runs between two turns of one source, because other sources have runs too."""
         lost = tuple(Target(f"lost-{i}", "AA", "one", f"L{i}") for i in range(count))
         offered = [Candidate("AA", f"New {i}", f"N{i}") for i in range(limit)]
-        turns = -(-count // (limit // 2))
-        tried = {t for turn in range(turns + 1) for t in plan.choose({"one": offered}, {"one": limit}, State(targets=lost), turn)["one"]}
+        tried = {t for turn in range(start, start + 300 * gap, gap) for t in plan.choose({"one": offered}, {"one": limit}, State(targets=lost), turn)["one"]}
         self.assertLessEqual(set(lost), tried)
 
     @given(st.lists(st.sampled_from(COUNTRIES), max_size=20), st.integers(0, 20), st.dictionaries(st.sampled_from(COUNTRIES), st.integers(0, 5)))
