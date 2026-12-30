@@ -58,6 +58,10 @@
         {
           "text": "year ended 31 December 2021",
           "where": "pp. 10 and 11, PDF p. 6"
+        },
+        {
+          "text": "year ended 31 December 2020",
+          "where": "pp. 122 and 123, PDF p. 62"
         }
       ]
     },
@@ -74,21 +78,11 @@
         {
           "text": "year ended 31 December 2023",
           "where": "pp. 10 and 11, PDF p. 7"
-        },
-        {
-          "text": "year ending 31 December 2025",
-          "where": "pp. 16 and 17, PDF p. 10"
         }
       ]
     }
   ],
   "reported": [
-    {
-      "level": "year",
-      "end": "2025-12-31",
-      "source": 1,
-      "where": "pp. 16 and 17, PDF p. 10"
-    },
     {
       "level": "year",
       "end": "2024-12-31",
@@ -112,10 +106,16 @@
       "end": "2021-12-31",
       "source": 0,
       "where": "pp. 10 and 11, PDF p. 6"
+    },
+    {
+      "level": "year",
+      "end": "2020-12-31",
+      "source": 0,
+      "where": "pp. 122 and 123, PDF p. 62"
     }
   ],
   "validity": {
-    "from": "2021-12-31",
+    "from": "2020-12-31",
     "to": null
   },
   "independently_reviewed_by": null

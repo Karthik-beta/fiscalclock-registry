@@ -60,8 +60,8 @@
           "where": "PDF p. 40"
         },
         {
-          "text": "year ending 30 September 2023",
-          "where": "PDF p. 107"
+          "text": "Year ended 30 September 2020",
+          "where": "PDF p. 96"
         }
       ]
     },
@@ -76,19 +76,13 @@
           "where": "PDF p. 10"
         },
         {
-          "text": "year ending 30 September 2025",
-          "where": "PDF p. 128"
+          "text": "Year ended 30 September 2023",
+          "where": "PDF p. 50"
         }
       ]
     }
   ],
   "reported": [
-    {
-      "level": "year",
-      "end": "2025-09-30",
-      "source": 1,
-      "where": "PDF p. 128"
-    },
     {
       "level": "year",
       "end": "2024-09-30",
@@ -98,8 +92,8 @@
     {
       "level": "year",
       "end": "2023-09-30",
-      "source": 0,
-      "where": "PDF p. 107"
+      "source": 1,
+      "where": "PDF p. 50"
     },
     {
       "level": "year",
@@ -112,10 +106,16 @@
       "end": "2021-09-30",
       "source": 0,
       "where": "PDF p. 40"
+    },
+    {
+      "level": "year",
+      "end": "2020-09-30",
+      "source": 0,
+      "where": "PDF p. 96"
     }
   ],
   "validity": {
-    "from": "2021-09-30",
+    "from": "2020-09-30",
     "to": null
   },
   "independently_reviewed_by": null

@@ -76,7 +76,13 @@ def year_quotes(reports, today):
     if count < AGREE * days.total():
         seen = ", ".join(f"{d}/{m} {n} times" for (m, d), n in days.most_common(3))
         raise pipeline.Reject(f"mixed_years: the reports date year ends on several days ({seen}); it needs a proposal with a rule")
-    ends = {end for _, _, all_ in found for end in all_ if day(end) == main and end <= today}
+    # A report also plans for "the year ending" after its own. That is not a reported year.
+    over = {}
+    for number, quote, all_ in found:
+        if not re.search(r"\bending\b", quote, re.I):
+            over[number] = max([over.get(number, date.min), *(end for end in all_ if day(end) == main and end <= today)])
+    found = [one for one in found if max(one[2]) <= over.get(one[0], today)]
+    ends = {end for _, _, all_ in found for end in all_ if day(end) == main}
     run, year = set(), max(ends, default=date.min).year
     while len(run) < 5 and (end := next((e for e in ends if e.year == year), None)):
         run.add(end)
