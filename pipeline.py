@@ -19,6 +19,7 @@ import argparse
 import calendar
 import csv
 import hashlib
+import http.client
 import io
 import json
 import re
@@ -352,7 +353,7 @@ def get(url):
             if e.code != 429 and e.code < 500:
                 raise Reject(f"http_{e.code}: {url}") from None
             problem = f"http_{e.code}"
-        except OSError as e:
+        except (OSError, http.client.HTTPException) as e:
             problem = f"network: {e}"
         finally:
             last_request[host] = time.monotonic()
@@ -484,7 +485,10 @@ def pdf_pages(path):
     """(place, text) of each page: reading order and layout order, with whitespace collapsed."""
     pages, places = [], []
     for mode in (["-layout"], []):
-        run = subprocess.run(["pdftotext", *mode, "-enc", "UTF-8", str(path), "-"], capture_output=True, check=True)
+        try:
+            run = subprocess.run(["pdftotext", *mode, "-enc", "UTF-8", str(path), "-"], capture_output=True, check=True)
+        except subprocess.CalledProcessError as e:
+            raise Reject(f"unreadable_pdf: pdftotext exit {e.returncode}") from None
         for i, text in enumerate(run.stdout.decode("utf-8", "replace").split("\f")):
             pages += [""] * (i + 1 - len(pages))
             pages[i] += squash(text) + "\n"
