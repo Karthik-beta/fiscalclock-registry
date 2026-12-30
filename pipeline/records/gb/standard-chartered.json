@@ -1,0 +1,43 @@
+{
+  "id": "standard-chartered",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "U4LOSYZ7YG4W3S5F2G91",
+  "name": "STANDARD CHARTERED PLC",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, U4LOSYZ7YG4W3S5F2G91-2026-01-26-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/U4LOSYZ7YG4W3S5F2G91/2026-01-26/ESEF/GB/0/U4LOSYZ7YG4W3S5F2G91-2025-12-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "d9845a869d0b84c157c7bc009882eb6999c84a0d9d4293fc094b18d10cfa9d62"
+    },
+    {
+      "document": "Annual report in ESEF format, U4LOSYZ7YG4W3S5F2G91-2024-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/U4LOSYZ7YG4W3S5F2G91/2024-12-31/ESEF/GB/0/U4LOSYZ7YG4W3S5F2G91-2024-12-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "cdff28a24599b9ebca924479c7e308b6a442e6ec315f9ffd63d5873df9d6a584"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "unilever",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "549300MKFYEKVRWML317",
+  "name": "UNILEVER PLC",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300MKFYEKVRWML317-2026-02-12-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/549300MKFYEKVRWML317/2026-02-12/ESEF/GB/0/549300MKFYEKVRWML317-2025-12-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "e11af1b30a5b52611b3f7c4c5bfd792fe7651391c615f822f1a5ef8424de328c"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

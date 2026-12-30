@@ -1,0 +1,43 @@
+{
+  "id": "kering",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "549300VGEJKB7SVUZR78",
+  "name": "KERING",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300VGEJKB7SVUZR78-2023-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/549300VGEJKB7SVUZR78/2023-12-31/ESEF/FR/0/kering-2023-12-31-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "2ed14105df78373d3d9e24446b3ff3cab7510ce369df1df7f7c3492795340f28"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300VGEJKB7SVUZR78-2022-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/549300VGEJKB7SVUZR78/2022-12-31/ESEF/FR/0/549300VGEJKB7SVUZR78-2022-12-31-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "d67578569e511eec24bea922037ebf952e9ef41cb36792a1fe5c8b091c67e432"
+    }
+  ],
+  "years": [
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

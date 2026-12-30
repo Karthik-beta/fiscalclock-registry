@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "prosus",
+  "name": "Prosus N.V.",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 635400Z5LQ5F9OLVT688-2024-03-31-ESEF-NL-0",
+      "url": "https://filings.xbrl.org/635400Z5LQ5F9OLVT688/2024-03-31/ESEF/NL/0/635400Z5LQ5F9OLVT688-2024-03-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "e44d349cd02ccf99fca8946e4f28adecb24be075e63822007b754afc437323fb",
+      "quotes": [
+        {
+          "text": "2022-04-01T00:00:00/2023-04-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2023-04-01T00:00:00/2024-04-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    },
+    {
+      "document": "Annual report in ESEF format, 635400Z5LQ5F9OLVT688-2023-03-31-ESEF-NL-0",
+      "url": "https://filings.xbrl.org/635400Z5LQ5F9OLVT688/2023-03-31/ESEF/NL/0/635400Z5LQ5F9OLVT688-2023-03-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "5c9b36e9b49c7d5f5a5fc1c1cc83bad03d5f16602ea31d4a4aaed80c911b5db7",
+      "quotes": [
+        {
+          "text": "2021-04-01T00:00:00/2022-04-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2022-04-01T00:00:00/2023-04-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2023-04-01",
+      "end": "2024-03-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2022-04-01",
+      "end": "2023-03-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2021-04-01",
+      "end": "2022-03-31",
+      "source": 1,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    }
+  ],
+  "validity": {
+    "from": "2021-04-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

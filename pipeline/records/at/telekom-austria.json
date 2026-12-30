@@ -1,0 +1,43 @@
+{
+  "id": "telekom-austria",
+  "country": "AT",
+  "adapter": "esef",
+  "key": "529900KCNFQU5OJH7L33",
+  "name": "Telekom Austria Aktiengesellschaft",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900KCNFQU5OJH7L33-2025-12-31-ESEF-AT-0",
+      "url": "https://filings.xbrl.org/529900KCNFQU5OJH7L33/2025-12-31/ESEF/AT/0/529900KCNFQU5OJH7L33-2025-12-31-1-de.json",
+      "retrieved": "2026-12-30",
+      "sha256": "c1380d7a5811ab0c0c5d554f6ac7e3fdac94f879c9bf7a8711f763afdc0cdd59"
+    },
+    {
+      "document": "Annual report in ESEF format, 529900KCNFQU5OJH7L33-2024-12-31-ESEF-AT-0",
+      "url": "https://filings.xbrl.org/529900KCNFQU5OJH7L33/2024-12-31/ESEF/AT/0/529900KCNFQU5OJH7L33-2024-12-31-0-de.json",
+      "retrieved": "2026-12-30",
+      "sha256": "24db373c6a5be4de641e0b93e48facaf35db306d3fb5c6702d13dbd3d0dc4510"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

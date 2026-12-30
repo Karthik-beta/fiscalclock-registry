@@ -1,0 +1,43 @@
+{
+  "id": "sainsbury",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "213800VGZAAJIKJ9Y484",
+  "name": "J SAINSBURY PLC",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800VGZAAJIKJ9Y484-2026-02-28-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/213800VGZAAJIKJ9Y484/2026-02-28/ESEF/GB/0/213800VGZAAJIKJ9Y484-2026-02-28-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "42e68d31ffa1a104f31b6c12436ad0b5f1f3a91845bc4695c94fab5bf8786d4e"
+    },
+    {
+      "document": "Annual report in ESEF format, 213800VGZAAJIKJ9Y484-2025-03-01-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/213800VGZAAJIKJ9Y484/2025-03-01/ESEF/GB/0/213800VGZAAJIKJ9Y484-2025-03-01-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "51b29f5c86c1333472bf51cb95b98188a59cd926e1a768773d5925cfa0c83be3"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-03-03T00:00:00/2025-03-02T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-03-02T00:00:00/2026-03-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-03-05T00:00:00/2024-03-03T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-03-03T00:00:00/2025-03-02T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

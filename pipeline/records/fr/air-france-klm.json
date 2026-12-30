@@ -1,0 +1,43 @@
+{
+  "id": "air-france-klm",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "969500AQW31GYO8JZD66",
+  "name": "AIR FRANCE - KLM",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 969500AQW31GYO8JZD66-2024-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/969500AQW31GYO8JZD66/2024-12-31/ESEF/FR/0/afklm-2024-12-31-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "89d91106524edf645785cb62291e27a4a8c45efd95bad337e40265a1c3658e53"
+    },
+    {
+      "document": "Annual report in ESEF format, 969500AQW31GYO8JZD66-2022-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/969500AQW31GYO8JZD66/2022-12-31/ESEF/FR/0/afklm-2022-12-31-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "da97b5c6a5a4ddc2aef124c766874da78367f1d3ff6b71121d9231af2017caf0"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

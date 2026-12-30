@@ -1,0 +1,43 @@
+{
+  "id": "saint-gobain",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "NFONVGN05Z0FMN5PEC35",
+  "name": "COMPAGNIE DE SAINT-GOBAIN",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, NFONVGN05Z0FMN5PEC35-2025-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2025-12-31/ESEF/FR/0/com-2025-12-31-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "a42e1c65004ac8bbdd699c0a24ab5a52dc5543d81ba748aa23ae777811ef5e43"
+    },
+    {
+      "document": "Annual report in ESEF format, NFONVGN05Z0FMN5PEC35-2023-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/NFONVGN05Z0FMN5PEC35/2023-12-31/ESEF/FR/0/com-2023-12-31-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "525f967355cc32de4db0a56574cdb250267b932d5d45eea815e99d2b5f354080"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

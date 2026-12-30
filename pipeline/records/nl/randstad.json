@@ -1,0 +1,43 @@
+{
+  "id": "randstad",
+  "country": "NL",
+  "adapter": "esef",
+  "key": "7245009EAAUUQJ0U4T57",
+  "name": "Randstad N.V.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 7245009EAAUUQJ0U4T57-2025-12-31-ESEF-NL-0",
+      "url": "https://filings.xbrl.org/7245009EAAUUQJ0U4T57/2025-12-31/ESEF/NL/0/rand-2025-12-31-1-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "a5ef4d14f1d081123f5f80af49af35ea099a6147f9815a9faa696ae60c014263"
+    },
+    {
+      "document": "Annual report in ESEF format, 7245009EAAUUQJ0U4T57-2024-12-31-ESEF-NL-0",
+      "url": "https://filings.xbrl.org/7245009EAAUUQJ0U4T57/2024-12-31/ESEF/NL/0/RAND-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "2048bb25c272077e223f544bbe1662b717a47ba17f8f3828882b108a28dc6fdc"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "allegro",
+  "country": "LU",
+  "adapter": "esef",
+  "key": "222100VRLXV3FPMG4982",
+  "name": "ALLEGRO.EU",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 222100VRLXV3FPMG4982-2024-12-31-ESEF-LU-0",
+      "url": "https://filings.xbrl.org/222100VRLXV3FPMG4982/2024-12-31/ESEF/LU/0/222100VRLXV3FPMG4982-2024-12-31-0-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "fbfc94c0dffb96b19f3f2ffb44440e08675c35075d56676ee4b633bd03f8104e"
+    },
+    {
+      "document": "Annual report in ESEF format, 222100VRLXV3FPMG4982-2023-12-31-ESEF-LU-0",
+      "url": "https://filings.xbrl.org/222100VRLXV3FPMG4982/2023-12-31/ESEF/LU/0/Allegroeu-2023-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "288006dd045d39d1ac940759612b5699c4b6b7d0abbff88d57bf4e6dae382680"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

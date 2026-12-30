@@ -1,0 +1,43 @@
+{
+  "id": "inpost",
+  "country": "LU",
+  "adapter": "esef",
+  "key": "2221003M23QLERR89585",
+  "name": "INPOST S.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 2221003M23QLERR89585-2024-12-31-ESEF-LU-0",
+      "url": "https://filings.xbrl.org/2221003M23QLERR89585/2024-12-31/ESEF/LU/0/inpostsa-2024-12-31-0-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "f10e5e4f20f97c26873e10ca596c1721d2a832728ec36581efb2e59bb0803f11"
+    },
+    {
+      "document": "Annual report in ESEF format, 2221003M23QLERR89585-2023-12-31-ESEF-LU-0",
+      "url": "https://filings.xbrl.org/2221003M23QLERR89585/2023-12-31/ESEF/LU/0/inpostsa-2023-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "2e7b8e07d0f47365b2f3add9bff793d9b778e16fdd5c35d4a51366d9a7942e5f"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

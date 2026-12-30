@@ -1,0 +1,43 @@
+{
+  "id": "wienerberger",
+  "country": "AT",
+  "adapter": "esef",
+  "key": "529900VXIFBHO0SW2I31",
+  "name": "Wienerberger AG",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900VXIFBHO0SW2I31-2025-12-31-ESEF-AT-0",
+      "url": "https://filings.xbrl.org/529900VXIFBHO0SW2I31/2025-12-31/ESEF/AT/0/529900VXIFBHO0SW2I31-2025-12-31-1-de.json",
+      "retrieved": "2026-12-30",
+      "sha256": "7f1414ad1fd5d625bda34fe8f5712d43441f2b714924c8013200ca60a2b152c2"
+    },
+    {
+      "document": "Annual report in ESEF format, 529900VXIFBHO0SW2I31-2024-12-31-ESEF-AT-0",
+      "url": "https://filings.xbrl.org/529900VXIFBHO0SW2I31/2024-12-31/ESEF/AT/0/529900VXIFBHO0SW2I31-2024-12-31-0-de.json",
+      "retrieved": "2026-12-30",
+      "sha256": "524ea99e366766b569f524b30556f8c65da8304f78e2840979c1d27d1771e583"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

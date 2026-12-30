@@ -1,0 +1,43 @@
+{
+  "id": "imcd",
+  "country": "NL",
+  "adapter": "esef",
+  "key": "724500NSJPNFJPDAUP02",
+  "name": "IMCD N.V.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 724500NSJPNFJPDAUP02-2024-12-31-ESEF-NL-0",
+      "url": "https://filings.xbrl.org/724500NSJPNFJPDAUP02/2024-12-31/ESEF/NL/0/IMCD-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "a60f1366278e9ce4fda5231158561515e641d9c82c03f2eda6fa946a0eca1ee1"
+    },
+    {
+      "document": "Annual report in ESEF format, 724500NSJPNFJPDAUP02-2023-12-31-ESEF-NL-0",
+      "url": "https://filings.xbrl.org/724500NSJPNFJPDAUP02/2023-12-31/ESEF/NL/0/IMCD-2023-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "2b43030da53afd58a11c936576e58ed9e09066ea93fa825b7d94aefe593e402b"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

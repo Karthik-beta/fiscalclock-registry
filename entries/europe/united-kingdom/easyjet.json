@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "easyjet",
+  "name": "EASYJET PLC",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 10,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 2138001S47XKWIB7TH90-2026-09-30-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/2138001S47XKWIB7TH90/2026-09-30/ESEF/GB/0/2138001S47XKWIB7TH90-2026-09-30-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "d523f34ed9b2dbfe6951f531a16cecb7c43bec25e0da798e42643e86c9bcf1e9",
+      "quotes": [
+        {
+          "text": "2024-10-01T00:00:00/2025-10-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2025-10-01T00:00:00/2026-10-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    },
+    {
+      "document": "Annual report in ESEF format, 2138001S47XKWIB7TH90-2025-09-30-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/2138001S47XKWIB7TH90/2025-09-30/ESEF/GB/0/2138001S47XKWIB7TH90-2025-09-30-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "eec96713983753c1cb78a34c8665e5a2629b9c473224c05c5c88de1596f514aa",
+      "quotes": [
+        {
+          "text": "2023-10-01T00:00:00/2024-10-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2024-10-01T00:00:00/2025-10-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2025-10-01",
+      "end": "2026-09-30",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2024-10-01",
+      "end": "2025-09-30",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2023-10-01",
+      "end": "2024-09-30",
+      "source": 1,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    }
+  ],
+  "validity": {
+    "from": "2023-10-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

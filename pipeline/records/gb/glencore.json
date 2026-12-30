@@ -1,0 +1,43 @@
+{
+  "id": "glencore",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "2138002658CPO9NBH955",
+  "name": "GLENCORE PLC",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 2138002658CPO9NBH955-2025-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/2138002658CPO9NBH955/2025-12-31/ESEF/GB/0/2138002658CPO9NBH955-2025-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "1283c26c76fcbde3a98f215655502c038f46d790674ea7ec024006617ecfae57"
+    },
+    {
+      "document": "Annual report in ESEF format, 2138002658CPO9NBH955-2024-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/2138002658CPO9NBH955/2024-12-31/ESEF/GB/0/2138002658CPO9NBH955-2024-12-31.json",
+      "retrieved": "2026-12-30",
+      "sha256": "f0597af0c2ee3c1ad1fdf116dec71b864d51608a55774f390c002c3de2ef0ffb"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

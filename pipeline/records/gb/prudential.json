@@ -1,0 +1,43 @@
+{
+  "id": "prudential",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "5493001Z3ZE83NGK8Y12",
+  "name": "Prudential Public Limited Company",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5493001Z3ZE83NGK8Y12-2025-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/5493001Z3ZE83NGK8Y12/2025-12-31/ESEF/GB/0/5493001Z3ZE83NGK8Y12-2025-12-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "c33f94d68ea9b666765c52793d5e5c9d19220a73e3aca7d5b69c07ab4c18aec0"
+    },
+    {
+      "document": "Annual report in ESEF format, 5493001Z3ZE83NGK8Y12-2024-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/5493001Z3ZE83NGK8Y12/2024-12-31/ESEF/GB/0/5493001Z3ZE83NGK8Y12-2024-12-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "f2080c6a599211a64f29a7cb78665822d11c6b658d9dadd63ab1ca8782bc0b21"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

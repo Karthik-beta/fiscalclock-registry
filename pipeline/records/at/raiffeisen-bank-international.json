@@ -1,0 +1,43 @@
+{
+  "id": "raiffeisen-bank-international",
+  "country": "AT",
+  "adapter": "esef",
+  "key": "9ZHRYM6F437SQJ6OUG95",
+  "name": "Raiffeisen Bank International AG",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 9ZHRYM6F437SQJ6OUG95-2025-12-31-ESEF-AT-0",
+      "url": "https://filings.xbrl.org/9ZHRYM6F437SQJ6OUG95/2025-12-31/ESEF/AT/0/rbi-2025-12-31-1-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "64b0455182b35169c7fda53694dc16057e39f45458ec7c09ef8aebc5193492fe"
+    },
+    {
+      "document": "Annual report in ESEF format, 9ZHRYM6F437SQJ6OUG95-2024-12-31-ESEF-AT-0",
+      "url": "https://filings.xbrl.org/9ZHRYM6F437SQJ6OUG95/2024-12-31/ESEF/AT/0/rbi-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "c29a27e64a537c027dfc0b3514cdd3a2128d54544d699fd9420f42324078ebf9"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

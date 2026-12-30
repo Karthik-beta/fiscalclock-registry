@@ -1,0 +1,43 @@
+{
+  "id": "legrand",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "969500XXRPGD7HCAFA90",
+  "name": "LEGRAND",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 969500XXRPGD7HCAFA90-2025-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/969500XXRPGD7HCAFA90/2025-12-31/ESEF/FR/0/Legrand-2025-12-31-1-FR.json",
+      "retrieved": "2026-12-30",
+      "sha256": "8deb05537843274dcdbc4d382f1f451a4aba42c512985bb7b543f86a7cf65db5"
+    },
+    {
+      "document": "Annual report in ESEF format, 969500XXRPGD7HCAFA90-2024-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/969500XXRPGD7HCAFA90/2024-12-31/ESEF/FR/0/Legrand-2024-12-31AR.json",
+      "retrieved": "2026-12-30",
+      "sha256": "8ace8d7b931242472774734a450c0e590d2cb417fb29e1420da67792ac627f5e"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

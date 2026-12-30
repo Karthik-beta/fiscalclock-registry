@@ -1,0 +1,43 @@
+{
+  "id": "safran",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "969500UIC89GT3UL7L24",
+  "name": "SAFRAN",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 969500UIC89GT3UL7L24-2025-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/969500UIC89GT3UL7L24/2025-12-31/ESEF/FR/0/Safran-2025-12-31-1-FR.json",
+      "retrieved": "2026-12-30",
+      "sha256": "931fa44c62cd67dc848aa203908d36a81dcdf533ce36ca18f842c6a83e23586f"
+    },
+    {
+      "document": "Annual report in ESEF format, 969500UIC89GT3UL7L24-2024-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/969500UIC89GT3UL7L24/2024-12-31/ESEF/FR/0/969500UIC89GT3UL7L24-2024-12-31-FR.json",
+      "retrieved": "2026-12-30",
+      "sha256": "53bd9c8e895d756a1e9a330bd490fe1016fac4c4b154c4d0c5231b65fac24766"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

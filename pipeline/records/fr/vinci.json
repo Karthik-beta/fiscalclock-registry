@@ -1,0 +1,43 @@
+{
+  "id": "vinci",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "213800WFQ334R8UXUG83",
+  "name": "VINCI",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 213800WFQ334R8UXUG83-2025-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/213800WFQ334R8UXUG83/2025-12-31/ESEF/FR/0/VINCI-2025-12-31-1-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "1b6b686b8a7c91828f821c072fb90ca082855c7190a2d841a050b197521baf0b"
+    },
+    {
+      "document": "Annual report in ESEF format, 213800WFQ334R8UXUG83-2024-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/213800WFQ334R8UXUG83/2024-12-31/ESEF/FR/0/213800WFQ334R8UXUG83-2024-12-31-1-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "3853c41c38a700c47ace97369f85d8480ef12488770ef32d62f31cc0c2229300"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

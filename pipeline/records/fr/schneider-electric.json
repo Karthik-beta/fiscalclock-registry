@@ -1,0 +1,43 @@
+{
+  "id": "schneider-electric",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "969500A1YF1XUYYXS284",
+  "name": "SCHNEIDER ELECTRIC SE",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 969500A1YF1XUYYXS284-2025-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/969500A1YF1XUYYXS284/2025-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2025-12-31-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "e2fc5dfb0da80a88e96c20c1f598a6de4ca0d754d8f4f8abc38204633591cead"
+    },
+    {
+      "document": "Annual report in ESEF format, 969500A1YF1XUYYXS284-2024-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/969500A1YF1XUYYXS284/2024-12-31/ESEF/FR/0/969500A1YF1XUYYXS284-2024-12-31-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "f015ec33e59e35c696898726e24df03bc9d600059ac558a93d990529c1f99fe9"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

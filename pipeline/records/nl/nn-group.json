@@ -1,0 +1,43 @@
+{
+  "id": "nn-group",
+  "country": "NL",
+  "adapter": "esef",
+  "key": "724500OHYNDT9OY6Q215",
+  "name": "NN Group N.V.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 724500OHYNDT9OY6Q215-2025-12-31-ESEF-NL-0",
+      "url": "https://filings.xbrl.org/724500OHYNDT9OY6Q215/2025-12-31/ESEF/NL/0/724500OHYNDT9OY6Q215-2025-12-31-1-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "7c63e95834e20c064d9ad7499a9d73eaa88313a68738c08f3791600bec17fdd0"
+    },
+    {
+      "document": "Annual report in ESEF format, 724500OHYNDT9OY6Q215-2024-12-31-ESEF-NL-0",
+      "url": "https://filings.xbrl.org/724500OHYNDT9OY6Q215/2024-12-31/ESEF/NL/0/nngr-2024-12-31-0-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "3703b8d43cc7ee5e9307d65b92d960e9b6ec3fd260349c22313a08d558cdf3e7"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

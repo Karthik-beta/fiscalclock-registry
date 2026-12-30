@@ -1,0 +1,43 @@
+{
+  "id": "prosus",
+  "country": "NL",
+  "adapter": "esef",
+  "key": "635400Z5LQ5F9OLVT688",
+  "name": "Prosus N.V.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 635400Z5LQ5F9OLVT688-2024-03-31-ESEF-NL-0",
+      "url": "https://filings.xbrl.org/635400Z5LQ5F9OLVT688/2024-03-31/ESEF/NL/0/635400Z5LQ5F9OLVT688-2024-03-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "e44d349cd02ccf99fca8946e4f28adecb24be075e63822007b754afc437323fb"
+    },
+    {
+      "document": "Annual report in ESEF format, 635400Z5LQ5F9OLVT688-2023-03-31-ESEF-NL-0",
+      "url": "https://filings.xbrl.org/635400Z5LQ5F9OLVT688/2023-03-31/ESEF/NL/0/635400Z5LQ5F9OLVT688-2023-03-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "5c9b36e9b49c7d5f5a5fc1c1cc83bad03d5f16602ea31d4a4aaed80c911b5db7"
+    }
+  ],
+  "years": [
+    {
+      "text": "2022-04-01T00:00:00/2023-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-04-01T00:00:00/2024-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2021-04-01T00:00:00/2022-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2022-04-01T00:00:00/2023-04-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

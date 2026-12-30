@@ -1,0 +1,43 @@
+{
+  "id": "eurofins",
+  "country": "LU",
+  "adapter": "esef",
+  "key": "529900JEHFM47DYY3S57",
+  "name": "EUROFINS SCIENTIFIC SE",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900JEHFM47DYY3S57-2024-12-31-ESEF-LU-0",
+      "url": "https://filings.xbrl.org/529900JEHFM47DYY3S57/2024-12-31/ESEF/LU/0/529900JEHFM47DYY3S57-2024-12-31-0-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "6afed3c773fb7956ea7b3661983633f8416b48f5580ca5d7ceb856283cb7c1fd"
+    },
+    {
+      "document": "Annual report in ESEF format, 529900JEHFM47DYY3S57-2022-12-31-ESEF-LU-0",
+      "url": "https://filings.xbrl.org/529900JEHFM47DYY3S57/2022-12-31/ESEF/LU/0/529900JEHFM47DYY3S57-2022-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "c70fdc0de13204ebf159bc0b6c1b83988870450401155b871f71d37e94720cdc"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

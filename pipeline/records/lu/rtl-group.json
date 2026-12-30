@@ -1,0 +1,43 @@
+{
+  "id": "rtl-group",
+  "country": "LU",
+  "adapter": "esef",
+  "key": "5493000C8J3C3SZYS040",
+  "name": "RTL Group S.A.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5493000C8J3C3SZYS040-2024-12-31-ESEF-LU-0",
+      "url": "https://filings.xbrl.org/5493000C8J3C3SZYS040/2024-12-31/ESEF/LU/0/rtlgroupsa-2024-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "cd4fa45708c7fd59382bbae765da7419202f6d8dd0930596f3fd26188923c719"
+    },
+    {
+      "document": "Annual report in ESEF format, 5493000C8J3C3SZYS040-2023-12-31-ESEF-LU-0",
+      "url": "https://filings.xbrl.org/5493000C8J3C3SZYS040/2023-12-31/ESEF/LU/0/rtlgroupsa-2023-12-31-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "246c81e72079d2800453fee52a72bcf2fb989a6a0622704cbc7197636b48b98c"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

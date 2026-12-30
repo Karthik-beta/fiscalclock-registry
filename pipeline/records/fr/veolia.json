@@ -1,0 +1,43 @@
+{
+  "id": "veolia",
+  "country": "FR",
+  "adapter": "esef",
+  "key": "969500LENY69X51OOT31",
+  "name": "VEOLIA ENVIRONNEMENT",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 969500LENY69X51OOT31-2024-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/969500LENY69X51OOT31/2024-12-31/ESEF/FR/0/veolia-2024-12-31-1-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "5de8f98c4c6165e7ce053ad7fd89e1d1f66ad05f8f94a92a908074af3645afd3"
+    },
+    {
+      "document": "Annual report in ESEF format, 969500LENY69X51OOT31-2023-12-31-ESEF-FR-0",
+      "url": "https://filings.xbrl.org/969500LENY69X51OOT31/2023-12-31/ESEF/FR/0/veolia-2023-12-31-fr.json",
+      "retrieved": "2026-12-30",
+      "sha256": "fce171fcb095b4f9313a3b2e0bbbc51c55a133cdf889d4817e601878387f3d2e"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

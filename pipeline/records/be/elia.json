@@ -1,0 +1,43 @@
+{
+  "id": "elia",
+  "country": "BE",
+  "adapter": "esef",
+  "key": "549300S1MP1NFDIKT460",
+  "name": "ELIA GROUP",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300S1MP1NFDIKT460-2024-12-31-ESEF-BE-0",
+      "url": "https://filings.xbrl.org/549300S1MP1NFDIKT460/2024-12-31/ESEF/BE/0/eli-2024-12-31-nl.json",
+      "retrieved": "2026-12-30",
+      "sha256": "938dc8815443f01be2ecfdd7baf4d075cb427abeb65f88a7a8aa6b13cb6a88ab"
+    },
+    {
+      "document": "Annual report in ESEF format, 549300S1MP1NFDIKT460-2023-12-31-ESEF-BE-0",
+      "url": "https://filings.xbrl.org/549300S1MP1NFDIKT460/2023-12-31/ESEF/BE/0/eli-2023-12-31-nl.json",
+      "retrieved": "2026-12-30",
+      "sha256": "4772709abc285b8387993052130008c23adb749f91631faeabf373b59f8fbe29"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

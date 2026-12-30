@@ -1,0 +1,43 @@
+{
+  "id": "ageas",
+  "country": "BE",
+  "adapter": "esef",
+  "key": "5493005DJBML6LY3RV36",
+  "name": "AGEAS SA/NV",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5493005DJBML6LY3RV36-2022-12-31-ESEF-BE-0",
+      "url": "https://filings.xbrl.org/5493005DJBML6LY3RV36/2022-12-31/ESEF/BE/0/5493005DJBML6LY3RV36-2022-12-31-nl.json",
+      "retrieved": "2026-12-30",
+      "sha256": "8aa21c7a736eb32b532ebe7f310fd668c004a40666b4fd709cfccfdc3d21d9a5"
+    },
+    {
+      "document": "Annual report in ESEF format, 5493005DJBML6LY3RV36-2021-12-31-ESEF-BE-0",
+      "url": "https://filings.xbrl.org/5493005DJBML6LY3RV36/2021-12-31/ESEF/BE/0/5493005DJBML6LY3RV36-2021-12-31-nl.json",
+      "retrieved": "2026-12-30",
+      "sha256": "779976f2b2259573d0061ec81d2c3a507a27a60003609be0861b76a2b26b80b3"
+    }
+  ],
+  "years": [
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2020-01-01T00:00:00/2021-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

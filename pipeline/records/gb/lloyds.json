@@ -1,0 +1,32 @@
+{
+  "id": "lloyds",
+  "country": "GB",
+  "adapter": "esef",
+  "key": "549300PPXHEU2JF0AM85",
+  "name": "LLOYDS BANKING GROUP PLC",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 549300PPXHEU2JF0AM85-2025-12-31-ESEF-GB-0",
+      "url": "https://filings.xbrl.org/549300PPXHEU2JF0AM85/2025-12-31/ESEF/GB/0/549300PPXHEU2JF0AM85-2025-12-31-T01.json",
+      "retrieved": "2026-12-30",
+      "sha256": "4c08e08aa25bfc3ba628be7cbb18ff605232d0e75ffd3439fef354938222145b"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    }
+  ]
+}

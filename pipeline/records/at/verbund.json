@@ -1,0 +1,43 @@
+{
+  "id": "verbund",
+  "country": "AT",
+  "adapter": "esef",
+  "key": "5299006UDSEJCTTEJS30",
+  "name": "VERBUND AG",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5299006UDSEJCTTEJS30-2025-12-31-ESEF-AT-0",
+      "url": "https://filings.xbrl.org/5299006UDSEJCTTEJS30/2025-12-31/ESEF/AT/0/verbundag-2025-12-31-1-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "75fd4113c7cdbd328e690b67e9609d66e0d0f899de950b670fa482c545a029e6"
+    },
+    {
+      "document": "Annual report in ESEF format, 5299006UDSEJCTTEJS30-2024-12-31-ESEF-AT-0",
+      "url": "https://filings.xbrl.org/5299006UDSEJCTTEJS30/2024-12-31/ESEF/AT/0/verbundag-2024-12-31-0-en.json",
+      "retrieved": "2026-12-30",
+      "sha256": "0450070dceb42faf44c3b43405a620e3abf4852f7d50bbfb27a4098fffd44387"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

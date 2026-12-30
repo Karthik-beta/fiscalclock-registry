@@ -1,0 +1,43 @@
+{
+  "id": "ackermans-van-haaren",
+  "country": "BE",
+  "adapter": "esef",
+  "key": "5493005E2GHATS0Z6J59",
+  "name": "ACKERMANS & VAN HAAREN",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5493005E2GHATS0Z6J59-2023-12-31-ESEF-BE-0",
+      "url": "https://filings.xbrl.org/5493005E2GHATS0Z6J59/2023-12-31/ESEF/BE/0/5493005E2GHATS0Z6J59-2023-12-31-nl.json",
+      "retrieved": "2026-12-30",
+      "sha256": "dfa46a8490ef729fa1c43261f2a50e4a66747a9c6e56a59a4ba8348304eab62b"
+    },
+    {
+      "document": "Annual report in ESEF format, 5493005E2GHATS0Z6J59-2022-12-31-ESEF-BE-0",
+      "url": "https://filings.xbrl.org/5493005E2GHATS0Z6J59/2022-12-31/ESEF/BE/0/5493005E2GHATS0Z6J59-2022-12-31-nl.json",
+      "retrieved": "2026-12-30",
+      "sha256": "9c112a92c63eff86d808fecc5b9475044fb84ae101cd8692be31d8cad708b271"
+    }
+  ],
+  "years": [
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}
