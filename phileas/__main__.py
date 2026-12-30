@@ -16,6 +16,9 @@ import validate
 from . import leads, plan
 from .sources import SOURCES
 
+DOWN = 5  # companies in a row that a source does not serve
+BUDGET = 3 * 3600  # seconds to fetch a batch. phileas.yml stops the job after five hours, and then nothing is saved.
+
 
 def as_targets(rows):
     return tuple(plan.Target(r["id"], r["country"], r["adapter"], r["key"]) for r in rows)
@@ -121,14 +124,26 @@ def make_from_leads(rows):
     return done
 
 
+def fetch_all(targets, deadline):
+    """{id: record}. Stops when the source is down or time is short. A company that was not asked waits, like one in an outage."""
+    results, failures = {t.id: {"error": "network: not asked"} for t in targets}, 0
+    for one in targets:
+        if failures == DOWN or time.monotonic() >= deadline:
+            print(f"stopped before {one.id}: {'the source is down' if failures == DOWN else 'no time left'}", file=sys.stderr, flush=True)
+            break
+        results[one.id] = pipeline.fetch(asdict(one))
+        failures = failures + 1 if plan.is_outage(results[one.id].get("error", "")) else 0
+    return results
+
+
 def make(adapter, rows, sleep=time.sleep):
     """Adds the batch's targets and records to the working tree, and returns the ids that have a record."""
     batch, results = as_targets(rows), {}
-    waiting = batch
+    waiting, deadline = batch, time.monotonic() + BUDGET
     for wait in (0, 300):  # a source that was down gets one more try
         if waiting:
             sleep(wait)
-            results |= {t.id: pipeline.fetch(asdict(t)) for t in waiting}
+            results |= fetch_all(waiting, deadline)
             records, waiting = plan.settle(batch, results)
     known = {t["id"] for t in pipeline.load_targets()}
     for one in batch:

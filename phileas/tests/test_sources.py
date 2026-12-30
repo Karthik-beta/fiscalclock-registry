@@ -55,6 +55,17 @@ class Sources(unittest.TestCase):
             found = sources.europe(state, 2026)
         self.assertEqual((asked, [one.key for one in found]), (["EE", "LV", "SE"], ["EE", "SE"]))
 
+    def test_europe_stops_asking_a_source_that_is_down(self):
+        asked = []
+
+        def pages(country):
+            asked.append(country)
+            raise pipeline.Reject("network: down")
+
+        with mock.patch.object(sources, "filing_pages", pages), contextlib.redirect_stderr(io.StringIO()):
+            self.assertEqual(sources.europe(State(), 2026), [])
+        self.assertEqual(len(asked), 2)
+
     def test_latvia_is_companies_by_employees(self):
         reports = [{"legal_entity_registration_number": n, "employees": e} for n, e in ((3, 90), (1, 50), (1, 50), (2, 40), (4, 30), (5, None))]
         register = [{"regcode": n, "name": f'SIA "N{n}"', "name_in_quotes": f"N{n}", "type": kind, "terminated": gone}
