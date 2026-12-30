@@ -49,6 +49,7 @@ A lead that gives no entry leaves nothing in the registry, and the run's log say
 | A source has at most one open batch | Quint model; Lean proof; property tests |
 | Companies that a source never serves take at most half of a batch while there are new ones | Quint model; property tests |
 | Each of them gets its try, also when other sources use some of the runs | Property tests of 300 turns: the order looks random, so there is no guarantee for a fixed number of runs |
+| A source that goes down or is slow ends the fetching early, and what it served is kept | Fault tests |
 | A run that is killed can run again | Fault tests |
 | Two open batches never change the same file | Fault tests |
 | A wrong lead leaves nothing behind, and a report with mixed year ends gives no entry | Unit tests |

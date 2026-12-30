@@ -48,6 +48,29 @@ class Run(unittest.TestCase):
         self.assertEqual(self.make(row("dead"))[0], ["dead"])
         self.assertEqual(len(pipeline.load_targets()), 4, "a retried company is listed once")
 
+    def test_a_source_that_goes_down_is_left_alone_and_what_it_served_is_kept(self):
+        asked = []
+
+        def fetch(target):
+            asked.append(target["id"])
+            return GOOD if target["id"] in ("c0", "c1") else {"error": "network: reset"}
+
+        with mock.patch.object(pipeline, "fetch", fetch):
+            ids, _ = self.make(*[row(f"c{i}") for i in range(30)])
+        self.assertEqual(ids, ["c0", "c1"])
+        self.assertEqual(asked, [f"c{i}" for i in (0, 1, 2, 3, 4, 5, 6, 2, 3, 4, 5, 6)], "five failures in a row end each try")
+        self.assertEqual(len(pipeline.load_targets()), 30)
+
+    def test_a_slow_source_is_stopped_in_time_to_save_the_batch(self):
+        now = [0]
+
+        def fetch(target):
+            now[0] += 3600
+            return GOOD
+
+        with mock.patch.object(pipeline, "fetch", fetch), mock.patch.object(run.time, "monotonic", lambda: now[0]):
+            self.assertEqual(self.make(*[row(f"c{i}") for i in range(9)])[0], ["c0", "c1", "c2"])
+
     def test_a_run_that_was_killed_can_run_again(self):
         rows = [row("one"), row("two")]
         real, written = pipeline.write, []

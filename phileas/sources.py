@@ -71,14 +71,15 @@ def filers(pages):
 
 def europe(state, year):
     """Only as many countries as a batch needs, so that the source has little to send."""
-    records, found = state.records(), []
+    records, found, down = state.records(), [], 0
     for country in sorted((c for c, f in pipeline.FOLDERS.items() if f.startswith("europe/")), key=lambda c: (records[c], c)):
-        if len(state.fresh("esef", found)) >= SOURCES["esef"].limit:
+        if len(state.fresh("esef", found)) >= SOURCES["esef"].limit or down == 2:
             break
         try:
             offered = filers(filing_pages(country))
         except pipeline.Reject as reason:
             print(f"{country} is left out of this batch: {reason}", file=sys.stderr, flush=True)
+            down += 1
             continue
         new = {t.key for t in state.fresh("esef", offered)[:EACH]}
         found += [one for one in offered if one.key in new]
