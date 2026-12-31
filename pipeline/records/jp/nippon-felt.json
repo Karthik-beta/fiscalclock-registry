@@ -1,0 +1,20 @@
+{
+  "id": "nippon-felt",
+  "country": "JP",
+  "adapter": "edinet",
+  "key": "E00573",
+  "name": "NIPPON FELT CO.,LTD.",
+  "sources": [
+    {
+      "document": "EDINET code list, Financial Services Agency of Japan (PDL 1.0)",
+      "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "rule": {
+    "text": "3月31日",
+    "where": "EdinetcodeDlInfo.csv, row E00573, column 決算日",
+    "source": 0
+  },
+  "years": []
+}
