@@ -1,0 +1,20 @@
+{
+  "id": "tv-tokyo-holdings",
+  "country": "JP",
+  "adapter": "edinet",
+  "key": "E24545",
+  "name": "TV TOKYO Holdings Corporation",
+  "sources": [
+    {
+      "document": "EDINET code list, Financial Services Agency of Japan (PDL 1.0)",
+      "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "rule": {
+    "text": "3月31日",
+    "where": "EdinetcodeDlInfo.csv, row E24545, column 決算日",
+    "source": 0
+  },
+  "years": []
+}
