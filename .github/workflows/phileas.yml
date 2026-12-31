@@ -125,7 +125,8 @@ jobs:
           git add pipeline entries
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -q --cleanup=verbatim -F message
           git push -q "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "$BRANCH"
-          gh workflow run validate.yml --ref "$BRANCH"
+          # Only an extra run: the pull request has its own. A failure here must not lose the pull request.
+          gh workflow run validate.yml --ref "$BRANCH" || echo "::warning::validate was not started"
           tail -n +3 message > body
           gh pr create --base main --head "$BRANCH" --title "$(head -1 message)" --body-file body ||
             echo "::notice title=Open the pull request::$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/main...$BRANCH?expand=1"
