@@ -1,0 +1,118 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "kff-holding",
+  "name": "SIA \"KFF Holding\"",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report data, Enterprise Register of Latvia (CC0 1.0); the name is from its register of enterprises",
+      "url": "https://data.gov.lv/dati/api/3/action/datastore_search?resource_id=27fcc5ec-c63b-4bfd-bb08-01f073a52d04&filters=%7B%22legal_entity_registration_number%22%3A%2240203212665%22%7D&sort=year+desc",
+      "retrieved": "2026-12-31",
+      "quotes": [
+        {
+          "text": "2025-01-01T00:00:00/2025-12-31T00:00:00",
+          "where": "year_started_on and year_ended_on of one report"
+        },
+        {
+          "text": "2024-01-01T00:00:00/2024-12-31T00:00:00",
+          "where": "year_started_on and year_ended_on of one report"
+        },
+        {
+          "text": "2023-01-01T00:00:00/2023-12-31T00:00:00",
+          "where": "year_started_on and year_ended_on of one report"
+        },
+        {
+          "text": "2022-01-01T00:00:00/2022-12-31T00:00:00",
+          "where": "year_started_on and year_ended_on of one report"
+        },
+        {
+          "text": "2021-01-01T00:00:00/2021-12-31T00:00:00",
+          "where": "year_started_on and year_ended_on of one report"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "year_started_on and year_ended_on of one report"
+    },
+    {
+      "level": "year",
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "year_started_on and year_ended_on of one report"
+    },
+    {
+      "level": "year",
+      "start": "2023-01-01",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "year_started_on and year_ended_on of one report"
+    },
+    {
+      "level": "year",
+      "start": "2022-01-01",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "year_started_on and year_ended_on of one report"
+    },
+    {
+      "level": "year",
+      "start": "2021-01-01",
+      "end": "2021-12-31",
+      "source": 0,
+      "where": "year_started_on and year_ended_on of one report"
+    }
+  ],
+  "validity": {
+    "from": "2021-01-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}
