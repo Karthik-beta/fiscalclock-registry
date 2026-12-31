@@ -77,10 +77,25 @@ class Sources(unittest.TestCase):
                        "data": [filing("1", e, country) for e in ENDS]}
 
         folders = {c: f"europe/{c}" for c in ("EE", "LV", "SE")}
-        with (mock.patch.object(sources, "filing_pages", pages), mock.patch.object(pipeline, "FOLDERS", folders),
+        with (mock.patch.object(sources, "filing_pages", pages), mock.patch.object(pipeline, "FOLDERS", folders), mock.patch.object(sources, "EACH_SLOW", sources.SLOW),
               contextlib.redirect_stderr(io.StringIO())):
             found = sources.europe(State(), 2026, lambda: now[0])
         self.assertEqual((asked, [one.key for one in found]), ([("EE", 1), ("EE", 2), ("LV", 1)], ["EE"]))
+
+    def test_europe_leaves_one_slow_country_and_asks_the_next(self):
+        now = [0]
+
+        def pages(country):
+            for _ in (1, 2):
+                now[0] += sources.EACH_SLOW * (2 if country == "EE" else 0.1)
+                yield {"included": [{"id": "1", "attributes": {"identifier": country, "name": f"Firm{country} AB"}}],
+                       "data": [filing("1", e, country) for e in ENDS]}
+
+        folders = {c: f"europe/{c}" for c in ("EE", "LV")}
+        with (mock.patch.object(sources, "filing_pages", pages), mock.patch.object(pipeline, "FOLDERS", folders),
+              contextlib.redirect_stderr(io.StringIO())):
+            found = sources.europe(State(), 2026, lambda: now[0])
+        self.assertEqual([one.key for one in found], ["LV"])
 
     def test_latvia_is_companies_by_employees(self):
         reports = [{"legal_entity_registration_number": n, "employees": e} for n, e in ((3, 90), (1, 50), (1, 50), (2, 40), (4, 30), (5, None))]

@@ -18,6 +18,7 @@ import pipeline
 from .plan import Candidate
 
 EACH = 10  # new companies of one country in a European batch
+EACH_SLOW = 10 * 60  # seconds for one country, so that a slow one leaves time for the others
 SLOW = 30 * 60  # seconds for the European source, well inside the 90 minutes of the workflow's plan job
 FILINGS = "https://filings.xbrl.org/api/filings"
 VEHICLE = re.compile(r"\b(FUNDS?|TRUST|FINANCE|FUNDING|SICAV|CAPITAL MARKETS|SECURITI[SZ]ATION)\b", re.I)
@@ -86,7 +87,7 @@ def europe(state, year, clock=time.monotonic):
         if len(state.fresh("esef", found)) >= SOURCES["esef"].limit or down == 2 or clock() > end:
             break
         try:
-            offered = filers(within(filing_pages(country), end, clock))
+            offered = filers(within(filing_pages(country), min(end, clock() + EACH_SLOW), clock))
         except pipeline.Reject as reason:
             print(f"{country} is left out of this batch: {reason}", file=sys.stderr, flush=True)
             down += 1
