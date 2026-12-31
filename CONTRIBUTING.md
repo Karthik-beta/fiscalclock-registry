@@ -24,6 +24,18 @@ If a check fails, look for the mistake in the definition or in your reading of t
 
 If an organisation changes its calendar, extend its entry with `exceptions.history` and set `validity`; do not add a second entry unless the format cannot express the change.
 
+## Check your own work
+
+Your pull request needs one thing that no tool can do for you: your own look at it. It takes a few minutes, and the `self-check` check stays red until it is done.
+
+1. **Read your own diff** from top to bottom, as if somebody else wrote it. Then delete the line in the description that says *Unaudited*.
+2. **Say what you checked** under "What I checked myself": what you opened or ran, and what you saw. One honest sentence is enough: "I opened the 2024 report at page 41 and compared all three dates".
+3. **Say what an AI tool did**, or "None".
+
+You can fix all three by editing the description, without a new commit. A draft pull request is not checked, so open one if you want to think out loud. The bot never closes a pull request.
+
+Merged pull requests earn a rank: Auditor at 3, Senior Auditor at 10 and Partner at 25. The posts are unpaid.
+
 ## What a reviewer checks
 
 CI checks the arithmetic. The reviewer opens the source and checks that:
