@@ -1,0 +1,38 @@
+{
+  "id": "bank-of-kigali",
+  "country": "RW",
+  "adapter": "document",
+  "key": "bank-of-kigali",
+  "name": "Bank of Kigali",
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://annualreport.cma.or.ke/media/BANKING/Bank%20Of%20Kigali%20Psc/documents/2022.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "53596f672ce0ef0070d1cc011977ee16aac3e33b35b39721711c7d83aee0672d"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://annualreport.cma.or.ke/media/BANKING/Bank%20Of%20Kigali%20Psc/documents/2024.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "2312ff21983c265b993a3d32b1ba5b2c19a1d002e1395f7bd0342d187ecee68f"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 31 December 2022 and 2021",
+      "where": "pp. 142 and 143, PDF p. 72",
+      "source": 0
+    },
+    {
+      "text": "year from 1 January 2024 to 31 December 2024",
+      "where": "PDF p. 6",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 106",
+      "source": 1
+    }
+  ]
+}

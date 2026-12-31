@@ -1,0 +1,33 @@
+{
+  "id": "phnom-penh-water-supply-authority",
+  "country": "KH",
+  "adapter": "document",
+  "key": "phnom-penh-water-supply-authority",
+  "name": "Phnom Penh Water Supply Authority",
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.ppwsa.com.kh/Administration/downloads/finance/PPWSA_Annual_Report_2023(EN).pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "33384b99990abdf39c51b17e83e6f2fcb8dfbfd5b7d46f45a4e4299e3694602b"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.ppwsa.com.kh/Administration/downloads/finance/PPWSA_Annual_Report_2024(EN).pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "bfb82ee488e30b3634028e6440d98f82e778050a377696f049b44ffffe147a41"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 31 December 2023 and 2022",
+      "where": "PDF p. 126",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 9",
+      "source": 1
+    }
+  ]
+}

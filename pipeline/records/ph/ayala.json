@@ -1,0 +1,33 @@
+{
+  "id": "ayala",
+  "country": "PH",
+  "adapter": "document",
+  "key": "ayala",
+  "name": "Ayala Corporation",
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://ayala.com/app/uploads/2024/04/Ayala_IR2023_Interactive_2504-final.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "eef62be478fe5165cee451811a5b1097461dedb69a448c2e5a198612981e0d52"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://ayala.com/app/uploads/2025/04/Ayala_IR2024_Interactive_2104.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "757c5c643b3146065d1442bbdc14ba0dace03c2f20d59d8121db18e4306ef7ba"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2023 and 2022",
+      "where": "pp. 106 and 107, PDF p. 55",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2024 and 2023",
+      "where": "pp. 158 and 159, PDF p. 81",
+      "source": 1
+    }
+  ]
+}

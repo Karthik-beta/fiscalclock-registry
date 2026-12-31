@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "bsp-financial-group",
+  "name": "BSP Financial Group Limited",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://www.bsp.com.pg/uploads/2025/03/BSP-Annual-Report-2022.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "f216ae1d9e9c11ae8e5166ddcafe45ab523178aafccf50dff9bab8b30af78745",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2022",
+          "where": "PDF p. 31"
+        },
+        {
+          "text": "Year ended 31 December 2021",
+          "where": "PDF p. 67"
+        }
+      ]
+    },
+    {
+      "document": "Financial statements 2024",
+      "url": "https://www.bsp.com.pg/uploads/2025/03/BSP-2024-Full-Year-Financial-Statements.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "74f5530b7dc0d27a7157065eeeb4cff4b02d9a3069068afbc329de1d8f8405bf",
+      "quotes": [
+        {
+          "text": "Year Ended 31 December 2024",
+          "where": "PDF p. 3"
+        },
+        {
+          "text": "Year ended 31 December 2023",
+          "where": "PDF p. 13"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 1,
+      "where": "PDF p. 3"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 13"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "PDF p. 31"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 0,
+      "where": "PDF p. 67"
+    }
+  ],
+  "validity": {
+    "from": "2021-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

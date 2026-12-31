@@ -1,0 +1,38 @@
+{
+  "id": "bhutan-national-bank",
+  "country": "BT",
+  "adapter": "document",
+  "key": "bhutan-national-bank",
+  "name": "Bhutan National Bank",
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://bnb.bt/wp-content/uploads/dld/ANNUAL%20REPORTS/Year%202022/BNB%20Annual%20Report%202022.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "da6589e253539cca5df4258ec9159c1f2f0d4bf33abd99cbf4c0be656585c168"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://bnb.bt/wp-content/uploads/dld/ANNUAL%20REPORTS/Year%202023/BNB_AR_2023.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "a3fc76ad7e5d1edfef44507bcb9dcf566a306367ebb32be8ec1d756b653edeb2"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2022",
+      "where": "PDF p. 4",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2021",
+      "where": "PDF p. 44",
+      "source": 0
+    },
+    {
+      "text": "year ended 31st December 2023",
+      "where": "PDF p. 3",
+      "source": 1
+    }
+  ]
+}

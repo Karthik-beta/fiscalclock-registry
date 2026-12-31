@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "bhutan-national-bank",
+  "name": "Bhutan National Bank",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://bnb.bt/wp-content/uploads/dld/ANNUAL%20REPORTS/Year%202022/BNB%20Annual%20Report%202022.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "da6589e253539cca5df4258ec9159c1f2f0d4bf33abd99cbf4c0be656585c168",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2022",
+          "where": "PDF p. 4"
+        },
+        {
+          "text": "year ended 31 December 2021",
+          "where": "PDF p. 44"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://bnb.bt/wp-content/uploads/dld/ANNUAL%20REPORTS/Year%202023/BNB_AR_2023.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "a3fc76ad7e5d1edfef44507bcb9dcf566a306367ebb32be8ec1d756b653edeb2",
+      "quotes": [
+        {
+          "text": "year ended 31st December 2023",
+          "where": "PDF p. 3"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 3"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "PDF p. 4"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 0,
+      "where": "PDF p. 44"
+    }
+  ],
+  "validity": {
+    "from": "2021-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

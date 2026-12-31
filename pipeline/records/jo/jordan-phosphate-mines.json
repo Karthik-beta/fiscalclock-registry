@@ -1,0 +1,33 @@
+{
+  "id": "jordan-phosphate-mines",
+  "country": "JO",
+  "adapter": "document",
+  "key": "jordan-phosphate-mines",
+  "name": "Jordan Phosphate Mines",
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://jpmc.com.jo/uploads/2024/12/2022-en.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "5e49fe4b7277fc304c074c492b787d60b885a4dec6f0cfc45b269968c846d50b"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://jpmc.com.jo/uploads/2024/12/2023-en.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "2c0433c40a9741eed61b89cf386612d867d613b9e3fdcaf7429b0256afacf087"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 31 December 2022 and 2021",
+      "where": "PDF p. 161",
+      "source": 0
+    },
+    {
+      "text": "years ended 31 December 2023 and 2022",
+      "where": "PDF p. 139",
+      "source": 1
+    }
+  ]
+}

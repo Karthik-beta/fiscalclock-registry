@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "ayala",
+  "name": "Ayala Corporation",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://ayala.com/app/uploads/2024/04/Ayala_IR2023_Interactive_2504-final.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "eef62be478fe5165cee451811a5b1097461dedb69a448c2e5a198612981e0d52",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2023 and 2022",
+          "where": "pp. 106 and 107, PDF p. 55"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://ayala.com/app/uploads/2025/04/Ayala_IR2024_Interactive_2104.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "757c5c643b3146065d1442bbdc14ba0dace03c2f20d59d8121db18e4306ef7ba",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2024 and 2023",
+          "where": "pp. 158 and 159, PDF p. 81"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 1,
+      "where": "pp. 158 and 159, PDF p. 81"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "pp. 106 and 107, PDF p. 55"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "pp. 106 and 107, PDF p. 55"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

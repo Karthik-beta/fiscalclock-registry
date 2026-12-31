@@ -1,0 +1,38 @@
+{
+  "id": "mcb-group",
+  "country": "MU",
+  "adapter": "document",
+  "key": "mcb-group",
+  "name": "MCB Group",
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://mcbgroup.com/docs/default-source/investor-centre/annual-reports/mcb-group-annual-report-2023.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "57a9f0ee93c21f7e47f15f659620a3e0c84dc8aaaad8dcf8aa3313e807cbc122"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://mcbgroup.com/docs/default-source/investor-centre/annual-report-2024/annual-report-2024-mcb-group.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "54980b1c15aa531fd1f7701ad39deea4a4b58bc27acd83686b1682940d0d3dd7"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2023",
+      "where": "PDF p. 3",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2022",
+      "where": "PDF p. 311",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "PDF p. 3",
+      "source": 1
+    }
+  ]
+}

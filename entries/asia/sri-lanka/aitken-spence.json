@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "aitken-spence",
+  "name": "Aitken Spence",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2024",
+      "url": "https://aitkenspence.com/images/ar/2023-2024/aitken-spence-annual-report-2023-2024.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "e54e7d72ae5c84f650d724a559d6130e9e6ecf43545e9fc13cf9bee84b292f27",
+      "quotes": [
+        {
+          "text": "year ending 31st March 2024",
+          "where": "PDF p. 6"
+        },
+        {
+          "text": "year ended 31st March 2023",
+          "where": "PDF p. 95"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://aitkenspence.com/images/ar/2024-2025/aitken-spence-annual-report-2024-2025-low.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "428a48d4d6cb0d211324336fca243d7548adb7eb874ae0ffc0dd9ddf91830e01",
+      "quotes": [
+        {
+          "text": "year ending 31st March 2025",
+          "where": "PDF p. 8"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-03-31",
+      "source": 1,
+      "where": "PDF p. 8"
+    },
+    {
+      "level": "year",
+      "end": "2024-03-31",
+      "source": 0,
+      "where": "PDF p. 6"
+    },
+    {
+      "level": "year",
+      "end": "2023-03-31",
+      "source": 0,
+      "where": "PDF p. 95"
+    }
+  ],
+  "validity": {
+    "from": "2023-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}
