@@ -78,7 +78,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 300
     permissions:
-      actions: write # start the required checks for the branch
+      actions: write # start validate for the branch
       contents: write # the batch's branch
       pull-requests: write # its pull request, if the repository's settings allow it
     steps:
@@ -121,7 +121,6 @@ jobs:
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -q --cleanup=verbatim -F message
           git push -q "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "$BRANCH"
           gh workflow run validate.yml --ref "$BRANCH"
-          gh workflow run self-check.yml --ref "$BRANCH"
           tail -n +3 message > body
           gh pr create --base main --head "$BRANCH" --title "$(head -1 message)" --body-file body ||
             echo "::notice title=Open the pull request::$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/main...$BRANCH?expand=1"

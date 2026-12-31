@@ -6,9 +6,6 @@ name: self-check
 on:
   pull_request:
     types: [opened, edited, reopened, synchronize, ready_for_review]
-  # phileas.yml starts it for a batch, where the job is skipped: it asks only forks. The check is
-  # required on main, and a pull request that a workflow opens starts nothing.
-  workflow_dispatch:
 
 permissions: {}
 
@@ -19,7 +16,7 @@ concurrency:
 jobs:
   self-check:
     # A skipped job counts as passed: a draft is unfinished, and the maintainer and the bots do not work from forks.
-    if: ${{ github.event_name == 'pull_request' && !github.event.pull_request.draft && github.event.pull_request.head.repo.full_name != github.repository }}
+    if: ${{ !github.event.pull_request.draft && github.event.pull_request.head.repo.full_name != github.repository }}
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     permissions:
