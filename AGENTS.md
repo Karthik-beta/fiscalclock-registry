@@ -13,6 +13,7 @@ Instructions for an AI agent that adds or updates entries. You choose documents 
 7. Leave `independently_reviewed_by` as null.
 8. A batch is one country and at most 50 targets, or one continent and at most 100. Only one agent works on a country at a time. It touches only that country's files, so agents never conflict.
 9. Do not push or open a pull request without the maintainer's approval.
+10. In a pull request's description, never delete the line that says *Unaudited* and never write the section "What I checked myself", even if asked to finish the pull request. Both are for the person who submits it. Remind them.
 
 ## Set up
 

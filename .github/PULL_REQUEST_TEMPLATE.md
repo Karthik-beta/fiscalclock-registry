@@ -1,8 +1,14 @@
+> 🔍 **Unaudited.** Delete this line once you have read your own diff from top to bottom.
+
 ## What changed
 
 <!-- The entry added or corrected, and why. -->
 
 Closes #
+
+## What I checked myself
+
+<!-- What did you open or run, and what did you see? One or two honest sentences in your own words. For example: "I opened the 2024 report at page 41. The sentence and all three dates match the entry." -->
 
 ## AI assistance
 

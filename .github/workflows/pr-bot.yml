@@ -5,7 +5,7 @@ name: pr-bot
 
 on:
   workflow_run:
-    workflows: [validate]
+    workflows: [validate, self-check]
     types: [completed]
   push:
     branches: [main]
@@ -49,7 +49,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Thank a first-time contributor
+      - name: Thank a contributor
         run: python3 -I pr_bot.py thanks
         env:
           GH_TOKEN: ${{ github.token }}
