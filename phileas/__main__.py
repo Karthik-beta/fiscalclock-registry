@@ -48,12 +48,14 @@ def open_batches(main, closed):
 
 def closed_branches():
     """Branches whose latest pull request was closed without a merge."""
-    listed = subprocess.run(["gh", "pr", "list", "--state", "all", "--limit", "500", "--json", "headRefName,state,number"],
+    # The REST API, because some agents' sessions refuse the GraphQL that "gh pr list" uses.
+    listed = subprocess.run(["gh", "api", "--paginate", "repos/{owner}/{repo}/pulls?state=all&per_page=100",
+                             "--jq", ".[] | [.number, .head.ref, .state, .merged_at != null]"],
                             check=True, capture_output=True, text=True, encoding="utf-8").stdout
     latest = {}
-    for one in sorted(json.loads(listed), key=lambda one: one["number"]):
-        latest[one["headRefName"]] = one["state"]
-    return {branch for branch, state in latest.items() if state == "CLOSED"}
+    for number, branch, state, merged in sorted(json.loads(line) for line in listed.splitlines()):
+        latest[branch] = state == "closed" and not merged
+    return {branch for branch, closed in latest.items() if closed}
 
 
 def read_state(closed):
