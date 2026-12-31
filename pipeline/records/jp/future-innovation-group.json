@@ -1,0 +1,20 @@
+{
+  "id": "future-innovation-group",
+  "country": "JP",
+  "adapter": "edinet",
+  "key": "E33702",
+  "name": "Future Innovation Group, Inc.",
+  "sources": [
+    {
+      "document": "EDINET code list, Financial Services Agency of Japan (PDL 1.0)",
+      "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "rule": {
+    "text": "12月31日",
+    "where": "EdinetcodeDlInfo.csv, row E33702, column 決算日",
+    "source": 0
+  },
+  "years": []
+}
