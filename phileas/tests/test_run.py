@@ -2,6 +2,7 @@
 
 import contextlib
 import io
+import json
 import subprocess
 import tempfile
 import unittest
@@ -126,6 +127,13 @@ class Run(unittest.TestCase):
         commit("batch/waits", "merged", "waits")
         main = [Target("merged", "LV", "latvia", "MERGED"), Target("merged2", "LV", "latvia", "MERGED2")]
         self.assertEqual(run.open_batches(main, {"batch/closed"}), (Target("waits", "LV", "latvia", "WAITS"),))
+
+    def test_the_latest_pull_request_of_a_branch_says_whether_it_was_closed(self):
+        rows = [[3, "batch/again", "open", False], [1, "batch/again", "closed", False],
+                [2, "batch/closed", "closed", False], [4, "batch/merged", "closed", True]]
+        said = subprocess.CompletedProcess([], 0, stdout="".join(f"{json.dumps(r)}\n" for r in rows))
+        with mock.patch.object(run.subprocess, "run", lambda *a, **k: said):
+            self.assertEqual(run.closed_branches(), {"batch/closed"})
 
     def test_one_source_that_is_down_does_not_stop_the_others(self):
         def down(state, year):

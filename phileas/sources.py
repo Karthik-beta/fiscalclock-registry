@@ -18,6 +18,7 @@ import pipeline
 from .plan import Candidate
 
 EACH = 10  # new companies of one country in a European batch
+SLOW = 30 * 60  # seconds for the European source, well inside the 90 minutes of the workflow's plan job
 FILINGS = "https://filings.xbrl.org/api/filings"
 VEHICLE = re.compile(r"\b(FUNDS?|TRUST|FINANCE|FUNDING|SICAV|CAPITAL MARKETS|SECURITI[SZ]ATION)\b", re.I)
 
@@ -69,14 +70,23 @@ def filers(pages):
     return [Candidate(places[k], names[k], k) for k in keys if places[k] in pipeline.FOLDERS and not VEHICLE.search(names[k])]
 
 
-def europe(state, year):
+def within(pages, end, clock):
+    """pages, but no further page is asked for after end."""
+    for page in pages:
+        yield page
+        if clock() > end:
+            raise pipeline.Reject("slow: the source used its time for this run")
+
+
+def europe(state, year, clock=time.monotonic):
     """Only as many countries as a batch needs, so that the source has little to send."""
+    end = clock() + SLOW
     records, found, down = state.records(), [], 0
     for country in sorted((c for c, f in pipeline.FOLDERS.items() if f.startswith("europe/")), key=lambda c: (records[c], c)):
-        if len(state.fresh("esef", found)) >= SOURCES["esef"].limit or down == 2:
+        if len(state.fresh("esef", found)) >= SOURCES["esef"].limit or down == 2 or clock() > end:
             break
         try:
-            offered = filers(filing_pages(country))
+            offered = filers(within(filing_pages(country), end, clock))
         except pipeline.Reject as reason:
             print(f"{country} is left out of this batch: {reason}", file=sys.stderr, flush=True)
             down += 1
