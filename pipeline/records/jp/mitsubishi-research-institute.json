@@ -1,0 +1,20 @@
+{
+  "id": "mitsubishi-research-institute",
+  "country": "JP",
+  "adapter": "edinet",
+  "key": "E23492",
+  "name": "Mitsubishi Research Institute, Inc.",
+  "sources": [
+    {
+      "document": "EDINET code list, Financial Services Agency of Japan (PDL 1.0)",
+      "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "rule": {
+    "text": "9月末日",
+    "where": "EdinetcodeDlInfo.csv, row E23492, column 決算日",
+    "source": 0
+  },
+  "years": []
+}
