@@ -1,0 +1,20 @@
+{
+  "id": "and-do-holdings",
+  "country": "JP",
+  "adapter": "edinet",
+  "key": "E31284",
+  "name": "&Do Holdings Co.,Ltd.",
+  "sources": [
+    {
+      "document": "EDINET code list, Financial Services Agency of Japan (PDL 1.0)",
+      "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "rule": {
+    "text": "6月30日",
+    "where": "EdinetcodeDlInfo.csv, row E31284, column 決算日",
+    "source": 0
+  },
+  "years": []
+}
