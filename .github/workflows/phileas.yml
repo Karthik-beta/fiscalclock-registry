@@ -113,7 +113,12 @@ jobs:
           python pipeline.py build --check
           python pipeline.py status | awk '$3 == "entry" {print $2}' | sort > entries.txt
           tr ' ' '\n' < ids | sort | comm -12 - entries.txt > made.txt
-          if [ -s made.txt ]; then python pipeline.py recheck $(cat made.txt); fi # none if every company was rejected
+          [ -s made.txt ] || exit 0 # every company was rejected
+          # A source can drop one request among hundreds. Ask again for those alone, so that one does not lose the batch.
+          python pipeline.py recheck $(cat made.txt) > recheck.txt && exit 0
+          cat recheck.txt
+          sleep 600
+          python pipeline.py recheck $(awk '$1 == "CHANGED" {print $2}' recheck.txt)
       - name: Push the branch and ask for a review
         run: |
           git switch -qc "$BRANCH"
