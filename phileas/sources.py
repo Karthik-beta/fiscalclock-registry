@@ -99,7 +99,7 @@ def europe(state, year, clock=time.monotonic):
 
 def latvia(state, year):
     """Companies of the Latvian commercial register, the most employees first."""
-    rows = patient(pipeline.latvian_url("reports", {"year": str(year - 1)}, sort="employees desc", limit=300))["result"]["records"]
+    rows = patient(pipeline.latvian_url("reports", {"year": str(year - 1)}, sort="employees desc", limit=5000))["result"]["records"]
     order = list(dict.fromkeys(str(r["legal_entity_registration_number"]) for r in rows if r["employees"]))
     names = {}
     for i in range(0, len(order), 100):
