@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "bank-of-kigali",
+  "name": "Bank of Kigali",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://annualreport.cma.or.ke/media/BANKING/Bank%20Of%20Kigali%20Psc/documents/2022.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "53596f672ce0ef0070d1cc011977ee16aac3e33b35b39721711c7d83aee0672d",
+      "quotes": [
+        {
+          "text": "years ended 31 December 2022 and 2021",
+          "where": "pp. 142 and 143, PDF p. 72"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://annualreport.cma.or.ke/media/BANKING/Bank%20Of%20Kigali%20Psc/documents/2024.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "2312ff21983c265b993a3d32b1ba5b2c19a1d002e1395f7bd0342d187ecee68f",
+      "quotes": [
+        {
+          "text": "year from 1 January 2024 to 31 December 2024",
+          "where": "PDF p. 6"
+        },
+        {
+          "text": "year ended 31 December 2023",
+          "where": "PDF p. 106"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "source": 1,
+      "where": "PDF p. 6"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 106"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "pp. 142 and 143, PDF p. 72"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 0,
+      "where": "pp. 142 and 143, PDF p. 72"
+    }
+  ],
+  "validity": {
+    "from": "2021-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

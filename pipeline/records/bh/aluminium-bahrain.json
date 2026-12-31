@@ -1,0 +1,38 @@
+{
+  "id": "aluminium-bahrain",
+  "country": "BH",
+  "adapter": "document",
+  "key": "aluminium-bahrain",
+  "name": "Aluminium Bahrain",
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://www.albasmelter.com/uploads/Alba_Annual_Report_2022.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "c42aa8514fd0935ce759f3be288fbc06a64d7d539c37917bf1ca2406288dc5cb"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.albasmelter.com/uploads/Alba_Annual_Report_2023_1.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "96a094bcbdbfbc82930945ca100d0ead97b4c74d7a96bb2063d517b405343da1"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2022",
+      "where": "pp. 76 and 77, PDF p. 40",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2021",
+      "where": "pp. 116 and 117, PDF p. 60",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 40",
+      "source": 1
+    }
+  ]
+}

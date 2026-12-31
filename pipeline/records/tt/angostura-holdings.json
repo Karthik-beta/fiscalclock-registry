@@ -1,0 +1,43 @@
+{
+  "id": "angostura-holdings",
+  "country": "TT",
+  "adapter": "document",
+  "key": "angostura-holdings",
+  "name": "Angostura Holdings Limited",
+  "sources": [
+    {
+      "document": "Annual report 2021",
+      "url": "https://angostura.com/wp-content/uploads/2022/06/2021-Annual-Report-of-AHL.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "2766c233a51fff4db3cc6372f1e8318caa5f651a2161869bf85c14cb79bd8d19"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://angostura.com/wp-content/uploads/2024/04/Annual-Report-2023.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "115b17cb1157f21c1c01c4f4a6af19689b627f74b681451ce4b3b08eaf5890ab"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2021",
+      "where": "PDF p. 7",
+      "source": 0
+    },
+    {
+      "text": "Year ended December 31, 2020",
+      "where": "PDF p. 90",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 16",
+      "source": 1
+    },
+    {
+      "text": "Year ended December 31, 2022",
+      "where": "PDF p. 105",
+      "source": 1
+    }
+  ]
+}

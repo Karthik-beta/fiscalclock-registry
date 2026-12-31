@@ -1,0 +1,38 @@
+{
+  "id": "kina-securities",
+  "country": "PG",
+  "adapter": "document",
+  "key": "kina-securities",
+  "name": "Kina Securities Limited",
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://investors.kinabank.com.pg/FormBuilder/_Resource/_module/n3fyS58U7kCjX2Pn-l57KA/doc/annual%20reports/Kina_AR_2022.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "a2e4c6029824c4afe24a5cdec8c98cabf7eeaae4dad0e4a4d439d2b9fd8ce3ec"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://investors.kinabank.com.pg/FormBuilder/_Resource/_module/n3fyS58U7kCjX2Pn-l57KA/doc/annual%20reports/Kina_AR_2023.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "63359a0c2250812898aed66ba575f97f90d77db1680e07b8c940e38315ed6545"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2022",
+      "where": "PDF p. 12",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2021",
+      "where": "PDF p. 12",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 11",
+      "source": 1
+    }
+  ]
+}

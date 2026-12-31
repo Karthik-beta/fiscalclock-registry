@@ -1,0 +1,20 @@
+{
+  "name": "Bank of Kigali",
+  "documents": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://annualreport.cma.or.ke/media/BANKING/Bank%20Of%20Kigali%20Psc/documents/2022.pdf",
+      "years": [
+        "years ended 31 December 2022 and 2021"
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://annualreport.cma.or.ke/media/BANKING/Bank%20Of%20Kigali%20Psc/documents/2024.pdf",
+      "years": [
+        "year from 1 January 2024 to 31 December 2024",
+        "year ended 31 December 2023"
+      ]
+    }
+  ]
+}

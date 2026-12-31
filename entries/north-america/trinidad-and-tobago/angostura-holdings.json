@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "angostura-holdings",
+  "name": "Angostura Holdings Limited",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2021",
+      "url": "https://angostura.com/wp-content/uploads/2022/06/2021-Annual-Report-of-AHL.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "2766c233a51fff4db3cc6372f1e8318caa5f651a2161869bf85c14cb79bd8d19",
+      "quotes": [
+        {
+          "text": "year ended December 31, 2021",
+          "where": "PDF p. 7"
+        },
+        {
+          "text": "Year ended December 31, 2020",
+          "where": "PDF p. 90"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://angostura.com/wp-content/uploads/2024/04/Annual-Report-2023.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "115b17cb1157f21c1c01c4f4a6af19689b627f74b681451ce4b3b08eaf5890ab",
+      "quotes": [
+        {
+          "text": "year ended December 31, 2023",
+          "where": "PDF p. 16"
+        },
+        {
+          "text": "Year ended December 31, 2022",
+          "where": "PDF p. 105"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 16"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 105"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 0,
+      "where": "PDF p. 7"
+    },
+    {
+      "level": "year",
+      "end": "2020-12-31",
+      "source": 0,
+      "where": "PDF p. 90"
+    }
+  ],
+  "validity": {
+    "from": "2020-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

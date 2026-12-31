@@ -1,0 +1,43 @@
+{
+  "id": "demerara-distillers",
+  "country": "GY",
+  "adapter": "document",
+  "key": "demerara-distillers",
+  "name": "Demerara Distillers",
+  "sources": [
+    {
+      "document": "Annual report 2021",
+      "url": "https://www.demeraradistillers.com/images/pdf/DDL_AnnualReport_2021.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "12844eecfcd838d117bc7528621085f2f4e976883b63e973b08fcf3095b84df9"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://demeraradistillers.com/images/pdf/DDL_AnnualReport_2023.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "ebb83cf01b853cc350931d4c28ce99904f58d622787320629f0630b74cd496c0"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2021",
+      "where": "PDF p. 16",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2020",
+      "where": "PDF p. 60",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 6",
+      "source": 1
+    },
+    {
+      "text": "year ended December 31, 2022",
+      "where": "PDF p. 53",
+      "source": 1
+    }
+  ]
+}

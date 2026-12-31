@@ -1,0 +1,38 @@
+{
+  "id": "sonatel",
+  "country": "SN",
+  "adapter": "document",
+  "key": "sonatel",
+  "name": "Sonatel",
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://sonatel.sn/wp-content/uploads/2023/10/Sonatel-group_Annual-report_2022_.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "c83c9ac21bfa923973aadb703ec81e7e4a3e86c735e7fb3e55bd8736c6e10331"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://sonatel.sn/wp-content/uploads/2025/08/Sonatel-Group-2024-annual-report_.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "7f1e767d76bc5e85474caffb99b532f81eb11d60448cd67e9845ca3e625de682"
+    }
+  ],
+  "years": [
+    {
+      "text": "Year ended 31 December, 2022",
+      "where": "PDF p. 86",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December, 2023",
+      "where": "PDF p. 217",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December, 2024",
+      "where": "PDF p. 66",
+      "source": 1
+    }
+  ]
+}

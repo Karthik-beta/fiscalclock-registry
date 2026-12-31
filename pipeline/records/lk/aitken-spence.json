@@ -1,0 +1,38 @@
+{
+  "id": "aitken-spence",
+  "country": "LK",
+  "adapter": "document",
+  "key": "aitken-spence",
+  "name": "Aitken Spence",
+  "sources": [
+    {
+      "document": "Annual report 2024",
+      "url": "https://aitkenspence.com/images/ar/2023-2024/aitken-spence-annual-report-2023-2024.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "e54e7d72ae5c84f650d724a559d6130e9e6ecf43545e9fc13cf9bee84b292f27"
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://aitkenspence.com/images/ar/2024-2025/aitken-spence-annual-report-2024-2025-low.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "428a48d4d6cb0d211324336fca243d7548adb7eb874ae0ffc0dd9ddf91830e01"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ending 31st March 2024",
+      "where": "PDF p. 6",
+      "source": 0
+    },
+    {
+      "text": "year ended 31st March 2023",
+      "where": "PDF p. 95",
+      "source": 0
+    },
+    {
+      "text": "year ending 31st March 2025",
+      "where": "PDF p. 8",
+      "source": 1
+    }
+  ]
+}

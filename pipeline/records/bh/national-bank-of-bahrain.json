@@ -1,0 +1,38 @@
+{
+  "id": "national-bank-of-bahrain",
+  "country": "BH",
+  "adapter": "document",
+  "key": "national-bank-of-bahrain",
+  "name": "National Bank of Bahrain",
+  "sources": [
+    {
+      "document": "Financial statements 2023",
+      "url": "https://bahrainbourse.com/Documents/28022024083422En/28022024083422En_File1.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "1b429344425e075cab5efa363958dc31c2f11d37b55e04db4c392f217f1b665e"
+    },
+    {
+      "document": "Financial statements 2024",
+      "url": "https://bahrainbourse.com/File%20Attachments/27022025114453/27022025114453_File1.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "01edf4415b905dd62553eec8a41993c4d107995781891acde4b53700d24b79e6"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2023 2022",
+      "where": "PDF p. 9",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "PDF p. 11",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2024 2023",
+      "where": "PDF p. 10",
+      "source": 1
+    }
+  ]
+}

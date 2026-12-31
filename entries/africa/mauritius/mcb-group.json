@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "mcb-group",
+  "name": "MCB Group",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://mcbgroup.com/docs/default-source/investor-centre/annual-reports/mcb-group-annual-report-2023.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "57a9f0ee93c21f7e47f15f659620a3e0c84dc8aaaad8dcf8aa3313e807cbc122",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2023",
+          "where": "PDF p. 3"
+        },
+        {
+          "text": "year ended 30 June 2022",
+          "where": "PDF p. 311"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://mcbgroup.com/docs/default-source/investor-centre/annual-report-2024/annual-report-2024-mcb-group.pdf",
+      "retrieved": "2026-12-31",
+      "sha256": "54980b1c15aa531fd1f7701ad39deea4a4b58bc27acd83686b1682940d0d3dd7",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2024",
+          "where": "PDF p. 3"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 1,
+      "where": "PDF p. 3"
+    },
+    {
+      "level": "year",
+      "end": "2023-06-30",
+      "source": 0,
+      "where": "PDF p. 3"
+    },
+    {
+      "level": "year",
+      "end": "2022-06-30",
+      "source": 0,
+      "where": "PDF p. 311"
+    }
+  ],
+  "validity": {
+    "from": "2022-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}
