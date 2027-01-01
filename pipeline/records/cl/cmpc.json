@@ -1,0 +1,43 @@
+{
+  "id": "cmpc",
+  "country": "CL",
+  "adapter": "document",
+  "key": "cmpc",
+  "name": "CMPC",
+  "sources": [
+    {
+      "document": "Integrated Report 2022",
+      "url": "https://www.cmpc.com/pdf/REPORTE_INTEGRADO_2022_ENG.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "98e09ffd9ee5c3d244c81ffeb4d185efd122ac3bad7a34ade450fe13c1cc784a"
+    },
+    {
+      "document": "Integrated Report 2024",
+      "url": "https://www.cmpc.com/pdf/CMPC-2024-INTEGRATED-REPORT.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "daecae1d56210044f4479a29860f64eab9b086c20596f8e0e812a13b7646e2d0"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ending on December 31, 2021",
+      "where": "pp. 416 and 417, PDF p. 209",
+      "source": 0
+    },
+    {
+      "text": "year ending December 31, 2022",
+      "where": "pp. 416 and 417, PDF p. 209",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2024",
+      "where": "pp. 34 and 35, PDF p. 18",
+      "source": 1
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "pp. 348 and 349, PDF p. 175",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "kegoc",
+  "country": "KZ",
+  "adapter": "document",
+  "key": "kegoc",
+  "name": "KEGOC",
+  "sources": [
+    {
+      "document": "Financial Statements 2023",
+      "url": "https://www.kegoc.kz/upload/iblock/855/ertyyvk8tv7ixmk4w0xdkmm9h2aq2hcc.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "e9c126bb549d24787cbfc61b8bd3fc5cf2698c6f0365cac3f82cf8a9fdc3600b"
+    },
+    {
+      "document": "Financial Statements 2024",
+      "url": "https://kase.kz/files/emitters/KEGC/5613-pril-1-12m-24-fs-eng.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "c53bfb23d03a0494aa01481e7758705973f88625d8e9f7d0c28cd592ef58dc41"
+    }
+  ],
+  "years": [
+    {
+      "text": "Year ended 31 December 2022 2023",
+      "where": "PDF p. 26",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2024 and 2023",
+      "where": "PDF p. 42",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "john-keells",
+  "name": "John Keells PLC",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual Report 2023/24",
+      "url": "https://johnkeellstea.com/wp-content/uploads/2025/05/Annual-Report-2023-2024.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "c70995b2e7f334f8bfb225754765827dc51c676e69355711eaeab87bb2dd1677",
+      "quotes": [
+        {
+          "text": "year ending 31st March 2023",
+          "where": "PDF p. 8"
+        },
+        {
+          "text": "year ended 31 March 2024",
+          "where": "PDF p. 14"
+        }
+      ]
+    },
+    {
+      "document": "Annual Report 2024/25",
+      "url": "https://cdn.cse.lk/cmt/upload_report_file/731_1748258024971.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "375f7efc8b17cd4a027f1b2dfc0c3ff01974ff4ab1eaba8a849a8e51d265a5d4",
+      "quotes": [
+        {
+          "text": "year ended 31st March 2025",
+          "where": "PDF p. 6"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-03-31",
+      "source": 1,
+      "where": "PDF p. 6"
+    },
+    {
+      "level": "year",
+      "end": "2024-03-31",
+      "source": 0,
+      "where": "PDF p. 14"
+    },
+    {
+      "level": "year",
+      "end": "2023-03-31",
+      "source": 0,
+      "where": "PDF p. 8"
+    }
+  ],
+  "validity": {
+    "from": "2023-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

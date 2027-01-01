@@ -1,0 +1,21 @@
+{
+  "name": "Ooredoo",
+  "documents": [
+    {
+      "document": "Annual Report 2021",
+      "url": "https://www.ooredoo.com/wp-content/uploads/2022/08/Annual-Report-2021-English.pdf",
+      "years": [
+        "year ending 31 December 2021",
+        "year ended 31 December 2020"
+      ]
+    },
+    {
+      "document": "Annual Report 2023",
+      "url": "https://www.ooredoo.com/wp-content/uploads/2024/03/Ooredoo_Annual-Report_2023_English.pdf",
+      "years": [
+        "year ending 31 December 2023",
+        "year ended 31 December 2022"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "grupo-bimbo",
+  "name": "Grupo Bimbo",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual Report 2022",
+      "url": "https://grupobimbo-com-assets.s3.amazonaws.com/s3fs-public/reportes-2023/GB-INFORME%20ANUAL_EN_17.pdf?VersionId=dnyXC_a3XDsVe6PV6K6XInrXaE5SjE_e",
+      "retrieved": "2027-01-01",
+      "sha256": "b3bcd6350e3f4a4320fc07020ef1f85d53f02d3c99a9dc09d1835c9e09f4b74f",
+      "quotes": [
+        {
+          "text": "YEARS ENDED DECEMBER 31, 2022, 2021 AND 2020",
+          "where": "PDF p. 260"
+        }
+      ]
+    },
+    {
+      "document": "Annual Report 2024",
+      "url": "https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/reportes-2026/grupo-bimbo-Annual-Report-2024-Actions-that-transform.pdf?VersionId=sfMF_XWleBDRIpZg8CiqFCTs5I4MtIx1",
+      "retrieved": "2027-01-01",
+      "sha256": "e49ada51ea4d901c1471981476fc3b153713d9b435ffd6161a54427330c72115",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2024, 2023 and 2022",
+          "where": "PDF p. 324"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 1,
+      "where": "PDF p. 324"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 324"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "PDF p. 260"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 0,
+      "where": "PDF p. 260"
+    },
+    {
+      "level": "year",
+      "end": "2020-12-31",
+      "source": 0,
+      "where": "PDF p. 260"
+    }
+  ],
+  "validity": {
+    "from": "2020-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

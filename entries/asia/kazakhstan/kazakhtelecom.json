@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "kazakhtelecom",
+  "name": "Kazakhtelecom",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Integrated Annual Report 2024",
+      "url": "https://sustainability.telecom.kz/wp-content/uploads/2025/07/eng_KT_ar2024_07_01.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "95d47fd307202f54d6a4982a93223ea2e38bd74f7154ff8a315e51c2287bc4a5",
+      "quotes": [
+        {
+          "text": "years ended 31 December 2024 and 2023",
+          "where": "PDF p. 186"
+        }
+      ]
+    },
+    {
+      "document": "Annual Report 2025",
+      "url": "https://ar2025.telecom.kz/assets/design/downloads/kazakhtelecom_ar2025_eng.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "78ae52031573506df1f23222b1f06839b36c9ce7e6bd3c22780404c7b56fa651",
+      "quotes": [
+        {
+          "text": "years ended 31 December 2025 and 2024",
+          "where": "PDF p. 228"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 1,
+      "where": "PDF p. 228"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 186"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 186"
+    }
+  ],
+  "validity": {
+    "from": "2023-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

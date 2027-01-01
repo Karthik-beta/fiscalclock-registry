@@ -1,0 +1,21 @@
+{
+  "name": "Bank Muscat",
+  "documents": [
+    {
+      "document": "Annual Report 2023",
+      "url": "https://www.bankmuscat.om/en/investorrelations/AnnualReports/Annual_Report_EN_2023.pdf",
+      "years": [
+        "year ended 31 December 2023",
+        "year ended 31 December 2022"
+      ]
+    },
+    {
+      "document": "Annual Report 2025",
+      "url": "https://www.bankmuscat.om/en/investorrelations/AnnualReports/Annual_Report_EN_2025.pdf",
+      "years": [
+        "year ended 31 December 2025",
+        "year ended 31 December 2024"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "bank-muscat",
+  "country": "OM",
+  "adapter": "document",
+  "key": "bank-muscat",
+  "name": "Bank Muscat",
+  "sources": [
+    {
+      "document": "Annual Report 2023",
+      "url": "https://www.bankmuscat.om/en/investorrelations/AnnualReports/Annual_Report_EN_2023.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "a1727028d4d0783a17d10394bcd3a654edd3dd77852b69729d6e626ef4789ba8"
+    },
+    {
+      "document": "Annual Report 2025",
+      "url": "https://www.bankmuscat.om/en/investorrelations/AnnualReports/Annual_Report_EN_2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "de736b4aeedc94b210880cdc1093b0409dab75805b95b7578c680e801d604895"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 6",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "PDF p. 132",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2025",
+      "where": "PDF p. 8",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 December 2024",
+      "where": "PDF p. 147",
+      "source": 1
+    }
+  ]
+}

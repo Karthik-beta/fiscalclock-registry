@@ -1,0 +1,33 @@
+{
+  "id": "coca-cola-femsa",
+  "country": "MX",
+  "adapter": "document",
+  "key": "coca-cola-femsa",
+  "name": "Coca-Cola FEMSA",
+  "sources": [
+    {
+      "document": "Annual Report 2023",
+      "url": "https://investors.coca-colafemsa.com/assets/files/reportes_resultados_en/2023/kof-ar-2023-eng.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "d06ec8d251b4b7d447d44595a5cac980a20eea770eda009e147b02125653c16f"
+    },
+    {
+      "document": "Integrated Report 2025",
+      "url": "https://investors.coca-colafemsa.com/assets/files/reportes_resultados_en/2026/2025-KOF-IR-ENG.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "00dbdbdcf5250459cdc87b0792c2d14ea82a3a454ba413ad02ef582d1c9f0983"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2023 and 2022",
+      "where": "PDF p. 116",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2025, and 2024",
+      "where": "PDF p. 157",
+      "source": 1
+    }
+  ]
+}

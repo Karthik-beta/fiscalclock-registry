@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "beyon",
+  "name": "Beyon",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual Report 2024",
+      "url": "https://beyon.com/wp-content/uploads/2025/05/Beyon_AR2024_English-updated-May-2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "50f9552cdda9ba9a958973ed1e2558cfa7c29b89fc7e46184c4b08ce2c094875",
+      "quotes": [
+        {
+          "text": "year ended 31st December 2024",
+          "where": "pp. 12 and 13, PDF p. 8"
+        },
+        {
+          "text": "year ended 31 December 2023",
+          "where": "pp. 122 and 123, PDF p. 63"
+        }
+      ]
+    },
+    {
+      "document": "Annual Report 2025",
+      "url": "https://beyon.com/wp-content/uploads/2026/03/Beyon_AR2025_English.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "874a9746b79330bc51a1234fac900559045a85ff080c69e2f732468b6c52e227",
+      "quotes": [
+        {
+          "text": "year ended 31st December 2025",
+          "where": "pp. 14 and 15, PDF p. 9"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 1,
+      "where": "pp. 14 and 15, PDF p. 9"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "pp. 12 and 13, PDF p. 8"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "pp. 122 and 123, PDF p. 63"
+    }
+  ],
+  "validity": {
+    "from": "2023-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

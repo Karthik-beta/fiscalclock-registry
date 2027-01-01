@@ -1,0 +1,33 @@
+{
+  "id": "mongolian-mining",
+  "country": "MN",
+  "adapter": "document",
+  "key": "mongolian-mining",
+  "name": "Mongolian Mining Corporation",
+  "sources": [
+    {
+      "document": "Annual Report 2023",
+      "url": "https://www.mmc.mn/storage/reports/April2024/NoUEmy7wwyd4MdLXZbqm.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "36a88bb70003956fd1fec653b74c563ed6eb6faed92c296112a33218ba714f86"
+    },
+    {
+      "document": "Annual Report 2025",
+      "url": "https://www.mmc.mn/storage/reports/April2026/Z9efwRDEMaOyNyNm8Ola.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "908dcd642d7af6f8b021006451a44cfd58d1ee9af670ed7baef07ff52e037fdf"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 31 December 2023 and 2022",
+      "where": "PDF p. 123",
+      "source": 0
+    },
+    {
+      "text": "years ended 31 December 2025 and 2024",
+      "where": "PDF p. 104",
+      "source": 1
+    }
+  ]
+}

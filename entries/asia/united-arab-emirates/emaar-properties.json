@@ -1,0 +1,114 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "emaar-properties",
+  "name": "Emaar Properties",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Integrated Report 2023",
+      "url": "https://feeds.dfm.ae/documents/2024/Mar/29/ba868667-5608-4179-a0ea-03765af91e33/EMAAR_Integrated%20Report_2023%20-%20English.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "b43706a7c45a27e247d6f77ed48abfb119de6cc22bf21717db993d9b7cf8c626",
+      "quotes": [
+        {
+          "text": "years ended 31 December 2023 and 2022",
+          "where": "PDF p. 98"
+        },
+        {
+          "text": "year ended 31 December 2021",
+          "where": "PDF p. 109"
+        }
+      ]
+    },
+    {
+      "document": "Integrated Report 2025",
+      "url": "https://uae-cms.emaar.com/uploads/Emaar_Properties_IR_2025_English_F_217e05f4f9.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "111a532f724e5170198558dc3d5a7908af1f9d8f076426a4d548f3d6aa1eb863",
+      "quotes": [
+        {
+          "text": "years ended 31 December 2025 and 2024",
+          "where": "PDF p. 189"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 1,
+      "where": "PDF p. 189"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 1,
+      "where": "PDF p. 189"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 98"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "PDF p. 98"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 0,
+      "where": "PDF p. 109"
+    }
+  ],
+  "validity": {
+    "from": "2021-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

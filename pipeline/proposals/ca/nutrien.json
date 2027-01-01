@@ -1,0 +1,21 @@
+{
+  "name": "Nutrien",
+  "documents": [
+    {
+      "document": "Annual Report 2022",
+      "url": "https://nutrien-prod-asset.s3.us-east-2.amazonaws.com/s3fs-public/uploads/2023-03/2022%20Nutrien%20Annual%20Enhanced%20Report.pdf",
+      "years": [
+        "year ended December 31, 2020",
+        "year ended December 31, 2019"
+      ]
+    },
+    {
+      "document": "Annual Report 2023",
+      "url": "https://nutrien-prod-asset.s3.us-east-2.amazonaws.com/s3fs-public/uploads/2024-03/Nutrien%202023%20Annual%20Report.pdf",
+      "years": [
+        "years ended December 31 2023 2022",
+        "year ended December 31, 2021"
+      ]
+    }
+  ]
+}

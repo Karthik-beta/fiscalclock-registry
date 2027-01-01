@@ -1,0 +1,103 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "petronas-dagangan-berhad",
+  "name": "PETRONAS Dagangan Berhad",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Integrated Report 2024",
+      "url": "https://www.mymesra.com.my/sites/default/files/uploads/content/integrated-report/Petronas_Dagangan_Berhad_IR24.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "3b0c64e58ec94f06f40dce5ca486a157b33cd9595eafc6ba1bc31796c1b21545",
+      "quotes": [
+        {
+          "text": "year from 1 January 2024 to 31 December 2024",
+          "where": "PDF p. 2"
+        },
+        {
+          "text": "year ended 31 December 2023",
+          "where": "pp. 228 and 229, PDF p. 116"
+        }
+      ]
+    },
+    {
+      "document": "Integrated Report 2025",
+      "url": "https://www.mymesra.com.my/integrated-report-2025/downloads/INTEGRATED_REPORT.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "aac81f811bac523962d0c75e7812653bab6632070bc630483cb44871fa12760b",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2025",
+          "where": "pp. 20 and 21, PDF p. 12"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 1,
+      "where": "pp. 20 and 21, PDF p. 12"
+    },
+    {
+      "level": "year",
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 2"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "pp. 228 and 229, PDF p. 116"
+    }
+  ],
+  "validity": {
+    "from": "2023-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

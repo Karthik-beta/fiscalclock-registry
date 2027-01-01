@@ -1,0 +1,118 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "nutrien",
+  "name": "Nutrien",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual Report 2022",
+      "url": "https://nutrien-prod-asset.s3.us-east-2.amazonaws.com/s3fs-public/uploads/2023-03/2022%20Nutrien%20Annual%20Enhanced%20Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "08eb066e3e8ca810079044e6b21b2dff1a3b90af5b8272fd9a04b4954c9b3664",
+      "quotes": [
+        {
+          "text": "year ended December 31, 2020",
+          "where": "PDF p. 84"
+        },
+        {
+          "text": "year ended December 31, 2019",
+          "where": "PDF p. 84"
+        }
+      ]
+    },
+    {
+      "document": "Annual Report 2023",
+      "url": "https://nutrien-prod-asset.s3.us-east-2.amazonaws.com/s3fs-public/uploads/2024-03/Nutrien%202023%20Annual%20Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "522d068df76cf69c3c475f3df00a49a9d28cbff2881e50f3bf02acba6ffac98b",
+      "quotes": [
+        {
+          "text": "years ended December 31 2023 2022",
+          "where": "PDF p. 124"
+        },
+        {
+          "text": "year ended December 31, 2021",
+          "where": "PDF p. 8"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 124"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 124"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 1,
+      "where": "PDF p. 8"
+    },
+    {
+      "level": "year",
+      "end": "2020-12-31",
+      "source": 0,
+      "where": "PDF p. 84"
+    },
+    {
+      "level": "year",
+      "end": "2019-12-31",
+      "source": 0,
+      "where": "PDF p. 84"
+    }
+  ],
+  "validity": {
+    "from": "2019-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

@@ -1,0 +1,33 @@
+{
+  "id": "kazakhtelecom",
+  "country": "KZ",
+  "adapter": "document",
+  "key": "kazakhtelecom",
+  "name": "Kazakhtelecom",
+  "sources": [
+    {
+      "document": "Integrated Annual Report 2024",
+      "url": "https://sustainability.telecom.kz/wp-content/uploads/2025/07/eng_KT_ar2024_07_01.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "95d47fd307202f54d6a4982a93223ea2e38bd74f7154ff8a315e51c2287bc4a5"
+    },
+    {
+      "document": "Annual Report 2025",
+      "url": "https://ar2025.telecom.kz/assets/design/downloads/kazakhtelecom_ar2025_eng.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "78ae52031573506df1f23222b1f06839b36c9ce7e6bd3c22780404c7b56fa651"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 31 December 2024 and 2023",
+      "where": "PDF p. 186",
+      "source": 0
+    },
+    {
+      "text": "years ended 31 December 2025 and 2024",
+      "where": "PDF p. 228",
+      "source": 1
+    }
+  ]
+}

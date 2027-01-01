@@ -1,0 +1,19 @@
+{
+  "name": "Wal-Mart de México",
+  "documents": [
+    {
+      "document": "Annual Report 2023",
+      "url": "https://files.walmex.mx/upload/files/2023/EN/Annual/Walmex_Annual_Report_2023_MSE.pdf",
+      "years": [
+        "years ended December 31, 2023, 2022 and 2021"
+      ]
+    },
+    {
+      "document": "Annual Report 2025",
+      "url": "https://files.walmex.mx/upload/files/2025/EN/Annual/Walmex_Annual_Report_MSE_2025.pdf",
+      "years": [
+        "years ended December 31, 2025, 2024 and 2023"
+      ]
+    }
+  ]
+}

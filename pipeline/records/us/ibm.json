@@ -1,0 +1,33 @@
+{
+  "id": "ibm",
+  "country": "US",
+  "adapter": "document",
+  "key": "ibm",
+  "name": "IBM",
+  "sources": [
+    {
+      "document": "Annual Report 2021",
+      "url": "https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2021.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "b4c9b029f57d51bf246d2b4a524729cb6cfd25921ea83ab712a2896fd0ecb39c"
+    },
+    {
+      "document": "Annual Report 2022",
+      "url": "https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2022.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "bb3df70842eacc7e55c3df2d68ca4c34fa92b1173cd6d8e27b0527dfaa78544b"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2021, 2020 and 2019",
+      "where": "PDF p. 70",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2022, 2021 and 2020",
+      "where": "PDF p. 54",
+      "source": 1
+    }
+  ]
+}

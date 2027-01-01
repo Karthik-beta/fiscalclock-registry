@@ -1,0 +1,43 @@
+{
+  "id": "ooredoo",
+  "country": "QA",
+  "adapter": "document",
+  "key": "ooredoo",
+  "name": "Ooredoo",
+  "sources": [
+    {
+      "document": "Annual Report 2021",
+      "url": "https://www.ooredoo.com/wp-content/uploads/2022/08/Annual-Report-2021-English.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "57d276358585c769a1bab5d941f85b96d1ff952f853261d1ec982bcb9f64f8e1"
+    },
+    {
+      "document": "Annual Report 2023",
+      "url": "https://www.ooredoo.com/wp-content/uploads/2024/03/Ooredoo_Annual-Report_2023_English.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "2cc9616376c1ca2177173bf66ff659ef4b4e96feb981d04971a093584fd155d0"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ending 31 December 2021",
+      "where": "pp. 86 and 87, PDF p. 45",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2020",
+      "where": "pp. 86 and 87, PDF p. 45",
+      "source": 0
+    },
+    {
+      "text": "year ending 31 December 2023",
+      "where": "pp. 58 and 59, PDF p. 30",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "pp. 58 and 59, PDF p. 30",
+      "source": 1
+    }
+  ]
+}

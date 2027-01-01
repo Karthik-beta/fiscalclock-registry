@@ -1,0 +1,38 @@
+{
+  "id": "emaar-properties",
+  "country": "AE",
+  "adapter": "document",
+  "key": "emaar-properties",
+  "name": "Emaar Properties",
+  "sources": [
+    {
+      "document": "Integrated Report 2023",
+      "url": "https://feeds.dfm.ae/documents/2024/Mar/29/ba868667-5608-4179-a0ea-03765af91e33/EMAAR_Integrated%20Report_2023%20-%20English.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "b43706a7c45a27e247d6f77ed48abfb119de6cc22bf21717db993d9b7cf8c626"
+    },
+    {
+      "document": "Integrated Report 2025",
+      "url": "https://uae-cms.emaar.com/uploads/Emaar_Properties_IR_2025_English_F_217e05f4f9.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "111a532f724e5170198558dc3d5a7908af1f9d8f076426a4d548f3d6aa1eb863"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 31 December 2023 and 2022",
+      "where": "PDF p. 98",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2021",
+      "where": "PDF p. 109",
+      "source": 0
+    },
+    {
+      "text": "years ended 31 December 2025 and 2024",
+      "where": "PDF p. 189",
+      "source": 1
+    }
+  ]
+}
