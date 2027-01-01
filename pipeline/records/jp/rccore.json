@@ -1,0 +1,20 @@
+{
+  "id": "rccore",
+  "country": "JP",
+  "adapter": "edinet",
+  "key": "E02980",
+  "name": "R.C.CORE CO.,LTD.",
+  "sources": [
+    {
+      "document": "EDINET code list, Financial Services Agency of Japan (PDL 1.0)",
+      "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
+      "retrieved": "2027-01-01"
+    }
+  ],
+  "rule": {
+    "text": "3月31日",
+    "where": "EdinetcodeDlInfo.csv, row E02980, column 決算日",
+    "source": 0
+  },
+  "years": []
+}
