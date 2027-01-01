@@ -1,0 +1,61 @@
+# A one-off trial (phileas/trials). It builds entries in the runner only and pushes nothing.
+name: firecrawl-trial
+
+on:
+  push:
+    branches: [agent/laughing-galileo-knl9ur]
+    paths: [.github/workflows/firecrawl-trial.yml, phileas/trials/firecrawl.py]
+
+permissions: {}
+
+jobs:
+  trial:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    permissions:
+      contents: read
+      pull-requests: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Start the latest released Firecrawl
+        run: |
+          tag=$(git ls-remote --tags --refs https://github.com/firecrawl/firecrawl 'v*' | sed 's|.*refs/tags/||' | sort -V | tail -1)
+          echo "Firecrawl $tag" | tee -a "$GITHUB_STEP_SUMMARY"
+          git clone -q --depth 1 -b "$tag" https://github.com/firecrawl/firecrawl "$RUNNER_TEMP/firecrawl"
+          cd "$RUNNER_TEMP/firecrawl"
+          printf 'PORT=3002\nHOST=0.0.0.0\nUSE_DB_AUTHENTICATION=false\nBULL_AUTH_KEY=trial\n' > .env
+          docker compose up -d --build > compose.log 2>&1 || { tail -50 compose.log; exit 1; }
+          for i in $(seq 60); do curl -s -o /dev/null localhost:3002 && exit 0; sleep 10; done
+          docker compose logs --tail 50; exit 1
+      - name: Find report links
+        run: |
+          python -I phileas/trials/firecrawl.py | tee found.txt
+          cat found.txt >> "$GITHUB_STEP_SUMMARY"
+      - name: Put the leads through the pipeline
+        run: |
+          sudo apt-get update --quiet=2 && sudo apt-get install --yes --no-install-recommends poppler-utils
+          python -m pip install --require-hashes -r requirements.txt
+          git fetch -q "https://github.com/$GITHUB_REPOSITORY" '+refs/heads/batch/*:refs/remotes/origin/batch/*'
+          python -m phileas plan --leads leads.json 2> plan.log > plan.json
+          python -m phileas make document --plan plan.json > ids 2> make.log
+          python pipeline.py build
+          python pipeline.py status | awk '$3 == "entry" {print $2}' | sort > entries.txt
+          echo "entries: $(tr ' ' '\n' < ids | sort | comm -12 - entries.txt | grep -c .)" | tee result.txt
+          { cat plan.log make.log; cat result.txt; } | tee -a "$GITHUB_STEP_SUMMARY"
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: trial
+          path: |
+            found.txt
+            leads.json
+            plan.log
+            make.log
+            result.txt
