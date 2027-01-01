@@ -1,0 +1,41 @@
+{
+  "id": "taxlink-latvia",
+  "country": "LV",
+  "adapter": "latvia",
+  "key": "40203027300",
+  "name": "Sabiedrība ar ierobežotu atbildību TaxLink Latvia",
+  "sources": [
+    {
+      "document": "Annual report data, Enterprise Register of Latvia (CC0 1.0); the name is from its register of enterprises",
+      "url": "https://data.gov.lv/dati/api/3/action/datastore_search?resource_id=27fcc5ec-c63b-4bfd-bb08-01f073a52d04&filters=%7B%22legal_entity_registration_number%22%3A%2240203027300%22%7D&sort=year+desc",
+      "retrieved": "2027-01-01"
+    }
+  ],
+  "years": [
+    {
+      "text": "2026-01-01T00:00:00/2026-05-31T00:00:00",
+      "where": "year_started_on and year_ended_on of one report",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2025-12-31T00:00:00",
+      "where": "year_started_on and year_ended_on of one report",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2024-12-31T00:00:00",
+      "where": "year_started_on and year_ended_on of one report",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2023-12-31T00:00:00",
+      "where": "year_started_on and year_ended_on of one report",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2022-12-31T00:00:00",
+      "where": "year_started_on and year_ended_on of one report",
+      "source": 0
+    }
+  ]
+}
