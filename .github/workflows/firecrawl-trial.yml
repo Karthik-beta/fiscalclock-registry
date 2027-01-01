@@ -22,22 +22,15 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.13"
-      - name: Start the latest released Firecrawl
+      - name: Start Firecrawl Local
         run: |
-          tag=$(git ls-remote --tags --refs https://github.com/firecrawl/firecrawl 'v*' | sed 's|.*refs/tags/||' | sort -V | tail -1)
-          echo "Firecrawl $tag" | tee -a "$GITHUB_STEP_SUMMARY"
-          git clone -q --depth 1 -b "$tag" https://github.com/firecrawl/firecrawl "$RUNNER_TEMP/firecrawl"
-          cd "$RUNNER_TEMP/firecrawl"
-          printf 'PORT=3002\nHOST=0.0.0.0\nUSE_DB_AUTHENTICATION=false\nBULL_AUTH_KEY=trial\n' > .env
-          # The release does not build from source, so take Firecrawl's published images for what it would build.
-          docker compose config --format json | jq '{services: (.services | with_entries(select(.value.build)
-            | (.value.build.context) as $c | select($c | test("apps/(api|playwright)"))
-            | .value = {image: (if $c | test("apps/api") then "ghcr.io/firecrawl/firecrawl:latest" else "ghcr.io/firecrawl/playwright-service:latest" end), pull_policy: "always"}))}' > images.json
-          jq -c . images.json
-          docker compose -f docker-compose.yaml -f images.json up -d --no-build > compose.log 2>&1 ||
-            docker compose -f docker-compose.yaml -f images.json up -d > compose.log 2>&1 || { tail -50 compose.log; exit 1; }
-          for i in $(seq 60); do curl -s -o /dev/null localhost:3002 && exit 0; sleep 10; done
-          docker compose logs --tail 50; exit 1
+          cargo install firecrawl-local --version 0.1.1 --locked > install.log 2>&1 || { tail -30 install.log; exit 1; }
+          echo "firecrawl-local 0.1.1, cloud off" >> "$GITHUB_STEP_SUMMARY"
+          nohup firecrawl-local serve > serve.log 2>&1 &
+          for i in $(seq 60); do curl -s -o /dev/null localhost:3002 && exit 0; sleep 2; done
+          cat serve.log; exit 1
+        env:
+          FIRECRAWL_CLOUD: "off" # a page that refuses this machine stays refused (AGENTS.md, rule 4)
       - name: Find report links
         run: |
           python -I phileas/trials/firecrawl.py | tee found.txt
