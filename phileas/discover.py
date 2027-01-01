@@ -1,6 +1,6 @@
 """Finds leads without an AI model: listed companies from Wikidata (CC0), and their reports with a local Firecrawl.
 
-    python phileas/discover.py list COUNT            # companies.json, the most prominent first, continent by continent
+    python phileas/discover.py list COUNT [SKIP]     # companies.json, the most prominent first, continent by continent
     python phileas/discover.py find SHARD SHARDS     # leads.json, for one shard of companies.json
 
 A lead is a name and links. Phileas reads the dates, so a wrong link gives no entry.
@@ -33,7 +33,7 @@ PAGES = (re.compile(r"annual|integrated|memoria|relatorio", re.I), re.compile(r"
 BUDGET = 150  # seconds for one company
 
 
-def companies(count):
+def companies(count, skip=0):
     known = {path.stem for path in (pipeline.ROOT / "entries").rglob("*.json")}
     continents, seen = defaultdict(list), set()
     rows = []
@@ -48,7 +48,7 @@ def companies(count):
             known.add(slug)
             continents[row["continent"]].append({"name": row["name"], "web": row["web"], "country": row["iso"]})
     turns = (one for group in zip_longest(*continents.values()) for one in group if one)
-    return [one for _, one in zip(range(count), turns)]
+    return turns[skip:skip + count]
 
 
 @functools.cache
@@ -119,7 +119,7 @@ def find(site):
 
 if __name__ == "__main__":
     if sys.argv[1] == "list":
-        found = companies(int(sys.argv[2]))
+        found = companies(*map(int, sys.argv[2:4]))
         Path("companies.json").write_text(json.dumps(found), encoding="utf-8")
         print(f"{len(found)} companies")
     else:
