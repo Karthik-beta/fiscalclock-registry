@@ -1,0 +1,42 @@
+# Keeps the numbers in the README current. main takes no direct push, so they live on a branch of
+# their own, which holds two small files that shields.io reads.
+name: badges
+
+on:
+  push:
+    branches: [main]
+    paths: [entries/**, .github/workflows/badges.yml]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: badges
+  cancel-in-progress: true
+
+jobs:
+  badges:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write # the badges branch
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Count the entries and countries
+        run: |
+          mkdir "$RUNNER_TEMP/badges"
+          badge() { jq -n --arg label "$1" --arg message "$2" '{schemaVersion: 1, label: $label, message: $message, color: "blue"}' > "$RUNNER_TEMP/badges/$1.json"; }
+          badge entries "$(find entries -name '*.json' | wc -l | tr -d ' ')"
+          badge countries "$(find entries -name '*.json' -printf '%h\n' | sort -u | wc -l | tr -d ' ')"
+      - name: Publish
+        run: |
+          cd "$RUNNER_TEMP/badges"
+          git init -q -b badges
+          git add .
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -q -m "chore: count the entries"
+          git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" badges
+        env:
+          GH_TOKEN: ${{ github.token }}
