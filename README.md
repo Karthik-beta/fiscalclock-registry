@@ -1,5 +1,7 @@
 # fiscalclock registry
 
+[![Entries](https://img.shields.io/endpoint?cacheSeconds=300&url=https%3A%2F%2Fraw.githubusercontent.com%2FKarthik-beta%2Ffiscalclock-registry%2Fbadges%2Fentries.json)](entries/) [![Countries](https://img.shields.io/endpoint?cacheSeconds=300&url=https%3A%2F%2Fraw.githubusercontent.com%2FKarthik-beta%2Ffiscalclock-registry%2Fbadges%2Fcountries.json)](entries/)
+
 Fiscal calendars of companies and governments as data. Each entry holds a calendar definition for [fiscalclock](https://github.com/Karthik-beta/fiscalclock), the source text that states the calendar, and period dates that the source prints. A check confirms that the definition gives those dates.
 
 **No entry has had a second reviewer.** Eleven entries were each written by one author. The rest, which have a record in [`pipeline/records/`](pipeline/records/), were made by [`pipeline.py`](AGENTS.md), and no person has read them one by one. Check the quotes and dates yourself before you rely on an entry.
