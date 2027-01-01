@@ -1,0 +1,20 @@
+{
+  "id": "trenders",
+  "country": "JP",
+  "adapter": "edinet",
+  "key": "E26933",
+  "name": "Trenders, Inc.",
+  "sources": [
+    {
+      "document": "EDINET code list, Financial Services Agency of Japan (PDL 1.0)",
+      "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
+      "retrieved": "2027-01-01"
+    }
+  ],
+  "rule": {
+    "text": "3月末日",
+    "where": "EdinetcodeDlInfo.csv, row E26933, column 決算日",
+    "source": 0
+  },
+  "years": []
+}
