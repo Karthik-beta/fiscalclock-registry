@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "herbalife",
+  "name": "Herbalife",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_2a53c8c56a3f6a1d9a1bfc3134a21100/herbalife/db/1168/10818/annual_report/ea0276754-02_Herbalife+Ltd_2025+Annual+Report_Clean_Bannerless+.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "638137bc829b361a710c15e2f142eccf02c03f33debabb3798d9da9606c2f376",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2025, 2024, and 2023",
+          "where": "PDF p. 13"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_2a53c8c56a3f6a1d9a1bfc3134a21100/herbalife/db/1168/10688/annual_report/Herbalife+2023+Annual+Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "21bef7161add4daf68f1af97f02d11481dee944218b26932036b6ad4d0d8649d",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2023, 2022, and 2021",
+          "where": "PDF p. 10"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 13"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 13"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 13"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 10"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 1,
+      "where": "PDF p. 10"
+    }
+  ],
+  "validity": {
+    "from": "2021-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

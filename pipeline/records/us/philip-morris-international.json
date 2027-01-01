@@ -1,0 +1,32 @@
+{
+  "id": "philip-morris-international",
+  "country": "US",
+  "adapter": "document",
+  "key": "philip-morris-international",
+  "name": "Philip Morris International",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.pmi.com/content/dam/pmicom/global/docs/investor_relation/pmi-2025-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "60538b168239be7c91433515eefd7f805b25340984c96478863654cc9daef5fb"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024 and 2023",
+      "where": "PDF p. 68",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2022",
+      "where": "PDF p. 146",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2021",
+      "where": "PDF p. 147",
+      "source": 0
+    }
+  ]
+}

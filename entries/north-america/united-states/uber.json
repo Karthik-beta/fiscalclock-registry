@@ -1,0 +1,122 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "uber",
+  "name": "Uber",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s23.q4cdn.com/407969754/files/doc_events/2026/May/04/2025-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "df0e55945627d84c75764fba4a909edf1f7de7b0e6c0857aab9a79782c3e2f47",
+      "quotes": [
+        {
+          "text": "year ended December 31, 2025",
+          "where": "PDF p. 3"
+        },
+        {
+          "text": "year ended December 31, 2024",
+          "where": "PDF p. 52"
+        },
+        {
+          "text": "year ended December 31, 2023",
+          "where": "PDF p. 52"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://s23.q4cdn.com/407969754/files/doc_financials/2024/Stockholders2024/2023-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "40dfa17f70f9a8795e0a9faa34a7612729b48f976d24bbcdd8eea67f0fef4471",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2021 and 2022",
+          "where": "PDF p. 18"
+        },
+        {
+          "text": "year ended December 31, 2022",
+          "where": "PDF p. 52"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 3"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 52"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 52"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 52"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 1,
+      "where": "PDF p. 18"
+    }
+  ],
+  "validity": {
+    "from": "2021-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

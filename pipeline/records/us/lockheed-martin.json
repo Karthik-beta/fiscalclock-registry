@@ -1,0 +1,38 @@
+{
+  "id": "lockheed-martin",
+  "country": "US",
+  "adapter": "document",
+  "key": "lockheed-martin",
+  "name": "Lockheed Martin",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.lockheedmartin.com/content/dam/lockheed-martin/eo/documents/annual-reports/2026-proxy-statement.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "1d175eb3056e2360170a0537f823f891a3040b69ce337ec476d533dc2ebf1f83"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.lockheedmartin.com/content/dam/lockheed-martin/eo/documents/annual-reports/lockheed-martin-annual-report-2024.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "f982388f9091733b41fe3209b27fb8a31c69173a6566f59cf4f572b3fa69a8b4"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2025",
+      "where": "PDF p. 32",
+      "source": 0
+    },
+    {
+      "text": "Years Ended December 31, 2024 2023 2022",
+      "where": "PDF p. 62",
+      "source": 1
+    },
+    {
+      "text": "year ended December 31, 2021",
+      "where": "PDF p. 108",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "air-new-zealand",
+  "name": "Air New Zealand",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://p-airnz.com/cms/assets/PDFs/airnz-2026-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "6dcee6f70896624bd34aa9197b2931f5bb6624e74252321c9d7bc74f874566d0",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2026",
+          "where": "PDF p. 2"
+        },
+        {
+          "text": "year ended 30 June 2025",
+          "where": "pp. 44 and 45, PDF p. 24"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://p-airnz.com/cms/assets/PDFs/airnz-2025-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "4959bf290c0affd9237556a510800a3e4014ac885c8f4c4db9bb5ebc20a58e44",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2024",
+          "where": "pp. 100 and 101, PDF p. 52"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-06-30",
+      "source": 0,
+      "where": "PDF p. 2"
+    },
+    {
+      "level": "year",
+      "end": "2025-06-30",
+      "source": 0,
+      "where": "pp. 44 and 45, PDF p. 24"
+    },
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 1,
+      "where": "pp. 100 and 101, PDF p. 52"
+    }
+  ],
+  "validity": {
+    "from": "2024-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

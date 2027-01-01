@@ -1,0 +1,38 @@
+{
+  "id": "woodside-energy",
+  "country": "AU",
+  "adapter": "document",
+  "key": "woodside-energy",
+  "name": "Woodside Energy",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.woodside.com/docs/default-source/investor-documents/major-reports-(static-pdfs)/2025-annual-report/annual-report-2025.pdf?sfvrsn=a6344a90_5",
+      "retrieved": "2027-01-01",
+      "sha256": "316ca7f3b8d28e5a3b669894bb030ee0d225e8e4e9ff5940e49dd0e94774a0be"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.woodside.com/docs/default-source/investor-documents/major-reports-(static-pdfs)/2023-annual-report/2023-annual-report.pdf?sfvrsn=964007ef_17",
+      "retrieved": "2027-01-01",
+      "sha256": "a1347d3a236770ae5b41fe140998cb3ffd3166496b14e80266c5c01817be95f6"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 31 December 2025, 2024 and 2023",
+      "where": "PDF p. 255",
+      "source": 0
+    },
+    {
+      "text": "years ending 31 December 2026, 2027 and 2028",
+      "where": "PDF p. 260",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "PDF p. 105",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "bluescope-steel",
+  "name": "BlueScope Steel",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2012",
+      "url": "https://www.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2012_BlueScope_FY_Report_Annual_Report_Web.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "d5448df139532e2bd66768c63d691f112686b5d5990aaffd5412199b59b0c8e7",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2012",
+          "where": "PDF p. 71"
+        },
+        {
+          "text": "year ended 30 June 2011",
+          "where": "PDF p. 101"
+        },
+        {
+          "text": "year ending 30 June 2013",
+          "where": "PDF p. 110"
+        },
+        {
+          "text": "year ended 30 June 2010",
+          "where": "PDF p. 136"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2011",
+      "url": "https://www.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2011_BlueScope_FY_Report_Annual_Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "5c65c80958b50045022a700d757bd938cf7980a44a2603f4acbf9fc84af99511",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2009",
+          "where": "PDF p. 75"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2013-06-30",
+      "source": 0,
+      "where": "PDF p. 110"
+    },
+    {
+      "level": "year",
+      "end": "2012-06-30",
+      "source": 0,
+      "where": "PDF p. 71"
+    },
+    {
+      "level": "year",
+      "end": "2011-06-30",
+      "source": 0,
+      "where": "PDF p. 101"
+    },
+    {
+      "level": "year",
+      "end": "2010-06-30",
+      "source": 0,
+      "where": "PDF p. 136"
+    },
+    {
+      "level": "year",
+      "end": "2009-06-30",
+      "source": 1,
+      "where": "PDF p. 75"
+    }
+  ],
+  "validity": {
+    "from": "2009-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

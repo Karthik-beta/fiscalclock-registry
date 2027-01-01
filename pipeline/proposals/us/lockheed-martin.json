@@ -1,0 +1,20 @@
+{
+  "name": "Lockheed Martin",
+  "documents": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.lockheedmartin.com/content/dam/lockheed-martin/eo/documents/annual-reports/2026-proxy-statement.pdf",
+      "years": [
+        "year ended December 31, 2025"
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.lockheedmartin.com/content/dam/lockheed-martin/eo/documents/annual-reports/lockheed-martin-annual-report-2024.pdf",
+      "years": [
+        "Years Ended December 31, 2024 2023 2022",
+        "year ended December 31, 2021"
+      ]
+    }
+  ]
+}

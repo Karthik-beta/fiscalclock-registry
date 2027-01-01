@@ -1,0 +1,48 @@
+{
+  "id": "uber",
+  "country": "US",
+  "adapter": "document",
+  "key": "uber",
+  "name": "Uber",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s23.q4cdn.com/407969754/files/doc_events/2026/May/04/2025-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "df0e55945627d84c75764fba4a909edf1f7de7b0e6c0857aab9a79782c3e2f47"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://s23.q4cdn.com/407969754/files/doc_financials/2024/Stockholders2024/2023-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "40dfa17f70f9a8795e0a9faa34a7612729b48f976d24bbcdd8eea67f0fef4471"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2025",
+      "where": "PDF p. 3",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 52",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 52",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2021 and 2022",
+      "where": "PDF p. 18",
+      "source": 1
+    },
+    {
+      "text": "year ended December 31, 2022",
+      "where": "PDF p. 52",
+      "source": 1
+    }
+  ]
+}

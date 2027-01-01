@@ -1,0 +1,33 @@
+{
+  "id": "american-international-group",
+  "country": "US",
+  "adapter": "document",
+  "key": "american-international-group",
+  "name": "American International Group",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.aig.com/content/dam/aig/america-canada/us/documents/investor-relations/annual-report/aig-2025-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "38c9e2a3acbce5cd77a9d72f1c161527ec991f57e196e4e349505fb051c2b017"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.aig.com/content/dam/aig/america-canada/us/documents/investor-relations/annual-report/aig-2023-annual-report.pdf.coredownload.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "fb9d1ba6fb1d9ba7ff6497f7daeb39f1a4e91df44df5fe80f1912f3886962cc6"
+    }
+  ],
+  "years": [
+    {
+      "text": "Years Ended December 31, 2025 2024 2023",
+      "where": "PDF p. 63",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023, 2022 and 2021",
+      "where": "PDF p. 76",
+      "source": 1
+    }
+  ]
+}

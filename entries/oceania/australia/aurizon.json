@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "aurizon",
+  "name": "Aurizon",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://media.aurizon.com.au/-/media/files/investors/reports-and-webcasts/2026/full-year-results/aurizon-annual-report-2026.pdf?rev=334385a6cc9045deb7e45979761bb1ea",
+      "retrieved": "2027-01-01",
+      "sha256": "efbaf73294412393a13684d74f5fc4707b6188247a7be28c75efd5b4eb8e0b54",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2026",
+          "where": "PDF p. 6"
+        },
+        {
+          "text": "year ended 30 June 2025",
+          "where": "PDF p. 12"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://media.aurizon.com.au/-/media/files/investors/reports-and-webcasts/2024/full-year-results/aurizon-annual-report-2024.pdf?rev=53a8e23209c84be5bb54de16dd50fddb",
+      "retrieved": "2027-01-01",
+      "sha256": "e3608daf874fd1406469cb0e34a2e82f716d21d8db1e18b44e7b477732e1b425",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2024",
+          "where": "PDF p. 6"
+        },
+        {
+          "text": "year ended 30 June 2023",
+          "where": "PDF p. 84"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-06-30",
+      "source": 0,
+      "where": "PDF p. 6"
+    },
+    {
+      "level": "year",
+      "end": "2025-06-30",
+      "source": 0,
+      "where": "PDF p. 12"
+    },
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 1,
+      "where": "PDF p. 6"
+    },
+    {
+      "level": "year",
+      "end": "2023-06-30",
+      "source": 1,
+      "where": "PDF p. 84"
+    }
+  ],
+  "validity": {
+    "from": "2023-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

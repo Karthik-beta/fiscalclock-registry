@@ -1,0 +1,33 @@
+{
+  "id": "logitech",
+  "country": "US",
+  "adapter": "document",
+  "key": "logitech",
+  "name": "Logitech",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://s25.q4cdn.com/933964201/files/doc_financials/2026/ar/2026-Annual-General-Meeting-Invitation-Proxy-Statement-and-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "c3409079f5a4878ef6ea0b778534348ae21234fe70ed5e199ed75586b9e56332"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://s25.q4cdn.com/933964201/files/doc_financials/2024/ar/annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "fc14600cda8a32c1c8a0b0f891ba1fb673849587243ed1d464fef2b76b7eb544"
+    }
+  ],
+  "years": [
+    {
+      "text": "Years Ended March 31, 2026 2025 2024 2023",
+      "where": "PDF p. 252",
+      "source": 0
+    },
+    {
+      "text": "Years Ended March 31, 2024, 2023 and 2022",
+      "where": "PDF p. 209",
+      "source": 1
+    }
+  ]
+}

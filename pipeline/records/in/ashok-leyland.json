@@ -1,0 +1,43 @@
+{
+  "id": "ashok-leyland",
+  "country": "IN",
+  "adapter": "document",
+  "key": "ashok-leyland",
+  "name": "Ashok Leyland",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2026/07/AL_ANNUAL-REPORT-2026_Final.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "33b2a86b94c329ddae49c1c289683e956e123ca0a6697ffe6b7c9479f7da7913"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2025/07/Annual-Report-FY-2024-25.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "cb8898a79a7a2a24ed2f22f15b581a12ffed72597ae7b105e5fd5f8c766d15ab"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended March 31, 2026",
+      "where": "PDF p. 11",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2025",
+      "where": "PDF p. 45",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2023",
+      "where": "PDF p. 149",
+      "source": 0
+    },
+    {
+      "text": "Year ended March 31, 2024",
+      "where": "PDF p. 115",
+      "source": 1
+    }
+  ]
+}
