@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "logitech",
+  "name": "Logitech",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://s25.q4cdn.com/933964201/files/doc_financials/2026/ar/2026-Annual-General-Meeting-Invitation-Proxy-Statement-and-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "c3409079f5a4878ef6ea0b778534348ae21234fe70ed5e199ed75586b9e56332",
+      "quotes": [
+        {
+          "text": "Years Ended March 31, 2026 2025 2024 2023",
+          "where": "PDF p. 252"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://s25.q4cdn.com/933964201/files/doc_financials/2024/ar/annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "fc14600cda8a32c1c8a0b0f891ba1fb673849587243ed1d464fef2b76b7eb544",
+      "quotes": [
+        {
+          "text": "Years Ended March 31, 2024, 2023 and 2022",
+          "where": "PDF p. 209"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-03-31",
+      "source": 0,
+      "where": "PDF p. 252"
+    },
+    {
+      "level": "year",
+      "end": "2025-03-31",
+      "source": 0,
+      "where": "PDF p. 252"
+    },
+    {
+      "level": "year",
+      "end": "2024-03-31",
+      "source": 0,
+      "where": "PDF p. 252"
+    },
+    {
+      "level": "year",
+      "end": "2023-03-31",
+      "source": 0,
+      "where": "PDF p. 252"
+    },
+    {
+      "level": "year",
+      "end": "2022-03-31",
+      "source": 1,
+      "where": "PDF p. 209"
+    }
+  ],
+  "validity": {
+    "from": "2022-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

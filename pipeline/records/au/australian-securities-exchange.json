@@ -1,0 +1,48 @@
+{
+  "id": "australian-securities-exchange",
+  "country": "AU",
+  "adapter": "document",
+  "key": "australian-securities-exchange",
+  "name": "Australian Securities Exchange",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.asx.com.au/content/dam/asx/annual-reports/asx-2026-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "543d674f3839eeed60c86fab648a219c5233996d222b900e3cbe1a7687989394"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.asx.com.au/content/dam/asx/annual-reports/asx-2024-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "d6843142d309b0b4a191db3ba64653806704e9ffacf0d708a326a4b5e190cbec"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2026",
+      "where": "PDF p. 13",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2025",
+      "where": "PDF p. 92",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "PDF p. 120",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2023",
+      "where": "PDF p. 84",
+      "source": 1
+    },
+    {
+      "text": "year ended 30 June 2022",
+      "where": "PDF p. 93",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "universal",
+  "country": "AU",
+  "adapter": "document",
+  "key": "universal",
+  "name": "Universal Corporation",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s21.q4cdn.com/193020594/files/doc_financials/2025/ar/UVV-ARS-Annual-Report-to-Security-Holders-07-01-2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "ab03423bdd7e0b34f7af449382ebb395f4abdfac9c9ca870d2b3e00c0a9c8ccc"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://s21.q4cdn.com/193020594/files/doc_financials/2023/ar/2023_universal-annual-report-1.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "279089f2e182c175e3ad48a310be1b79e7b88feac3356cedde1094e46fcb6cd3"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended March 31, 2025, 2024, and 2023",
+      "where": "PDF p. 66",
+      "source": 0
+    },
+    {
+      "text": "years ended March 31, 2023, 2022, and 2021",
+      "where": "PDF p. 66",
+      "source": 1
+    }
+  ]
+}

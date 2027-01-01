@@ -1,0 +1,48 @@
+{
+  "id": "bluescope-steel",
+  "country": "AU",
+  "adapter": "document",
+  "key": "bluescope-steel",
+  "name": "BlueScope Steel",
+  "sources": [
+    {
+      "document": "Annual report 2012",
+      "url": "https://www.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2012_BlueScope_FY_Report_Annual_Report_Web.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "d5448df139532e2bd66768c63d691f112686b5d5990aaffd5412199b59b0c8e7"
+    },
+    {
+      "document": "Annual report 2011",
+      "url": "https://www.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2011_BlueScope_FY_Report_Annual_Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "5c65c80958b50045022a700d757bd938cf7980a44a2603f4acbf9fc84af99511"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2012",
+      "where": "PDF p. 71",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2011",
+      "where": "PDF p. 101",
+      "source": 0
+    },
+    {
+      "text": "year ending 30 June 2013",
+      "where": "PDF p. 110",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2010",
+      "where": "PDF p. 136",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2009",
+      "where": "PDF p. 75",
+      "source": 1
+    }
+  ]
+}

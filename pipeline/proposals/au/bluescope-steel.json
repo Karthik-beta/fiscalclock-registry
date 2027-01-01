@@ -1,0 +1,22 @@
+{
+  "name": "BlueScope Steel",
+  "documents": [
+    {
+      "document": "Annual report 2012",
+      "url": "https://www.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2012_BlueScope_FY_Report_Annual_Report_Web.pdf",
+      "years": [
+        "year ended 30 June 2012",
+        "year ended 30 June 2011",
+        "year ending 30 June 2013",
+        "year ended 30 June 2010"
+      ]
+    },
+    {
+      "document": "Annual report 2011",
+      "url": "https://www.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2011_BlueScope_FY_Report_Annual_Report.pdf",
+      "years": [
+        "year ended 30 June 2009"
+      ]
+    }
+  ]
+}

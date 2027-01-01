@@ -1,0 +1,33 @@
+{
+  "id": "starz-entertainment",
+  "country": "US",
+  "adapter": "document",
+  "key": "starz-entertainment",
+  "name": "Starz Entertainment",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://s205.q4cdn.com/746463231/files/doc_financials/2026/ar/2026-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "c0896177bb9b3cd5abd9c15944eb036aaf093cb8c5dabb79a8dd076ec2c137f4"
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://s205.q4cdn.com/746463231/files/doc_financials/2025/ar/Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "8ed1c105d702cd900eda9ab319fe0951289d66bafcc408bdc3017345680a38f9"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended March 31, 2026, 2025 and 2024",
+      "where": "PDF p. 23",
+      "source": 0
+    },
+    {
+      "text": "years ended March 31, 2025, 2024 and 2023",
+      "where": "PDF p. 24",
+      "source": 1
+    }
+  ]
+}

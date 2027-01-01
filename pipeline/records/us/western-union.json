@@ -1,0 +1,33 @@
+{
+  "id": "western-union",
+  "country": "US",
+  "adapter": "document",
+  "key": "western-union",
+  "name": "Western Union",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://s21.q4cdn.com/100551446/files/doc_financials/2025/ar/Western-Union-s-2025-Annual-Report-and-2026-Proxy-Statement.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "4be8c0ab988d2a06a1daa67e2ab38a13a0d9b8ee9d806a0db97f158f10efc7c6"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://s21.q4cdn.com/100551446/files/doc_financials/2024/ar/Notice-of-2025-Annual-Meeting-of-Stockholders-Proxy-Statement-and-2024-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "3b11231f52d5acc45ca65b92acb134aa6caba219ea0575f0404a6efe801a3598"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024 and 2023",
+      "where": "PDF p. 93",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2024, 2023 and 2022",
+      "where": "PDF p. 71",
+      "source": 1
+    }
+  ]
+}

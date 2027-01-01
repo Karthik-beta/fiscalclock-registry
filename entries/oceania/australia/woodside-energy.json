@@ -1,0 +1,114 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "woodside-energy",
+  "name": "Woodside Energy",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.woodside.com/docs/default-source/investor-documents/major-reports-(static-pdfs)/2025-annual-report/annual-report-2025.pdf?sfvrsn=a6344a90_5",
+      "retrieved": "2027-01-01",
+      "sha256": "316ca7f3b8d28e5a3b669894bb030ee0d225e8e4e9ff5940e49dd0e94774a0be",
+      "quotes": [
+        {
+          "text": "years ended 31 December 2025, 2024 and 2023",
+          "where": "PDF p. 255"
+        },
+        {
+          "text": "years ending 31 December 2026, 2027 and 2028",
+          "where": "PDF p. 260"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.woodside.com/docs/default-source/investor-documents/major-reports-(static-pdfs)/2023-annual-report/2023-annual-report.pdf?sfvrsn=964007ef_17",
+      "retrieved": "2027-01-01",
+      "sha256": "a1347d3a236770ae5b41fe140998cb3ffd3166496b14e80266c5c01817be95f6",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2022",
+          "where": "PDF p. 105"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-12-31",
+      "source": 0,
+      "where": "PDF p. 260"
+    },
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 255"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 255"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 255"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 105"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

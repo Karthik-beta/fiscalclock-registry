@@ -1,0 +1,22 @@
+{
+  "name": "Uber",
+  "documents": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s23.q4cdn.com/407969754/files/doc_events/2026/May/04/2025-Annual-Report.pdf",
+      "years": [
+        "year ended December 31, 2025",
+        "year ended December 31, 2024",
+        "year ended December 31, 2023"
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://s23.q4cdn.com/407969754/files/doc_financials/2024/Stockholders2024/2023-annual-report.pdf",
+      "years": [
+        "years ended December 31, 2021 and 2022",
+        "year ended December 31, 2022"
+      ]
+    }
+  ]
+}

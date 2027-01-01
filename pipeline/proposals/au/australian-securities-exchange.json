@@ -1,0 +1,22 @@
+{
+  "name": "Australian Securities Exchange",
+  "documents": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.asx.com.au/content/dam/asx/annual-reports/asx-2026-annual-report.pdf",
+      "years": [
+        "year ended 30 June 2026",
+        "year ended 30 June 2025",
+        "year ended 30 June 2024"
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.asx.com.au/content/dam/asx/annual-reports/asx-2024-annual-report.pdf",
+      "years": [
+        "year ended 30 June 2023",
+        "year ended 30 June 2022"
+      ]
+    }
+  ]
+}

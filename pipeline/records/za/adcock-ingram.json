@@ -1,0 +1,32 @@
+{
+  "id": "adcock-ingram",
+  "country": "ZA",
+  "adapter": "document",
+  "key": "adcock-ingram",
+  "name": "Adcock Ingram",
+  "sources": [
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.adcock.com/Content/FinReports/2024_Interactive_Integrated_Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "eccb058c32b823735458ff5bf3f2fe63ff8778cbeafa9551a9ea917ca4e03090"
+    }
+  ],
+  "years": [
+    {
+      "text": "YEAR ENDED 30 JUNE 2024",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2023",
+      "where": "PDF p. 53",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2022",
+      "where": "PDF p. 59",
+      "source": 0
+    }
+  ]
+}

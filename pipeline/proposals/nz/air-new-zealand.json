@@ -1,0 +1,20 @@
+{
+  "name": "Air New Zealand",
+  "documents": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://p-airnz.com/cms/assets/PDFs/airnz-2026-annual-report.pdf",
+      "years": [
+        "year ended 30 June 2026",
+        "year ended 30 June 2025"
+      ]
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://p-airnz.com/cms/assets/PDFs/airnz-2025-annual-report.pdf",
+      "years": [
+        "year ended 30 June 2024"
+      ]
+    }
+  ]
+}
