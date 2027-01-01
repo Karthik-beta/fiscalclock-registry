@@ -119,7 +119,16 @@ jobs:
           python pipeline.py recheck $(cat made.txt) > recheck.txt && exit 0
           cat recheck.txt
           sleep 600
-          python pipeline.py recheck $(awk '$1 == "CHANGED" {print $2}' recheck.txt)
+          python pipeline.py recheck $(awk '$1 == "CHANGED" {print $2}' recheck.txt) > recheck.txt && exit 0
+          cat recheck.txt
+          # Any other difference still fails the batch. A company whose source cannot be reached leaves it, for a later run.
+          if grep '^     ' recheck.txt | grep -qv '^     cannot fetch: network:'; then exit 1; fi
+          python -c 'import sys, pipeline; [p.unlink() for t in pipeline.load_targets() if t["id"] in sys.argv[1:] for p in (pipeline.entry_path(t), pipeline.record_path(t))]' $(awk '$1 == "CHANGED" {print $2}' recheck.txt)
+          python pipeline.py build
+          python pipeline.py build --check
+          python -m phileas message "$SOURCE" --plan plan.json > message
+        env:
+          SOURCE: ${{ matrix.source }}
       - name: Push the branch and ask for a review
         run: |
           git switch -qc "$BRANCH"
