@@ -1,0 +1,20 @@
+{
+  "id": "hoden-seimitsu-kako-kenkyusho",
+  "country": "JP",
+  "adapter": "edinet",
+  "key": "E01454",
+  "name": "HODEN SEIMITSU KAKO KENKYUSHO CO.,LTD.",
+  "sources": [
+    {
+      "document": "EDINET code list, Financial Services Agency of Japan (PDL 1.0)",
+      "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
+      "retrieved": "2027-01-01"
+    }
+  ],
+  "rule": {
+    "text": "2月末日",
+    "where": "EdinetcodeDlInfo.csv, row E01454, column 決算日",
+    "source": 0
+  },
+  "years": []
+}
