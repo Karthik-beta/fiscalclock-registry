@@ -62,7 +62,7 @@ def companies(count, skip=0):
             seen |= {row["web"]}
             known.add(slug)
             continents[pipeline.FOLDERS[row["iso"]].split("/")[0]].append({"name": row["name"], "web": row["web"], "country": row["iso"]})
-    turns = (one for group in zip_longest(*continents.values()) for one in group if one)
+    turns = [one for group in zip_longest(*continents.values()) for one in group if one]
     return turns[skip:skip + count]
 
 
