@@ -21,13 +21,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import pipeline  # noqa: E402
 
 API = "http://localhost:3002/v2"
-QUERY = """SELECT ?name ?web ?iso ?links WHERE {
-  ?c wdt:P414 [] ; wdt:P856 ?web ; wdt:P17 ?country ; wikibase:sitelinks ?links ; rdfs:label ?name .
-  FILTER(lang(?name) = "en")
-  ?country wdt:P297 ?iso ; wdt:P30 wd:%s .
-  FILTER(?iso != "JP")
-}"""
-CONTINENTS = ("Q15", "Q48", "Q49", "Q18", "Q55643")  # not Europe, which has its own source
+COUNTRIES = "SELECT DISTINCT ?country ?iso WHERE { VALUES ?continent { %s } ?country wdt:P30 ?continent ; wdt:P297 ?iso }"
+CONTINENTS = "wd:Q15 wd:Q48 wd:Q49 wd:Q18 wd:Q55643"  # not Europe, which has its own source
+# One country at a time: Wikidata cuts off a query that asks for a whole continent.
+QUERY = "SELECT ?c ?web ?links WHERE { ?c wdt:P17 wd:%s ; wdt:P414 [] ; wdt:P856 ?web ; wikibase:sitelinks ?links }"
+NAMES = 'SELECT ?c ?name WHERE { VALUES ?c { %s } ?c rdfs:label ?name . FILTER(lang(?name) = "en") }'  # apart, or the query takes too long
 REPORT = re.compile(r"(annual|integrated)[\W_]*(integrated[\W_]*)?(report|review)|annualreport|memoria|relat[oó]rio[\W_]*anual|20-?F|[\W_]AR[\W_]?20[12]\d", re.I)
 PAGES = (re.compile(r"annual|integrated|memoria|relatorio", re.I), re.compile(r"investor|inversor|shareholder|financ|report|/ir\b|^https?://ir\.|//ri\.", re.I))
 BUDGET = 150  # seconds for one company
@@ -49,16 +47,22 @@ def companies(count, skip=0):
     known = {path.stem for path in (pipeline.ROOT / "entries").rglob("*.json")}
     continents, seen = defaultdict(list), set()
     rows = []
-    for continent in CONTINENTS:
-        found = ask(QUERY % continent)
-        rows += [{key: value["value"] for key, value in row.items()} | {"continent": continent} for row in found]
-    for row in sorted(rows, key=lambda row: (-int(row["links"]), row["name"])):
+    for country in ask(COUNTRIES % CONTINENTS):
+        iso = country["iso"]["value"]
+        if iso != "JP" and iso in pipeline.FOLDERS:
+            found = ask(QUERY % country["country"]["value"].rsplit("/", 1)[-1])
+            rows += [{key: value["value"] for key, value in row.items()} | {"iso": iso} for row in found]
+    ids, names = sorted({"wd:" + row["c"].rsplit("/", 1)[-1] for row in rows}), {}
+    for start in range(0, len(ids), 300):
+        names |= {one["c"]["value"]: one["name"]["value"] for one in ask(NAMES % " ".join(ids[start:start + 300]))}
+    rows = [row | {"name": names[row["c"]]} for row in rows if row["c"] in names]
+    for row in sorted(rows, key=lambda row: (-int(row["links"]), row["name"], row["web"])):
         slug = re.sub(r"[^a-z0-9]+", "-", row["name"].lower()).strip("-")
         if slug and slug not in known and row["web"] not in seen and row["iso"] in pipeline.FOLDERS:
             seen |= {row["web"]}
             known.add(slug)
-            continents[row["continent"]].append({"name": row["name"], "web": row["web"], "country": row["iso"]})
-    turns = (one for group in zip_longest(*continents.values()) for one in group if one)
+            continents[pipeline.FOLDERS[row["iso"]].split("/")[0]].append({"name": row["name"], "web": row["web"], "country": row["iso"]})
+    turns = [one for group in zip_longest(*continents.values()) for one in group if one]
     return turns[skip:skip + count]
 
 
