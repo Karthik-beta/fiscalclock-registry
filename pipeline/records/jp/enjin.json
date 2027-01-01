@@ -1,0 +1,20 @@
+{
+  "id": "enjin",
+  "country": "JP",
+  "adapter": "edinet",
+  "key": "E36638",
+  "name": "Enjin Co., Ltd.",
+  "sources": [
+    {
+      "document": "EDINET code list, Financial Services Agency of Japan (PDL 1.0)",
+      "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
+      "retrieved": "2027-01-01"
+    }
+  ],
+  "rule": {
+    "text": "5月31日",
+    "where": "EdinetcodeDlInfo.csv, row E36638, column 決算日",
+    "source": 0
+  },
+  "years": []
+}
