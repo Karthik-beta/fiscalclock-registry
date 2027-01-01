@@ -113,14 +113,20 @@ jobs:
           python pipeline.py build --check
           python pipeline.py status | awk '$3 == "entry" {print $2}' | sort > entries.txt
           tr ' ' '\n' < ids | sort | comm -12 - entries.txt > made.txt
-          if [ -s made.txt ]; then python pipeline.py recheck $(cat made.txt); fi # none if every company was rejected
+          [ -s made.txt ] || exit 0 # every company was rejected
+          # A source can drop one request among hundreds. Ask again for those alone, so that one does not lose the batch.
+          python pipeline.py recheck $(cat made.txt) > recheck.txt && exit 0
+          cat recheck.txt
+          sleep 600
+          python pipeline.py recheck $(awk '$1 == "CHANGED" {print $2}' recheck.txt)
       - name: Push the branch and ask for a review
         run: |
           git switch -qc "$BRANCH"
           git add pipeline entries
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -q --cleanup=verbatim -F message
           git push -q "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "$BRANCH"
-          gh workflow run validate.yml --ref "$BRANCH"
+          # Only an extra run: the pull request has its own. A failure here must not lose the pull request.
+          gh workflow run validate.yml --ref "$BRANCH" || echo "::warning::validate was not started"
           tail -n +3 message > body
           gh pr create --base main --head "$BRANCH" --title "$(head -1 message)" --body-file body ||
             echo "::notice title=Open the pull request::$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/main...$BRANCH?expand=1"
