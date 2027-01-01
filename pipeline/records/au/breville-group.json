@@ -1,0 +1,43 @@
+{
+  "id": "breville-group",
+  "country": "AU",
+  "adapter": "document",
+  "key": "breville-group",
+  "name": "Breville Group",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://brevillegroup.com/wp-content/uploads/2026/08/Annual-Report-2026.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "92de3d0e0f5c4869bb7a2c339b01e43696cb3188ef21bd2ea72c1c871832bafb"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://brevillegroup.com/wp-content/uploads/2024/09/Annual-Report-2024.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "495fab11c24bf18381aaf3b0f24341d67da66b50e6da33e10a20ff2e37f9a5b5"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2026",
+      "where": "PDF p. 3",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2025",
+      "where": "PDF p. 38",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "PDF p. 3",
+      "source": 1
+    },
+    {
+      "text": "year ended 30 June 2023",
+      "where": "PDF p. 47",
+      "source": 1
+    }
+  ]
+}

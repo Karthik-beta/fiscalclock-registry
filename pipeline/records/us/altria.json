@@ -1,0 +1,33 @@
+{
+  "id": "altria",
+  "country": "US",
+  "adapter": "document",
+  "key": "altria",
+  "name": "Altria",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://edge.sitecorecloud.io/altriaclien9c5f-altriaclien2f33-prod0b41-3d12/media/Project/Altria/Altria/documents/investors/Altria-Group-Inc-2025-Annual-Report.pdf?sc_lang=en",
+      "retrieved": "2027-01-01",
+      "sha256": "aa0c4573842279c7517ec64ffe48f9c6a0159300375af81205956f5163dcbfb1"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://edge.sitecorecloud.io/altriaclien9c5f-altriaclien2f33-prod0b41-3d12/media/Project/Altria/Altria/Investors/annual-report-proxy-statement-annual-meeting/2023-Annual-Report.pdf?sc_lang=en",
+      "retrieved": "2027-01-01",
+      "sha256": "ba4e5984fdca318ae6698d4f38c8e0c6654b17b0a7fc6ed37ce187e90ad457aa"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024 and 2023",
+      "where": "PDF p. 6",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023, 2022 and 2021",
+      "where": "PDF p. 7",
+      "source": 1
+    }
+  ]
+}

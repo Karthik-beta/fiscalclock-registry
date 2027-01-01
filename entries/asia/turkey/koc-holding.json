@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "koc-holding",
+  "name": "Koç Holding",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://cdn.koc.com.tr/cmscontainer/kocholding/media/koc/03yatirimci-iliskileri/raporlar/faaliyet-raporlar%C4%B1/koc-holding-2023-annual-report.pdf?ext=.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "d5b58e3d5dfbcae1d8a04b9a194acd672c218400abc8b68ac13bbf4adfd6b96b",
+      "quotes": [
+        {
+          "text": "YEARS ENDED 31 DECEMBER 2023 AND 2022",
+          "where": "PDF p. 210"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2021",
+      "url": "https://cdn.koc.com.tr/cmscontainer/kocholding/media/koc/03yatirimci-iliskileri/raporlar/faaliyet-raporlar%C4%B1/koc-holding-2021_annual-report.pdf?ext=.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "8a7e64130c87981aa8cf82a58262120b596ede8d818d2419c850cafdce6bcf45",
+      "quotes": [
+        {
+          "text": "YEARS ENDED 31 DECEMBER 2021 AND 2020",
+          "where": "PDF p. 188"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 210"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "PDF p. 210"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 1,
+      "where": "PDF p. 188"
+    },
+    {
+      "level": "year",
+      "end": "2020-12-31",
+      "source": 1,
+      "where": "PDF p. 188"
+    }
+  ],
+  "validity": {
+    "from": "2020-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

@@ -1,0 +1,27 @@
+{
+  "id": "molinos-rio-de-la-plata",
+  "country": "AR",
+  "adapter": "document",
+  "key": "molinos-rio-de-la-plata",
+  "name": "Molinos Río de la Plata",
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.molinos.com.ar/media/2024/05/Memoria-y-Balance-2023.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "b181a8fa141c8483eee18a3570ad043deb86ffab3b1af6b43f2326e66eeaa0be"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2023, and 2022",
+      "where": "PDF p. 40",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2022, and 2021",
+      "where": "PDF p. 127",
+      "source": 0
+    }
+  ]
+}

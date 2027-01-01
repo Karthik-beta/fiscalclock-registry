@@ -1,0 +1,38 @@
+{
+  "id": "worley",
+  "country": "AU",
+  "adapter": "document",
+  "key": "worley",
+  "name": "Worley",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.worley.com/-/media/files/worley/investors/results-and-presentations/2026/wor-annual-report-2026.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "bca8125459405067d0c35b0d733d5162af4da3b76ce4eba8d90d9b92aac13cc9"
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.worley.com/-/media/files/worley/investors/results-and-presentations/2025/wor-annual-report-2025.pdf#page=39",
+      "retrieved": "2027-01-01",
+      "sha256": "ba08c1c96ba48e8214eadac92a5977568800788325fcd56326cd5d6daf65b094"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2026",
+      "where": "PDF p. 61",
+      "source": 0
+    },
+    {
+      "text": "YEAR ENDED 30 JUNE 2025",
+      "where": "PDF p. 108",
+      "source": 0
+    },
+    {
+      "text": "YEAR ENDED 30 JUNE 2024",
+      "where": "PDF p. 83",
+      "source": 1
+    }
+  ]
+}

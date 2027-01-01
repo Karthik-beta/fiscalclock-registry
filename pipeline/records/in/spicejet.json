@@ -1,0 +1,48 @@
+{
+  "id": "spicejet",
+  "country": "IN",
+  "adapter": "document",
+  "key": "spicejet",
+  "name": "SpiceJet",
+  "sources": [
+    {
+      "document": "Annual report 2014",
+      "url": "https://corporate.spicejet.com/Content/pdf/2014-15AnnualReport.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "61157d6894b884c85357cdd19dd6d1e004d19c23d4422c1261f3b47f935b45a7"
+    },
+    {
+      "document": "Annual report 2012",
+      "url": "https://corporate.spicejet.com/Content/pdf/2012-13Annual%20Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "b6adb6cacb4673a10f26c26effe989bcca81c39ca60f65413edb1c0b892d88d4"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended March 31, 2015",
+      "where": "PDF p. 5",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2014",
+      "where": "PDF p. 59",
+      "source": 0
+    },
+    {
+      "text": "years ended March 31, 2013",
+      "where": "PDF p. 80",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2012",
+      "where": "PDF p. 85",
+      "source": 0
+    },
+    {
+      "text": "years ended March 31, 2011",
+      "where": "PDF p. 65",
+      "source": 1
+    }
+  ]
+}

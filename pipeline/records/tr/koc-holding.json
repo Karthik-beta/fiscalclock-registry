@@ -1,0 +1,33 @@
+{
+  "id": "koc-holding",
+  "country": "TR",
+  "adapter": "document",
+  "key": "koc-holding",
+  "name": "Koç Holding",
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://cdn.koc.com.tr/cmscontainer/kocholding/media/koc/03yatirimci-iliskileri/raporlar/faaliyet-raporlar%C4%B1/koc-holding-2023-annual-report.pdf?ext=.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "d5b58e3d5dfbcae1d8a04b9a194acd672c218400abc8b68ac13bbf4adfd6b96b"
+    },
+    {
+      "document": "Annual report 2021",
+      "url": "https://cdn.koc.com.tr/cmscontainer/kocholding/media/koc/03yatirimci-iliskileri/raporlar/faaliyet-raporlar%C4%B1/koc-holding-2021_annual-report.pdf?ext=.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "8a7e64130c87981aa8cf82a58262120b596ede8d818d2419c850cafdce6bcf45"
+    }
+  ],
+  "years": [
+    {
+      "text": "YEARS ENDED 31 DECEMBER 2023 AND 2022",
+      "where": "PDF p. 210",
+      "source": 0
+    },
+    {
+      "text": "YEARS ENDED 31 DECEMBER 2021 AND 2020",
+      "where": "PDF p. 188",
+      "source": 1
+    }
+  ]
+}

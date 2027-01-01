@@ -1,0 +1,20 @@
+{
+  "name": "Cipla",
+  "documents": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://www.cipla.com/sites/default/files/Annual-Report-FY-2022-23-Double-page.pdf",
+      "years": [
+        "year ending 31st March, 2023",
+        "Year ended 31st March, 2022"
+      ]
+    },
+    {
+      "document": "Annual report 2021",
+      "url": "https://www.cipla.com/sites/default/files/Annual-Report-2021-22-double-page.pdf",
+      "years": [
+        "year ended 31st March, 2021"
+      ]
+    }
+  ]
+}

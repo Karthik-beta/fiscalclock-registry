@@ -1,0 +1,38 @@
+{
+  "id": "perpetual",
+  "country": "AU",
+  "adapter": "document",
+  "key": "perpetual",
+  "name": "Perpetual Limited",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.perpetual.com.au/4a7725/globalassets/_au-site-media/01-documents/04-group/01-shareholders/annual-reports/fy26/2026-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "157d21624f9428806c2208525846c8759a4f808bd91f16f756ae4ccd78a7aa84"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.perpetual.com.au/4a7b31/globalassets/_au-site-media/01-documents/01-asset-management/01-fund-resources/annual-reports/2024/20.-pewj_barrow-hanley-global-share-fund_30jun2024_fsv2.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "6c923c4e9a4dc8ebf58b995c3c34347eac7424ed55b98d3618edfefe03a0ddb6"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2026",
+      "where": "PDF p. 3",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2025",
+      "where": "PDF p. 20",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "PDF p. 1",
+      "source": 1
+    }
+  ]
+}

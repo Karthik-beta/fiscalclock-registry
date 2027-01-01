@@ -1,0 +1,22 @@
+{
+  "id": "curtiss-wright",
+  "country": "US",
+  "adapter": "document",
+  "key": "curtiss-wright",
+  "name": "Curtiss-Wright",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://curtisswright.com/sites/default/files/Investor-Relations/governance/Annual-meeting/CW%20AR2025_w10K%20Final.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "35203d3661e1f053660484a59b32f80060280fe8ed0ab24e9124febfc825ae20"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024, and 2023",
+      "where": "PDF p. 61",
+      "source": 0
+    }
+  ]
+}

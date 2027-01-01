@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "danaos",
+  "name": "Danaos Corporation",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s2.q4cdn.com/951507448/files/doc_financials/2025/ar/Danaos-Corporation_Annual-Report-2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "fdbd9e78a6b1ff7a71e25e184869e72b39f585249a1d4568ead981ef0b5ccdf9",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2025, 2024 and 2023",
+          "where": "pp. 60 and 61, PDF p. 44"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://s2.q4cdn.com/951507448/files/doc_financials/2023/ar/Danaos-Corporation-Annual-Report-2023.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "ae280433ad599e35b6790387d581bcb65a0be9d4eaf47d319fcdd5f1915f701a",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2023, 2022 and 2021",
+          "where": "pp. 50 and 51, PDF p. 38"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "pp. 60 and 61, PDF p. 44"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "pp. 60 and 61, PDF p. 44"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "pp. 60 and 61, PDF p. 44"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "pp. 50 and 51, PDF p. 38"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 1,
+      "where": "pp. 50 and 51, PDF p. 38"
+    }
+  ],
+  "validity": {
+    "from": "2021-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

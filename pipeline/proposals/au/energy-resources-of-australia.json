@@ -1,0 +1,21 @@
+{
+  "name": "Energy Resources of Australia",
+  "documents": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.energyres.com.au/uploads/2025-Annual-Report-web.pdf",
+      "years": [
+        "year ended 31 December 2025",
+        "YEAR ENDED 31 DECEMBER 2024"
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.energyres.com.au/uploads/ERA-Annual-Report-2023_FINAL.pdf",
+      "years": [
+        "year ended 31 December 2023",
+        "YEAR ENDED 31 DECEMBER 2022"
+      ]
+    }
+  ]
+}

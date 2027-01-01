@@ -1,0 +1,22 @@
+{
+  "id": "jetblue-airways",
+  "country": "US",
+  "adapter": "document",
+  "key": "jetblue-airways",
+  "name": "JetBlue Airways",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s202.q4cdn.com/853609783/files/doc_financials/2025/ar/2025-JetBlue-Proxy.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "c598272e3bf1b70e816ed1d0c78c96aadb6c1d5fdac395a75989e3cfac0b99d8"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2024, 2023, and 2022",
+      "where": "PDF p. 62",
+      "source": 0
+    }
+  ]
+}

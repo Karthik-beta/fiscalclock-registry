@@ -1,0 +1,33 @@
+{
+  "id": "wells-fargo",
+  "country": "US",
+  "adapter": "document",
+  "key": "wells-fargo",
+  "name": "Wells Fargo",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2026-proxy-statement.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "81c164d07010fd1e8258c08c1fe676ad7feb2e290526c6b6814cea3577894dbb"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2024-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "2e6f248c7e2fb4078aa0a09a3cb6cd027406da4057acd2b543869d831f1b093c"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2025",
+      "where": "PDF p. 3",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2024, 2023 and 2022",
+      "where": "PDF p. 16",
+      "source": 1
+    }
+  ]
+}

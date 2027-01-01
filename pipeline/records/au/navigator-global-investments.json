@@ -1,0 +1,32 @@
+{
+  "id": "navigator-global-investments",
+  "country": "AU",
+  "adapter": "document",
+  "key": "navigator-global-investments",
+  "name": "Navigator Global Investments",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://cdn.prod.website-files.com/62e0236ec6ce300ddd4fd302/6a8b8222c1ce9ade02b42dbe_20260824-NGI-2026%20Annual%20Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "2c811aee29ef738e0f4e672d51202955ab999e0a44c9f84b26f537a67231980d"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2026",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2025",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "PDF p. 69",
+      "source": 0
+    }
+  ]
+}

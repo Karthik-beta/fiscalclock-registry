@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "amcor",
+  "name": "Amcor",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2024",
+      "url": "https://downloads.ctfassets.net/f7tuyt85vtoa/4NIqgqYVvuDbLh72xmPssW/0f5370531ddae8a742926ea03c0da6bc/Amcor_Annual_Report_2024_WEB.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "24903229ffae1f7bcb7ad86f16aa721190a03d36e5092995b53fd5d192eca663",
+      "quotes": [
+        {
+          "text": "Years ended June 30, 2024 2023 2022",
+          "where": "PDF p. 49"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2022",
+      "url": "https://assets.ctfassets.net/f7tuyt85vtoa/5zLv7sYNadeuq12za3Gdb7/f1c3b42ef99c0c8961872a9305b5eca3/Amcor_Annual_Report_2022.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "d266e21e40b0270bda7f54df853e740e5794c47086923447e42541cd3c0871c9",
+      "quotes": [
+        {
+          "text": "Years ended June 30, 2022 2021 2020",
+          "where": "PDF p. 51"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 0,
+      "where": "PDF p. 49"
+    },
+    {
+      "level": "year",
+      "end": "2023-06-30",
+      "source": 0,
+      "where": "PDF p. 49"
+    },
+    {
+      "level": "year",
+      "end": "2022-06-30",
+      "source": 0,
+      "where": "PDF p. 49"
+    },
+    {
+      "level": "year",
+      "end": "2021-06-30",
+      "source": 1,
+      "where": "PDF p. 51"
+    },
+    {
+      "level": "year",
+      "end": "2020-06-30",
+      "source": 1,
+      "where": "PDF p. 51"
+    }
+  ],
+  "validity": {
+    "from": "2020-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

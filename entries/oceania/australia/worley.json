@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "worley",
+  "name": "Worley",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.worley.com/-/media/files/worley/investors/results-and-presentations/2026/wor-annual-report-2026.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "bca8125459405067d0c35b0d733d5162af4da3b76ce4eba8d90d9b92aac13cc9",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2026",
+          "where": "PDF p. 61"
+        },
+        {
+          "text": "YEAR ENDED 30 JUNE 2025",
+          "where": "PDF p. 108"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.worley.com/-/media/files/worley/investors/results-and-presentations/2025/wor-annual-report-2025.pdf#page=39",
+      "retrieved": "2027-01-01",
+      "sha256": "ba08c1c96ba48e8214eadac92a5977568800788325fcd56326cd5d6daf65b094",
+      "quotes": [
+        {
+          "text": "YEAR ENDED 30 JUNE 2024",
+          "where": "PDF p. 83"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-06-30",
+      "source": 0,
+      "where": "PDF p. 61"
+    },
+    {
+      "level": "year",
+      "end": "2025-06-30",
+      "source": 0,
+      "where": "PDF p. 108"
+    },
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 1,
+      "where": "PDF p. 83"
+    }
+  ],
+  "validity": {
+    "from": "2024-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

@@ -1,0 +1,33 @@
+{
+  "id": "galicia-financial-group",
+  "country": "AR",
+  "adapter": "document",
+  "key": "galicia-financial-group",
+  "name": "GALICIA FINANCIAL GROUP",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://b.gfgsa.com/app/uploads/2026/04/GGAL_20F_2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "c4baaf5d3135f4de40b210eead8fa289d74428c63e6c01b795a32749aeb1bd66"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://b.gfgsa.com/app/uploads/2024/04/20FFinancialStatements_GFG_2023.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "1d754a0445824158c300c4e1c826ddc69b709c09a641d2d3c9066f0cad23bd94"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024 and 2023",
+      "where": "PDF p. 6",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023, 2022 and 2021",
+      "where": "PDF p. 6",
+      "source": 1
+    }
+  ]
+}

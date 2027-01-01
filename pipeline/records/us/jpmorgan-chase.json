@@ -1,0 +1,33 @@
+{
+  "id": "jpmorgan-chase",
+  "country": "US",
+  "adapter": "document",
+  "key": "jpmorgan-chase",
+  "name": "JPMorgan Chase",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "2a3ee9733eafd01e7667c5540fbd797c4cc688d14f00638a877f5623d1316d9d"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2023.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "bebb7c4abb278396187cadcac8006951ffcee7dde7c7b458ef364befacbd8908"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024 and 2023",
+      "where": "PDF p. 76",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023, 2022 and 2021",
+      "where": "PDF p. 84",
+      "source": 1
+    }
+  ]
+}

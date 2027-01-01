@@ -1,0 +1,43 @@
+{
+  "id": "bendigo-bank",
+  "country": "AU",
+  "adapter": "document",
+  "key": "bendigo-bank",
+  "name": "Bendigo Bank",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.bendigobank.com.au/globalassets/documents/bendigoadelaide/investorcentre/results-and-reporting/annual-reviews/2026-annual-financial-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "30736c3aafe08fbe4a6e50d902610b9951dd8ae3943ba968601cab5e8eef41b0"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.bendigobank.com.au/globalassets/documents/bendigoadelaide/investorcentre/results-and-reporting/annual-reviews/annual-financial-report-2024.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "10038c9f310f41ad045e78dcb019b89b67116ff645970d0cead737b0cc445560"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2026",
+      "where": "PDF p. 4",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2025",
+      "where": "PDF p. 58",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "PDF p. 18",
+      "source": 1
+    },
+    {
+      "text": "year ended 30 June 2023",
+      "where": "PDF p. 44",
+      "source": 1
+    }
+  ]
+}

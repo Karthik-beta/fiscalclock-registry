@@ -1,0 +1,33 @@
+{
+  "id": "alaska-airlines",
+  "country": "US",
+  "adapter": "document",
+  "key": "alaska-airlines",
+  "name": "Alaska Airlines",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://news.alaskaair.com/wp-content/uploads/2026/03/2025-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "1a281ba7e1036e12ae3ded615c723822ef15644137bd611490b0a697aaf46134"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://news.alaskaair.com/wp-content/uploads/2024/08/ALK-2023-Annual-Report_BMK.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "eaf1083b1a1c5a1c70a77c625936204a670046494d934b4c7903bba4932d50b9"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024, and 2023",
+      "where": "PDF p. 14",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023, 2022, and 2021",
+      "where": "PDF p. 13",
+      "source": 1
+    }
+  ]
+}

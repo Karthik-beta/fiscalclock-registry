@@ -1,0 +1,22 @@
+{
+  "id": "transportadora-de-gas-del-sur",
+  "country": "AR",
+  "adapter": "document",
+  "key": "transportadora-de-gas-del-sur",
+  "name": "Transportadora de Gas del Sur",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.tgs.com.ar/wp-content/uploads/2026/04/AS-FILED-GAS-TRANSPORTER-OF-THE-SOUTH-INC-20F-2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "c7757f108ce24d86a3380754fb705474a0fd47f1a536f40b43b51824b897b604"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024, 2023, 2022 and 2021",
+      "where": "PDF p. 118",
+      "source": 0
+    }
+  ]
+}

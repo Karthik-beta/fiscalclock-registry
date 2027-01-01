@@ -1,0 +1,33 @@
+{
+  "id": "julius-berger-nigeria",
+  "country": "NG",
+  "adapter": "document",
+  "key": "julius-berger-nigeria",
+  "name": "Julius Berger Nigeria",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.julius-berger.com/fileadmin/julius_berger_nigeria_pictures/7_0_press/annual_reports/2026.05.05_julius_berger_nigeria_plc_-_annual_reports_2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "b71704424d46df28aca12fbbf8fcd359365113c460761c540883fbfa515fb05c"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.julius-berger.com/fileadmin/julius_berger_nigeria_pictures/7_0_press/annual_reports/annual_reports_2024.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "edbd43f3b1907c7f7b136662b692acc151bfe76a0e95d30b8f9ac19e15ca78a6"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025 and 2024",
+      "where": "pp. 21 and 22, PDF p. 13",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2024 and 2023",
+      "where": "pp. 21 and 22, PDF p. 13",
+      "source": 1
+    }
+  ]
+}

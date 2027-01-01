@@ -1,0 +1,33 @@
+{
+  "id": "danaos",
+  "country": "MH",
+  "adapter": "document",
+  "key": "danaos",
+  "name": "Danaos Corporation",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s2.q4cdn.com/951507448/files/doc_financials/2025/ar/Danaos-Corporation_Annual-Report-2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "fdbd9e78a6b1ff7a71e25e184869e72b39f585249a1d4568ead981ef0b5ccdf9"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://s2.q4cdn.com/951507448/files/doc_financials/2023/ar/Danaos-Corporation-Annual-Report-2023.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "ae280433ad599e35b6790387d581bcb65a0be9d4eaf47d319fcdd5f1915f701a"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024 and 2023",
+      "where": "pp. 60 and 61, PDF p. 44",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023, 2022 and 2021",
+      "where": "pp. 50 and 51, PDF p. 38",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "energy-resources-of-australia",
+  "country": "AU",
+  "adapter": "document",
+  "key": "energy-resources-of-australia",
+  "name": "Energy Resources of Australia",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.energyres.com.au/uploads/2025-Annual-Report-web.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "d96e382ba132ab5e5bb6e417a4d8eb20edeef411b948bf4f0c03bb153c90c761"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.energyres.com.au/uploads/ERA-Annual-Report-2023_FINAL.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "a94bbda71055384625a8b290eb9fb43b7baa378e3cf6edadaefd3d14e7ce7688"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2025",
+      "where": "PDF p. 28",
+      "source": 0
+    },
+    {
+      "text": "YEAR ENDED 31 DECEMBER 2024",
+      "where": "PDF p. 51",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 62",
+      "source": 1
+    },
+    {
+      "text": "YEAR ENDED 31 DECEMBER 2022",
+      "where": "PDF p. 92",
+      "source": 1
+    }
+  ]
+}

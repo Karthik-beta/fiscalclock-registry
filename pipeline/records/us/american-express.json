@@ -1,0 +1,33 @@
+{
+  "id": "american-express",
+  "country": "US",
+  "adapter": "document",
+  "key": "american-express",
+  "name": "American Express",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s26.q4cdn.com/747928648/files/doc_financials/2025/ar/American-Express-Annual-Report-2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "3584b526e9be14739646ae51209a84b03c4b2ff31573b489bb22d39417217cfa"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://s26.q4cdn.com/747928648/files/doc_financials/2023/ar/American-Express-Annual-Report-2023.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "c26831580bce614732fce3a9eaa765e4a525ed053592b8ed8f3ec067069fc7d7"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024 and 2023",
+      "where": "PDF p. 61",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023, 2022 and 2021",
+      "where": "PDF p. 53",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "cipla",
+  "country": "IN",
+  "adapter": "document",
+  "key": "cipla",
+  "name": "Cipla",
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://www.cipla.com/sites/default/files/Annual-Report-FY-2022-23-Double-page.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "abb87fd27b1a7e172c1976fa81b3e6a8e1001591f3979721188b41f6d27371d4"
+    },
+    {
+      "document": "Annual report 2021",
+      "url": "https://www.cipla.com/sites/default/files/Annual-Report-2021-22-double-page.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "a90e6e5ddf95ec0449a6fc6a3cc8ccdfc3d0cc5ed9448ffa0060604de5b3d25f"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ending 31st March, 2023",
+      "where": "pp. 12 and 13, PDF p. 8",
+      "source": 0
+    },
+    {
+      "text": "Year ended 31st March, 2022",
+      "where": "pp. 120 and 121, PDF p. 62",
+      "source": 0
+    },
+    {
+      "text": "year ended 31st March, 2021",
+      "where": "PDF p. 109",
+      "source": 1
+    }
+  ]
+}

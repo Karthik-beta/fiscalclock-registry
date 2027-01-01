@@ -1,0 +1,20 @@
+{
+  "name": "Appen",
+  "documents": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://cdn.prod.website-files.com/656a605609413dfd3feb9d34/699fbc072974a573b2b7a48c_Appen%20Annual%20Report%202025.pdf",
+      "years": [
+        "Year ended 31 December 2025",
+        "Year ended 31 December 2024"
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://cdn.prod.website-files.com/656a605609413dfd3feb9d34/67c1060434fb0aa9be39659f_Appen%20Annual%20Report%202024.pdf",
+      "years": [
+        "Year ended 31 December 2023"
+      ]
+    }
+  ]
+}

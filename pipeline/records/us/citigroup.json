@@ -1,0 +1,33 @@
+{
+  "id": "citigroup",
+  "country": "US",
+  "adapter": "document",
+  "key": "citigroup",
+  "name": "Citigroup",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.citigroup.com/rcs/citigpa/storage/public/Annual_Report/2025/2026-citi-proxy-statement.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "c1d2cdd8c9ecccf5f5f4b5274499cd8f7c0dd6f7d690e951c5eed5952bbbacaf"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.citigroup.com/rcs/citigpa/storage/public/citi-2024-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025 and 2024",
+      "where": "PDF p. 71",
+      "source": 0
+    },
+    {
+      "text": "Years Ended December 31, 2024, 2023 and 2022",
+      "where": "PDF p. 148",
+      "source": 1
+    }
+  ]
+}

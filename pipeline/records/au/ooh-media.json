@@ -1,0 +1,42 @@
+{
+  "id": "ooh-media",
+  "country": "AU",
+  "adapter": "document",
+  "key": "ooh-media",
+  "name": "oOh!media",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://oohmedia.com.au/wp-content/uploads/2026/12/2025-oOhmedia-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "8adf13ce220e2abe0f11f009bfa92b61a274c5af502e97a6172ef34230419c50"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2025",
+      "where": "PDF p. 14",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "PDF p. 195",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 195",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2024",
+      "where": "PDF p. 195",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2026",
+      "where": "PDF p. 195",
+      "source": 0
+    }
+  ]
+}

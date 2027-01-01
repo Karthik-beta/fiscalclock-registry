@@ -1,0 +1,122 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "qube-logistics",
+  "name": "Qube Logistics",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://qube.com.au/wp-content/uploads/2025/08/Annual-Report-2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "07b490ad231be7c5d0f12ac20d8d509858db3411d71313589e4896768b2f0baa",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2025",
+          "where": "PDF p. 8"
+        },
+        {
+          "text": "Year Ended 30 June 2021 2022 2023 2024 2025",
+          "where": "PDF p. 39"
+        },
+        {
+          "text": "year ending 30 June 2024",
+          "where": "PDF p. 47"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://qube.com.au/wp-content/uploads/2024/03/Annual-Report-2023.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "c70e70336952928b49c6e721afba6ca0b9ec6627e6126e5f1269414febb43141",
+      "quotes": [
+        {
+          "text": "YEAR ENDED 30 JUNE 2023",
+          "where": "PDF p. 8"
+        },
+        {
+          "text": "Year ended 30 June 2022",
+          "where": "PDF p. 86"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-06-30",
+      "source": 0,
+      "where": "PDF p. 8"
+    },
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 0,
+      "where": "PDF p. 47"
+    },
+    {
+      "level": "year",
+      "end": "2023-06-30",
+      "source": 1,
+      "where": "PDF p. 8"
+    },
+    {
+      "level": "year",
+      "end": "2022-06-30",
+      "source": 1,
+      "where": "PDF p. 86"
+    },
+    {
+      "level": "year",
+      "end": "2021-06-30",
+      "source": 0,
+      "where": "PDF p. 39"
+    }
+  ],
+  "validity": {
+    "from": "2021-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

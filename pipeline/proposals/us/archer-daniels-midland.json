@@ -1,0 +1,20 @@
+{
+  "name": "Archer Daniels Midland",
+  "documents": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://s1.q4cdn.com/365366812/files/doc_financials/2021/ar/2022-Letter-to-Stockholders-and-Proxy.pdf",
+      "years": [
+        "years ended December 31, 2021, 2020, and 2019"
+      ]
+    },
+    {
+      "document": "Annual report 2021",
+      "url": "https://s1.q4cdn.com/365366812/files/doc_financials/2020/ar/2021-Letter-to-Stockholders-and-Proxy.pdf",
+      "years": [
+        "years ended December 31, 2020, 2019, and 2018",
+        "year ended December 31, 2017"
+      ]
+    }
+  ]
+}

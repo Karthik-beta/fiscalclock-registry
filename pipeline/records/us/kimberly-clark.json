@@ -1,0 +1,32 @@
+{
+  "id": "kimberly-clark",
+  "country": "US",
+  "adapter": "document",
+  "key": "kimberly-clark",
+  "name": "Kimberly-Clark",
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.kimberly-clark.com/-/media/kimberly/pdf/annual-report/kimberly%20clark%202023%20annual%20report.pdf?rev=-1&hash=B56ADC959DFFC115809C94F4190FBEF5",
+      "retrieved": "2027-01-01",
+      "sha256": "b0732e361c81b6a85837ab8d1505c46e58c7f3994b812796b44215cd2859be01"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2023, 2022 and 2021",
+      "where": "PDF p. 46",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2019",
+      "where": "PDF p. 75",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2020",
+      "where": "PDF p. 76",
+      "source": 0
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "SpiceJet",
+  "documents": [
+    {
+      "document": "Annual report 2014",
+      "url": "https://corporate.spicejet.com/Content/pdf/2014-15AnnualReport.pdf",
+      "years": [
+        "year ended March 31, 2015",
+        "year ended March 31, 2014",
+        "years ended March 31, 2013",
+        "year ended March 31, 2012"
+      ]
+    },
+    {
+      "document": "Annual report 2012",
+      "url": "https://corporate.spicejet.com/Content/pdf/2012-13Annual%20Report.pdf",
+      "years": [
+        "years ended March 31, 2011"
+      ]
+    }
+  ]
+}

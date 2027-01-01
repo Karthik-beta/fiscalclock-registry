@@ -1,0 +1,27 @@
+{
+  "id": "grupo-exito",
+  "country": "CO",
+  "adapter": "document",
+  "key": "grupo-exito",
+  "name": "Grupo Éxito",
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.grupoexito.com.co/es/Periodic-Integrated-report-2023.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "b8ad1eea245ce219206c94d2f88dc35faa88824054937564f98d1f7319026c8b"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ending on December 31, 2021 and 2020",
+      "where": "PDF p. 56",
+      "source": 0
+    },
+    {
+      "text": "Years ended December 31, 2023, 2022",
+      "where": "PDF p. 204",
+      "source": 0
+    }
+  ]
+}
