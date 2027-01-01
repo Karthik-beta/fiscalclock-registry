@@ -2,9 +2,12 @@
 
 import json
 import re
+import sys
 import urllib.parse
 import urllib.request
-import urllib.robotparser
+
+sys.path.insert(0, ".")
+from pipeline import allowed  # noqa: E402, the registry's own reading of robots.txt
 
 API = "http://localhost:3002/v2"
 REPORT = re.compile(r"(annual|integrated)[\W_]*(integrated[\W_]*)?(report|review)|memoria|relat[oó]rio[\W_]*anual|20-?F", re.I)
@@ -29,15 +32,6 @@ BR|Suzano|https://ri.suzano.com.br
 BR|WEG|https://ri.weg.net
 CL|Enel Americas|https://www.enelamericas.com
 CL|Empresas Copec|https://investor.empresascopec.cl"""
-
-
-def allowed(url):
-    robots = urllib.robotparser.RobotFileParser(urllib.parse.urljoin(url, "/robots.txt"))
-    try:
-        robots.read()
-    except Exception:
-        return False
-    return robots.can_fetch("*", url)
 
 
 def post(path, body):
@@ -65,7 +59,9 @@ def reports(found):
 def find(site):
     if not allowed(site):
         return {}, "robots.txt or no answer"
-    found = links(post("/map", {"url": site, "search": "annual report", "limit": 500}))
+    answer = post("/map", {"url": site, "limit": 500})  # no search term, which needs an index
+    print(f"  map {site}: {json.dumps(answer)[:300]}", flush=True)
+    found = links(answer)
     years = reports(found)
     pages = [url for url, title in found if ".pdf" not in url.lower() and PAGE.search(url + title)]
     for page in sorted(pages, key=lambda url: ("annual" not in url.lower(), len(url)))[:4]:

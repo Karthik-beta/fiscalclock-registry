@@ -34,7 +34,8 @@ jobs:
       - name: Find report links
         run: |
           python -I phileas/trials/firecrawl.py | tee found.txt
-          cat found.txt >> "$GITHUB_STEP_SUMMARY"
+          grep '^|\|leads from' found.txt >> "$GITHUB_STEP_SUMMARY"
+          tail -30 serve.log
       - name: Put the leads through the pipeline
         run: |
           sudo apt-get update --quiet=2 && sudo apt-get install --yes --no-install-recommends poppler-utils
