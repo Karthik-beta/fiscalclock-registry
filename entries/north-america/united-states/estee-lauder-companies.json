@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "estee-lauder-companies",
+  "name": "Estée Lauder Companies",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2017",
+      "url": "https://media.elcompanies.com/files/e/estee-lauder-companies/global/news-and-media/media-resources/resources-and-reports/reports/elc-annual-report-2017.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "2e416a939523e7494d1f4610746fff60e6b6042bdf81c7e3e54886689c698dfc",
+      "quotes": [
+        {
+          "text": "years ended June 30, 2017 and 2016",
+          "where": "PDF p. 74"
+        },
+        {
+          "text": "year ended June 30, 2015",
+          "where": "PDF p. 40"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2016",
+      "url": "https://media.elcompanies.com/files/e/estee-lauder-companies/global/investors/earnings-and-financials/annual-reports/elc-ar-2016.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "d650050b599720d6e61c17f9b5f3f16f2c02e1de2492fe637489b170f785cea5",
+      "quotes": [
+        {
+          "text": "Year Ended June 30, 2014",
+          "where": "PDF p. 72"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2017-06-30",
+      "source": 0,
+      "where": "PDF p. 74"
+    },
+    {
+      "level": "year",
+      "end": "2016-06-30",
+      "source": 0,
+      "where": "PDF p. 74"
+    },
+    {
+      "level": "year",
+      "end": "2015-06-30",
+      "source": 0,
+      "where": "PDF p. 40"
+    },
+    {
+      "level": "year",
+      "end": "2014-06-30",
+      "source": 1,
+      "where": "PDF p. 72"
+    }
+  ],
+  "validity": {
+    "from": "2014-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

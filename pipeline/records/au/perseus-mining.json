@@ -1,0 +1,43 @@
+{
+  "id": "perseus-mining",
+  "country": "AU",
+  "adapter": "document",
+  "key": "perseus-mining",
+  "name": "Perseus Mining Limited",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://perseusmining.com/wp-content/uploads/2026/08/Annual-Report-2026.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "1c4f536581800c5d641635e2c2cce5ed79115d9c922142c91826df4099923bb7"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://perseusmining.com/wp-content/uploads/2024/08/Annual-Report-2024.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "7155ec386047c81d428bc9162711aa54924c4b4b6b648949b212ad60dc5b9e0e"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2026",
+      "where": "pp. 2 and 3, PDF p. 2",
+      "source": 0
+    },
+    {
+      "text": "YEAR ENDED 30 JUNE 2025",
+      "where": "pp. 2 and 3, PDF p. 2",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "PDF p. 2",
+      "source": 1
+    },
+    {
+      "text": "YEAR ENDED 30 JUNE 2023",
+      "where": "PDF p. 2",
+      "source": 1
+    }
+  ]
+}

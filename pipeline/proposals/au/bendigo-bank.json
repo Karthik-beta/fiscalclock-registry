@@ -1,0 +1,21 @@
+{
+  "name": "Bendigo Bank",
+  "documents": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.bendigobank.com.au/globalassets/documents/bendigoadelaide/investorcentre/results-and-reporting/annual-reviews/2026-annual-financial-report.pdf",
+      "years": [
+        "year ended 30 June 2026",
+        "year ended 30 June 2025"
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.bendigobank.com.au/globalassets/documents/bendigoadelaide/investorcentre/results-and-reporting/annual-reviews/annual-financial-report-2024.pdf",
+      "years": [
+        "year ended 30 June 2024",
+        "year ended 30 June 2023"
+      ]
+    }
+  ]
+}

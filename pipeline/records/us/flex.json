@@ -1,0 +1,22 @@
+{
+  "id": "flex",
+  "country": "US",
+  "adapter": "document",
+  "key": "flex",
+  "name": "Flex Ltd.",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://s202.q4cdn.com/732614612/files/doc_financials/2026/ar/FLEX-2026-Annual-Report_Proxy-Combo-Book-for-Web-bookmarked.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "7cb7cfb50cfdcd9e5f4e13bc570d4ace11fcaebd4f62aded5d48162283ab4717"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended March 31, 2026, 2025, 2024, 2023 and 2022",
+      "where": "PDF p. 86",
+      "source": 0
+    }
+  ]
+}

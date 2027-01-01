@@ -1,0 +1,19 @@
+{
+  "name": "JPMorgan Chase",
+  "documents": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2025.pdf",
+      "years": [
+        "years ended December 31, 2025, 2024 and 2023"
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2023.pdf",
+      "years": [
+        "years ended December 31, 2023, 2022 and 2021"
+      ]
+    }
+  ]
+}

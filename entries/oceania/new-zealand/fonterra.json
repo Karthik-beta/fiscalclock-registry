@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "fonterra",
+  "name": "Fonterra",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 8,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2017",
+      "url": "https://www.fonterra.com/content/dam/fonterra-public-website/phase-2/new-zealand/pdfs-docs-infographics/pdfs-and-documents/financial-results/pdf-fonterra-fonterra-annual-review-2017.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "c13162eccebd9798ab88a522fd40575e28d31ae5ad755415595a512f6171ea5e",
+      "quotes": [
+        {
+          "text": "years ended 31 July 2016, 2015 and 2014",
+          "where": "pp. 102 and 103, PDF p. 53"
+        },
+        {
+          "text": "YEAR ENDED 31 JULY 2017",
+          "where": "pp. 34 and 35, PDF p. 19"
+        },
+        {
+          "text": "year ended 31 July 2013",
+          "where": "pp. 102 and 103, PDF p. 53"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2017-07-31",
+      "source": 0,
+      "where": "pp. 34 and 35, PDF p. 19"
+    },
+    {
+      "level": "year",
+      "end": "2016-07-31",
+      "source": 0,
+      "where": "pp. 102 and 103, PDF p. 53"
+    },
+    {
+      "level": "year",
+      "end": "2015-07-31",
+      "source": 0,
+      "where": "pp. 102 and 103, PDF p. 53"
+    },
+    {
+      "level": "year",
+      "end": "2014-07-31",
+      "source": 0,
+      "where": "pp. 102 and 103, PDF p. 53"
+    },
+    {
+      "level": "year",
+      "end": "2013-07-31",
+      "source": 0,
+      "where": "pp. 102 and 103, PDF p. 53"
+    }
+  ],
+  "validity": {
+    "from": "2013-07-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

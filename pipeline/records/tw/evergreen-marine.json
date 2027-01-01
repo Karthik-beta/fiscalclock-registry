@@ -1,0 +1,27 @@
+{
+  "id": "evergreen-marine",
+  "country": "TW",
+  "adapter": "document",
+  "key": "evergreen-marine",
+  "name": "Evergreen Marine",
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.evergreen-marine.com/doc/financial/pdf/en/annualReports/2023AR.pdf?v=1798631631050",
+      "retrieved": "2027-01-01",
+      "sha256": "f270d6a220b6dcbfaf56b6170624bee99462b8393fbeeefa56e3eed82c6ecbb4"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2023 and 2022",
+      "where": "PDF p. 220",
+      "source": 0
+    },
+    {
+      "text": "Year ended December 31, 2021",
+      "where": "PDF p. 286",
+      "source": 0
+    }
+  ]
+}

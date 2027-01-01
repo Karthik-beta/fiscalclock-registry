@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "sonic-healthcare",
+  "name": "Sonic Healthcare",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://investors.sonichealthcare.com/FormBuilder/_Resource/_module/T8Ln_c4ibUqyFnnNe9zNRA/docs/Reports/AR/shl-annual-report-2026.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "a08f90f87d42c7fda5423adf4223e56a87cddf72ad1550a59c60440d727ba510",
+      "quotes": [
+        {
+          "text": "years ended 30 June 2026 and 2025",
+          "where": "PDF p. 35"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://investors.sonichealthcare.com/FormBuilder/_Resource/_module/T8Ln_c4ibUqyFnnNe9zNRA/docs/Reports/AR/SHL_AnnualReport_2024.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "4e236933db2fbd97d103bfa45804d9e52d4b65f23c7ea1f1b4fd055e10c45b2d",
+      "quotes": [
+        {
+          "text": "years ended 30 June 2024 and 2023",
+          "where": "PDF p. 35"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-06-30",
+      "source": 0,
+      "where": "PDF p. 35"
+    },
+    {
+      "level": "year",
+      "end": "2025-06-30",
+      "source": 0,
+      "where": "PDF p. 35"
+    },
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 1,
+      "where": "PDF p. 35"
+    },
+    {
+      "level": "year",
+      "end": "2023-06-30",
+      "source": 1,
+      "where": "PDF p. 35"
+    }
+  ],
+  "validity": {
+    "from": "2023-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

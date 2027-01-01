@@ -1,0 +1,33 @@
+{
+  "id": "sonic-healthcare",
+  "country": "AU",
+  "adapter": "document",
+  "key": "sonic-healthcare",
+  "name": "Sonic Healthcare",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://investors.sonichealthcare.com/FormBuilder/_Resource/_module/T8Ln_c4ibUqyFnnNe9zNRA/docs/Reports/AR/shl-annual-report-2026.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "a08f90f87d42c7fda5423adf4223e56a87cddf72ad1550a59c60440d727ba510"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://investors.sonichealthcare.com/FormBuilder/_Resource/_module/T8Ln_c4ibUqyFnnNe9zNRA/docs/Reports/AR/SHL_AnnualReport_2024.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "4e236933db2fbd97d103bfa45804d9e52d4b65f23c7ea1f1b4fd055e10c45b2d"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 30 June 2026 and 2025",
+      "where": "PDF p. 35",
+      "source": 0
+    },
+    {
+      "text": "years ended 30 June 2024 and 2023",
+      "where": "PDF p. 35",
+      "source": 1
+    }
+  ]
+}

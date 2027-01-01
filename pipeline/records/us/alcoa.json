@@ -1,0 +1,33 @@
+{
+  "id": "alcoa",
+  "country": "US",
+  "adapter": "document",
+  "key": "alcoa",
+  "name": "Alcoa",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s25.q4cdn.com/195584580/files/doc_financials/2025/ar/2025_Alcoa_Corp_Annual_Report_Bookmarked.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "c899f9ed7d910e3c403b23573687a7f859bd377781c3c80645e046302a3e13b1"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://s25.q4cdn.com/195584580/files/doc_financials/2023/ar/alcoa-corp-2023-annual-report-final-bookmarked.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "670c3fad294c7e83b481f16574f9164e3f1edadcbe493d997e747e34cab0ab6a"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024, and 2023",
+      "where": "PDF p. 43",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023, 2022, and 2021",
+      "where": "PDF p. 43",
+      "source": 1
+    }
+  ]
+}

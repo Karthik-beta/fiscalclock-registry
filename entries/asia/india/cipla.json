@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "cipla",
+  "name": "Cipla",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://www.cipla.com/sites/default/files/Annual-Report-FY-2022-23-Double-page.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "abb87fd27b1a7e172c1976fa81b3e6a8e1001591f3979721188b41f6d27371d4",
+      "quotes": [
+        {
+          "text": "year ending 31st March, 2023",
+          "where": "pp. 12 and 13, PDF p. 8"
+        },
+        {
+          "text": "Year ended 31st March, 2022",
+          "where": "pp. 120 and 121, PDF p. 62"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2021",
+      "url": "https://www.cipla.com/sites/default/files/Annual-Report-2021-22-double-page.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "a90e6e5ddf95ec0449a6fc6a3cc8ccdfc3d0cc5ed9448ffa0060604de5b3d25f",
+      "quotes": [
+        {
+          "text": "year ended 31st March, 2021",
+          "where": "PDF p. 109"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2023-03-31",
+      "source": 0,
+      "where": "pp. 12 and 13, PDF p. 8"
+    },
+    {
+      "level": "year",
+      "end": "2022-03-31",
+      "source": 0,
+      "where": "pp. 120 and 121, PDF p. 62"
+    },
+    {
+      "level": "year",
+      "end": "2021-03-31",
+      "source": 1,
+      "where": "PDF p. 109"
+    }
+  ],
+  "validity": {
+    "from": "2021-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

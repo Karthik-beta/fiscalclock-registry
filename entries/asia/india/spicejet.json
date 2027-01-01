@@ -1,0 +1,122 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "spicejet",
+  "name": "SpiceJet",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2014",
+      "url": "https://corporate.spicejet.com/Content/pdf/2014-15AnnualReport.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "61157d6894b884c85357cdd19dd6d1e004d19c23d4422c1261f3b47f935b45a7",
+      "quotes": [
+        {
+          "text": "year ended March 31, 2015",
+          "where": "PDF p. 5"
+        },
+        {
+          "text": "year ended March 31, 2014",
+          "where": "PDF p. 59"
+        },
+        {
+          "text": "years ended March 31, 2013",
+          "where": "PDF p. 80"
+        },
+        {
+          "text": "year ended March 31, 2012",
+          "where": "PDF p. 85"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2012",
+      "url": "https://corporate.spicejet.com/Content/pdf/2012-13Annual%20Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "b6adb6cacb4673a10f26c26effe989bcca81c39ca60f65413edb1c0b892d88d4",
+      "quotes": [
+        {
+          "text": "years ended March 31, 2011",
+          "where": "PDF p. 65"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2015-03-31",
+      "source": 0,
+      "where": "PDF p. 5"
+    },
+    {
+      "level": "year",
+      "end": "2014-03-31",
+      "source": 0,
+      "where": "PDF p. 59"
+    },
+    {
+      "level": "year",
+      "end": "2013-03-31",
+      "source": 0,
+      "where": "PDF p. 80"
+    },
+    {
+      "level": "year",
+      "end": "2012-03-31",
+      "source": 0,
+      "where": "PDF p. 85"
+    },
+    {
+      "level": "year",
+      "end": "2011-03-31",
+      "source": 1,
+      "where": "PDF p. 65"
+    }
+  ],
+  "validity": {
+    "from": "2011-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

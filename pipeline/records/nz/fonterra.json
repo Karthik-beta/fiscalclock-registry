@@ -1,0 +1,32 @@
+{
+  "id": "fonterra",
+  "country": "NZ",
+  "adapter": "document",
+  "key": "fonterra",
+  "name": "Fonterra",
+  "sources": [
+    {
+      "document": "Annual report 2017",
+      "url": "https://www.fonterra.com/content/dam/fonterra-public-website/phase-2/new-zealand/pdfs-docs-infographics/pdfs-and-documents/financial-results/pdf-fonterra-fonterra-annual-review-2017.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "c13162eccebd9798ab88a522fd40575e28d31ae5ad755415595a512f6171ea5e"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 31 July 2016, 2015 and 2014",
+      "where": "pp. 102 and 103, PDF p. 53",
+      "source": 0
+    },
+    {
+      "text": "YEAR ENDED 31 JULY 2017",
+      "where": "pp. 34 and 35, PDF p. 19",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 July 2013",
+      "where": "pp. 102 and 103, PDF p. 53",
+      "source": 0
+    }
+  ]
+}

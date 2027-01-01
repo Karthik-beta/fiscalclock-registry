@@ -1,0 +1,43 @@
+{
+  "id": "compania-sud-americana-de-vapores",
+  "country": "CL",
+  "adapter": "document",
+  "key": "compania-sud-americana-de-vapores",
+  "name": "Compañía Sud Americana de Vapores S.A.",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.csav.com/wp-content/uploads/2026/05/CSAV-Memoria-2025-ENG-compressed.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "fbceae7fa12d9457e0d5818c6a5b81038d42731f58ae691570315bd94dce0baa"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.csav.com/wp-content/uploads/2025/06/CSAV-Memoria2023-ENG.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "69f593628df900ac62cd38905ed5aef12c375fcc5407f9ab12c5a906f2627e7e"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 122",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2025",
+      "where": "PDF p. 134",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2022",
+      "where": "pp. 182 and 183, PDF p. 92",
+      "source": 1
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "pp. 200 and 201, PDF p. 101",
+      "source": 1
+    }
+  ]
+}

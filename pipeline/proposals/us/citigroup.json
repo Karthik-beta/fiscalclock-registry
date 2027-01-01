@@ -1,0 +1,19 @@
+{
+  "name": "Citigroup",
+  "documents": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.citigroup.com/rcs/citigpa/storage/public/Annual_Report/2025/2026-citi-proxy-statement.pdf",
+      "years": [
+        "years ended December 31, 2025 and 2024"
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.citigroup.com/rcs/citigpa/storage/public/citi-2024-annual-report.pdf",
+      "years": [
+        "Years Ended December 31, 2024, 2023 and 2022"
+      ]
+    }
+  ]
+}

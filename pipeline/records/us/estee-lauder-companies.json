@@ -1,0 +1,38 @@
+{
+  "id": "estee-lauder-companies",
+  "country": "US",
+  "adapter": "document",
+  "key": "estee-lauder-companies",
+  "name": "Estée Lauder Companies",
+  "sources": [
+    {
+      "document": "Annual report 2017",
+      "url": "https://media.elcompanies.com/files/e/estee-lauder-companies/global/news-and-media/media-resources/resources-and-reports/reports/elc-annual-report-2017.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "2e416a939523e7494d1f4610746fff60e6b6042bdf81c7e3e54886689c698dfc"
+    },
+    {
+      "document": "Annual report 2016",
+      "url": "https://media.elcompanies.com/files/e/estee-lauder-companies/global/investors/earnings-and-financials/annual-reports/elc-ar-2016.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "d650050b599720d6e61c17f9b5f3f16f2c02e1de2492fe637489b170f785cea5"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended June 30, 2017 and 2016",
+      "where": "PDF p. 74",
+      "source": 0
+    },
+    {
+      "text": "year ended June 30, 2015",
+      "where": "PDF p. 40",
+      "source": 0
+    },
+    {
+      "text": "Year Ended June 30, 2014",
+      "where": "PDF p. 72",
+      "source": 1
+    }
+  ]
+}

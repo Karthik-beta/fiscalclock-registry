@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "iluka-resources",
+  "name": "Iluka Resources",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.iluka.com/media/e2ne2v0d/2023-annual-report-for-website.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "601eb954455d3185ba59172a77863fc9ade47fcf373bb3ee0b95be61c8959d0d",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2023",
+          "where": "PDF p. 47"
+        },
+        {
+          "text": "year ended 31 December 2022",
+          "where": "PDF p. 67"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2021",
+      "url": "https://www.iluka.com/media/4tofii53/iluka-annual-report-2021-including-appendix-4e.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "f28c3c9b147f3cde16539484ae3177d5316e252ecfb40c571cbed682623c91c4",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2021",
+          "where": "PDF p. 56"
+        },
+        {
+          "text": "year ended 31 December 2020",
+          "where": "PDF p. 56"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 47"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "PDF p. 67"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 1,
+      "where": "PDF p. 56"
+    },
+    {
+      "level": "year",
+      "end": "2020-12-31",
+      "source": 1,
+      "where": "PDF p. 56"
+    }
+  ],
+  "validity": {
+    "from": "2020-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

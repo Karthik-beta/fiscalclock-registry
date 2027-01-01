@@ -1,0 +1,20 @@
+{
+  "name": "Estée Lauder Companies",
+  "documents": [
+    {
+      "document": "Annual report 2017",
+      "url": "https://media.elcompanies.com/files/e/estee-lauder-companies/global/news-and-media/media-resources/resources-and-reports/reports/elc-annual-report-2017.pdf",
+      "years": [
+        "years ended June 30, 2017 and 2016",
+        "year ended June 30, 2015"
+      ]
+    },
+    {
+      "document": "Annual report 2016",
+      "url": "https://media.elcompanies.com/files/e/estee-lauder-companies/global/investors/earnings-and-financials/annual-reports/elc-ar-2016.pdf",
+      "years": [
+        "Year Ended June 30, 2014"
+      ]
+    }
+  ]
+}

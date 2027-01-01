@@ -1,0 +1,37 @@
+{
+  "id": "bathurst-resources",
+  "country": "NZ",
+  "adapter": "document",
+  "key": "bathurst-resources",
+  "name": "Bathurst Resources",
+  "sources": [
+    {
+      "document": "Annual report 2018",
+      "url": "https://bathurst.co.nz/assets/Uploads/2018-10-31-Annual-Report-2018-WEB.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "71285adbb5459cb560afb8d29dfd0a5c4c65bcf942d2bd9a707cd66ead9e9af8"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2018",
+      "where": "PDF p. 33",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2017",
+      "where": "PDF p. 55",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2015",
+      "where": "PDF p. 59",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2016",
+      "where": "PDF p. 59",
+      "source": 0
+    }
+  ]
+}

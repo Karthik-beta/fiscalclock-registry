@@ -1,0 +1,32 @@
+{
+  "id": "otis-worldwide",
+  "country": "US",
+  "adapter": "document",
+  "key": "otis-worldwide",
+  "name": "Otis Worldwide Corporation",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s203.q4cdn.com/227649559/files/doc_financials/2025/ar/v2/Otis-Annual-Report-2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "0a54fedce059820fe3ed0437d5128c691c4a6f074e482e984ca2a372ccab7c86"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024 and 2023",
+      "where": "PDF p. 62",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2021",
+      "where": "PDF p. 123",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2022",
+      "where": "PDF p. 124",
+      "source": 0
+    }
+  ]
+}

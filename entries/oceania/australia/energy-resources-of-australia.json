@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "energy-resources-of-australia",
+  "name": "Energy Resources of Australia",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.energyres.com.au/uploads/2025-Annual-Report-web.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "d96e382ba132ab5e5bb6e417a4d8eb20edeef411b948bf4f0c03bb153c90c761",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2025",
+          "where": "PDF p. 28"
+        },
+        {
+          "text": "YEAR ENDED 31 DECEMBER 2024",
+          "where": "PDF p. 51"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.energyres.com.au/uploads/ERA-Annual-Report-2023_FINAL.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "a94bbda71055384625a8b290eb9fb43b7baa378e3cf6edadaefd3d14e7ce7688",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2023",
+          "where": "PDF p. 62"
+        },
+        {
+          "text": "YEAR ENDED 31 DECEMBER 2022",
+          "where": "PDF p. 92"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 28"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 51"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 62"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 92"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

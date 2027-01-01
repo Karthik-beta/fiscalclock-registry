@@ -1,0 +1,43 @@
+{
+  "id": "iluka-resources",
+  "country": "AU",
+  "adapter": "document",
+  "key": "iluka-resources",
+  "name": "Iluka Resources",
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.iluka.com/media/e2ne2v0d/2023-annual-report-for-website.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "601eb954455d3185ba59172a77863fc9ade47fcf373bb3ee0b95be61c8959d0d"
+    },
+    {
+      "document": "Annual report 2021",
+      "url": "https://www.iluka.com/media/4tofii53/iluka-annual-report-2021-including-appendix-4e.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "f28c3c9b147f3cde16539484ae3177d5316e252ecfb40c571cbed682623c91c4"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 47",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "PDF p. 67",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2021",
+      "where": "PDF p. 56",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 December 2020",
+      "where": "PDF p. 56",
+      "source": 1
+    }
+  ]
+}

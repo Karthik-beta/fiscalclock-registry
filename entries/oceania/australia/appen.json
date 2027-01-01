@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "appen",
+  "name": "Appen",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://cdn.prod.website-files.com/656a605609413dfd3feb9d34/699fbc072974a573b2b7a48c_Appen%20Annual%20Report%202025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "93d65cd1fff04294c7847f20d6577b7073c5964bb78df7101e5ff44554657b38",
+      "quotes": [
+        {
+          "text": "Year ended 31 December 2025",
+          "where": "PDF p. 32"
+        },
+        {
+          "text": "Year ended 31 December 2024",
+          "where": "PDF p. 32"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://cdn.prod.website-files.com/656a605609413dfd3feb9d34/67c1060434fb0aa9be39659f_Appen%20Annual%20Report%202024.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "ae9710595a0fd717b42298d40c36cfd3d98999b892b4661984e78a981590cd1f",
+      "quotes": [
+        {
+          "text": "Year ended 31 December 2023",
+          "where": "PDF p. 34"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 32"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 32"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 34"
+    }
+  ],
+  "validity": {
+    "from": "2023-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}
