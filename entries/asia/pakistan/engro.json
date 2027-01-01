@@ -1,0 +1,122 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "engro",
+  "name": "Engro Corporation",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual Report 2022",
+      "url": "https://www.engro.com/app/media/2023/03/ecorp-annualreport-2022.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "1def02d09785638e6c7f4df4448e1971680749bfd48d87584833fe5c9852bdf5",
+      "quotes": [
+        {
+          "text": "year ended December 31, 2022",
+          "where": "PDF p. 18"
+        },
+        {
+          "text": "year ending December 31, 2023",
+          "where": "PDF p. 23"
+        },
+        {
+          "text": "year ended December 31, 2020",
+          "where": "PDF p. 77"
+        },
+        {
+          "text": "year ended December 31, 2021",
+          "where": "PDF p. 77"
+        }
+      ]
+    },
+    {
+      "document": "Annual Report 2024",
+      "url": "https://www.engro.com/app/media/2025/03/ECORP-Annual-Report-2024.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "6c6d4fc872cf8cd1243393e4934972eaa390d2f9f14a0dec4662912b3585eb1a",
+      "quotes": [
+        {
+          "text": "year ended 31st December 2024",
+          "where": "PDF p. 17"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 1,
+      "where": "PDF p. 17"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 23"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "PDF p. 18"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 0,
+      "where": "PDF p. 77"
+    },
+    {
+      "level": "year",
+      "end": "2020-12-31",
+      "source": 0,
+      "where": "PDF p. 77"
+    }
+  ],
+  "validity": {
+    "from": "2020-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

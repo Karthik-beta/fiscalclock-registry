@@ -1,0 +1,33 @@
+{
+  "id": "grupo-bimbo",
+  "country": "MX",
+  "adapter": "document",
+  "key": "grupo-bimbo",
+  "name": "Grupo Bimbo",
+  "sources": [
+    {
+      "document": "Annual Report 2022",
+      "url": "https://grupobimbo-com-assets.s3.amazonaws.com/s3fs-public/reportes-2023/GB-INFORME%20ANUAL_EN_17.pdf?VersionId=dnyXC_a3XDsVe6PV6K6XInrXaE5SjE_e",
+      "retrieved": "2027-01-01",
+      "sha256": "b3bcd6350e3f4a4320fc07020ef1f85d53f02d3c99a9dc09d1835c9e09f4b74f"
+    },
+    {
+      "document": "Annual Report 2024",
+      "url": "https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/reportes-2026/grupo-bimbo-Annual-Report-2024-Actions-that-transform.pdf?VersionId=sfMF_XWleBDRIpZg8CiqFCTs5I4MtIx1",
+      "retrieved": "2027-01-01",
+      "sha256": "e49ada51ea4d901c1471981476fc3b153713d9b435ffd6161a54427330c72115"
+    }
+  ],
+  "years": [
+    {
+      "text": "YEARS ENDED DECEMBER 31, 2022, 2021 AND 2020",
+      "where": "PDF p. 260",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2024, 2023 and 2022",
+      "where": "PDF p. 324",
+      "source": 1
+    }
+  ]
+}

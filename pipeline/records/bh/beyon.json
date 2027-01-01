@@ -1,0 +1,38 @@
+{
+  "id": "beyon",
+  "country": "BH",
+  "adapter": "document",
+  "key": "beyon",
+  "name": "Beyon",
+  "sources": [
+    {
+      "document": "Annual Report 2024",
+      "url": "https://beyon.com/wp-content/uploads/2025/05/Beyon_AR2024_English-updated-May-2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "50f9552cdda9ba9a958973ed1e2558cfa7c29b89fc7e46184c4b08ce2c094875"
+    },
+    {
+      "document": "Annual Report 2025",
+      "url": "https://beyon.com/wp-content/uploads/2026/03/Beyon_AR2025_English.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "874a9746b79330bc51a1234fac900559045a85ff080c69e2f732468b6c52e227"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31st December 2024",
+      "where": "pp. 12 and 13, PDF p. 8",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "pp. 122 and 123, PDF p. 63",
+      "source": 0
+    },
+    {
+      "text": "year ended 31st December 2025",
+      "where": "pp. 14 and 15, PDF p. 9",
+      "source": 1
+    }
+  ]
+}

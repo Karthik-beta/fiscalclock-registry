@@ -1,0 +1,38 @@
+{
+  "id": "dialog-axiata",
+  "country": "LK",
+  "adapter": "document",
+  "key": "dialog-axiata",
+  "name": "Dialog Axiata PLC",
+  "sources": [
+    {
+      "document": "Annual Report 2023",
+      "url": "https://cdn.cse.lk/cmt/upload_report_file/389_1716197702103.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "499981d470defa21acf3f00cd2b41b51cdebd7285b6920409e702badc7eeca44"
+    },
+    {
+      "document": "Annual Report 2024",
+      "url": "https://cdn.cse.lk/cmt/upload_report_file/389_1747616410421.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "76da7e909aa6a22b10adb87e7e872e0fbea4998a09daaa8e2b9680f10e0e90c8"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 2",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "PDF p. 124",
+      "source": 0
+    },
+    {
+      "text": "year ended 31st December 2024",
+      "where": "PDF p. 64",
+      "source": 1
+    }
+  ]
+}

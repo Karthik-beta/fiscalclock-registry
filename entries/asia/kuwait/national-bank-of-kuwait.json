@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "national-bank-of-kuwait",
+  "name": "National Bank of Kuwait",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual Report 2023",
+      "url": "https://www.nbk.com/dam/jcr:4071a5b4-910d-4f90-91c0-3c02a26c35b0/Annual-Report-EN-2023.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "d19ca23088a63de8b8e71aee848584d513276eae5df83473db3c8d1af3791b31",
+      "quotes": [
+        {
+          "text": "year ended December 31, 2023",
+          "where": "PDF p. 10"
+        },
+        {
+          "text": "year ended 31 December 2022",
+          "where": "PDF p. 68"
+        }
+      ]
+    },
+    {
+      "document": "Annual Report 2025",
+      "url": "https://www.nbk.com/dam/jcr:73b1509e-5280-4ef3-a29a-392c1b565299/nbk-annual-report-2025-e.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "7e3ac5a28415173ba5e88f3cb8ee31ecc6f6d0840e8fc6c7f586eaa45e7d5a73",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2024",
+          "where": "PDF p. 96"
+        },
+        {
+          "text": "year ended 31st December 2025",
+          "where": "PDF p. 103"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 1,
+      "where": "PDF p. 103"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 1,
+      "where": "PDF p. 96"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 10"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "PDF p. 68"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

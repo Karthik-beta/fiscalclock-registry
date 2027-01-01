@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "cmpc",
+  "name": "CMPC",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Integrated Report 2022",
+      "url": "https://www.cmpc.com/pdf/REPORTE_INTEGRADO_2022_ENG.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "98e09ffd9ee5c3d244c81ffeb4d185efd122ac3bad7a34ade450fe13c1cc784a",
+      "quotes": [
+        {
+          "text": "year ending on December 31, 2021",
+          "where": "pp. 416 and 417, PDF p. 209"
+        },
+        {
+          "text": "year ending December 31, 2022",
+          "where": "pp. 416 and 417, PDF p. 209"
+        }
+      ]
+    },
+    {
+      "document": "Integrated Report 2024",
+      "url": "https://www.cmpc.com/pdf/CMPC-2024-INTEGRATED-REPORT.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "daecae1d56210044f4479a29860f64eab9b086c20596f8e0e812a13b7646e2d0",
+      "quotes": [
+        {
+          "text": "year ended December 31, 2024",
+          "where": "pp. 34 and 35, PDF p. 18"
+        },
+        {
+          "text": "year ended December 31, 2023",
+          "where": "pp. 348 and 349, PDF p. 175"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 1,
+      "where": "pp. 34 and 35, PDF p. 18"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "pp. 348 and 349, PDF p. 175"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "pp. 416 and 417, PDF p. 209"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 0,
+      "where": "pp. 416 and 417, PDF p. 209"
+    }
+  ],
+  "validity": {
+    "from": "2021-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

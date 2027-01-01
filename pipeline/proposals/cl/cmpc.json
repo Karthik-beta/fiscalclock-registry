@@ -1,0 +1,21 @@
+{
+  "name": "CMPC",
+  "documents": [
+    {
+      "document": "Integrated Report 2022",
+      "url": "https://www.cmpc.com/pdf/REPORTE_INTEGRADO_2022_ENG.pdf",
+      "years": [
+        "year ending on December 31, 2021",
+        "year ending December 31, 2022"
+      ]
+    },
+    {
+      "document": "Integrated Report 2024",
+      "url": "https://www.cmpc.com/pdf/CMPC-2024-INTEGRATED-REPORT.pdf",
+      "years": [
+        "year ended December 31, 2024",
+        "year ended December 31, 2023"
+      ]
+    }
+  ]
+}

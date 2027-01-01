@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "ooredoo",
+  "name": "Ooredoo",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual Report 2021",
+      "url": "https://www.ooredoo.com/wp-content/uploads/2022/08/Annual-Report-2021-English.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "57d276358585c769a1bab5d941f85b96d1ff952f853261d1ec982bcb9f64f8e1",
+      "quotes": [
+        {
+          "text": "year ending 31 December 2021",
+          "where": "pp. 86 and 87, PDF p. 45"
+        },
+        {
+          "text": "year ended 31 December 2020",
+          "where": "pp. 86 and 87, PDF p. 45"
+        }
+      ]
+    },
+    {
+      "document": "Annual Report 2023",
+      "url": "https://www.ooredoo.com/wp-content/uploads/2024/03/Ooredoo_Annual-Report_2023_English.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "2cc9616376c1ca2177173bf66ff659ef4b4e96feb981d04971a093584fd155d0",
+      "quotes": [
+        {
+          "text": "year ending 31 December 2023",
+          "where": "pp. 58 and 59, PDF p. 30"
+        },
+        {
+          "text": "year ended 31 December 2022",
+          "where": "pp. 58 and 59, PDF p. 30"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "pp. 58 and 59, PDF p. 30"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "pp. 58 and 59, PDF p. 30"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 0,
+      "where": "pp. 86 and 87, PDF p. 45"
+    },
+    {
+      "level": "year",
+      "end": "2020-12-31",
+      "source": 0,
+      "where": "pp. 86 and 87, PDF p. 45"
+    }
+  ],
+  "validity": {
+    "from": "2020-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

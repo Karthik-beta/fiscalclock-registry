@@ -1,0 +1,43 @@
+{
+  "id": "republic-financial-holdings",
+  "country": "TT",
+  "adapter": "document",
+  "key": "republic-financial-holdings",
+  "name": "Republic Financial Holdings Limited",
+  "sources": [
+    {
+      "document": "Annual Report 2023",
+      "url": "https://a.storyblok.com/f/293364336220928/44bd147176/rfhl-annual-report-2023.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "a6881aa9a8a8925d014b56728ab289813d28f2ce32a3258164299f7fe84bd7c8"
+    },
+    {
+      "document": "Annual Report 2025",
+      "url": "https://a.storyblok.com/f/293364336220928/716df958d0/rfhl-annual-report-2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "3c43c398b064c9c763ce756677227d0ef23c18ddce0b12d822608213d39643b0"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended September 30, 2023",
+      "where": "PDF p. 7",
+      "source": 0
+    },
+    {
+      "text": "year ended September 30, 2022",
+      "where": "PDF p. 97",
+      "source": 0
+    },
+    {
+      "text": "year ended September 30, 2025",
+      "where": "pp. 12 and 13, PDF p. 8",
+      "source": 1
+    },
+    {
+      "text": "year ended September 30, 2024",
+      "where": "pp. 118 and 119, PDF p. 61",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "wal-mart-de-mexico",
+  "country": "MX",
+  "adapter": "document",
+  "key": "wal-mart-de-mexico",
+  "name": "Wal-Mart de México",
+  "sources": [
+    {
+      "document": "Annual Report 2023",
+      "url": "https://files.walmex.mx/upload/files/2023/EN/Annual/Walmex_Annual_Report_2023_MSE.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "324e0d801cea7e5534866465fd924ef6a814794316a09e1fcffcaaa6283df96a"
+    },
+    {
+      "document": "Annual Report 2025",
+      "url": "https://files.walmex.mx/upload/files/2025/EN/Annual/Walmex_Annual_Report_MSE_2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "6bbb0ef17f385ca6783f08d1ae48579e18aea088e405aa991367a1b7130f1a90"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2023, 2022 and 2021",
+      "where": "PDF p. 166",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2025, 2024 and 2023",
+      "where": "PDF p. 127",
+      "source": 1
+    }
+  ]
+}

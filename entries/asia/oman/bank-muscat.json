@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "bank-muscat",
+  "name": "Bank Muscat",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual Report 2023",
+      "url": "https://www.bankmuscat.om/en/investorrelations/AnnualReports/Annual_Report_EN_2023.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "a1727028d4d0783a17d10394bcd3a654edd3dd77852b69729d6e626ef4789ba8",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2023",
+          "where": "PDF p. 6"
+        },
+        {
+          "text": "year ended 31 December 2022",
+          "where": "PDF p. 132"
+        }
+      ]
+    },
+    {
+      "document": "Annual Report 2025",
+      "url": "https://www.bankmuscat.om/en/investorrelations/AnnualReports/Annual_Report_EN_2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "de736b4aeedc94b210880cdc1093b0409dab75805b95b7578c680e801d604895",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2025",
+          "where": "PDF p. 8"
+        },
+        {
+          "text": "year ended 31 December 2024",
+          "where": "PDF p. 147"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 1,
+      "where": "PDF p. 8"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 1,
+      "where": "PDF p. 147"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 6"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "PDF p. 132"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

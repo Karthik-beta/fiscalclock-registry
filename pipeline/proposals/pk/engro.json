@@ -1,0 +1,22 @@
+{
+  "name": "Engro Corporation",
+  "documents": [
+    {
+      "document": "Annual Report 2022",
+      "url": "https://www.engro.com/app/media/2023/03/ecorp-annualreport-2022.pdf",
+      "years": [
+        "year ended December 31, 2022",
+        "year ending December 31, 2023",
+        "year ended December 31, 2020",
+        "year ended December 31, 2021"
+      ]
+    },
+    {
+      "document": "Annual Report 2024",
+      "url": "https://www.engro.com/app/media/2025/03/ECORP-Annual-Report-2024.pdf",
+      "years": [
+        "year ended 31st December 2024"
+      ]
+    }
+  ]
+}

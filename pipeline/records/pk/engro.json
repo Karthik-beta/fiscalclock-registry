@@ -1,0 +1,48 @@
+{
+  "id": "engro",
+  "country": "PK",
+  "adapter": "document",
+  "key": "engro",
+  "name": "Engro Corporation",
+  "sources": [
+    {
+      "document": "Annual Report 2022",
+      "url": "https://www.engro.com/app/media/2023/03/ecorp-annualreport-2022.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "1def02d09785638e6c7f4df4448e1971680749bfd48d87584833fe5c9852bdf5"
+    },
+    {
+      "document": "Annual Report 2024",
+      "url": "https://www.engro.com/app/media/2025/03/ECORP-Annual-Report-2024.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "6c6d4fc872cf8cd1243393e4934972eaa390d2f9f14a0dec4662912b3585eb1a"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2022",
+      "where": "PDF p. 18",
+      "source": 0
+    },
+    {
+      "text": "year ending December 31, 2023",
+      "where": "PDF p. 23",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2020",
+      "where": "PDF p. 77",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2021",
+      "where": "PDF p. 77",
+      "source": 0
+    },
+    {
+      "text": "year ended 31st December 2024",
+      "where": "PDF p. 17",
+      "source": 1
+    }
+  ]
+}

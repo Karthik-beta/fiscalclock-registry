@@ -1,0 +1,21 @@
+{
+  "name": "Zain Group",
+  "documents": [
+    {
+      "document": "Annual Report 2023",
+      "url": "https://zainweb-data.s3.amazonaws.com/media/documents/AnnualReport2023EN.pdf",
+      "years": [
+        "year ended December 31, 2023",
+        "year ended 31 December 2022"
+      ]
+    },
+    {
+      "document": "Annual Report 2025",
+      "url": "https://d30ezutk4plts9.cloudfront.net/media/documents/ZainAR2025En.pdf",
+      "years": [
+        "year ended 31 December 2025",
+        "year ended 31 December 2024"
+      ]
+    }
+  ]
+}

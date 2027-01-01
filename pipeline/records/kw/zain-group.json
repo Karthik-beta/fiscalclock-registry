@@ -1,0 +1,43 @@
+{
+  "id": "zain-group",
+  "country": "KW",
+  "adapter": "document",
+  "key": "zain-group",
+  "name": "Zain Group",
+  "sources": [
+    {
+      "document": "Annual Report 2023",
+      "url": "https://zainweb-data.s3.amazonaws.com/media/documents/AnnualReport2023EN.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "c3d63156bb98c10362c6627f3cb144ad0f2655facf84c2cbb89da946592bc62b"
+    },
+    {
+      "document": "Annual Report 2025",
+      "url": "https://d30ezutk4plts9.cloudfront.net/media/documents/ZainAR2025En.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "23f6d19a79de8c10bcc12e19128f9dd672e4c52333106d9e277ea7d75c524c44"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 6",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "PDF p. 89",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2025",
+      "where": "PDF p. 6",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 December 2024",
+      "where": "PDF p. 116",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "colbun",
+  "country": "CL",
+  "adapter": "document",
+  "key": "colbun",
+  "name": "Colbún S.A.",
+  "sources": [
+    {
+      "document": "Integrated Annual Report 2022",
+      "url": "https://www.colbun.cl/docs/default-source/press-room/annual-reports/memoria_ingles_2022.pdf?sfvrsn=501cdc26_3/MemoriaColbun-2022-02.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "b3910cf114522696e343de88fec5bd3bbce6f961221e4d4c869381430c36b38f"
+    },
+    {
+      "document": "Integrated Report 2024",
+      "url": "https://colbun.cl/docs/default-source/sala-de-prensa/memoria/2506_memoriacolbun_consolidadorevision.pdf?sfvrsn=86f3f5ad_9",
+      "retrieved": "2027-01-01",
+      "sha256": "89d575a393449fec39c97c876b9f647921a0a77f20780454c777184121fc8292"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2022",
+      "where": "PDF p. 236",
+      "source": 0
+    },
+    {
+      "text": "year ending December 31, 2021",
+      "where": "PDF p. 334",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 216",
+      "source": 1
+    },
+    {
+      "text": "Years Ended December 31, 2023 and 2024",
+      "where": "PDF p. 400",
+      "source": 1
+    }
+  ]
+}

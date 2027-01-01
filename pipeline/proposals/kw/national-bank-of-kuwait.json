@@ -1,0 +1,21 @@
+{
+  "name": "National Bank of Kuwait",
+  "documents": [
+    {
+      "document": "Annual Report 2023",
+      "url": "https://www.nbk.com/dam/jcr:4071a5b4-910d-4f90-91c0-3c02a26c35b0/Annual-Report-EN-2023.pdf",
+      "years": [
+        "year ended December 31, 2023",
+        "year ended 31 December 2022"
+      ]
+    },
+    {
+      "document": "Annual Report 2025",
+      "url": "https://www.nbk.com/dam/jcr:73b1509e-5280-4ef3-a29a-392c1b565299/nbk-annual-report-2025-e.pdf",
+      "years": [
+        "year ended 31 December 2024",
+        "year ended 31st December 2025"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "nutrien",
+  "country": "CA",
+  "adapter": "document",
+  "key": "nutrien",
+  "name": "Nutrien",
+  "sources": [
+    {
+      "document": "Annual Report 2022",
+      "url": "https://nutrien-prod-asset.s3.us-east-2.amazonaws.com/s3fs-public/uploads/2023-03/2022%20Nutrien%20Annual%20Enhanced%20Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "08eb066e3e8ca810079044e6b21b2dff1a3b90af5b8272fd9a04b4954c9b3664"
+    },
+    {
+      "document": "Annual Report 2023",
+      "url": "https://nutrien-prod-asset.s3.us-east-2.amazonaws.com/s3fs-public/uploads/2024-03/Nutrien%202023%20Annual%20Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "522d068df76cf69c3c475f3df00a49a9d28cbff2881e50f3bf02acba6ffac98b"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2020",
+      "where": "PDF p. 84",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2019",
+      "where": "PDF p. 84",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31 2023 2022",
+      "where": "PDF p. 124",
+      "source": 1
+    },
+    {
+      "text": "year ended December 31, 2021",
+      "where": "PDF p. 8",
+      "source": 1
+    }
+  ]
+}
