@@ -1,0 +1,86 @@
+# Finds leads with a self-hosted Firecrawl, many jobs side by side (phileas/discover.py). It changes
+# nothing: someone sends the leads to phileas.yml.
+name: discover
+
+on:
+  workflow_dispatch:
+    inputs:
+      count:
+        description: Companies to look at
+        default: "900"
+      skip:
+        description: Companies that earlier waves have looked at
+        default: "0"
+
+permissions: {}
+
+env:
+  SHARDS: 18 # leaves two of the account's 20 jobs for phileas
+
+jobs:
+  list:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - run: python -m pip install --require-hashes -r requirements.txt
+      - name: Companies from Wikidata
+        run: python phileas/discover.py list "$COUNT" "$SKIP"
+        env:
+          COUNT: ${{ inputs.count }}
+          SKIP: ${{ inputs.skip }}
+      - name: Build Firecrawl once for every shard
+        run: cargo install firecrawl-local --version 0.1.1 --locked --root "$PWD/firecrawl" > install.log 2>&1 || { tail -30 install.log; exit 1; }
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: input
+          path: |
+            companies.json
+            firecrawl/bin/firecrawl-local
+
+  find:
+    needs: list
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    permissions:
+      contents: read
+      actions: read # the input artifact
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - run: python -m pip install --require-hashes -r requirements.txt
+      - name: Get the companies and Firecrawl
+        run: gh run download "$GITHUB_RUN_ID" --repo "$GITHUB_REPOSITORY" --name input
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Find reports
+        run: |
+          chmod +x firecrawl/bin/firecrawl-local
+          nohup firecrawl/bin/firecrawl-local serve > serve.log 2>&1 &
+          for i in $(seq 60); do curl -s -o /dev/null localhost:3002 && break; sleep 2; done
+          python phileas/discover.py find "$SHARD" "$SHARDS"
+        env:
+          SHARD: ${{ matrix.shard }}
+          FIRECRAWL_CLOUD: "off" # a page that refuses this machine stays refused (AGENTS.md, rule 4)
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: leads-${{ matrix.shard }}
+          path: leads.json
+          if-no-files-found: ignore

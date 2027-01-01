@@ -21,8 +21,9 @@ on:
 
 permissions: {}
 
-# Two runs at once would choose the same companies.
-concurrency: phileas
+# Two runs of one source at once would choose the same companies. Different sources can run side by
+# side. Do not start "all" by hand while one source is running.
+concurrency: phileas-${{ inputs.leads && 'leads' || inputs.source || 'all' }}
 
 env:
   PYTHON: "3.13"
