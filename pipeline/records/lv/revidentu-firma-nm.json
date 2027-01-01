@@ -1,0 +1,41 @@
+{
+  "id": "revidentu-firma-nm",
+  "country": "LV",
+  "adapter": "latvia",
+  "key": "40102019884",
+  "name": "Sabiedrība ar ierobežotu atbildību \"REVIDENTU FIRMA NM\"",
+  "sources": [
+    {
+      "document": "Annual report data, Enterprise Register of Latvia (CC0 1.0); the name is from its register of enterprises",
+      "url": "https://data.gov.lv/dati/api/3/action/datastore_search?resource_id=27fcc5ec-c63b-4bfd-bb08-01f073a52d04&filters=%7B%22legal_entity_registration_number%22%3A%2240102019884%22%7D&sort=year+desc",
+      "retrieved": "2027-01-01"
+    }
+  ],
+  "years": [
+    {
+      "text": "2025-09-01T00:00:00/2026-08-31T00:00:00",
+      "where": "year_started_on and year_ended_on of one report",
+      "source": 0
+    },
+    {
+      "text": "2024-09-01T00:00:00/2025-08-31T00:00:00",
+      "where": "year_started_on and year_ended_on of one report",
+      "source": 0
+    },
+    {
+      "text": "2023-09-01T00:00:00/2024-08-31T00:00:00",
+      "where": "year_started_on and year_ended_on of one report",
+      "source": 0
+    },
+    {
+      "text": "2022-09-01T00:00:00/2023-08-31T00:00:00",
+      "where": "year_started_on and year_ended_on of one report",
+      "source": 0
+    },
+    {
+      "text": "2021-09-01T00:00:00/2022-08-31T00:00:00",
+      "where": "year_started_on and year_ended_on of one report",
+      "source": 0
+    }
+  ]
+}
