@@ -21,22 +21,26 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import pipeline  # noqa: E402
 
 API = "http://localhost:3002/v2"
-QUERY = """SELECT ?name ?web ?iso ?continent ?links WHERE {
+QUERY = """SELECT ?name ?web ?iso ?links WHERE {
   ?c wdt:P414 [] ; wdt:P856 ?web ; wdt:P17 ?country ; wikibase:sitelinks ?links ; rdfs:label ?name .
   FILTER(lang(?name) = "en")
-  ?country wdt:P297 ?iso ; wdt:P30 ?continent .
-  FILTER(?continent != wd:Q46 && ?iso != "JP")
+  ?country wdt:P297 ?iso ; wdt:P30 wd:%s .
+  FILTER(?iso != "JP")
 }"""
+CONTINENTS = ("Q15", "Q48", "Q49", "Q18", "Q55643")  # not Europe, which has its own source
 REPORT = re.compile(r"(annual|integrated)[\W_]*(integrated[\W_]*)?(report|review)|annualreport|memoria|relat[oó]rio[\W_]*anual|20-?F|[\W_]AR[\W_]?20[12]\d", re.I)
 PAGES = (re.compile(r"annual|integrated|memoria|relatorio", re.I), re.compile(r"investor|inversor|shareholder|financ|report|/ir\b|^https?://ir\.|//ri\.", re.I))
 BUDGET = 150  # seconds for one company
 
 
 def companies(count):
-    data = pipeline.get("https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(QUERY))
     known = {path.stem for path in (pipeline.ROOT / "entries").rglob("*.json")}
     continents, seen = defaultdict(list), set()
-    rows = [{key: value["value"] for key, value in row.items()} for row in json.loads(data)["results"]["bindings"]]
+    rows = []
+    for continent in CONTINENTS:
+        url = "https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(QUERY % continent)
+        found = json.loads(pipeline.get(url), strict=False)["results"]["bindings"]
+        rows += [{key: value["value"] for key, value in row.items()} | {"continent": continent} for row in found]
     for row in sorted(rows, key=lambda row: (-int(row["links"]), row["name"])):
         slug = re.sub(r"[^a-z0-9]+", "-", row["name"].lower()).strip("-")
         if slug and slug not in known and row["web"] not in seen and row["iso"] in pipeline.FOLDERS:
