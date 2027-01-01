@@ -1,0 +1,20 @@
+{
+  "name": "Match Group",
+  "documents": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s203.q4cdn.com/993464185/files/doc_financials/2025/ar/Match-Group-2025-Annual-Report.pdf",
+      "years": [
+        "years ended December 31, 2025, 2024, and 2023",
+        "year ending December 31, 2026"
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://s203.q4cdn.com/993464185/files/doc_financials/2023/ar/match-group-2023-annual-report-final.pdf",
+      "years": [
+        "years ended December 31, 2023 and 2022"
+      ]
+    }
+  ]
+}

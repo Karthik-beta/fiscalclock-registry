@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "invesco",
+  "name": "Invesco",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.invesco.com/content/dam/invesco/corporate/en/pdfs/reports/2025-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "39842f7a49af7ea1d08c017d42b3a25ca68d1cc89cccfb0c2f15527def6a281b",
+      "quotes": [
+        {
+          "text": "Years ended December 31, 2025 2024 2023",
+          "where": "PDF p. 46"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.invesco.com/content/dam/invesco/corporate/en/pdfs/reports/2023-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "793b2050a5941a7d569f6c0ff499dd79e29ea7dd425f3ad50476c26a2ce7817b",
+      "quotes": [
+        {
+          "text": "Years ended December 31, 2023 2022 2021",
+          "where": "PDF p. 46"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 46"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 46"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 46"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 46"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 1,
+      "where": "PDF p. 46"
+    }
+  ],
+  "validity": {
+    "from": "2021-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

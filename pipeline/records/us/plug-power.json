@@ -1,0 +1,33 @@
+{
+  "id": "plug-power",
+  "country": "US",
+  "adapter": "document",
+  "key": "plug-power",
+  "name": "Plug Power",
+  "sources": [
+    {
+      "document": "Annual report 2019",
+      "url": "https://s29.q4cdn.com/600973483/files/doc_financials/2018/ar/2019-proxy.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "eba4ab3f4096ac843ce6cfd30f55566b447126efc8d4860444e00fcfe3272864"
+    },
+    {
+      "document": "Annual report 2017",
+      "url": "https://s29.q4cdn.com/600973483/files/doc_financials/2016/ar/2017-proxy.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "8a86c301b6b4f564333a56308667ee967a2fee219dfb7d56d5491ae3f42ced8c"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2017, 2016 and 2015",
+      "where": "PDF p. 32",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2015, 2014 and 2013",
+      "where": "PDF p. 23",
+      "source": 1
+    }
+  ]
+}

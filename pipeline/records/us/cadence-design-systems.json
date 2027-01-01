@@ -1,0 +1,32 @@
+{
+  "id": "cadence-design-systems",
+  "country": "US",
+  "adapter": "document",
+  "key": "cadence-design-systems",
+  "name": "Cadence Design Systems",
+  "sources": [
+    {
+      "document": "Annual report 2024",
+      "url": "https://s206.q4cdn.com/597110084/files/doc_financials/2024/ar/Cadence-Annual-Report-2024.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "cffecb263e2bd08c20769a7427c3e739ec48dbbfe9c177ee4711da4b7328fd7f"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 36",
+      "source": 0
+    },
+    {
+      "text": "Year ended December 31, 2022",
+      "where": "PDF p. 70",
+      "source": 0
+    }
+  ]
+}

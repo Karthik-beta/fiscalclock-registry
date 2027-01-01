@@ -1,0 +1,37 @@
+{
+  "id": "heritage-foods",
+  "country": "IN",
+  "adapter": "document",
+  "key": "heritage-foods",
+  "name": "Heritage Foods",
+  "sources": [
+    {
+      "document": "Annual report 2015",
+      "url": "https://www.heritagefoods.in/uploads/investors/pdf/15587021522HFL_ANNUAL-REPORT_2015-16.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "85006b17c953861b269d6c0b14d93a14300de5614aaa5b1dd40ea89791112dae"
+    }
+  ],
+  "years": [
+    {
+      "text": "Year ended March 31, 2016",
+      "where": "PDF p. 31",
+      "source": 0
+    },
+    {
+      "text": "Year Ended March 31, 2015",
+      "where": "PDF p. 117",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2013",
+      "where": "PDF p. 125",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2014",
+      "where": "PDF p. 125",
+      "source": 0
+    }
+  ]
+}

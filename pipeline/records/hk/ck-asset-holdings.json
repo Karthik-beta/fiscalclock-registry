@@ -1,0 +1,48 @@
+{
+  "id": "ck-asset-holdings",
+  "country": "HK",
+  "adapter": "document",
+  "key": "ck-asset-holdings",
+  "name": "CK Asset Holdings",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.ckah.com/sites/default/files/2026-04/E_2025-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "fb40e479f26c9706b6771e09cea8a689cf953b3020454eebc6d1b3044a18be28"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.ckah.com/sites/default/files/2024-04/202404_EN_Annual_Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "46a9eaf7a251930d4207639a94ee3432fb3fbca255cfece6a23adb5af64b9ef7"
+    }
+  ],
+  "years": [
+    {
+      "text": "Year ended 31 December 2025 2024 2025 2024",
+      "where": "pp. 10 and 11, PDF p. 7",
+      "source": 0
+    },
+    {
+      "text": "years ended 31 December 2024",
+      "where": "pp. 52 and 53, PDF p. 28",
+      "source": 0
+    },
+    {
+      "text": "Year ended 31 December 2023 2022 2023 2022",
+      "where": "pp. 10 and 11, PDF p. 7",
+      "source": 1
+    },
+    {
+      "text": "years ended 31 December 2021",
+      "where": "pp. 50 and 51, PDF p. 27",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "pp. 98 and 99, PDF p. 51",
+      "source": 1
+    }
+  ]
+}

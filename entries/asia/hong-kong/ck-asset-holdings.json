@@ -1,0 +1,122 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "ck-asset-holdings",
+  "name": "CK Asset Holdings",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.ckah.com/sites/default/files/2026-04/E_2025-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "fb40e479f26c9706b6771e09cea8a689cf953b3020454eebc6d1b3044a18be28",
+      "quotes": [
+        {
+          "text": "Year ended 31 December 2025 2024 2025 2024",
+          "where": "pp. 10 and 11, PDF p. 7"
+        },
+        {
+          "text": "years ended 31 December 2024",
+          "where": "pp. 52 and 53, PDF p. 28"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.ckah.com/sites/default/files/2024-04/202404_EN_Annual_Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "46a9eaf7a251930d4207639a94ee3432fb3fbca255cfece6a23adb5af64b9ef7",
+      "quotes": [
+        {
+          "text": "Year ended 31 December 2023 2022 2023 2022",
+          "where": "pp. 10 and 11, PDF p. 7"
+        },
+        {
+          "text": "years ended 31 December 2021",
+          "where": "pp. 50 and 51, PDF p. 27"
+        },
+        {
+          "text": "year ended 31 December 2022",
+          "where": "pp. 98 and 99, PDF p. 51"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "pp. 10 and 11, PDF p. 7"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "pp. 52 and 53, PDF p. 28"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "pp. 10 and 11, PDF p. 7"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "pp. 98 and 99, PDF p. 51"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 1,
+      "where": "pp. 50 and 51, PDF p. 27"
+    }
+  ],
+  "validity": {
+    "from": "2021-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

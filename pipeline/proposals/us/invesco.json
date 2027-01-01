@@ -1,0 +1,19 @@
+{
+  "name": "Invesco",
+  "documents": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.invesco.com/content/dam/invesco/corporate/en/pdfs/reports/2025-annual-report.pdf",
+      "years": [
+        "Years ended December 31, 2025 2024 2023"
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.invesco.com/content/dam/invesco/corporate/en/pdfs/reports/2023-Annual-Report.pdf",
+      "years": [
+        "Years ended December 31, 2023 2022 2021"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "American Electric Power",
+  "documents": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.aep.com/assets/docs/investors/AnnualReportsProxies/docs/22annrep/2023ProxyAppendixA.pdf",
+      "years": [
+        "Years Ended December 31, 2022 2021 2020",
+        "year ended December 31, 2023"
+      ]
+    },
+    {
+      "document": "Annual report 2022",
+      "url": "https://www.aep.com/assets/docs/investors/AnnualReportsProxies/docs/21annrep/2022ProxyAppendixA.pdf",
+      "years": [
+        "Years Ended December 31, 2021 2020 2019"
+      ]
+    }
+  ]
+}

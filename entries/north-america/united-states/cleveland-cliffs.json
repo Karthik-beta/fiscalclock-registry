@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "cleveland-cliffs",
+  "name": "Cleveland-Cliffs",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.clevelandcliffs.com/investors/sec-filings/all-sec-filings/content/0000764065-24-000094/clf2023annualreport.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "47997cae59a84e5f14139bdea7982b0494071108595cded7e59ee4326e121f62",
+      "quotes": [
+        {
+          "text": "year ended December 31, 2023",
+          "where": "PDF p. 4"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2022",
+      "url": "https://www.clevelandcliffs.com/investors/sec-filings/all-sec-filings/content/0000764065-23-000065/clf2022annualreport.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "bedc60d9b9f5f9e09c13e513e99282d467a5155832e528a741bdc9d0433fa0d7",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2022, 2021 and 2020",
+          "where": "PDF p. 79"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 4"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 79"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 1,
+      "where": "PDF p. 79"
+    },
+    {
+      "level": "year",
+      "end": "2020-12-31",
+      "source": 1,
+      "where": "PDF p. 79"
+    }
+  ],
+  "validity": {
+    "from": "2020-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

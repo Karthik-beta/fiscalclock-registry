@@ -1,0 +1,22 @@
+{
+  "id": "vulcan-materials",
+  "country": "US",
+  "adapter": "document",
+  "key": "vulcan-materials",
+  "name": "Vulcan Materials Company",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://assets.contentstack.io/v3/assets/bltfd7cf707acd5b8e3/blt6f12bc011f9ae3db/69e1508759611ce99be5222b/VMC-Annual-Report-2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "d5a58cbd5092a924ac4e6d8f8d84cac5b394064aa2aea39cc9a6d7ebba454157"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024 and 2023",
+      "where": "PDF p. 91",
+      "source": 0
+    }
+  ]
+}

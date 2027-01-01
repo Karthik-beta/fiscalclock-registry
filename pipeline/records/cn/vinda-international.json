@@ -1,0 +1,38 @@
+{
+  "id": "vinda-international",
+  "country": "CN",
+  "adapter": "document",
+  "key": "vinda-international",
+  "name": "Vinda International",
+  "sources": [
+    {
+      "document": "Annual report 2018",
+      "url": "https://www.vindapaper.com/Upload/financial_report/AnnualReport2018.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "7526680ffb860296597cb09cba58761aa3a8de660c0a6bd7c743613f62d3500f"
+    },
+    {
+      "document": "Annual report 2016",
+      "url": "https://www.vindapaper.com/Upload/financial_report/AnnualReport2016.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "dce7289d54f602ac9e0993afa68f742cd783268e854621f0fd53984f18844c04"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 31 December 2018 and 2017",
+      "where": "PDF p. 142",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2014 2015 2016 2017 2018",
+      "where": "PDF p. 203",
+      "source": 0
+    },
+    {
+      "text": "years ended 31 December 2016 and 2015",
+      "where": "PDF p. 167",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "match-group",
+  "country": "US",
+  "adapter": "document",
+  "key": "match-group",
+  "name": "Match Group",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s203.q4cdn.com/993464185/files/doc_financials/2025/ar/Match-Group-2025-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "a99a8e61948e9ee1351e447826b47bf2d0653eca7981b50e0c06eb46b39b64bd"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://s203.q4cdn.com/993464185/files/doc_financials/2023/ar/match-group-2023-annual-report-final.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "73e879f7ccd5d47f053a0fcb3e43af5f88462b600f4144485f5500c1f8092015"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024, and 2023",
+      "where": "PDF p. 37",
+      "source": 0
+    },
+    {
+      "text": "year ending December 31, 2026",
+      "where": "PDF p. 49",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023 and 2022",
+      "where": "PDF p. 39",
+      "source": 1
+    }
+  ]
+}

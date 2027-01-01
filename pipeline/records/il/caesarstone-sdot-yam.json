@@ -1,0 +1,38 @@
+{
+  "id": "caesarstone-sdot-yam",
+  "country": "IL",
+  "adapter": "document",
+  "key": "caesarstone-sdot-yam",
+  "name": "Caesarstone Sdot-Yam",
+  "sources": [
+    {
+      "document": "Annual report 2017",
+      "url": "https://s23.q4cdn.com/225400014/files/doc_financials/annual/CSTE_2017_Annual_Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "55398398b08c8354acb454f94cc25275b0e98300e9433b0d01c134938bb9b185"
+    },
+    {
+      "document": "Annual report 2015",
+      "url": "https://s23.q4cdn.com/225400014/files/doc_financials/annual/2015_Caesarstone_Annual_Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "a9484fba96c9e29e1307ce327ab84a237753c4cf9dc4a047496ec9be63a28a15"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2017, 2016 and 2015",
+      "where": "PDF p. 8",
+      "source": 0
+    },
+    {
+      "text": "year ending December 31, 2018",
+      "where": "PDF p. 126",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2015 and 2014",
+      "where": "PDF p. 174",
+      "source": 1
+    }
+  ]
+}

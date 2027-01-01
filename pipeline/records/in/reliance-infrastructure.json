@@ -1,0 +1,48 @@
+{
+  "id": "reliance-infrastructure",
+  "country": "IN",
+  "adapter": "document",
+  "key": "reliance-infrastructure",
+  "name": "Reliance Infrastructure",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.rinfra.com/documents/1142822/16753814/Annual_Report_2025_26.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "841ccfe2733f8fe3cd90596b6085eaa66645ea6b495b52fcdabe0279a4265e36"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.rinfra.com/documents/1142822/14339790/Annual_Report_2023_24.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "f68e30ee965b845371c9ff05fed20d48b431c829095c52f84035f8eefc99c431"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended March 31, 2026",
+      "where": "PDF p. 4",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2025",
+      "where": "PDF p. 19",
+      "source": 0
+    },
+    {
+      "text": "Year ended March 31, 2024",
+      "where": "PDF p. 4",
+      "source": 1
+    },
+    {
+      "text": "year ended March 31, 2023",
+      "where": "PDF p. 14",
+      "source": 1
+    },
+    {
+      "text": "Year ended March 31, 2022",
+      "where": "PDF p. 227",
+      "source": 1
+    }
+  ]
+}

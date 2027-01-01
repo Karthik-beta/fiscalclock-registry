@@ -1,0 +1,33 @@
+{
+  "id": "cleveland-cliffs",
+  "country": "US",
+  "adapter": "document",
+  "key": "cleveland-cliffs",
+  "name": "Cleveland-Cliffs",
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.clevelandcliffs.com/investors/sec-filings/all-sec-filings/content/0000764065-24-000094/clf2023annualreport.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "47997cae59a84e5f14139bdea7982b0494071108595cded7e59ee4326e121f62"
+    },
+    {
+      "document": "Annual report 2022",
+      "url": "https://www.clevelandcliffs.com/investors/sec-filings/all-sec-filings/content/0000764065-23-000065/clf2022annualreport.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "bedc60d9b9f5f9e09c13e513e99282d467a5155832e528a741bdc9d0433fa0d7"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2023",
+      "where": "PDF p. 4",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2022, 2021 and 2020",
+      "where": "PDF p. 79",
+      "source": 1
+    }
+  ]
+}

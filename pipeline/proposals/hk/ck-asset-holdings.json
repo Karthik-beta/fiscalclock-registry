@@ -1,0 +1,22 @@
+{
+  "name": "CK Asset Holdings",
+  "documents": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.ckah.com/sites/default/files/2026-04/E_2025-Annual-Report.pdf",
+      "years": [
+        "Year ended 31 December 2025 2024 2025 2024",
+        "years ended 31 December 2024"
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.ckah.com/sites/default/files/2024-04/202404_EN_Annual_Report.pdf",
+      "years": [
+        "Year ended 31 December 2023 2022 2023 2022",
+        "years ended 31 December 2021",
+        "year ended 31 December 2022"
+      ]
+    }
+  ]
+}

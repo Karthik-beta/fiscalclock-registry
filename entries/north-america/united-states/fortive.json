@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "fortive",
+  "name": "Fortive",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2024",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_643a05af0334c17ef2d0d2313ba36401/fortive/db/960/11205/annual_report/FTV+2024+AR_10K_866295BMK.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "4e6c554d01ddc3b3307600860de44fc9f6e2704846ca48aa30cb5a52b481beea",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2024, 2023, and 2022",
+          "where": "PDF p. 54"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2022",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_643a05af0334c17ef2d0d2313ba36401/fortive/db/960/9297/annual_report/fortive_2022_annualreport_webedit.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "786ef24d6017e77d398d670b78a3c348d37233505ae73a5db32d4274f171a024",
+      "quotes": [
+        {
+          "text": "Years Ended December 31, 2022, 2021, and 2020",
+          "where": "PDF p. 61"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 54"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 54"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "PDF p. 54"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 1,
+      "where": "PDF p. 61"
+    },
+    {
+      "level": "year",
+      "end": "2020-12-31",
+      "source": 1,
+      "where": "PDF p. 61"
+    }
+  ],
+  "validity": {
+    "from": "2020-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

@@ -1,0 +1,33 @@
+{
+  "id": "invesco",
+  "country": "US",
+  "adapter": "document",
+  "key": "invesco",
+  "name": "Invesco",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.invesco.com/content/dam/invesco/corporate/en/pdfs/reports/2025-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "39842f7a49af7ea1d08c017d42b3a25ca68d1cc89cccfb0c2f15527def6a281b"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.invesco.com/content/dam/invesco/corporate/en/pdfs/reports/2023-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "793b2050a5941a7d569f6c0ff499dd79e29ea7dd425f3ad50476c26a2ce7817b"
+    }
+  ],
+  "years": [
+    {
+      "text": "Years ended December 31, 2025 2024 2023",
+      "where": "PDF p. 46",
+      "source": 0
+    },
+    {
+      "text": "Years ended December 31, 2023 2022 2021",
+      "where": "PDF p. 46",
+      "source": 1
+    }
+  ]
+}

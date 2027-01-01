@@ -1,0 +1,33 @@
+{
+  "id": "sing-tao-news",
+  "country": "CN",
+  "adapter": "document",
+  "key": "sing-tao-news",
+  "name": "Sing Tao News Corporation Limited",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://singtaonewscorp.com/sites/default/files/filefield_paths/c1105_AR%202025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "597a54f4ff92ee99db65202a548d249e6c3b888ef3b86d859ffe219124215802"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://singtaonewscorp.com/sites/default/files/filefield_paths/e1105_AR%202024_compressed.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "aff8d6b694367c364d57d42252ab652550fd79bcf9a9e459c0218dbd6b40eea7"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 31 December 2025 and 2024",
+      "where": "PDF p. 139",
+      "source": 0
+    },
+    {
+      "text": "years ended 31 December 2024 and 2023",
+      "where": "PDF p. 141",
+      "source": 1
+    }
+  ]
+}

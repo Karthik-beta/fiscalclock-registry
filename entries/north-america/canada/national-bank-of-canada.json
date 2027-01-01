@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "national-bank-of-canada",
+  "name": "National Bank of Canada",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 11,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.nbc.ca/content/dam/bnc/a-propos-de-nous/relations-investisseurs/assemblee-annuelle/2026/annual-report-2026.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "a41fe92b80cf5a74f7dd5cec44528e4968d2a46ea92c1481bce0b45208dc6cb9",
+      "quotes": [
+        {
+          "text": "years ended October 31, 2026 and 2025",
+          "where": "PDF p. 17"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.nbc.ca/content/dam/bnc/a-propos-de-nous/relations-investisseurs/assemblee-annuelle/2025/na-annual-report-2024.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "1285b85791c2d4edfc654315eebce458b82efffa5bd8d210671445f234fe822a",
+      "quotes": [
+        {
+          "text": "years ended October 31, 2024 and 2023",
+          "where": "PDF p. 54"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-10-31",
+      "source": 0,
+      "where": "PDF p. 17"
+    },
+    {
+      "level": "year",
+      "end": "2025-10-31",
+      "source": 0,
+      "where": "PDF p. 17"
+    },
+    {
+      "level": "year",
+      "end": "2024-10-31",
+      "source": 1,
+      "where": "PDF p. 54"
+    },
+    {
+      "level": "year",
+      "end": "2023-10-31",
+      "source": 1,
+      "where": "PDF p. 54"
+    }
+  ],
+  "validity": {
+    "from": "2023-10-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

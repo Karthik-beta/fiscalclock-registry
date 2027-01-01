@@ -1,0 +1,27 @@
+{
+  "id": "brunswick",
+  "country": "US",
+  "adapter": "document",
+  "key": "brunswick",
+  "name": "Brunswick Corporation",
+  "sources": [
+    {
+      "document": "Annual report 2018",
+      "url": "https://www.brunswick.com/_assets/_ed9ad7dc61658e9e270ce74faf9e4040/brunswick/db/671/5461/file/Complete+2018+Annual+Report+on+10K.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "9dbaa3b2bed2ab81ea3d2cf5939bee7b5b8500c48cf10f5872d3354da94fb3b2"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2016, 2015 and 2014",
+      "where": "PDF p. 10",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2018, 2017 and 2016",
+      "where": "PDF p. 30",
+      "source": 0
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "fortive",
+  "country": "US",
+  "adapter": "document",
+  "key": "fortive",
+  "name": "Fortive",
+  "sources": [
+    {
+      "document": "Annual report 2024",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_643a05af0334c17ef2d0d2313ba36401/fortive/db/960/11205/annual_report/FTV+2024+AR_10K_866295BMK.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "4e6c554d01ddc3b3307600860de44fc9f6e2704846ca48aa30cb5a52b481beea"
+    },
+    {
+      "document": "Annual report 2022",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_643a05af0334c17ef2d0d2313ba36401/fortive/db/960/9297/annual_report/fortive_2022_annualreport_webedit.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "786ef24d6017e77d398d670b78a3c348d37233505ae73a5db32d4274f171a024"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2024, 2023, and 2022",
+      "where": "PDF p. 54",
+      "source": 0
+    },
+    {
+      "text": "Years Ended December 31, 2022, 2021, and 2020",
+      "where": "PDF p. 61",
+      "source": 1
+    }
+  ]
+}

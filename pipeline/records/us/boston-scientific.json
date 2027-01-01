@@ -1,0 +1,33 @@
+{
+  "id": "boston-scientific",
+  "country": "US",
+  "adapter": "document",
+  "key": "boston-scientific",
+  "name": "Boston Scientific",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://investors.bostonscientific.com/~/media/Files/B/Boston-Scientific-IR-V3/annual-reports-proxy-statements/2026-proxy-statement.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "252474ad130b762bef5de2225ba12c89758eff6c69fb41f738f6578e84ccf988"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://investors.bostonscientific.com/~/media/Files/B/Boston-Scientific-IR-V3/annual-reports-proxy-statements/2025/bsc-2024-annual-report-and-10-k.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "cc8bd61c7fa962263d5d736abfb2bf94adab2306491f00ee553fcd965c2ba1e2"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024 and 2023",
+      "where": "PDF p. 83",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023 and 2022",
+      "where": "PDF p. 9",
+      "source": 1
+    }
+  ]
+}

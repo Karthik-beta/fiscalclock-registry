@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "ge-vernova",
+  "name": "GE Vernova",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.gevernova.com/sites/default/files/gevernova_2025_annual_report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "48089887ab9dff0beee21dac8110c7cf1eb62e1ce0620f55c6e9029eadcc1a3f",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2025, 2024, and 2023",
+          "where": "PDF p. 39"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.gevernova.com/sites/default/files/gevernova_2024_annual_report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "048ef3edf88806332b126c542b8839fe3c1b764515ed13f14ceb2bb8e29d6051",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2024, 2023, and 2022",
+          "where": "PDF p. 50"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 39"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 39"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 39"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 50"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

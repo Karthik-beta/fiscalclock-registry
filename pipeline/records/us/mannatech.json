@@ -1,0 +1,33 @@
+{
+  "id": "mannatech",
+  "country": "US",
+  "adapter": "document",
+  "key": "mannatech",
+  "name": "Mannatech",
+  "sources": [
+    {
+      "document": "Annual report 2024",
+      "url": "https://s206.q4cdn.com/434838798/files/doc_financials/2024/ar/a2024annualreporttoshareho.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "7d2b3d91d1c2c19ee56da7309de41b782b609fef86594a3427958c471ceae7ca"
+    },
+    {
+      "document": "Annual report 2022",
+      "url": "https://s206.q4cdn.com/434838798/files/doc_financials/2022/ar/Mannatech_-_2022_Annual_Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "a9738ea2c080b8d6f9b875c88baa79dd7219cdb6f3489b4d61194131a773710f"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2024, and 2023",
+      "where": "PDF p. 16",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2022 and 2021",
+      "where": "PDF p. 12",
+      "source": 1
+    }
+  ]
+}

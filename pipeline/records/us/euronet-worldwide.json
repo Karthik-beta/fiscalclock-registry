@@ -1,0 +1,33 @@
+{
+  "id": "euronet-worldwide",
+  "country": "US",
+  "adapter": "document",
+  "key": "euronet-worldwide",
+  "name": "Euronet Worldwide",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.euronet.com/wp-content/uploads/Euronet-2025-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "9b1c1fa86ba5389a93c4e5b4e30ec0f14b44ea3574d561cf32034d03b50607db"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.euronet.com/wp-content/uploads/Euronet-2023-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "29867306d58076a37793cb5d4a02ef1046bfa2ff76b0773c619fec0dc6b04d94"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024 and 2023",
+      "where": "PDF p. 95",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023, 2022 and 2021",
+      "where": "PDF p. 87",
+      "source": 1
+    }
+  ]
+}

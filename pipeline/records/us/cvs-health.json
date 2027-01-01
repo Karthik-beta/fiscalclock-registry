@@ -1,0 +1,38 @@
+{
+  "id": "cvs-health",
+  "country": "US",
+  "adapter": "document",
+  "key": "cvs-health",
+  "name": "CVS Health",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://s206.q4cdn.com/752775519/files/doc_financials/2025/ar/2026-Proxy-Statement.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "9abedb3ac31f792893a90e2055bca82b95ace46295f142eb19bc4e4872ae9fb1"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://s206.q4cdn.com/752775519/files/doc_financials/2024/ar/CVS-Health-2024-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "5fb758ea6edede1ff0ff1e01a06d307a0d00303c4983acb123ef86d92b91ac7b"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025 and 2024",
+      "where": "PDF p. 45",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2024, 2023 and 2022",
+      "where": "PDF p. 75",
+      "source": 1
+    },
+    {
+      "text": "year ended December 31, 2021",
+      "where": "PDF p. 206",
+      "source": 1
+    }
+  ]
+}

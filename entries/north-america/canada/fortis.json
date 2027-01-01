@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "fortis",
+  "name": "Fortis Inc.",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.fortisinc.com/docs/default-source/finance-regulatory-reports/annual-reports/q1-2026---pr-mda-fs---final.pdf?sfvrsn=aa37119f_6",
+      "retrieved": "2027-01-01",
+      "sha256": "7005012636dabba39caf5a7e271e6a110aaf56e17715b5ef9ee30f8b44411c13",
+      "quotes": [
+        {
+          "text": "year ended December 31, 2025",
+          "where": "PDF p. 19"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.fortisinc.com/docs/default-source/finance-regulatory-reports/annual-reports/q4-2024---pr-mda-fs---final.pdf?sfvrsn=973c115d_1&_gl=1*1u1lazw*_ga*MTQ5MDk2NDMuMTc0MTcxMjM0Mw..*_ga_YF1CHDHJ23*MTc0MzUwNTk3NC4xMC4xLjE3NDM1MDgwMzIuMC4wLjA.",
+      "retrieved": "2027-01-01",
+      "sha256": "018fdcc585c277e4e021a589b74a6c3d77a47ee540177e9a3bb768cdc05baae2",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2024 and 2023",
+          "where": "PDF p. 6"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 19"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 1,
+      "where": "PDF p. 6"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 6"
+    }
+  ],
+  "validity": {
+    "from": "2023-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

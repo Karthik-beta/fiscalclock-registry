@@ -1,0 +1,33 @@
+{
+  "id": "atmos-energy",
+  "country": "US",
+  "adapter": "document",
+  "key": "atmos-energy",
+  "name": "Atmos Energy",
+  "sources": [
+    {
+      "document": "Annual report 2027",
+      "url": "https://s201.q4cdn.com/158157484/files/doc_financials/2026/ar/2027-Atmos-Energy-Proxy-Statement-Web-PDF.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "cdd11b58d7c646808124bde0be404bec07a2d471992c5ebf762392394f5b20c0"
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://s201.q4cdn.com/158157484/files/doc_financials/2025/ar/2025-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "b4ff3c8aa6c70003bf02f6936b89f499793ed217a20315b148f5f7a3c4623e70"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended September 30, 2026",
+      "where": "PDF p. 5",
+      "source": 0
+    },
+    {
+      "text": "years ended September 30, 2025, 2024, and 2023",
+      "where": "PDF p. 17",
+      "source": 1
+    }
+  ]
+}

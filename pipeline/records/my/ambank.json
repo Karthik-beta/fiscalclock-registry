@@ -1,0 +1,48 @@
+{
+  "id": "ambank",
+  "country": "MY",
+  "adapter": "document",
+  "key": "ambank",
+  "name": "AmBank",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.ambankgroup.com/docs/ambankgrouplibraries/investors-docs/annual-report/fy2026/ambank-iar-2026.pdf?sfvrsn=3fc854a1_1",
+      "retrieved": "2027-01-01",
+      "sha256": "c6145e0dab93c0e91e5ee982cc425e2ec1544565c7c5f6fb528656513ee7b7bd"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.ambankgroup.com/docs/ambankgrouplibraries/investors-docs/annual-report/fy2024/ammb_iar24.pdf?sfvrsn=5198bfe7_7",
+      "retrieved": "2027-01-01",
+      "sha256": "31fc7763d06ea395ed28eac2739057cc2b0956d95acf36a22b2d2fc2d456eee7"
+    }
+  ],
+  "years": [
+    {
+      "text": "year from 1 April 2025 to 31 March 2026",
+      "where": "PDF p. 41",
+      "source": 0
+    },
+    {
+      "text": "YEAR ENDED 31 MARCH 2022 2023 2024 2025 2026",
+      "where": "PDF p. 90",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 March 2025",
+      "where": "PDF p. 172",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 March 2024",
+      "where": "PDF p. 4",
+      "source": 1
+    },
+    {
+      "text": "Year Ended 31 March 2023",
+      "where": "PDF p. 55",
+      "source": 1
+    }
+  ]
+}

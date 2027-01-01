@@ -1,0 +1,33 @@
+{
+  "id": "ryder",
+  "country": "US",
+  "adapter": "document",
+  "key": "ryder",
+  "name": "Ryder",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s25.q4cdn.com/394494699/files/doc_financials/2025/ar/Ryder-2025-Annual-Report-FINAL-3-10-26.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "2c42a719f4922241402cded4c82def763cf5885c555c880ebe54f1b4c08377bf"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://s25.q4cdn.com/394494699/files/doc_financials/2023/ar/Ryder_2023_Annual-Report_10Kwrap.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "51d068395fbf039e563c2f15ae7f4fddd26399b98d44819c4bf4f9a1ca465e85"
+    }
+  ],
+  "years": [
+    {
+      "text": "Years ended December 31, 2025 2024 2023",
+      "where": "PDF p. 64",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023, 2022, and 2021",
+      "where": "PDF p. 50",
+      "source": 1
+    }
+  ]
+}
