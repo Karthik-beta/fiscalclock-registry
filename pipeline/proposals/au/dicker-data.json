@@ -1,0 +1,21 @@
+{
+  "name": "Dicker Data",
+  "documents": [
+    {
+      "document": "Annual report 2020",
+      "url": "https://www.dickerdata.com.au/hubfs/2020%20Annual%20Report.pdf",
+      "years": [
+        "year ended 31 December 2020",
+        "year ended 31 December 2019"
+      ]
+    },
+    {
+      "document": "Annual report 2018",
+      "url": "https://www.dickerdata.com.au/hubfs/Dicker%20Data/PDF/Annual%20Reports/Annual%20Report_Financial%20Year%202018%20(FY18).pdf",
+      "years": [
+        "year ended 31 December 2018",
+        "year ended 31 December 2017"
+      ]
+    }
+  ]
+}

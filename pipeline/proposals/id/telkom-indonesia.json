@@ -1,0 +1,19 @@
+{
+  "name": "Telkom Indonesia",
+  "documents": [
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.telkom.co.id/minio/show/data/lampiran/1759481795528_original_telkom_ar2024_in_39-01_fullbook_compressed.pdf",
+      "years": [
+        "Year Ended December 31, 2024"
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.telkom.co.id/minio/show/data/lampiran/1712044687408_original_AR-2023-FILED-PERUSAHAAN_PERSEROAN_PERSERO_PT_TELEKOMUNIKASI_INDONESIA_TBK_20240401_6-K_EDGAR.pdf",
+      "years": [
+        "Years ended December 31 2023 2022 2021"
+      ]
+    }
+  ]
+}

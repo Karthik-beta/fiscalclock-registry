@@ -1,0 +1,33 @@
+{
+  "id": "booking-holdings",
+  "country": "US",
+  "adapter": "document",
+  "key": "booking-holdings",
+  "name": "Booking Holdings",
+  "sources": [
+    {
+      "document": "Annual report 2021",
+      "url": "https://s25.q4cdn.com/383369491/files/doc_financials/2021/ar/2021-Annual-Report-booking.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "436262e388f39336748ba4dbda42b95125915a17ecdff4f81f54d8241376f9c3"
+    },
+    {
+      "document": "Annual report 2019",
+      "url": "https://s25.q4cdn.com/383369491/files/doc_financials/2019/ar/2019-annual-bh.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "51bc496c3f6afa4b2c8f25cb404d51c51c2e2e31a173785e34610eb952f98759"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2021, 2020, and 2019",
+      "where": "PDF p. 43",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2019, 2018 and 2017",
+      "where": "PDF p. 41",
+      "source": 1
+    }
+  ]
+}

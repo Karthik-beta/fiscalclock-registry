@@ -1,0 +1,114 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "vertiv",
+  "name": "Vertiv",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s205.q4cdn.com/554782763/files/doc_financials/2025/ar/Vertiv-2025-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "3f070b698791ac4d81b6cd190b28d4a798745b4623fa50fd66d5dbb2e7c7c80e",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2025, 2024, and 2023",
+          "where": "PDF p. 84"
+        },
+        {
+          "text": "year ended December 31, 2026",
+          "where": "PDF p. 102"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://s205.q4cdn.com/554782763/files/doc_financials/2023/ar/vertiv_2023-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "1988d527044b6389ea34d53af546ae457dfbb06706ddcece3dae27a5324cbe1c",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2023 and 2022",
+          "where": "PDF p. 57"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-12-31",
+      "source": 0,
+      "where": "PDF p. 102"
+    },
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 84"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 84"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 84"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 57"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

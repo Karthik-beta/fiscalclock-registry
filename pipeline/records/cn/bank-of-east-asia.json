@@ -1,0 +1,33 @@
+{
+  "id": "bank-of-east-asia",
+  "country": "CN",
+  "adapter": "document",
+  "key": "bank-of-east-asia",
+  "name": "Bank of East Asia",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.hkbea.com/pdf/en/about-bea/investor-communication/annual-and-interim-reports/E_2025%20Annual%20Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "9d066e36790d340cc9172ea07503f0fe1e2d8ff050eddf7e5a1d2567695eaa7d"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.hkbea.com/pdf/en/about-bea/investor-communication/annual-and-interim-reports/2023/E_2023%20Annual%20Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "2cd907c8514ebb9453fc979210a66b2fec983c571fc48d4575b960d498f1040c"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 31 December 2025 and 2024",
+      "where": "PDF p. 306",
+      "source": 0
+    },
+    {
+      "text": "years ended 31st December, 2023 and 2022",
+      "where": "PDF p. 274",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "medcoenergi",
+  "country": "ID",
+  "adapter": "document",
+  "key": "medcoenergi",
+  "name": "MedcoEnergi",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.medcoenergi.com/uploads/areports/2025/MEDC_AR2025_ENG.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "02fe916df95bb108971e9ae4f27dabc39296ef8990e645acaea5cd12dc456d9b"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.medcoenergi.com/uploads/areports/2023/MEDC_AR2023_ENG.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "6b180852095d0f6c89754bffbf7231c57009a94c179633d0bcd18996fb2e8ac3"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025 and 2024",
+      "where": "PDF p. 258",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023 and 2022",
+      "where": "PDF p. 251",
+      "source": 1
+    }
+  ]
+}

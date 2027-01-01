@@ -1,0 +1,37 @@
+{
+  "id": "rhb-bank",
+  "country": "MY",
+  "adapter": "document",
+  "key": "rhb-bank",
+  "name": "RHB Bank",
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.rhbgroup.com/-/media/Assets/Corporate-Website/Document/Annual-Reports/RHB-Bank-Berhad/RHB-Bank-IR-2023.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "79661b4eb9813e2e07d20e5928096a54cb5573994a71c9912e3ade3a0b8068b1"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 25",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2020",
+      "where": "PDF p. 78",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2021",
+      "where": "PDF p. 210",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "PDF p. 210",
+      "source": 0
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "digitalocean",
+  "country": "US",
+  "adapter": "document",
+  "key": "digitalocean",
+  "name": "DigitalOcean",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://s206.q4cdn.com/265192696/files/doc_financials/2025/ar/2026-Proxy-Statement-as-filed.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "ed238fc80e3a644643a7e88892d903abf5a98871563eb8e7030c85ac69902715"
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://s206.q4cdn.com/265192696/files/doc_financials/2025/ar/FY25-Annual-Report-as-filed.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "b380338346f584bd082ae269c060481abbee348aecbf957875eaeecb7dc2a01e"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2022",
+      "where": "PDF p. 50",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2025, 2024 and 2023",
+      "where": "PDF p. 56",
+      "source": 1
+    }
+  ]
+}

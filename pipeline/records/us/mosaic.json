@@ -1,0 +1,33 @@
+{
+  "id": "mosaic",
+  "country": "US",
+  "adapter": "document",
+  "key": "mosaic",
+  "name": "The Mosaic Company",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://s1.q4cdn.com/823038994/files/doc_financials/2025/ar/2026-Proxy-Statement-FINAL-with-sigantures-approved.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "6b1f135d3ced81c05318610a450ccedb5a1f038755eb82a3d9d6661bd5a553af"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://s1.q4cdn.com/823038994/files/doc_financials/2024/ar/FINAL-2024_Annual_Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "7c83c108c4a6c368c68a71946ff3869d2e8a826b285bc3750fdf758b3ec64403"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2025",
+      "where": "PDF p. 14",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2024, 2023, and 2022",
+      "where": "PDF p. 6",
+      "source": 1
+    }
+  ]
+}

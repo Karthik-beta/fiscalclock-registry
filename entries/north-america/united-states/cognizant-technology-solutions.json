@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "cognizant-technology-solutions",
+  "name": "Cognizant Technology Solutions",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2018",
+      "url": "https://cognizant.q4cdn.com/123993165/files/Annual/2018/annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "eca80666e31f4d504e6fdd55d922f76ba6e7354a1da06f1bcc4efc76926e6c46",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2018 2017 2016",
+          "where": "PDF p. 24"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2016",
+      "url": "https://cognizant.q4cdn.com/123993165/files/Annual/2016/annual-report-2016.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "642f0acb9a1a84354efa482920bcd93f482c6b7dc5f47c8dcc7749522c8ce3f6",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2016, 2015 and 2014",
+          "where": "PDF p. 15"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2018-12-31",
+      "source": 0,
+      "where": "PDF p. 24"
+    },
+    {
+      "level": "year",
+      "end": "2017-12-31",
+      "source": 0,
+      "where": "PDF p. 24"
+    },
+    {
+      "level": "year",
+      "end": "2016-12-31",
+      "source": 0,
+      "where": "PDF p. 24"
+    },
+    {
+      "level": "year",
+      "end": "2015-12-31",
+      "source": 1,
+      "where": "PDF p. 15"
+    },
+    {
+      "level": "year",
+      "end": "2014-12-31",
+      "source": 1,
+      "where": "PDF p. 15"
+    }
+  ],
+  "validity": {
+    "from": "2014-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

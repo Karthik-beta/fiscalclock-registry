@@ -1,0 +1,33 @@
+{
+  "id": "wharf-holdings",
+  "country": "HK",
+  "adapter": "document",
+  "key": "wharf-holdings",
+  "name": "The Wharf (Holdings) Limited",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.wharfholdings.com/storage/fm/FinancialReport/260414-whl-ar2025-e.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "d584e60476b92cd69c4ef52823af066675f0d33fcdb9e453a8453769f0b04eee"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.wharfholdings.com/storage/fm/FinancialReport/ir-whl-ar2023-eng-sd.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "24209cb85fac8bca5adcbaae69b77ce6d04adb0984b178688a68a9bc0a50650f"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 31 December 2025 and 2024",
+      "where": "PDF p. 101",
+      "source": 0
+    },
+    {
+      "text": "years ended 31 December 2023 and 2022",
+      "where": "PDF p. 105",
+      "source": 1
+    }
+  ]
+}

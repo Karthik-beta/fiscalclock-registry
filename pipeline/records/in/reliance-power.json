@@ -1,0 +1,43 @@
+{
+  "id": "reliance-power",
+  "country": "IN",
+  "adapter": "document",
+  "key": "reliance-power",
+  "name": "Reliance Power",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.reliancepower.co.in/documents/2181716/16753385/Annual_Report_2025_26.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "ff8e86cd0f0fdaba0a22ebb5d6436750fe383735b3f10f25e503233fef60d5ec"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.reliancepower.co.in/documents/2181716/14336015/Annual_Report_2023_24.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "6762004ccde81685464c91ab58695583a338fdefde58db1dd14b974047df254b"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended March 31, 2026",
+      "where": "PDF p. 4",
+      "source": 0
+    },
+    {
+      "text": "Year ended March 31, 2025",
+      "where": "PDF p. 22",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2024",
+      "where": "PDF p. 178",
+      "source": 0
+    },
+    {
+      "text": "Year ended March 31, 2023",
+      "where": "PDF p. 15",
+      "source": 1
+    }
+  ]
+}

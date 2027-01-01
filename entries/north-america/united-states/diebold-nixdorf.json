@@ -1,0 +1,114 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "diebold-nixdorf",
+  "name": "Diebold Nixdorf",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2019",
+      "url": "https://s27.q4cdn.com/808990265/files/doc_financials/2018/ar/2019-Proxy.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "7134cda2f3e56441529b38a6207416956037dca2b4b6202c2304a02f43b6f39e",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2018, 2017 and 2016",
+          "where": "PDF p. 73"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2017",
+      "url": "https://s27.q4cdn.com/808990265/files/doc_financials/2017/ar/DIEBOLD-NIXDORF,-INCORPORATED-2017-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "a0b81297957aa53e6c96cf81516280cc74bca9902ede23f67eeef76a1434e5de",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2017, 2016 and 2015",
+          "where": "PDF p. 39"
+        },
+        {
+          "text": "year ended December 31, 2014",
+          "where": "PDF p. 135"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2018-12-31",
+      "source": 0,
+      "where": "PDF p. 73"
+    },
+    {
+      "level": "year",
+      "end": "2017-12-31",
+      "source": 0,
+      "where": "PDF p. 73"
+    },
+    {
+      "level": "year",
+      "end": "2016-12-31",
+      "source": 0,
+      "where": "PDF p. 73"
+    },
+    {
+      "level": "year",
+      "end": "2015-12-31",
+      "source": 1,
+      "where": "PDF p. 39"
+    },
+    {
+      "level": "year",
+      "end": "2014-12-31",
+      "source": 1,
+      "where": "PDF p. 135"
+    }
+  ],
+  "validity": {
+    "from": "2014-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

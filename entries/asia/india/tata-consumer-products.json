@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "tata-consumer-products",
+  "name": "Tata Consumer Products",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.tataconsumer.com/sites/g/files/gfwrlq316/files/2026-06/INTEGRATED_ANNUAL_REPORT_F_Y_2025_26.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "e5e1f09838183e22dbf3fc11056894b197401f462cc7966ff295419e4e660b8d",
+      "quotes": [
+        {
+          "text": "year ended March 31, 2026",
+          "where": "PDF p. 90"
+        },
+        {
+          "text": "Year ended March 31, 2025",
+          "where": "PDF p. 175"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.tataconsumer.com/sites/g/files/gfwrlq316/files/2025-05/tata-consumer-ar-2023-24.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "7038dcbd2b2077488278b98064b6d22a5eeeddc6180d19a445eaedc73dbb0d3d",
+      "quotes": [
+        {
+          "text": "year ended March 31, 2024",
+          "where": "PDF p. 222"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-03-31",
+      "source": 0,
+      "where": "PDF p. 90"
+    },
+    {
+      "level": "year",
+      "end": "2025-03-31",
+      "source": 0,
+      "where": "PDF p. 175"
+    },
+    {
+      "level": "year",
+      "end": "2024-03-31",
+      "source": 1,
+      "where": "PDF p. 222"
+    }
+  ],
+  "validity": {
+    "from": "2024-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

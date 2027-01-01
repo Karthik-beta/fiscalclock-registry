@@ -1,0 +1,22 @@
+{
+  "id": "oneok",
+  "country": "US",
+  "adapter": "document",
+  "key": "oneok",
+  "name": "ONEOK",
+  "sources": [
+    {
+      "document": "Annual report 2019",
+      "url": "https://ir.oneok.com/~/media/Files/O/ONEOK-IR-V3/documents/annual-reports/2019-oneok-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "b990e590a7c55aa4f60b4245c1627199823c48727ac5360d303b36ca0cf992b2"
+    }
+  ],
+  "years": [
+    {
+      "text": "Years Ended December 31, 2019 2018 2017 2016 2015",
+      "where": "PDF p. 47",
+      "source": 0
+    }
+  ]
+}

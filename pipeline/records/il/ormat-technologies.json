@@ -1,0 +1,22 @@
+{
+  "id": "ormat-technologies",
+  "country": "IL",
+  "adapter": "document",
+  "key": "ormat-technologies",
+  "name": "Ormat Technologies",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s1.q4cdn.com/231465352/files/doc_financials/2025/ar/web-2025-Annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "af14c8758b788ae757eba1afe73c1f04782cf81d74a1e71b3a8618dd38dcccea"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024, 2023, 2022, and 2021",
+      "where": "PDF p. 8",
+      "source": 0
+    }
+  ]
+}

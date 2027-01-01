@@ -1,0 +1,38 @@
+{
+  "id": "divis-laboratories",
+  "country": "IN",
+  "adapter": "document",
+  "key": "divis-laboratories",
+  "name": "Divi's Laboratories",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.divislabs.com/wp-content/uploads/2026/07/Annual-Report-Single-page-view-statutory-financials.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "75aff93f22fbf83955675ebb3265711c7caa70208d9d857e4d3691933e29370b"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.divislabs.com/wp-content/uploads/2025/08/Annual-Report-2024-25.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "8fad622e9db074543a0688616c7e689fcc521a328419e84edc7c9db1c1c641ea"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended March 31, 2026",
+      "where": "PDF p. 59",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2025",
+      "where": "PDF p. 93",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2024",
+      "where": "pp. 110 and 111, PDF p. 57",
+      "source": 1
+    }
+  ]
+}

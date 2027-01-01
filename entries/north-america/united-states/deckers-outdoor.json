@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "deckers-outdoor",
+  "name": "Deckers Outdoor Corporation",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://ir.deckers.com/_assets/_48d7c1abb2270e5baa84aa02739b41dd/deckers/db/3606/34491/annual_report/DECK-GLOSSY-ANNUAL-REPORT-WEB_BOOKMARKS_2025_V1_PWO-55191-FINAL-AH.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "4ade3f24a41aae645a579e937669400a2f0021c1d7aada8d6f5b09552a42447c",
+      "quotes": [
+        {
+          "text": "years ended March 31, 2025, 2024, and 2023",
+          "where": "PDF p. 8"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://ir.deckers.com/_assets/_48d7c1abb2270e5baa84aa02739b41dd/deckers/db/3606/34489/annual_report/2023_annual_report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "16ee41c8ce9b347a2df0b44c40b28de8457474d142284e7c7da8616c0bee707e",
+      "quotes": [
+        {
+          "text": "years ended March 31, 2023, 2022, and 2021",
+          "where": "PDF p. 7"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-03-31",
+      "source": 0,
+      "where": "PDF p. 8"
+    },
+    {
+      "level": "year",
+      "end": "2024-03-31",
+      "source": 0,
+      "where": "PDF p. 8"
+    },
+    {
+      "level": "year",
+      "end": "2023-03-31",
+      "source": 0,
+      "where": "PDF p. 8"
+    },
+    {
+      "level": "year",
+      "end": "2022-03-31",
+      "source": 1,
+      "where": "PDF p. 7"
+    },
+    {
+      "level": "year",
+      "end": "2021-03-31",
+      "source": 1,
+      "where": "PDF p. 7"
+    }
+  ],
+  "validity": {
+    "from": "2021-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

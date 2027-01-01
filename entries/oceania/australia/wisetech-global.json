@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "wisetech-global",
+  "name": "WiseTech Global Limited",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.wisetechglobal.com/media/4o1lj2yf/wisetech-global-2026-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "d5bcc58ceb499876c19af9b7d1f44003f49f46fb7ad7dcdbeca78a8b314a2ae4",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2026",
+          "where": "PDF p. 92"
+        },
+        {
+          "text": "year ended 30 June 2025",
+          "where": "PDF p. 132"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://wisetechglobal.com/media/xywbubic/wtc-2024-annual-report-final.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "5a6b397e11ee9b9a02bb0dc985fffe564b1dfb5f25da1ff1d8dc6edc7df0ef5a",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2024",
+          "where": "PDF p. 46"
+        },
+        {
+          "text": "year ended 30 June 2023",
+          "where": "PDF p. 69"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-06-30",
+      "source": 0,
+      "where": "PDF p. 92"
+    },
+    {
+      "level": "year",
+      "end": "2025-06-30",
+      "source": 0,
+      "where": "PDF p. 132"
+    },
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 1,
+      "where": "PDF p. 46"
+    },
+    {
+      "level": "year",
+      "end": "2023-06-30",
+      "source": 1,
+      "where": "PDF p. 69"
+    }
+  ],
+  "validity": {
+    "from": "2023-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

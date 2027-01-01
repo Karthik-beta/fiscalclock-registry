@@ -1,0 +1,33 @@
+{
+  "id": "telkom-indonesia",
+  "country": "ID",
+  "adapter": "document",
+  "key": "telkom-indonesia",
+  "name": "Telkom Indonesia",
+  "sources": [
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.telkom.co.id/minio/show/data/lampiran/1759481795528_original_telkom_ar2024_in_39-01_fullbook_compressed.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "021cd384b94f59232e78b5a48be6fdf9b396e8e63a7bdd0ebdce70e14308803a"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.telkom.co.id/minio/show/data/lampiran/1712044687408_original_AR-2023-FILED-PERUSAHAAN_PERSEROAN_PERSERO_PT_TELEKOMUNIKASI_INDONESIA_TBK_20240401_6-K_EDGAR.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "5c21f1e5adeb3eb2d95f49eca10978812e5d6a84748331d6c818515bacbfb487"
+    }
+  ],
+  "years": [
+    {
+      "text": "Year Ended December 31, 2024",
+      "where": "PDF p. 562",
+      "source": 0
+    },
+    {
+      "text": "Years ended December 31 2023 2022 2021",
+      "where": "PDF p. 145",
+      "source": 1
+    }
+  ]
+}

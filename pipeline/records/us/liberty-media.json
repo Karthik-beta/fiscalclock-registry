@@ -1,0 +1,33 @@
+{
+  "id": "liberty-media",
+  "country": "US",
+  "adapter": "document",
+  "key": "liberty-media",
+  "name": "Liberty Media",
+  "sources": [
+    {
+      "document": "Annual report 2021",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_2fd995cd22e59b606982933c397c47d5/libertymedia/db/2054/18907/annual_report/Liberty_Media_-_2020_Annual_Report_-_2021_Proxy_Statement_Bookmarked.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "bfced149cd6d0fb2536cce2af36f873212b26f564c588e6ed53bca7a5303e0d8"
+    },
+    {
+      "document": "Annual report 2019",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_2fd995cd22e59b606982933c397c47d5/libertymedia/db/2054/18906/annual_report/Liberty_Media_Corp._2020_Proxy_-_2019_Annual_Report_Bookmarked.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "8cc2b3398db559aeb122aa8e0a73ecc15bbdd184f59a1f8ea0229165d52457bf"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2020, 2019 and 2018",
+      "where": "PDF p. 65",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2019, 2018 and 2017",
+      "where": "PDF p. 63",
+      "source": 1
+    }
+  ]
+}

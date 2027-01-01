@@ -1,0 +1,22 @@
+{
+  "id": "aecom",
+  "country": "US",
+  "adapter": "document",
+  "key": "aecom",
+  "name": "AECOM",
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://aecom.com/wp-content/uploads/documents/reports/2023/AECOM_2023_annual-report_10k.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "61cb70cae0721f06bb3683d77ed8b3f8fa5e51414a44e73e190215d2ac372931"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended September 30, 2023, 2022, and 2021",
+      "where": "PDF p. 51",
+      "source": 0
+    }
+  ]
+}

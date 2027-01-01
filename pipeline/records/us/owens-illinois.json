@@ -1,0 +1,33 @@
+{
+  "id": "owens-illinois",
+  "country": "US",
+  "adapter": "document",
+  "key": "owens-illinois",
+  "name": "Owens-Illinois",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s206.q4cdn.com/247160171/files/doc_financials/2025/ar/O-I-Glass-2025-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "d14becf9ee7df4cf58b90e94cf833c13c1a34f82fad13e50e66763c2372a2166"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://s206.q4cdn.com/247160171/files/doc_financials/2023/ar/o-i-glass-annual-report_12312023.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "bf7675150348ef926f6015da8caca5ae48bde2c8f27d7ffc4e18d60f93924b4b"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024, and 2023",
+      "where": "PDF p. 55",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023, 2022, and 2021",
+      "where": "PDF p. 58",
+      "source": 1
+    }
+  ]
+}

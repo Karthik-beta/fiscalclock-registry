@@ -1,0 +1,48 @@
+{
+  "id": "apollo-tyres",
+  "country": "IN",
+  "adapter": "document",
+  "key": "apollo-tyres",
+  "name": "Apollo Tyres",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://corporate.apollotyres.com/content/dam/orbit/apollo-corporate/investors/financial-reporting/annual-report/2025-26/AGM%20Notice%20and%20Annual%20Report%20FY2026.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "5e0ffafb7cfac59ef02a1859eb0991231473d28f3fc83cb63e9a9198b2120744"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://corporate.apollotyres.com/content/dam/orbit/apollo-corporate/investors/financial-reporting/annual-report/2023-24/AGM%20Notice%20and%20Annual%20Report%20FY2024.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "31094cb82f82f095acbf13016ba376a8be12cc00634dcba306416c9d372e0e78"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended March 31, 2026",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "Year Ended March 31, 2025",
+      "where": "PDF p. 78",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2022",
+      "where": "PDF p. 324",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2024",
+      "where": "PDF p. 1",
+      "source": 1
+    },
+    {
+      "text": "Year Ended March 31, 2023",
+      "where": "PDF p. 160",
+      "source": 1
+    }
+  ]
+}

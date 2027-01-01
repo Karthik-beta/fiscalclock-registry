@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "supermicro",
+  "name": "Supermicro",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://s204.q4cdn.com/707617056/files/doc_financials/2022/ar/177657_SUPER-MICRO_PROOF_REV3_DY-002-AnnualReport.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "8962f0ef1079c530403fa1c00299098a057c9b2f1df3ed9cc90036f47823ed15",
+      "quotes": [
+        {
+          "text": "years ended June 30, 2022, 2021 and 2020",
+          "where": "PDF p. 36"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2020",
+      "url": "https://s204.q4cdn.com/707617056/files/doc_financials/2020/ar/FY2020-Annual-Report-Final.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "cd8f5e54c05423173dc94598d80dba956737406dcaea2b7ab8d1949375a434b7",
+      "quotes": [
+        {
+          "text": "years ended June 30, 2020, 2019 and 2018",
+          "where": "PDF p. 23"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2022-06-30",
+      "source": 0,
+      "where": "PDF p. 36"
+    },
+    {
+      "level": "year",
+      "end": "2021-06-30",
+      "source": 0,
+      "where": "PDF p. 36"
+    },
+    {
+      "level": "year",
+      "end": "2020-06-30",
+      "source": 0,
+      "where": "PDF p. 36"
+    },
+    {
+      "level": "year",
+      "end": "2019-06-30",
+      "source": 1,
+      "where": "PDF p. 23"
+    },
+    {
+      "level": "year",
+      "end": "2018-06-30",
+      "source": 1,
+      "where": "PDF p. 23"
+    }
+  ],
+  "validity": {
+    "from": "2018-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

@@ -1,0 +1,43 @@
+{
+  "id": "dicker-data",
+  "country": "AU",
+  "adapter": "document",
+  "key": "dicker-data",
+  "name": "Dicker Data",
+  "sources": [
+    {
+      "document": "Annual report 2020",
+      "url": "https://www.dickerdata.com.au/hubfs/2020%20Annual%20Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "e7c73c1dc9edbac85a04f624b71f6e7c62dc81f4e19232741624aff6c61e2841"
+    },
+    {
+      "document": "Annual report 2018",
+      "url": "https://www.dickerdata.com.au/hubfs/Dicker%20Data/PDF/Annual%20Reports/Annual%20Report_Financial%20Year%202018%20(FY18).pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "b48f052d41128e52655f6820e013d0adc3513ccd7b20ec5a5262e6d13d8b81c0"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2020",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2019",
+      "where": "PDF p. 30",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2018",
+      "where": "PDF p. 8",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 December 2017",
+      "where": "PDF p. 17",
+      "source": 1
+    }
+  ]
+}

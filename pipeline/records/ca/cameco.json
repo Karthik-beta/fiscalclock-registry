@@ -1,0 +1,38 @@
+{
+  "id": "cameco",
+  "country": "CA",
+  "adapter": "document",
+  "key": "cameco",
+  "name": "Cameco",
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://www.cameco.com/sites/default/files/documents/cameco-2022-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "126d5e2e280f30bb09752ee2fb1b7f3069510f95a980dd1989b281ec7d1e31f2"
+    },
+    {
+      "document": "Annual report 2021",
+      "url": "https://www.cameco.com/sites/default/files/2024-03/cameco-2021-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "c95c4d5e368fcd92697212dd5676a582a27bc09755ff8f77065b9bcaa336069e"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2022 and 2021",
+      "where": "PDF p. 116",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2019, 2020 and 2021",
+      "where": "PDF p. 95",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2021 and 2020",
+      "where": "PDF p. 102",
+      "source": 1
+    }
+  ]
+}

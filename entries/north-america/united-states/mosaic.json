@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "mosaic",
+  "name": "The Mosaic Company",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://s1.q4cdn.com/823038994/files/doc_financials/2025/ar/2026-Proxy-Statement-FINAL-with-sigantures-approved.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "6b1f135d3ced81c05318610a450ccedb5a1f038755eb82a3d9d6661bd5a553af",
+      "quotes": [
+        {
+          "text": "year ended December 31, 2025",
+          "where": "PDF p. 14"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://s1.q4cdn.com/823038994/files/doc_financials/2024/ar/FINAL-2024_Annual_Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "7c83c108c4a6c368c68a71946ff3869d2e8a826b285bc3750fdf758b3ec64403",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2024, 2023, and 2022",
+          "where": "PDF p. 6"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 14"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 1,
+      "where": "PDF p. 6"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 6"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 6"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

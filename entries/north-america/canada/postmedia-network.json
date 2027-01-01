@@ -1,0 +1,114 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "postmedia-network",
+  "name": "Postmedia Network",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 9,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://smartcdn.gprod.postmedia.digital/wppostmedia/wp-content/uploads/2026/12/Postmedia-Annual-Report-Revised-with-Note-Final.pdf?GoogleAccessId=pmd-prod-gke-workload%40pmd-prod-1637.iam.gserviceaccount.com&Expires=1798801746&Signature=Wp%2BfE8ssYkfaUY%2BE%2FblUQkrQBUqRHx6U1dx%2BM5JIb5fpeqTalP%2F5oYq%2Fo74ocfoOOYbjljuVbDsRpGtcPjf34zcPs6tk0bvh2tCGbjbvpJatPgSgMBN00Ei6qHmUU3PdbB7VCxRMWiAR0LyjnWhMRtMpoAH7qdOTnLt3fXKFMBQgyj%2FhvdJJwLV4IAU9t5uswrLRH3SGJJnUFE7zOTtrjxwIGz%2Ba7i8bV5bq1Q2F8jL7wCDQdNBFVoNvaDcNwUyVfcDGZOJg5%2F4au%2FkxwvuqRGlxamGjNOSr4%2FiOmisrMbux3Q%2F5ykgvPDU9BWhWgTd6JIeO5lrnboLkozbo3yc3vg%3D%3D",
+      "retrieved": "2027-01-01",
+      "sha256": "efee4b6d13397cef54f2011a902bdf646811c742d4ac662f7c873c137ae274e4",
+      "quotes": [
+        {
+          "text": "years ended August 31, 2026 2025 2024",
+          "where": "PDF p. 14"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.postmedia.com/wp-content/uploads/2024/11/Postmedia-2024-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "466c23c5bb659a682be3aa9b7c4ba40cf5bfb9a98a6726c344250430d3e152df",
+      "quotes": [
+        {
+          "text": "YEARS ENDED August 31, 2024 AND 2023",
+          "where": "PDF p. 7"
+        },
+        {
+          "text": "years ended August 31, 2023 and 2022",
+          "where": "PDF p. 25"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-08-31",
+      "source": 0,
+      "where": "PDF p. 14"
+    },
+    {
+      "level": "year",
+      "end": "2025-08-31",
+      "source": 0,
+      "where": "PDF p. 14"
+    },
+    {
+      "level": "year",
+      "end": "2024-08-31",
+      "source": 0,
+      "where": "PDF p. 14"
+    },
+    {
+      "level": "year",
+      "end": "2023-08-31",
+      "source": 1,
+      "where": "PDF p. 7"
+    },
+    {
+      "level": "year",
+      "end": "2022-08-31",
+      "source": 1,
+      "where": "PDF p. 25"
+    }
+  ],
+  "validity": {
+    "from": "2022-08-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

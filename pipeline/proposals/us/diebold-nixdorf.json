@@ -1,0 +1,20 @@
+{
+  "name": "Diebold Nixdorf",
+  "documents": [
+    {
+      "document": "Annual report 2019",
+      "url": "https://s27.q4cdn.com/808990265/files/doc_financials/2018/ar/2019-Proxy.pdf",
+      "years": [
+        "years ended December 31, 2018, 2017 and 2016"
+      ]
+    },
+    {
+      "document": "Annual report 2017",
+      "url": "https://s27.q4cdn.com/808990265/files/doc_financials/2017/ar/DIEBOLD-NIXDORF,-INCORPORATED-2017-Annual-Report.pdf",
+      "years": [
+        "years ended December 31, 2017, 2016 and 2015",
+        "year ended December 31, 2014"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "cognizant-technology-solutions",
+  "country": "US",
+  "adapter": "document",
+  "key": "cognizant-technology-solutions",
+  "name": "Cognizant Technology Solutions",
+  "sources": [
+    {
+      "document": "Annual report 2018",
+      "url": "https://cognizant.q4cdn.com/123993165/files/Annual/2018/annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "eca80666e31f4d504e6fdd55d922f76ba6e7354a1da06f1bcc4efc76926e6c46"
+    },
+    {
+      "document": "Annual report 2016",
+      "url": "https://cognizant.q4cdn.com/123993165/files/Annual/2016/annual-report-2016.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "642f0acb9a1a84354efa482920bcd93f482c6b7dc5f47c8dcc7749522c8ce3f6"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2018 2017 2016",
+      "where": "PDF p. 24",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2016, 2015 and 2014",
+      "where": "PDF p. 15",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "crane",
+  "name": "Crane Co.",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://s21.q4cdn.com/873006999/files/doc_financials/2022/ar/2022-annual.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "cd37848b09187781b4ccd0e7429e1b9dec870f6c95c62418a8bdcb04ac958063",
+      "quotes": [
+        {
+          "text": "Years ended December 31, 2022, 2021 and 2020 2022",
+          "where": "PDF p. 36"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2020",
+      "url": "https://s21.q4cdn.com/873006999/files/doc_financials/2020/ar/Crane-2020-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "156c88f11cb41e5e2d1cf4050ff17b9aabd99d24053206f9095aacbd2810d47d",
+      "quotes": [
+        {
+          "text": "Years Ended December 31, 2020, 2019 and 2018 2020",
+          "where": "PDF p. 32"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "PDF p. 36"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 0,
+      "where": "PDF p. 36"
+    },
+    {
+      "level": "year",
+      "end": "2020-12-31",
+      "source": 0,
+      "where": "PDF p. 36"
+    },
+    {
+      "level": "year",
+      "end": "2019-12-31",
+      "source": 1,
+      "where": "PDF p. 32"
+    },
+    {
+      "level": "year",
+      "end": "2018-12-31",
+      "source": 1,
+      "where": "PDF p. 32"
+    }
+  ],
+  "validity": {
+    "from": "2018-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

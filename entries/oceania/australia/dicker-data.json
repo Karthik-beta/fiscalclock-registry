@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "dicker-data",
+  "name": "Dicker Data",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2020",
+      "url": "https://www.dickerdata.com.au/hubfs/2020%20Annual%20Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "e7c73c1dc9edbac85a04f624b71f6e7c62dc81f4e19232741624aff6c61e2841",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2020",
+          "where": "PDF p. 1"
+        },
+        {
+          "text": "year ended 31 December 2019",
+          "where": "PDF p. 30"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2018",
+      "url": "https://www.dickerdata.com.au/hubfs/Dicker%20Data/PDF/Annual%20Reports/Annual%20Report_Financial%20Year%202018%20(FY18).pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "b48f052d41128e52655f6820e013d0adc3513ccd7b20ec5a5262e6d13d8b81c0",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2018",
+          "where": "PDF p. 8"
+        },
+        {
+          "text": "year ended 31 December 2017",
+          "where": "PDF p. 17"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2020-12-31",
+      "source": 0,
+      "where": "PDF p. 1"
+    },
+    {
+      "level": "year",
+      "end": "2019-12-31",
+      "source": 0,
+      "where": "PDF p. 30"
+    },
+    {
+      "level": "year",
+      "end": "2018-12-31",
+      "source": 1,
+      "where": "PDF p. 8"
+    },
+    {
+      "level": "year",
+      "end": "2017-12-31",
+      "source": 1,
+      "where": "PDF p. 17"
+    }
+  ],
+  "validity": {
+    "from": "2017-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}
