@@ -124,7 +124,12 @@ jobs:
         run: |
           git switch -qc "$BRANCH"
           git add pipeline entries
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -q --cleanup=verbatim -F message
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -q --cleanup=verbatim -F message
+          # If a workflow changed on main during the run, GitHub refuses a branch that starts from the old one.
+          git fetch -q --unshallow origin main
+          git rebase -q FETCH_HEAD
           git push -q "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "$BRANCH"
           # Only an extra run: the pull request has its own. A failure here must not lose the pull request.
           gh workflow run validate.yml --ref "$BRANCH" || echo "::warning::validate was not started"
