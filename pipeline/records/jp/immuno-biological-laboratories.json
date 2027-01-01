@@ -1,0 +1,20 @@
+{
+  "id": "immuno-biological-laboratories",
+  "country": "JP",
+  "adapter": "edinet",
+  "key": "E00986",
+  "name": "Immuno-Biological Laboratories Co., Ltd.",
+  "sources": [
+    {
+      "document": "EDINET code list, Financial Services Agency of Japan (PDL 1.0)",
+      "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
+      "retrieved": "2027-01-01"
+    }
+  ],
+  "rule": {
+    "text": "3月31日",
+    "where": "EdinetcodeDlInfo.csv, row E00986, column 決算日",
+    "source": 0
+  },
+  "years": []
+}
