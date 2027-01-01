@@ -1,0 +1,33 @@
+{
+  "id": "communications-fiji",
+  "country": "FJ",
+  "adapter": "document",
+  "key": "communications-fiji",
+  "name": "Communications Fiji Limited",
+  "sources": [
+    {
+      "document": "Consolidated financial statements 2023",
+      "url": "https://announcements.spx.com.fj/ftp/news/152024113311CFL.PDF",
+      "retrieved": "2027-01-01",
+      "sha256": "55b9a81aacb5f89d8806a740423ea4b7550ebffc58a83459de74427202916345"
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://announcements.spx.com.fj/ftp/news/3042026144952CFL.PDF",
+      "retrieved": "2027-01-01",
+      "sha256": "2f84f434b16acd6fbab97387b71fca8b4ce830507d168c714d27c549fef7ea12"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 31 December 2023 and 2022",
+      "where": "PDF p. 47",
+      "source": 0
+    },
+    {
+      "text": "years ended 31 December 2025 and 2024",
+      "where": "PDF p. 52",
+      "source": 1
+    }
+  ]
+}

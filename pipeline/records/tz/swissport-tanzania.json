@@ -1,0 +1,38 @@
+{
+  "id": "swissport-tanzania",
+  "country": "TZ",
+  "adapter": "document",
+  "key": "swissport-tanzania",
+  "name": "Swissport Tanzania Plc",
+  "sources": [
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.swissport.com/en/media/files/our-global-entities/tanzania/annual-report-2024",
+      "retrieved": "2027-01-01",
+      "sha256": "1f6a44fe2bc8968c937206d82828f95ea57a03ed2c2c71cef8506c58e12f2041"
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.swissport.com/en/media/files/our-global-entities/tanzania/annual-report-2025",
+      "retrieved": "2027-01-01",
+      "sha256": "83e151cfdd55072b65a7d69a41f2c56afdab7ea2448ab1ed5afee5f901366fd0"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31st December 2024",
+      "where": "PDF p. 2",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 33",
+      "source": 0
+    },
+    {
+      "text": "year ended 31st December 2025",
+      "where": "PDF p. 2",
+      "source": 1
+    }
+  ]
+}

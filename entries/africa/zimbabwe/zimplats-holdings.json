@@ -1,0 +1,123 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "zimplats-holdings",
+  "name": "Zimplats Holdings Limited",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Integrated annual report 2023",
+      "url": "https://announcements.asx.com.au/asxpdf/20230928/pdf/05vd5mnlv607ll.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "2101b226b908bd72cdb3a6ff4c5b45145e9bd140e1dedba3ea862d3f6491a861",
+      "quotes": [
+        {
+          "text": "year from 1 July 2022 to 30 June 2023",
+          "where": "PDF p. 1"
+        },
+        {
+          "text": "Year ended 30 June 2022",
+          "where": "PDF p. 163"
+        }
+      ]
+    },
+    {
+      "document": "Integrated annual report 2025",
+      "url": "https://announcements.asx.com.au/asxpdf/20250924/pdf/06pmm4kgpnzw5r.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "8b61c10a7bf803d8b249f1f032b2be281ed515df3816b034379237a81190a91e",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2025",
+          "where": "PDF p. 11"
+        },
+        {
+          "text": "year ending 30 June 2026",
+          "where": "PDF p. 81"
+        },
+        {
+          "text": "Year ended 30 June 2024",
+          "where": "PDF p. 94"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-06-30",
+      "source": 1,
+      "where": "PDF p. 81"
+    },
+    {
+      "level": "year",
+      "end": "2025-06-30",
+      "source": 1,
+      "where": "PDF p. 11"
+    },
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 1,
+      "where": "PDF p. 94"
+    },
+    {
+      "level": "year",
+      "start": "2022-07-01",
+      "end": "2023-06-30",
+      "source": 0,
+      "where": "PDF p. 1"
+    },
+    {
+      "level": "year",
+      "end": "2022-06-30",
+      "source": 0,
+      "where": "PDF p. 163"
+    }
+  ],
+  "validity": {
+    "from": "2022-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

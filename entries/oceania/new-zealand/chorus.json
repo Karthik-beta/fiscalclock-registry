@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "chorus",
+  "name": "Chorus Limited",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://announcements.asx.com.au/asxpdf/20230821/pdf/05stk46jwkg6lr.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "ca4656de01682d915b4c0ee1d314c419ec8bc925fdb5f4de06e3d416fc9bb03f",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2023",
+          "where": "PDF p. 46"
+        },
+        {
+          "text": "year ended 30 June 2022",
+          "where": "PDF p. 75"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n7vbbt49g7bx.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "f05d3d54934fca30dafeba1191980f15c2714933cdb533b9f37a88b976b0a5b3",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2025",
+          "where": "PDF p. 2"
+        },
+        {
+          "text": "year ended 30 June 2024",
+          "where": "PDF p. 80"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-06-30",
+      "source": 1,
+      "where": "PDF p. 2"
+    },
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 1,
+      "where": "PDF p. 80"
+    },
+    {
+      "level": "year",
+      "end": "2023-06-30",
+      "source": 0,
+      "where": "PDF p. 46"
+    },
+    {
+      "level": "year",
+      "end": "2022-06-30",
+      "source": 0,
+      "where": "PDF p. 75"
+    }
+  ],
+  "validity": {
+    "from": "2022-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

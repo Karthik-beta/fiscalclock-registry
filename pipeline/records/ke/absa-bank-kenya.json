@@ -1,0 +1,33 @@
+{
+  "id": "absa-bank-kenya",
+  "country": "KE",
+  "adapter": "document",
+  "key": "absa-bank-kenya",
+  "name": "Absa Bank Kenya PLC",
+  "sources": [
+    {
+      "document": "Integrated report 2023",
+      "url": "https://annualreport.cma.or.ke/media/BANKING/ABSA%20Bank/documents/2023.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "a5aaf795683cca8961fd82e9eb52903a3fa60e691089989098d7f0be3cfae54d"
+    },
+    {
+      "document": "Integrated report 2025",
+      "url": "https://annualreport.cma.or.ke/media/BANKING/Barclays%20Bank/documents/2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "df8247b16b941c869cf2b6c73df0b0f80c2f223556f8e5dadf5b7726ba513f89"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 31 December 2023 and 2022",
+      "where": "pp. 178 and 179, PDF p. 90",
+      "source": 0
+    },
+    {
+      "text": "years ended 31 December 2025 and 2024",
+      "where": "PDF p. 189",
+      "source": 1
+    }
+  ]
+}

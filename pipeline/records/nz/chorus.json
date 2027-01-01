@@ -1,0 +1,43 @@
+{
+  "id": "chorus",
+  "country": "NZ",
+  "adapter": "document",
+  "key": "chorus",
+  "name": "Chorus Limited",
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://announcements.asx.com.au/asxpdf/20230821/pdf/05stk46jwkg6lr.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "ca4656de01682d915b4c0ee1d314c419ec8bc925fdb5f4de06e3d416fc9bb03f"
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n7vbbt49g7bx.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "f05d3d54934fca30dafeba1191980f15c2714933cdb533b9f37a88b976b0a5b3"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2023",
+      "where": "PDF p. 46",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2022",
+      "where": "PDF p. 75",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2025",
+      "where": "PDF p. 2",
+      "source": 1
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "PDF p. 80",
+      "source": 1
+    }
+  ]
+}

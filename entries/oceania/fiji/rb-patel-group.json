@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "rb-patel-group",
+  "name": "RB Patel Group Limited",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://announcements.spx.com.fj/ftp/news/18102023171826RBG.PDF",
+      "retrieved": "2027-01-01",
+      "sha256": "0d41e678bb9a66a45307d2d5cdd10f47a50a90289e8de3aeeaeb43c0e26c1e92",
+      "quotes": [
+        {
+          "text": "years ended 30 June 2023 and 2022",
+          "where": "PDF p. 43"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://announcements.spx.com.fj/ftp/news/3112025125659RBG.PDF",
+      "retrieved": "2027-01-01",
+      "sha256": "23ebc5d0e661328ddf832b733b51d56f9b38b9014c2d4494bdbd80bc3da084d8",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2025",
+          "where": "PDF p. 5"
+        },
+        {
+          "text": "years ended 30 June 2024 and 2025",
+          "where": "PDF p. 47"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-06-30",
+      "source": 1,
+      "where": "PDF p. 5"
+    },
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 1,
+      "where": "PDF p. 47"
+    },
+    {
+      "level": "year",
+      "end": "2023-06-30",
+      "source": 0,
+      "where": "PDF p. 43"
+    },
+    {
+      "level": "year",
+      "end": "2022-06-30",
+      "source": 0,
+      "where": "PDF p. 43"
+    }
+  ],
+  "validity": {
+    "from": "2022-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "auckland-international-airport",
+  "name": "Auckland International Airport Limited",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2024",
+      "url": "https://announcements.asx.com.au/asxpdf/20240822/pdf/066wgjzqk64v6v.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "db8bf756e502922cebed502a3c4b264f6d8fa2bb30b5d1fb956b6c4e347ee70a",
+      "quotes": [
+        {
+          "text": "years ended 30 June 2024 and 2023",
+          "where": "PDF p. 118"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2026",
+      "url": "https://announcements.asx.com.au/asxpdf/20260820/pdf/072ypsvzhmq6nx.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "acb00fa0c3bb5fb9ccc8d4d725ada034918c577df33491da1a10c03fa51a6419",
+      "quotes": [
+        {
+          "text": "years ended 30 June 2026 and 2025",
+          "where": "PDF p. 6"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-06-30",
+      "source": 1,
+      "where": "PDF p. 6"
+    },
+    {
+      "level": "year",
+      "end": "2025-06-30",
+      "source": 1,
+      "where": "PDF p. 6"
+    },
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 0,
+      "where": "PDF p. 118"
+    },
+    {
+      "level": "year",
+      "end": "2023-06-30",
+      "source": 0,
+      "where": "PDF p. 118"
+    }
+  ],
+  "validity": {
+    "from": "2023-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

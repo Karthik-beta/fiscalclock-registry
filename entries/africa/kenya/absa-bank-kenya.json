@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "absa-bank-kenya",
+  "name": "Absa Bank Kenya PLC",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Integrated report 2023",
+      "url": "https://annualreport.cma.or.ke/media/BANKING/ABSA%20Bank/documents/2023.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "a5aaf795683cca8961fd82e9eb52903a3fa60e691089989098d7f0be3cfae54d",
+      "quotes": [
+        {
+          "text": "years ended 31 December 2023 and 2022",
+          "where": "pp. 178 and 179, PDF p. 90"
+        }
+      ]
+    },
+    {
+      "document": "Integrated report 2025",
+      "url": "https://annualreport.cma.or.ke/media/BANKING/Barclays%20Bank/documents/2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "df8247b16b941c869cf2b6c73df0b0f80c2f223556f8e5dadf5b7726ba513f89",
+      "quotes": [
+        {
+          "text": "years ended 31 December 2025 and 2024",
+          "where": "PDF p. 189"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 1,
+      "where": "PDF p. 189"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 1,
+      "where": "PDF p. 189"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "pp. 178 and 179, PDF p. 90"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "pp. 178 and 179, PDF p. 90"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

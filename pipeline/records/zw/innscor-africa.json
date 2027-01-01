@@ -1,0 +1,43 @@
+{
+  "id": "innscor-africa",
+  "country": "ZW",
+  "adapter": "document",
+  "key": "innscor-africa",
+  "name": "Innscor Africa Limited",
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.innscorafrica.com/download/3391/",
+      "retrieved": "2027-01-01",
+      "sha256": "6f9679ce2c14710268033eb2fdc6ddcd0a301ee5972bf87781151dc94be847ed"
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.innscorafrica.com/download/5380/",
+      "retrieved": "2027-01-01",
+      "sha256": "c3eca059ddf2557ff065d0108b2083ec3bfe8b3975a0037b2652557c69b7f83d"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2023",
+      "where": "PDF p. 2",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2022",
+      "where": "pp. 242 and 243, PDF p. 123",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2025",
+      "where": "PDF p. 2",
+      "source": 1
+    },
+    {
+      "text": "Year Ended 30 June 2024",
+      "where": "PDF p. 167",
+      "source": 1
+    }
+  ]
+}

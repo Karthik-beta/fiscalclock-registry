@@ -1,0 +1,33 @@
+{
+  "id": "dfcu",
+  "country": "UG",
+  "adapter": "document",
+  "key": "dfcu",
+  "name": "dfcu Limited",
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.dfcugroup.com/wp-content/uploads/2024/07/DFCU-ANNUAL-REPORT-2023-8-7-2024-WEB.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "4dc388db0bad3a7282c30458c6ba057970221d76f58adc63a4a538881e0df981"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://dfcugroup.com/wp-content/uploads/2025/07/DFCU-Annual-Report-2024-Website-Version.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "ffea3e5b89e7db1c3b4fa583af9798da5a75306fa3408b67bdb57400cc1dd581"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 31 December 2023 and 2022",
+      "where": "PDF p. 210",
+      "source": 0
+    },
+    {
+      "text": "years ended 31 December 2024 and 2023 2024 2023",
+      "where": "PDF p. 130",
+      "source": 1
+    }
+  ]
+}

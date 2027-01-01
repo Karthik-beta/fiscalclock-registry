@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "ncba-group",
+  "name": "NCBA Group PLC",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://ncbagroup.com/wp-content/uploads/securepdfs/2025/01/NCBA-Group-PLC-Annual-Report-2022.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "21ba35b10c4ba7a9450b4b22ad8f7f9f5ed7d4491f1696865a8a5b686acc1b1e",
+      "quotes": [
+        {
+          "text": "year ended 31st December 2022",
+          "where": "PDF p. 5"
+        },
+        {
+          "text": "year ended 31 December 2021",
+          "where": "PDF p. 112"
+        }
+      ]
+    },
+    {
+      "document": "Integrated report 2024",
+      "url": "https://ncbagroup.com/wp-content/uploads/securepdfs/2025/09/NCBA-Group-Plc-Annual-2024-Integrated-Report-23.05.2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "20e6ca5b14aa9e6cc321653694cb352320047e363e0eebfbbd0984c24d10c9fa",
+      "quotes": [
+        {
+          "text": "year ending 31st December 2024",
+          "where": "PDF p. 4"
+        },
+        {
+          "text": "year ended 31 December 2023",
+          "where": "PDF p. 180"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 1,
+      "where": "PDF p. 4"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 180"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "PDF p. 5"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 0,
+      "where": "PDF p. 112"
+    }
+  ],
+  "validity": {
+    "from": "2021-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}
