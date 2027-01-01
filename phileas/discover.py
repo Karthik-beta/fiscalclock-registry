@@ -33,13 +33,24 @@ PAGES = (re.compile(r"annual|integrated|memoria|relatorio", re.I), re.compile(r"
 BUDGET = 150  # seconds for one company
 
 
+def ask(query):
+    """The rows that Wikidata gives. It sometimes cuts a long answer off, so a broken one is asked again."""
+    url = "https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(query)
+    for attempt in range(6):
+        try:
+            return json.loads(pipeline.get(url), strict=False)["results"]["bindings"]
+        except (OSError, ValueError) as problem:
+            print(f"  Wikidata, attempt {attempt + 1}: {problem}", flush=True)
+            time.sleep(30 * (attempt + 1))
+    raise SystemExit("Wikidata gave no complete answer")
+
+
 def companies(count, skip=0):
     known = {path.stem for path in (pipeline.ROOT / "entries").rglob("*.json")}
     continents, seen = defaultdict(list), set()
     rows = []
     for continent in CONTINENTS:
-        url = "https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(QUERY % continent)
-        found = json.loads(pipeline.get(url), strict=False)["results"]["bindings"]
+        found = ask(QUERY % continent)
         rows += [{key: value["value"] for key, value in row.items()} | {"continent": continent} for row in found]
     for row in sorted(rows, key=lambda row: (-int(row["links"]), row["name"])):
         slug = re.sub(r"[^a-z0-9]+", "-", row["name"].lower()).strip("-")
