@@ -1,0 +1,43 @@
+{
+  "id": "econet-wireless-zimbabwe",
+  "country": "ZW",
+  "adapter": "document",
+  "key": "econet-wireless-zimbabwe",
+  "name": "Econet Wireless Zimbabwe Limited",
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://ewzinvestor.com/wp-content/uploads/2026/07/zw-eco-2023-ar-00.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "b08b1c2874afcd356ec6b0af6f77af1bc41d54fdc795f1cfbc91b4525ed803bd"
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://ewzinvestor.com/wp-content/uploads/2026/07/zw-eco-2025-ar-00.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "a090b7be6f1bd569f51b1bb09c773440a663358c58317850aca9679540f6494c"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 28 February 2023",
+      "where": "pp. 4 and 5, PDF p. 4",
+      "source": 0
+    },
+    {
+      "text": "year ended 28 February 2022",
+      "where": "pp. 170 and 171, PDF p. 87",
+      "source": 0
+    },
+    {
+      "text": "year ended 28 February 2025",
+      "where": "pp. 4 and 5, PDF p. 4",
+      "source": 1
+    },
+    {
+      "text": "year ended 29 February 2024",
+      "where": "pp. 180 and 181, PDF p. 92",
+      "source": 1
+    }
+  ]
+}

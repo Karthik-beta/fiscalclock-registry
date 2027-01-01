@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "swissport-tanzania",
+  "name": "Swissport Tanzania Plc",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.swissport.com/en/media/files/our-global-entities/tanzania/annual-report-2024",
+      "retrieved": "2027-01-01",
+      "sha256": "1f6a44fe2bc8968c937206d82828f95ea57a03ed2c2c71cef8506c58e12f2041",
+      "quotes": [
+        {
+          "text": "year ended 31st December 2024",
+          "where": "PDF p. 2"
+        },
+        {
+          "text": "year ended 31 December 2023",
+          "where": "PDF p. 33"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.swissport.com/en/media/files/our-global-entities/tanzania/annual-report-2025",
+      "retrieved": "2027-01-01",
+      "sha256": "83e151cfdd55072b65a7d69a41f2c56afdab7ea2448ab1ed5afee5f901366fd0",
+      "quotes": [
+        {
+          "text": "year ended 31st December 2025",
+          "where": "PDF p. 2"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 1,
+      "where": "PDF p. 2"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 2"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 33"
+    }
+  ],
+  "validity": {
+    "from": "2023-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

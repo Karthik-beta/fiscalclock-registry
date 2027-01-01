@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "wesfarmers",
+  "name": "Wesfarmers Limited",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "2024 Annual Report",
+      "url": "https://announcements.asx.com.au/asxpdf/20240829/pdf/06766f7wyw4sll.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "1bd4001a840e0428584193f7541d9dc14cc662880d599264f44de363689d4c72",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2024",
+          "where": "PDF p. 3"
+        },
+        {
+          "text": "year ended 30 June 2023",
+          "where": "PDF p. 96"
+        }
+      ]
+    },
+    {
+      "document": "2026 Annual Report",
+      "url": "https://www.wesfarmers.com.au/docs/default-source/reports/wesfarmers-2026-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "39386056c4ec96d4a7c039711a4c0d13fd439920ad63c4e5f3e0dcaa4eed07e0",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2026",
+          "where": "PDF p. 2"
+        },
+        {
+          "text": "year ended 30 June 2025",
+          "where": "PDF p. 111"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-06-30",
+      "source": 1,
+      "where": "PDF p. 2"
+    },
+    {
+      "level": "year",
+      "end": "2025-06-30",
+      "source": 1,
+      "where": "PDF p. 111"
+    },
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 0,
+      "where": "PDF p. 3"
+    },
+    {
+      "level": "year",
+      "end": "2023-06-30",
+      "source": 0,
+      "where": "PDF p. 96"
+    }
+  ],
+  "validity": {
+    "from": "2023-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

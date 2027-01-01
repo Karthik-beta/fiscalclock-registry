@@ -1,0 +1,38 @@
+{
+  "id": "fisher-and-paykel-healthcare",
+  "country": "NZ",
+  "adapter": "document",
+  "key": "fisher-and-paykel-healthcare",
+  "name": "Fisher & Paykel Healthcare Corporation Limited",
+  "sources": [
+    {
+      "document": "Annual report 2024",
+      "url": "https://announcements.asx.com.au/asxpdf/20240529/pdf/0640w08vp4cb2m.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "41f9cc1cabf2989debb74080b6d9d6581091bcd970645cf176ce1fbc8229e6cb"
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://announcements.asx.com.au/asxpdf/20250528/pdf/06k56fclp51n30.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "eca9928f72137a5297826136f1eee951546440258d02fa87f4545149eeadc95a"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 March 2024",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "Year ended 31 March 2023 2024",
+      "where": "PDF p. 4",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 March 2025",
+      "where": "PDF p. 1",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ncba-group",
+  "country": "KE",
+  "adapter": "document",
+  "key": "ncba-group",
+  "name": "NCBA Group PLC",
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://ncbagroup.com/wp-content/uploads/securepdfs/2025/01/NCBA-Group-PLC-Annual-Report-2022.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "21ba35b10c4ba7a9450b4b22ad8f7f9f5ed7d4491f1696865a8a5b686acc1b1e"
+    },
+    {
+      "document": "Integrated report 2024",
+      "url": "https://ncbagroup.com/wp-content/uploads/securepdfs/2025/09/NCBA-Group-Plc-Annual-2024-Integrated-Report-23.05.2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "20e6ca5b14aa9e6cc321653694cb352320047e363e0eebfbbd0984c24d10c9fa"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31st December 2022",
+      "where": "PDF p. 5",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2021",
+      "where": "PDF p. 112",
+      "source": 0
+    },
+    {
+      "text": "year ending 31st December 2024",
+      "where": "PDF p. 4",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 December 2023",
+      "where": "PDF p. 180",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "sechaba-brewery-holdings",
+  "country": "BW",
+  "adapter": "document",
+  "key": "sechaba-brewery-holdings",
+  "name": "Sechaba Brewery Holdings Limited",
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://apis.bse.co.bw/storage/disclosures/08/2025/4865.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "e0b1c53824ca6aea45d81f10f34f773784b149ce145c27ee43fae74cfd72aa6f"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://apis.bse.co.bw/storage/disclosures/08/2025/5776.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "b3255760fcb410efdee87d3802df1a375d80d280891d5328353d05b8ff7fa10a"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 31 December 2023 and 2022",
+      "where": "PDF p. 85",
+      "source": 0
+    },
+    {
+      "text": "years ended 31 December 2024 and 2023",
+      "where": "PDF p. 82",
+      "source": 1
+    }
+  ]
+}

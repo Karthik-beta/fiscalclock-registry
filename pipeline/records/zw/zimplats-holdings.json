@@ -1,0 +1,48 @@
+{
+  "id": "zimplats-holdings",
+  "country": "ZW",
+  "adapter": "document",
+  "key": "zimplats-holdings",
+  "name": "Zimplats Holdings Limited",
+  "sources": [
+    {
+      "document": "Integrated annual report 2023",
+      "url": "https://announcements.asx.com.au/asxpdf/20230928/pdf/05vd5mnlv607ll.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "2101b226b908bd72cdb3a6ff4c5b45145e9bd140e1dedba3ea862d3f6491a861"
+    },
+    {
+      "document": "Integrated annual report 2025",
+      "url": "https://announcements.asx.com.au/asxpdf/20250924/pdf/06pmm4kgpnzw5r.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "8b61c10a7bf803d8b249f1f032b2be281ed515df3816b034379237a81190a91e"
+    }
+  ],
+  "years": [
+    {
+      "text": "year from 1 July 2022 to 30 June 2023",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "Year ended 30 June 2022",
+      "where": "PDF p. 163",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2025",
+      "where": "PDF p. 11",
+      "source": 1
+    },
+    {
+      "text": "year ending 30 June 2026",
+      "where": "PDF p. 81",
+      "source": 1
+    },
+    {
+      "text": "Year ended 30 June 2024",
+      "where": "PDF p. 94",
+      "source": 1
+    }
+  ]
+}

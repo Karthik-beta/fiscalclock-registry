@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "vision-investments",
+  "name": "Vision Investments Limited",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://announcements.spx.com.fj/ftp/news/3172025165146VIL.PDF",
+      "retrieved": "2027-01-01",
+      "sha256": "7cdf7fb571a66eb4ed21e98f23f46206f3f6c10d2dcc4885b0832c6ae252d090",
+      "quotes": [
+        {
+          "text": "year ended 31 March 2025",
+          "where": "PDF p. 5"
+        },
+        {
+          "text": "year ended 31 March 2024",
+          "where": "PDF p. 10"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2026",
+      "url": "https://announcements.spx.com.fj/ftp/news/3172026162019VIL.PDF",
+      "retrieved": "2027-01-01",
+      "sha256": "702e3601beab9b6d875e74fe1b3d51d205ecfb4c1b155120ba92fa51d9bd0da4",
+      "quotes": [
+        {
+          "text": "year ended 31st March 2026",
+          "where": "PDF p. 9"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-03-31",
+      "source": 1,
+      "where": "PDF p. 9"
+    },
+    {
+      "level": "year",
+      "end": "2025-03-31",
+      "source": 0,
+      "where": "PDF p. 5"
+    },
+    {
+      "level": "year",
+      "end": "2024-03-31",
+      "source": 0,
+      "where": "PDF p. 10"
+    }
+  ],
+  "validity": {
+    "from": "2024-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

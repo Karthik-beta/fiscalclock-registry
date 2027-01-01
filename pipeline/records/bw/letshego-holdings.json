@@ -1,0 +1,38 @@
+{
+  "id": "letshego-holdings",
+  "country": "BW",
+  "adapter": "document",
+  "key": "letshego-holdings",
+  "name": "Letshego Holdings Limited",
+  "sources": [
+    {
+      "document": "Annual financial statements 2021",
+      "url": "https://apis.bse.co.bw/storage/disclosures/08/2025/2882.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "49f8168ca3b9b0c6be70c700ed494c929480c23ee037634e4fc0f9b4e9a696a3"
+    },
+    {
+      "document": "Integrated annual report 2022",
+      "url": "https://apis.bse.co.bw/storage/disclosures/08/2025/3889.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "7d1ef004e02e0b5cc3b85f8e149d54dc68cf7c382fc831e727fcc34927f18322"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2021",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "YEAR ENDED 31 DECEMBER 2020",
+      "where": "PDF p. 50",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "PDF p. 5",
+      "source": 1
+    }
+  ]
+}

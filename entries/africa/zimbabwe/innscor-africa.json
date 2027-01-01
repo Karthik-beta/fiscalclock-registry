@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "innscor-africa",
+  "name": "Innscor Africa Limited",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.innscorafrica.com/download/3391/",
+      "retrieved": "2027-01-01",
+      "sha256": "6f9679ce2c14710268033eb2fdc6ddcd0a301ee5972bf87781151dc94be847ed",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2023",
+          "where": "PDF p. 2"
+        },
+        {
+          "text": "year ended 30 June 2022",
+          "where": "pp. 242 and 243, PDF p. 123"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.innscorafrica.com/download/5380/",
+      "retrieved": "2027-01-01",
+      "sha256": "c3eca059ddf2557ff065d0108b2083ec3bfe8b3975a0037b2652557c69b7f83d",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2025",
+          "where": "PDF p. 2"
+        },
+        {
+          "text": "Year Ended 30 June 2024",
+          "where": "PDF p. 167"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-06-30",
+      "source": 1,
+      "where": "PDF p. 2"
+    },
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 1,
+      "where": "PDF p. 167"
+    },
+    {
+      "level": "year",
+      "end": "2023-06-30",
+      "source": 0,
+      "where": "PDF p. 2"
+    },
+    {
+      "level": "year",
+      "end": "2022-06-30",
+      "source": 0,
+      "where": "pp. 242 and 243, PDF p. 123"
+    }
+  ],
+  "validity": {
+    "from": "2022-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

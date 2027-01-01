@@ -1,0 +1,33 @@
+{
+  "id": "auckland-international-airport",
+  "country": "NZ",
+  "adapter": "document",
+  "key": "auckland-international-airport",
+  "name": "Auckland International Airport Limited",
+  "sources": [
+    {
+      "document": "Annual report 2024",
+      "url": "https://announcements.asx.com.au/asxpdf/20240822/pdf/066wgjzqk64v6v.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "db8bf756e502922cebed502a3c4b264f6d8fa2bb30b5d1fb956b6c4e347ee70a"
+    },
+    {
+      "document": "Annual report 2026",
+      "url": "https://announcements.asx.com.au/asxpdf/20260820/pdf/072ypsvzhmq6nx.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "acb00fa0c3bb5fb9ccc8d4d725ada034918c577df33491da1a10c03fa51a6419"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 30 June 2024 and 2023",
+      "where": "PDF p. 118",
+      "source": 0
+    },
+    {
+      "text": "years ended 30 June 2026 and 2025",
+      "where": "PDF p. 6",
+      "source": 1
+    }
+  ]
+}

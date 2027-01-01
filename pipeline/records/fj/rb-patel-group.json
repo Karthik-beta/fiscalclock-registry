@@ -1,0 +1,38 @@
+{
+  "id": "rb-patel-group",
+  "country": "FJ",
+  "adapter": "document",
+  "key": "rb-patel-group",
+  "name": "RB Patel Group Limited",
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://announcements.spx.com.fj/ftp/news/18102023171826RBG.PDF",
+      "retrieved": "2027-01-01",
+      "sha256": "0d41e678bb9a66a45307d2d5cdd10f47a50a90289e8de3aeeaeb43c0e26c1e92"
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://announcements.spx.com.fj/ftp/news/3112025125659RBG.PDF",
+      "retrieved": "2027-01-01",
+      "sha256": "23ebc5d0e661328ddf832b733b51d56f9b38b9014c2d4494bdbd80bc3da084d8"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 30 June 2023 and 2022",
+      "where": "PDF p. 43",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2025",
+      "where": "PDF p. 5",
+      "source": 1
+    },
+    {
+      "text": "years ended 30 June 2024 and 2025",
+      "where": "PDF p. 47",
+      "source": 1
+    }
+  ]
+}

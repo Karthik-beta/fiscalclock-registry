@@ -1,0 +1,38 @@
+{
+  "id": "skycity-entertainment-group",
+  "country": "NZ",
+  "adapter": "document",
+  "key": "skycity-entertainment-group",
+  "name": "SkyCity Entertainment Group Limited",
+  "sources": [
+    {
+      "document": "Financial statements FY25",
+      "url": "https://skycityentertainmentgroup.com/media/qt4o3htp/c-fy25-financial-statements.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "da466af66c59d96bd731a719778e85f59bd7b71b9dcebbc6f0f2619d6b069957"
+    },
+    {
+      "document": "Annual result FY26",
+      "url": "https://announcements.asx.com.au/asxpdf/20260820/pdf/072ypy3vv11y2t.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "fde45f14fdc557844c0df28e681884305cc6c94cf5a45dd24f09fb273837421c"
+    }
+  ],
+  "years": [
+    {
+      "text": "Year ended 30 June 2025",
+      "where": "PDF p. 1",
+      "source": 0
+    },
+    {
+      "text": "Year ended 30 June 2024",
+      "where": "PDF p. 30",
+      "source": 0
+    },
+    {
+      "text": "Year Ended 30 June 2026",
+      "where": "PDF p. 1",
+      "source": 1
+    }
+  ]
+}

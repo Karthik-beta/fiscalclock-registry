@@ -1,0 +1,38 @@
+{
+  "id": "vision-investments",
+  "country": "FJ",
+  "adapter": "document",
+  "key": "vision-investments",
+  "name": "Vision Investments Limited",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://announcements.spx.com.fj/ftp/news/3172025165146VIL.PDF",
+      "retrieved": "2027-01-01",
+      "sha256": "7cdf7fb571a66eb4ed21e98f23f46206f3f6c10d2dcc4885b0832c6ae252d090"
+    },
+    {
+      "document": "Annual report 2026",
+      "url": "https://announcements.spx.com.fj/ftp/news/3172026162019VIL.PDF",
+      "retrieved": "2027-01-01",
+      "sha256": "702e3601beab9b6d875e74fe1b3d51d205ecfb4c1b155120ba92fa51d9bd0da4"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 March 2025",
+      "where": "PDF p. 5",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 March 2024",
+      "where": "PDF p. 10",
+      "source": 0
+    },
+    {
+      "text": "year ended 31st March 2026",
+      "where": "PDF p. 9",
+      "source": 1
+    }
+  ]
+}

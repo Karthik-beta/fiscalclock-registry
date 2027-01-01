@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "letshego-holdings",
+  "name": "Letshego Holdings Limited",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual financial statements 2021",
+      "url": "https://apis.bse.co.bw/storage/disclosures/08/2025/2882.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "49f8168ca3b9b0c6be70c700ed494c929480c23ee037634e4fc0f9b4e9a696a3",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2021",
+          "where": "PDF p. 1"
+        },
+        {
+          "text": "YEAR ENDED 31 DECEMBER 2020",
+          "where": "PDF p. 50"
+        }
+      ]
+    },
+    {
+      "document": "Integrated annual report 2022",
+      "url": "https://apis.bse.co.bw/storage/disclosures/08/2025/3889.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "7d1ef004e02e0b5cc3b85f8e149d54dc68cf7c382fc831e727fcc34927f18322",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2022",
+          "where": "PDF p. 5"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 5"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 0,
+      "where": "PDF p. 1"
+    },
+    {
+      "level": "year",
+      "end": "2020-12-31",
+      "source": 0,
+      "where": "PDF p. 50"
+    }
+  ],
+  "validity": {
+    "from": "2020-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}
