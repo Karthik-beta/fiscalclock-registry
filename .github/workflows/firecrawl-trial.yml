@@ -31,9 +31,11 @@ jobs:
           cat serve.log; exit 1
         env:
           FIRECRAWL_CLOUD: "off" # a page that refuses this machine stays refused (AGENTS.md, rule 4)
+      - name: Install the pinned fiscalclock
+        run: python -m pip install --require-hashes -r requirements.txt
       - name: Find report links
         run: |
-          python -I phileas/trials/firecrawl.py | tee found.txt
+          python phileas/trials/firecrawl.py | tee found.txt
           grep '^|\|leads from' found.txt >> "$GITHUB_STEP_SUMMARY"
           tail -30 serve.log
       - name: Put the leads through the pipeline
