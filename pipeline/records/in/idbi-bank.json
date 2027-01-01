@@ -1,0 +1,43 @@
+{
+  "id": "idbi-bank",
+  "country": "IN",
+  "adapter": "document",
+  "key": "idbi-bank",
+  "name": "IDBI Bank",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.idbi.bank.in/pdf/annualreport/IDBI-Bank-Annual-Report-2025-26.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "36c56f39550aa01a22a81f77aad6278a4ed1f5a272aea04e109e0b8f31bdc193"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.idbi.bank.in/pdf/annualreport/IDBI-Bank-Annual-Report-2024-25.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "52c9ee0629ffdeec631f3f4d80a982abc89b3aeaab6ffa60428595595092de7e"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended March 31, 2026",
+      "where": "PDF p. 42",
+      "source": 0
+    },
+    {
+      "text": "Year Ended March 31, 2025",
+      "where": "PDF p. 416",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2024",
+      "where": "PDF p. 335",
+      "source": 1
+    },
+    {
+      "text": "year ended March 31, 2023",
+      "where": "PDF p. 422",
+      "source": 1
+    }
+  ]
+}

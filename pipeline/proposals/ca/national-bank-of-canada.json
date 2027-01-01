@@ -1,0 +1,19 @@
+{
+  "name": "National Bank of Canada",
+  "documents": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.nbc.ca/content/dam/bnc/a-propos-de-nous/relations-investisseurs/assemblee-annuelle/2026/annual-report-2026.pdf",
+      "years": [
+        "years ended October 31, 2026 and 2025"
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.nbc.ca/content/dam/bnc/a-propos-de-nous/relations-investisseurs/assemblee-annuelle/2025/na-annual-report-2024.pdf",
+      "years": [
+        "years ended October 31, 2024 and 2023"
+      ]
+    }
+  ]
+}

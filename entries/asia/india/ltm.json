@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "ltm",
+  "name": "LTM Limited",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.ltm.com/uploads/investors/2026/05/integrated-annual-report-fy26.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "23b9b04835eb1ca03ee22e35082bf24cb42f6860af90a751d3bff7271552be3d",
+      "quotes": [
+        {
+          "text": "year ended March 31, 2026",
+          "where": "pp. 18 and 19, PDF p. 11"
+        },
+        {
+          "text": "year ended March 31, 2025",
+          "where": "PDF p. 193"
+        },
+        {
+          "text": "year ended March 31, 2024",
+          "where": "pp. 430 and 431, PDF p. 217"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-03-31",
+      "source": 0,
+      "where": "pp. 18 and 19, PDF p. 11"
+    },
+    {
+      "level": "year",
+      "end": "2025-03-31",
+      "source": 0,
+      "where": "PDF p. 193"
+    },
+    {
+      "level": "year",
+      "end": "2024-03-31",
+      "source": 0,
+      "where": "pp. 430 and 431, PDF p. 217"
+    }
+  ],
+  "validity": {
+    "from": "2024-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

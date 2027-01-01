@@ -1,0 +1,32 @@
+{
+  "id": "ltm",
+  "country": "IN",
+  "adapter": "document",
+  "key": "ltm",
+  "name": "LTM Limited",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.ltm.com/uploads/investors/2026/05/integrated-annual-report-fy26.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "23b9b04835eb1ca03ee22e35082bf24cb42f6860af90a751d3bff7271552be3d"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended March 31, 2026",
+      "where": "pp. 18 and 19, PDF p. 11",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2025",
+      "where": "PDF p. 193",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2024",
+      "where": "pp. 430 and 431, PDF p. 217",
+      "source": 0
+    }
+  ]
+}

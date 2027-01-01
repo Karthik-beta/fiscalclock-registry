@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "emera",
+  "name": "Emera",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s205.q4cdn.com/781121964/files/doc_financials/2025/ar/Emera-2025-Annual-Report-English.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "00ceb94741555ca66315ed2329d791b8a3f58d9b53f7259823b18de91c2ffe40",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2025 and 2024",
+          "where": "PDF p. 39"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://s205.q4cdn.com/781121964/files/doc_financials/2024/ar/2024_Emera_Annual_Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "caf33bcc687b0e71a8e45bf50e2e78799ebfad031552b5a2c5b21c5ce946d0ab",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2024 and 2023",
+          "where": "PDF p. 41"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 39"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 39"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 41"
+    }
+  ],
+  "validity": {
+    "from": "2023-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

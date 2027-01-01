@@ -1,0 +1,33 @@
+{
+  "id": "sunbelt-rentals",
+  "country": "US",
+  "adapter": "document",
+  "key": "sunbelt-rentals",
+  "name": "Sunbelt Rentals",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://ir.sunbeltrentals.com/_assets/_bc470dfba951621be2105253e866aed2/sunbeltrentals/db/3746/35129/annual_report/Sunbelt+2026+Annual+Report+%28FINAL%29.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "bce3a4cb99956315defc875f4cf55c31ea5b03c033e0163870f9b5094a418baa"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://ir.sunbeltrentals.com/_assets/_bc470dfba951621be2105253e866aed2/sunbeltrentals/db/3746/34973/annual_report/Ashtead_ARA_2024-indexed.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "abc27ebe84c8e465afd24e7ab4305afc568aad846a814b36c0e856687c45630a"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended April 30, 2026, 2025 and 2024",
+      "where": "PDF p. 81",
+      "source": 0
+    },
+    {
+      "text": "years ended 30 April 2023",
+      "where": "PDF p. 121",
+      "source": 1
+    }
+  ]
+}

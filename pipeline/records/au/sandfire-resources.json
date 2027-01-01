@@ -1,0 +1,38 @@
+{
+  "id": "sandfire-resources",
+  "country": "AU",
+  "adapter": "document",
+  "key": "sandfire-resources",
+  "name": "Sandfire Resources Limited",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.sandfire.com.au/wp-content/uploads/2026/08/Sandfire-FY26-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "30d209ca00efdcc982c339154d1cb4c66c76396a0ba62917b2fad1dca507dd67"
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.sandfire.com.au/wp-content/uploads/2025/09/Sandfire-AR2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "b67910078736a6ecb631cf3ce96d60910bcf03264b6e3ea180deb921d1235d9d"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2026",
+      "where": "PDF p. 2",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2025",
+      "where": "PDF p. 189",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "pp. 160 and 161, PDF p. 82",
+      "source": 1
+    }
+  ]
+}

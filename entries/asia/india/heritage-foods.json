@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "heritage-foods",
+  "name": "Heritage Foods",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2015",
+      "url": "https://www.heritagefoods.in/uploads/investors/pdf/15587021522HFL_ANNUAL-REPORT_2015-16.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "85006b17c953861b269d6c0b14d93a14300de5614aaa5b1dd40ea89791112dae",
+      "quotes": [
+        {
+          "text": "Year ended March 31, 2016",
+          "where": "PDF p. 31"
+        },
+        {
+          "text": "Year Ended March 31, 2015",
+          "where": "PDF p. 117"
+        },
+        {
+          "text": "year ended March 31, 2013",
+          "where": "PDF p. 125"
+        },
+        {
+          "text": "year ended March 31, 2014",
+          "where": "PDF p. 125"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2016-03-31",
+      "source": 0,
+      "where": "PDF p. 31"
+    },
+    {
+      "level": "year",
+      "end": "2015-03-31",
+      "source": 0,
+      "where": "PDF p. 117"
+    },
+    {
+      "level": "year",
+      "end": "2014-03-31",
+      "source": 0,
+      "where": "PDF p. 125"
+    },
+    {
+      "level": "year",
+      "end": "2013-03-31",
+      "source": 0,
+      "where": "PDF p. 125"
+    }
+  ],
+  "validity": {
+    "from": "2013-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

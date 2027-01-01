@@ -1,0 +1,114 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "vinda-international",
+  "name": "Vinda International",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2018",
+      "url": "https://www.vindapaper.com/Upload/financial_report/AnnualReport2018.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "7526680ffb860296597cb09cba58761aa3a8de660c0a6bd7c743613f62d3500f",
+      "quotes": [
+        {
+          "text": "years ended 31 December 2018 and 2017",
+          "where": "PDF p. 142"
+        },
+        {
+          "text": "year ended 31 December 2014 2015 2016 2017 2018",
+          "where": "PDF p. 203"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2016",
+      "url": "https://www.vindapaper.com/Upload/financial_report/AnnualReport2016.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "dce7289d54f602ac9e0993afa68f742cd783268e854621f0fd53984f18844c04",
+      "quotes": [
+        {
+          "text": "years ended 31 December 2016 and 2015",
+          "where": "PDF p. 167"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2018-12-31",
+      "source": 0,
+      "where": "PDF p. 142"
+    },
+    {
+      "level": "year",
+      "end": "2017-12-31",
+      "source": 0,
+      "where": "PDF p. 142"
+    },
+    {
+      "level": "year",
+      "end": "2016-12-31",
+      "source": 1,
+      "where": "PDF p. 167"
+    },
+    {
+      "level": "year",
+      "end": "2015-12-31",
+      "source": 1,
+      "where": "PDF p. 167"
+    },
+    {
+      "level": "year",
+      "end": "2014-12-31",
+      "source": 0,
+      "where": "PDF p. 203"
+    }
+  ],
+  "validity": {
+    "from": "2014-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

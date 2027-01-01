@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "sunbelt-rentals",
+  "name": "Sunbelt Rentals",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 5,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://ir.sunbeltrentals.com/_assets/_bc470dfba951621be2105253e866aed2/sunbeltrentals/db/3746/35129/annual_report/Sunbelt+2026+Annual+Report+%28FINAL%29.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "bce3a4cb99956315defc875f4cf55c31ea5b03c033e0163870f9b5094a418baa",
+      "quotes": [
+        {
+          "text": "years ended April 30, 2026, 2025 and 2024",
+          "where": "PDF p. 81"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://ir.sunbeltrentals.com/_assets/_bc470dfba951621be2105253e866aed2/sunbeltrentals/db/3746/34973/annual_report/Ashtead_ARA_2024-indexed.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "abc27ebe84c8e465afd24e7ab4305afc568aad846a814b36c0e856687c45630a",
+      "quotes": [
+        {
+          "text": "years ended 30 April 2023",
+          "where": "PDF p. 121"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-04-30",
+      "source": 0,
+      "where": "PDF p. 81"
+    },
+    {
+      "level": "year",
+      "end": "2025-04-30",
+      "source": 0,
+      "where": "PDF p. 81"
+    },
+    {
+      "level": "year",
+      "end": "2024-04-30",
+      "source": 0,
+      "where": "PDF p. 81"
+    },
+    {
+      "level": "year",
+      "end": "2023-04-30",
+      "source": 1,
+      "where": "PDF p. 121"
+    }
+  ],
+  "validity": {
+    "from": "2023-04-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

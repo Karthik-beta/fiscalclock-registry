@@ -1,0 +1,122 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "ytl-power",
+  "name": "YTL Power",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.ytlpowerinternational.com/wp-content/uploads/ytles/sites/2/files/annual-report/YTLPowerInt_Berhad_Annual_Report_2026.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "7893f0eb6377f3bf0e124695670ed2ad471a365d5dc5488db810e8a2a36917fe",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2026",
+          "where": "PDF p. 12"
+        },
+        {
+          "text": "year ended 30 June 2025",
+          "where": "PDF p. 21"
+        },
+        {
+          "text": "year ended 30 June 2024",
+          "where": "PDF p. 230"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.ytlpowerinternational.com/wp-content/uploads/ytles/sites/2/files/annual-report/YTLPI_AR2024.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "603ac0d6a87f0dccc7306aba29aca1cde1ebed271c91a2ad4540d5c696e029c7",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2023",
+          "where": "PDF p. 18"
+        },
+        {
+          "text": "year ended 30 June 2022",
+          "where": "PDF p. 205"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-06-30",
+      "source": 0,
+      "where": "PDF p. 12"
+    },
+    {
+      "level": "year",
+      "end": "2025-06-30",
+      "source": 0,
+      "where": "PDF p. 21"
+    },
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 0,
+      "where": "PDF p. 230"
+    },
+    {
+      "level": "year",
+      "end": "2023-06-30",
+      "source": 1,
+      "where": "PDF p. 18"
+    },
+    {
+      "level": "year",
+      "end": "2022-06-30",
+      "source": 1,
+      "where": "PDF p. 205"
+    }
+  ],
+  "validity": {
+    "from": "2022-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

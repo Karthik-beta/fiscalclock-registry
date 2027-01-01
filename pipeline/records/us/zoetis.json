@@ -1,0 +1,22 @@
+{
+  "id": "zoetis",
+  "country": "US",
+  "adapter": "document",
+  "key": "zoetis",
+  "name": "Zoetis",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s203.q4cdn.com/620628704/files/doc_financials/2025/ar/Zoetis-2025-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "517a8d74c89bb357d297f491568b7fd79ac2f89b2e9dee11425afb50faf81efb"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024 and 2023",
+      "where": "PDF p. 46",
+      "source": 0
+    }
+  ]
+}

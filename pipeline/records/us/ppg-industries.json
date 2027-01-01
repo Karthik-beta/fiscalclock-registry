@@ -1,0 +1,33 @@
+{
+  "id": "ppg-industries",
+  "country": "US",
+  "adapter": "document",
+  "key": "ppg-industries",
+  "name": "PPG Industries",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s25.q4cdn.com/953898558/files/doc_financials/2025/ar/PPG-ANNUAL-REPORT-2025-10K.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "e1bfcf040a32e0db1c8ee8f861f2c6d70992f75e8634f5d7ea30cb76438c739a"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://s25.q4cdn.com/953898558/files/doc_financials/2023/ar/PPG_2023-Annual_Report-1.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "89d48454dedb985fc408a0cccfe9320962c39f0bbb56681f0db646abcc675016"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024, and 2023",
+      "where": "PDF p. 46",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023, 2022 and 2021",
+      "where": "PDF p. 48",
+      "source": 1
+    }
+  ]
+}

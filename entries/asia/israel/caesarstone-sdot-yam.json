@@ -1,0 +1,114 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "caesarstone-sdot-yam",
+  "name": "Caesarstone Sdot-Yam",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2017",
+      "url": "https://s23.q4cdn.com/225400014/files/doc_financials/annual/CSTE_2017_Annual_Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "55398398b08c8354acb454f94cc25275b0e98300e9433b0d01c134938bb9b185",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2017, 2016 and 2015",
+          "where": "PDF p. 8"
+        },
+        {
+          "text": "year ending December 31, 2018",
+          "where": "PDF p. 126"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2015",
+      "url": "https://s23.q4cdn.com/225400014/files/doc_financials/annual/2015_Caesarstone_Annual_Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "a9484fba96c9e29e1307ce327ab84a237753c4cf9dc4a047496ec9be63a28a15",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2015 and 2014",
+          "where": "PDF p. 174"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2018-12-31",
+      "source": 0,
+      "where": "PDF p. 126"
+    },
+    {
+      "level": "year",
+      "end": "2017-12-31",
+      "source": 0,
+      "where": "PDF p. 8"
+    },
+    {
+      "level": "year",
+      "end": "2016-12-31",
+      "source": 0,
+      "where": "PDF p. 8"
+    },
+    {
+      "level": "year",
+      "end": "2015-12-31",
+      "source": 0,
+      "where": "PDF p. 8"
+    },
+    {
+      "level": "year",
+      "end": "2014-12-31",
+      "source": 1,
+      "where": "PDF p. 174"
+    }
+  ],
+  "validity": {
+    "from": "2014-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

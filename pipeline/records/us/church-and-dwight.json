@@ -1,0 +1,32 @@
+{
+  "id": "church-and-dwight",
+  "country": "US",
+  "adapter": "document",
+  "key": "church-and-dwight",
+  "name": "Church & Dwight",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s203.q4cdn.com/233583214/files/doc_financials/2025/ar/Final-Annual-Report-740f0f.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "a8cfd42f5db9e1c7f62aaaa1a5312038310a005e63ce3d0c06571fb6599e4641"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024 and 2023",
+      "where": "PDF p. 18",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2021",
+      "where": "PDF p. 101",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2022",
+      "where": "PDF p. 102",
+      "source": 0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Cleveland-Cliffs",
+  "documents": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.clevelandcliffs.com/investors/sec-filings/all-sec-filings/content/0000764065-24-000094/clf2023annualreport.pdf",
+      "years": [
+        "year ended December 31, 2023"
+      ]
+    },
+    {
+      "document": "Annual report 2022",
+      "url": "https://www.clevelandcliffs.com/investors/sec-filings/all-sec-filings/content/0000764065-23-000065/clf2022annualreport.pdf",
+      "years": [
+        "years ended December 31, 2022, 2021 and 2020"
+      ]
+    }
+  ]
+}

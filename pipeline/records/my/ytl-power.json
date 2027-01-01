@@ -1,0 +1,48 @@
+{
+  "id": "ytl-power",
+  "country": "MY",
+  "adapter": "document",
+  "key": "ytl-power",
+  "name": "YTL Power",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.ytlpowerinternational.com/wp-content/uploads/ytles/sites/2/files/annual-report/YTLPowerInt_Berhad_Annual_Report_2026.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "7893f0eb6377f3bf0e124695670ed2ad471a365d5dc5488db810e8a2a36917fe"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.ytlpowerinternational.com/wp-content/uploads/ytles/sites/2/files/annual-report/YTLPI_AR2024.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "603ac0d6a87f0dccc7306aba29aca1cde1ebed271c91a2ad4540d5c696e029c7"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2026",
+      "where": "PDF p. 12",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2025",
+      "where": "PDF p. 21",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "PDF p. 230",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2023",
+      "where": "PDF p. 18",
+      "source": 1
+    },
+    {
+      "text": "year ended 30 June 2022",
+      "where": "PDF p. 205",
+      "source": 1
+    }
+  ]
+}

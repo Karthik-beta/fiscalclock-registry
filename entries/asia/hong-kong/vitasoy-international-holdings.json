@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "vitasoy-international-holdings",
+  "name": "Vitasoy International Holdings",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.vitasoy.com/wp-content/uploads/2024/07/EW00345-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "47aa9e5bd20af6c19451048fc159c2d9bf289cae3abf3e8af3bc0349efcb051a",
+      "quotes": [
+        {
+          "text": "years ended 31st March 2024 and 2023",
+          "where": "PDF p. 160"
+        },
+        {
+          "text": "year ended 31st March 2021",
+          "where": "PDF p. 195"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.vitasoy.com/wp-content/uploads/2023/07/E00345-Annual-Report_compressed.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "fd49797f419711fbd14a73d5837e204d07b1e671a5752d8f3917be9618ae6879",
+      "quotes": [
+        {
+          "text": "years ended 31st March 2023 and 2022",
+          "where": "PDF p. 157"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-03-31",
+      "source": 0,
+      "where": "PDF p. 160"
+    },
+    {
+      "level": "year",
+      "end": "2023-03-31",
+      "source": 0,
+      "where": "PDF p. 160"
+    },
+    {
+      "level": "year",
+      "end": "2022-03-31",
+      "source": 1,
+      "where": "PDF p. 157"
+    },
+    {
+      "level": "year",
+      "end": "2021-03-31",
+      "source": 0,
+      "where": "PDF p. 195"
+    }
+  ],
+  "validity": {
+    "from": "2021-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

@@ -1,0 +1,48 @@
+{
+  "id": "bharat-forge",
+  "country": "IN",
+  "adapter": "document",
+  "key": "bharat-forge",
+  "name": "Bharat Forge",
+  "sources": [
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.bharatforge.com/assets/pdf/investors/Annual_Report_2024.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "d8e3d29626afcae9d1b293f53ae3de707c38aa151edf3c4366916df95c67e17e"
+    },
+    {
+      "document": "Annual report 2022",
+      "url": "https://www.bharatforge.com/assets/pdf/investor/annual_reports/2022/subsidiary-annual-report-2022.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "6fa5c3f5ccb016fc5239b9d83dc562e0d6c452b7341eee4347f25fa620798f36"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended March 31, 2024",
+      "where": "pp. 62 and 63, PDF p. 34",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2023",
+      "where": "pp. 102 and 103, PDF p. 54",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2022",
+      "where": "pp. 474 and 475, PDF p. 240",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2021",
+      "where": "PDF p. 13",
+      "source": 1
+    },
+    {
+      "text": "year ended 31st March, 2020",
+      "where": "PDF p. 513",
+      "source": 1
+    }
+  ]
+}

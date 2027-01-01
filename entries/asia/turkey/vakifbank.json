@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "vakifbank",
+  "name": "VakıfBank",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.vakifbank.com.tr/documents/investor-relations/Integrated%20Annual%20Reports/integrated-annual-report-2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "0fd1d40e98b7816e51d99d92bdde684409e3e9f44d8603541e049da087dcef06",
+      "quotes": [
+        {
+          "text": "year ended December 31, 2024",
+          "where": "pp. 172 and 173, PDF p. 87"
+        },
+        {
+          "text": "year ended December 31, 2025",
+          "where": "pp. 172 and 173, PDF p. 87"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.vakifbank.com.tr/documents/investor-relations/Integrated%20Annual%20Reports/integrated-annual-report-2023.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "bb65b6e63e6d05b9d7305ece3d76dca438085f6fbc8bc717d7168a2b771b4aaf",
+      "quotes": [
+        {
+          "text": "year ended 31 December 2023",
+          "where": "pp. 178 and 179, PDF p. 90"
+        },
+        {
+          "text": "YEAR ENDED DECEMBER 31, 2022",
+          "where": "PDF p. 180"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "pp. 172 and 173, PDF p. 87"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "pp. 172 and 173, PDF p. 87"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "pp. 178 and 179, PDF p. 90"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 180"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

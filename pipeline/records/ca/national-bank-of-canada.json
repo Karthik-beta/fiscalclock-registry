@@ -1,0 +1,33 @@
+{
+  "id": "national-bank-of-canada",
+  "country": "CA",
+  "adapter": "document",
+  "key": "national-bank-of-canada",
+  "name": "National Bank of Canada",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.nbc.ca/content/dam/bnc/a-propos-de-nous/relations-investisseurs/assemblee-annuelle/2026/annual-report-2026.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "a41fe92b80cf5a74f7dd5cec44528e4968d2a46ea92c1481bce0b45208dc6cb9"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.nbc.ca/content/dam/bnc/a-propos-de-nous/relations-investisseurs/assemblee-annuelle/2025/na-annual-report-2024.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "1285b85791c2d4edfc654315eebce458b82efffa5bd8d210671445f234fe822a"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended October 31, 2026 and 2025",
+      "where": "PDF p. 17",
+      "source": 0
+    },
+    {
+      "text": "years ended October 31, 2024 and 2023",
+      "where": "PDF p. 54",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "emera",
+  "country": "CA",
+  "adapter": "document",
+  "key": "emera",
+  "name": "Emera",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s205.q4cdn.com/781121964/files/doc_financials/2025/ar/Emera-2025-Annual-Report-English.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "00ceb94741555ca66315ed2329d791b8a3f58d9b53f7259823b18de91c2ffe40"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://s205.q4cdn.com/781121964/files/doc_financials/2024/ar/2024_Emera_Annual_Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "caf33bcc687b0e71a8e45bf50e2e78799ebfad031552b5a2c5b21c5ce946d0ab"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025 and 2024",
+      "where": "PDF p. 39",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2024 and 2023",
+      "where": "PDF p. 41",
+      "source": 1
+    }
+  ]
+}

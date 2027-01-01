@@ -1,0 +1,38 @@
+{
+  "id": "ecolab",
+  "country": "US",
+  "adapter": "document",
+  "key": "ecolab",
+  "name": "Ecolab",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s204.q4cdn.com/218790897/files/doc_financials/2025/ar/2025-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "7fa9f5cc5a1fd822e586a4a07495afdc2e800440a7fcb43c47633a8e1820164f"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://s204.q4cdn.com/218790897/files/doc_financials/2024/ar/2024-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "c52e5446a5715375e6c3f59f706a1d310f47b8cf316576406603ae8e040892ba"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024 and 2023",
+      "where": "PDF p. 110",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2021",
+      "where": "PDF p. 114",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2024, 2023 and 2022",
+      "where": "PDF p. 112",
+      "source": 1
+    }
+  ]
+}

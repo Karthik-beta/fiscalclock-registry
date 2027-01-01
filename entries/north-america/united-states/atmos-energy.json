@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "atmos-energy",
+  "name": "Atmos Energy",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 10,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2027",
+      "url": "https://s201.q4cdn.com/158157484/files/doc_financials/2026/ar/2027-Atmos-Energy-Proxy-Statement-Web-PDF.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "cdd11b58d7c646808124bde0be404bec07a2d471992c5ebf762392394f5b20c0",
+      "quotes": [
+        {
+          "text": "year ended September 30, 2026",
+          "where": "PDF p. 5"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://s201.q4cdn.com/158157484/files/doc_financials/2025/ar/2025-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "b4ff3c8aa6c70003bf02f6936b89f499793ed217a20315b148f5f7a3c4623e70",
+      "quotes": [
+        {
+          "text": "years ended September 30, 2025, 2024, and 2023",
+          "where": "PDF p. 17"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-09-30",
+      "source": 0,
+      "where": "PDF p. 5"
+    },
+    {
+      "level": "year",
+      "end": "2025-09-30",
+      "source": 1,
+      "where": "PDF p. 17"
+    },
+    {
+      "level": "year",
+      "end": "2024-09-30",
+      "source": 1,
+      "where": "PDF p. 17"
+    },
+    {
+      "level": "year",
+      "end": "2023-09-30",
+      "source": 1,
+      "where": "PDF p. 17"
+    }
+  ],
+  "validity": {
+    "from": "2023-09-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

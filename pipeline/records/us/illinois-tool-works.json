@@ -1,0 +1,33 @@
+{
+  "id": "illinois-tool-works",
+  "country": "US",
+  "adapter": "document",
+  "key": "illinois-tool-works",
+  "name": "Illinois Tool Works",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s204.q4cdn.com/218186261/files/doc_financials/2025/ar/2025-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "12b17e55684cb7211f810e2f7c13a6431105e84ad1f4ad56a912f78f4cc74096"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://s204.q4cdn.com/218186261/files/doc_financials/2023/ar/2023-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "569561c6610f55ec6e1717381c3e3b2ebc58a3788f9585ce8feeeb7bde759f50"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024 and 2023",
+      "where": "PDF p. 46",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023, 2022 and 2021",
+      "where": "PDF p. 61",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "ambank",
+  "name": "AmBank",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.ambankgroup.com/docs/ambankgrouplibraries/investors-docs/annual-report/fy2026/ambank-iar-2026.pdf?sfvrsn=3fc854a1_1",
+      "retrieved": "2027-01-01",
+      "sha256": "c6145e0dab93c0e91e5ee982cc425e2ec1544565c7c5f6fb528656513ee7b7bd",
+      "quotes": [
+        {
+          "text": "year from 1 April 2025 to 31 March 2026",
+          "where": "PDF p. 41"
+        },
+        {
+          "text": "YEAR ENDED 31 MARCH 2022 2023 2024 2025 2026",
+          "where": "PDF p. 90"
+        },
+        {
+          "text": "year ended 31 March 2025",
+          "where": "PDF p. 172"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.ambankgroup.com/docs/ambankgrouplibraries/investors-docs/annual-report/fy2024/ammb_iar24.pdf?sfvrsn=5198bfe7_7",
+      "retrieved": "2027-01-01",
+      "sha256": "31fc7763d06ea395ed28eac2739057cc2b0956d95acf36a22b2d2fc2d456eee7",
+      "quotes": [
+        {
+          "text": "year ended 31 March 2024",
+          "where": "PDF p. 4"
+        },
+        {
+          "text": "Year Ended 31 March 2023",
+          "where": "PDF p. 55"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2025-04-01",
+      "end": "2026-03-31",
+      "source": 0,
+      "where": "PDF p. 41"
+    },
+    {
+      "level": "year",
+      "end": "2025-03-31",
+      "source": 0,
+      "where": "PDF p. 172"
+    },
+    {
+      "level": "year",
+      "end": "2024-03-31",
+      "source": 1,
+      "where": "PDF p. 4"
+    },
+    {
+      "level": "year",
+      "end": "2023-03-31",
+      "source": 1,
+      "where": "PDF p. 55"
+    },
+    {
+      "level": "year",
+      "end": "2022-03-31",
+      "source": 0,
+      "where": "PDF p. 90"
+    }
+  ],
+  "validity": {
+    "from": "2022-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}
