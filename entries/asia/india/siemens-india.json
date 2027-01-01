@@ -64,7 +64,7 @@
   "illustrative": {
     "week": "No source describes weeks; the format requires the block.",
     "subdivision": "No source prints a quarter end or a month structure for the years before the change.",
-    "exceptions.history[0].transition.subdivision": "The report says that the eighteen months had six quarters, but prints none of their dates; three months each is a choice.",
+    "exceptions.history[0].transition.subdivision": "The report says that the eighteen months had six quarters, but does not print their complete schedule: it mentions the first quarter, as December 2024, on p. 68 (PDF p. 70) and the quarter ended March 31, 2026 on p. 37 (PDF p. 39). Three months each is a choice.",
     "exceptions.history[0].subdivision.type": "The report prints quarter ends but no fiscal months.",
     "exceptions.history[0].subdivision.month_start_day": "The report prints quarter ends but no fiscal months."
   },
@@ -116,7 +116,7 @@
       "end": "2027-03-31",
       "label": "FY 2026-27",
       "source": 0,
-      "where": "p. 74 (PDF p. 76)"
+      "where": "p. 74 (PDF p. 76), as \"Financial Year 2026-27\"; the label \"FY 2026-27\" on p. 42 (PDF p. 44)"
     },
     {
       "level": "quarter",

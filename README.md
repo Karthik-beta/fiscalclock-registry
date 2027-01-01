@@ -80,6 +80,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). To report a mistake in an entry, open an
 Thank you to the people outside the project who have improved the registry:
 
 - [Gourav Parida](https://github.com/paridagourav-sys) made the first independent review, of [Kroger](https://github.com/Karthik-beta/fiscalclock-registry/pull/11): they compared its quotes and dates with the 2018 Annual Report. They also found that no quote showed the 16-week first quarter, which [was then added](https://github.com/Karthik-beta/fiscalclock-registry/pull/14).
+- [Maitri Upadhyay](https://www.linkedin.com/in/upadhyay-maitri/) checked [Siemens India](entries/asia/india/siemens-india.json) against the 2026 Annual Report, in an outside review made with AI assistance. They found two places where the entry's account of its evidence could be more exact: the transition-quarter dates that the report does mention, and the page that prints the label `FY 2026-27`.
 
 ## Licence
 
