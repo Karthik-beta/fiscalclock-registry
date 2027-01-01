@@ -1,0 +1,33 @@
+{
+  "id": "solidcore-resources",
+  "country": "KZ",
+  "adapter": "document",
+  "key": "solidcore-resources",
+  "name": "Solidcore Resources",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://cdn.solidcore-resources.com/upload/ib/705464/Solidcore_integrated_report_2025_eng.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "e575182c89f59bf559c749e4142ab03ecf074417f9233dbd61824d5541f3eebb"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.solidcore-resources.com/upload/ib/696602/Solidcore_integrated_report_2024_en.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "0469dcbffbc2f2ad05f92f76fa58e0ce0cde2a1ac973d9f3337cf282fe42d81e"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 31 December 2025 and 2024",
+      "where": "pp. 152 and 153, PDF p. 77",
+      "source": 0
+    },
+    {
+      "text": "years ended 31 December 2024 and 2023",
+      "where": "pp. 144 and 145, PDF p. 73",
+      "source": 1
+    }
+  ]
+}

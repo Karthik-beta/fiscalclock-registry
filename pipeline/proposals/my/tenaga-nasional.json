@@ -1,0 +1,21 @@
+{
+  "name": "Tenaga Nasional",
+  "documents": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.tnb.com.my/assets/annual_report/TNB_IAR_2025.pdf",
+      "years": [
+        "year ended 31 December 2025",
+        "Year ended 31 December 2024"
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.tnb.com.my/assets/annual_report/TNB_IAR_2023.pdf",
+      "years": [
+        "year ending 31 December 2023",
+        "year ended 31 December 2022"
+      ]
+    }
+  ]
+}

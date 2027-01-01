@@ -1,0 +1,33 @@
+{
+  "id": "becton-dickinson",
+  "country": "US",
+  "adapter": "document",
+  "key": "becton-dickinson",
+  "name": "Becton Dickinson",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_dfbc909924ee5696770fc2e65a239777/bd/db/2460/24630/annual_report/BD_2026_Annual_Report_%28final%29.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "39aa9acd635b0429965c6b1a0d7124d53772653f49db2d73422fc39b1f6c520c"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_dfbc909924ee5696770fc2e65a239777/bd/db/2460/24440/annual_report/2024+BD+Annual+Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "244986c3c4129717dea5a744ba70f9711ffe495441a8d73b51f82d797650dc99"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ending September 30, 2026, 2025 and 2024",
+      "where": "PDF p. 114",
+      "source": 0
+    },
+    {
+      "text": "years ended September 30, 2024, 2023 and 2022",
+      "where": "PDF p. 83",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "extreme-networks",
+  "country": "US",
+  "adapter": "document",
+  "key": "extreme-networks",
+  "name": "Extreme Networks",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://s205.q4cdn.com/756692490/files/content_files/EXTR-Annual-Report-2026.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "d25a280cd7918ed8ebee79d5de43f36d42aec98d426cdcbd1a233c66f0826a76"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://s205.q4cdn.com/756692490/files/doc_financials/2024/ar/Extreme-Network_AR_2024.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "90e70c1c33f964705ff514cad6acea97de7eac49b9136ba731cb96aefe24c210"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended June 30, 2026, 2025 and 2024",
+      "where": "PDF p. 41",
+      "source": 0
+    },
+    {
+      "text": "years ended June 30, 2024, 2023 and 2022",
+      "where": "PDF p. 41",
+      "source": 1
+    }
+  ]
+}

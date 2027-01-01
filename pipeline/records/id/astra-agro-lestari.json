@@ -1,0 +1,38 @@
+{
+  "id": "astra-agro-lestari",
+  "country": "ID",
+  "adapter": "document",
+  "key": "astra-agro-lestari",
+  "name": "Astra Agro Lestari",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.astra-agro.co.id/uploads/AR_2025_2adf35c713.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "228d276cfba629a3d7656a25b7125fbc6238b239fcfff5ff2a77a68fca9bcba8"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.astra-agro.co.id/uploads/AR_2023_95c6e43887.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "731d42a19db42a8ca6ba1c9b25c966d1d4cd621236a59bd24a219073d418e56b"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended December 31, 2024",
+      "where": "PDF p. 153",
+      "source": 0
+    },
+    {
+      "text": "YEARS ENDED 31 DECEMBER 2023 AND 2022",
+      "where": "PDF p. 184",
+      "source": 1
+    },
+    {
+      "text": "year ending on December 31, 2021",
+      "where": "PDF p. 122",
+      "source": 1
+    }
+  ]
+}

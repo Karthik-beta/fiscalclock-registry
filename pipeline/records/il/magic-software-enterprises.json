@@ -1,0 +1,38 @@
+{
+  "id": "magic-software-enterprises",
+  "country": "IL",
+  "adapter": "document",
+  "key": "magic-software-enterprises",
+  "name": "Magic Software Enterprises Ltd.",
+  "sources": [
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.magicsoftware.com/wp-content/uploads/2025/05/20F-2024-Magic.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "f6bc9b66edf23a9e4f65a17ee1296d3ad77125af533749d057452c7600e68740"
+    },
+    {
+      "document": "Annual report 2022",
+      "url": "https://www.magicsoftware.com/wp-content/uploads/2023/05/f20f2022_magicsoft_As-Filed.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "15992532025c55391f3cebd685213a9c94fca3f1bc84b50e47dcca4c8a23833c"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2024 and 2023",
+      "where": "PDF p. 81",
+      "source": 0
+    },
+    {
+      "text": "Year Ended December 31, 2020 2021 2022 2023 2024",
+      "where": "PDF p. 72",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2022 and 2021",
+      "where": "PDF p. 134",
+      "source": 1
+    }
+  ]
+}

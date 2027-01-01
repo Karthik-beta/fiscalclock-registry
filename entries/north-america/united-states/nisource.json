@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "nisource",
+  "name": "NiSource",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.nisource.com/docs/librariesprovider2/sustainability-archives/2025/nisource_2025_annual_report.pdf?sfvrsn=8eacf651_7",
+      "retrieved": "2027-01-01",
+      "sha256": "13e64f1ca53a8f0e519e03f9e5d96bfd7cbbdf0562787c603ca4888aeb231efe",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2025, 2024 and 2023",
+          "where": "PDF p. 57"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.nisource.com/docs/librariesprovider2/sustainability-archives/2023/nisource-2023-annual-report.pdf?sfvrsn=35e3e251_11",
+      "retrieved": "2027-01-01",
+      "sha256": "8d20919c164d0aec0c0c20a270235eb512d465811779484980b9821a95be6a77",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2023, 2022 and 2021",
+          "where": "PDF p. 49"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 57"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 57"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 57"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 49"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 1,
+      "where": "PDF p. 49"
+    }
+  ],
+  "validity": {
+    "from": "2021-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "becton-dickinson",
+  "name": "Becton Dickinson",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 10,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_dfbc909924ee5696770fc2e65a239777/bd/db/2460/24630/annual_report/BD_2026_Annual_Report_%28final%29.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "39aa9acd635b0429965c6b1a0d7124d53772653f49db2d73422fc39b1f6c520c",
+      "quotes": [
+        {
+          "text": "years ending September 30, 2026, 2025 and 2024",
+          "where": "PDF p. 114"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_dfbc909924ee5696770fc2e65a239777/bd/db/2460/24440/annual_report/2024+BD+Annual+Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "244986c3c4129717dea5a744ba70f9711ffe495441a8d73b51f82d797650dc99",
+      "quotes": [
+        {
+          "text": "years ended September 30, 2024, 2023 and 2022",
+          "where": "PDF p. 83"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-09-30",
+      "source": 0,
+      "where": "PDF p. 114"
+    },
+    {
+      "level": "year",
+      "end": "2025-09-30",
+      "source": 0,
+      "where": "PDF p. 114"
+    },
+    {
+      "level": "year",
+      "end": "2024-09-30",
+      "source": 0,
+      "where": "PDF p. 114"
+    },
+    {
+      "level": "year",
+      "end": "2023-09-30",
+      "source": 1,
+      "where": "PDF p. 83"
+    },
+    {
+      "level": "year",
+      "end": "2022-09-30",
+      "source": 1,
+      "where": "PDF p. 83"
+    }
+  ],
+  "validity": {
+    "from": "2022-09-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

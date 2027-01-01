@@ -1,0 +1,33 @@
+{
+  "id": "power-assets-holdings",
+  "country": "HK",
+  "adapter": "document",
+  "key": "power-assets-holdings",
+  "name": "Power Assets Holdings Limited",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.powerassets.com/documents/en/InvestorRelations/Documents/Annual%20Report%202025/PAHAR2025_e.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "c05d69e5f79e87e4d492f29d195a8abadbffd4a5c21725b358247f5fe470667f"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.powerassets.com/documents/en/InvestorRelations/Documents/Annual%20Report%202024/PAHAR2024_e.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "aa565271ee2694aeac32a39ac8c3f3ea3c4edea1b0e1c11f56a2959c56172eb4"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended 31 December 2025 and 2024",
+      "where": "PDF p. 104",
+      "source": 0
+    },
+    {
+      "text": "years ended 31 December 2024 and 2023",
+      "where": "PDF p. 101",
+      "source": 1
+    }
+  ]
+}

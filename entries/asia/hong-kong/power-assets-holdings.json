@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "power-assets-holdings",
+  "name": "Power Assets Holdings Limited",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.powerassets.com/documents/en/InvestorRelations/Documents/Annual%20Report%202025/PAHAR2025_e.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "c05d69e5f79e87e4d492f29d195a8abadbffd4a5c21725b358247f5fe470667f",
+      "quotes": [
+        {
+          "text": "years ended 31 December 2025 and 2024",
+          "where": "PDF p. 104"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.powerassets.com/documents/en/InvestorRelations/Documents/Annual%20Report%202024/PAHAR2024_e.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "aa565271ee2694aeac32a39ac8c3f3ea3c4edea1b0e1c11f56a2959c56172eb4",
+      "quotes": [
+        {
+          "text": "years ended 31 December 2024 and 2023",
+          "where": "PDF p. 101"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 104"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 104"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 101"
+    }
+  ],
+  "validity": {
+    "from": "2023-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

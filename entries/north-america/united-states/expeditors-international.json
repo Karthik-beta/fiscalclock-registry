@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "expeditors-international",
+  "name": "Expeditors International",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://investor.expeditors.com/~/media/Files/E/Expeditors-IR-V2/annual-reports/expd-2025-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "64e596245d0473b0c5ab8ce25e514d77d1bcce18f2406f1932e530954cab3d3c",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2025, 2024, and 2023",
+          "where": "PDF p. 35"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://investor.expeditors.com/~/media/Files/E/Expeditors-IR-V2/annual-reports/expd-2023-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "22283ecb2bea6bd17e4afb67e6aef00e597ea3a0f5d99acdec34e295c3addad9",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2023, 2022 and 2021",
+          "where": "PDF p. 33"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 35"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 35"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 35"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 33"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 1,
+      "where": "PDF p. 33"
+    }
+  ],
+  "validity": {
+    "from": "2021-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

@@ -1,0 +1,33 @@
+{
+  "id": "kinder-morgan",
+  "country": "US",
+  "adapter": "document",
+  "key": "kinder-morgan",
+  "name": "Kinder Morgan",
+  "sources": [
+    {
+      "document": "Annual report 2018",
+      "url": "https://s24.q4cdn.com/126708163/files/doc_financials/annual_reports/KMI-2018-10K_final.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "d58e05ae94e3d4f4943c9ffad92cccff25ad1d8da140f5c001f0b6af970db44e"
+    },
+    {
+      "document": "Annual report 2016",
+      "url": "https://s24.q4cdn.com/126708163/files/doc_financials/annual_reports/KMI-2016-10K_Final_with_Exhibits.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "bbfbd7ac3cfde42b20a6b93d001a9203e9d49c0b1f0b7bd50299eec934fa4ace"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2018, 2017 and 2016",
+      "where": "PDF p. 16",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2016, 2015 and 2014",
+      "where": "PDF p. 16",
+      "source": 1
+    }
+  ]
+}

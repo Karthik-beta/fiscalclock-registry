@@ -1,0 +1,38 @@
+{
+  "id": "teck-resources",
+  "country": "CA",
+  "adapter": "document",
+  "key": "teck-resources",
+  "name": "Teck Resources",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.teck.com/media/2025-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "28b9163fc4c68593d1ed6f8c6ef0df8ce2aa4967c89d70ffdfe3b4fd09687965"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.teck.com/media/2023-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "aaed0bc7330565bc87c016b0e133945b50b5e85a61e073eeb36521d412dcdd02"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025 and 2024",
+      "where": "PDF p. 44",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023 and 2022",
+      "where": "PDF p. 53",
+      "source": 1
+    },
+    {
+      "text": "year ended December 31, 2021",
+      "where": "PDF p. 32",
+      "source": 1
+    }
+  ]
+}

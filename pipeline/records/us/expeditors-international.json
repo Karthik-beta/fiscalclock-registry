@@ -1,0 +1,33 @@
+{
+  "id": "expeditors-international",
+  "country": "US",
+  "adapter": "document",
+  "key": "expeditors-international",
+  "name": "Expeditors International",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://investor.expeditors.com/~/media/Files/E/Expeditors-IR-V2/annual-reports/expd-2025-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "64e596245d0473b0c5ab8ce25e514d77d1bcce18f2406f1932e530954cab3d3c"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://investor.expeditors.com/~/media/Files/E/Expeditors-IR-V2/annual-reports/expd-2023-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "22283ecb2bea6bd17e4afb67e6aef00e597ea3a0f5d99acdec34e295c3addad9"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024, and 2023",
+      "where": "PDF p. 35",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023, 2022 and 2021",
+      "where": "PDF p. 33",
+      "source": 1
+    }
+  ]
+}

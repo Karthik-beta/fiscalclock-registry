@@ -1,0 +1,33 @@
+{
+  "id": "huntington-ingalls-industries",
+  "country": "US",
+  "adapter": "document",
+  "key": "huntington-ingalls-industries",
+  "name": "Huntington Ingalls Industries",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s25.q4cdn.com/753252112/files/doc_financials/2025/ar/HII-2025-Annual-Report-Final.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "0bf3bf5654066f946b5d4eacb565158ef17929740550faa1880ac4cb3c356d06"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://s25.q4cdn.com/753252112/files/doc_financials/2023/ar/hii_2023annualreport_reduced.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "dd6d7b2093a690574bf8743f7285c31d1d48ca54ae41d4acebedb8d6a4d0ec9c"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024, and 2023",
+      "where": "PDF p. 57",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023, 2022, and 2021",
+      "where": "PDF p. 60",
+      "source": 1
+    }
+  ]
+}

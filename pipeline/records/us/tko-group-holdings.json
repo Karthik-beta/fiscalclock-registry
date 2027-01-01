@@ -1,0 +1,33 @@
+{
+  "id": "tko-group-holdings",
+  "country": "US",
+  "adapter": "document",
+  "key": "tko-group-holdings",
+  "name": "TKO Group Holdings",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s25.q4cdn.com/407111442/files/doc_financials/2025/ar/TKO-2025-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "0df092499456f5612f5943d08840ec49f58f15475158d90f612059843001ba8e"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://s25.q4cdn.com/407111442/files/doc_financials/2023/ar/TKO-Annual-Report-2023.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "b42e6db6c2b2d5550e86bde71ac5b8f105665b3253ffd9c4a7fe595d1af4b5f7"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024 and 2023",
+      "where": "PDF p. 107",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023, 2022 and 2021",
+      "where": "PDF p. 123",
+      "source": 1
+    }
+  ]
+}

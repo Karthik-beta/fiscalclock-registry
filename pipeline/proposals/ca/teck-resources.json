@@ -1,0 +1,20 @@
+{
+  "name": "Teck Resources",
+  "documents": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.teck.com/media/2025-Annual-Report.pdf",
+      "years": [
+        "years ended December 31, 2025 and 2024"
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.teck.com/media/2023-Annual-Report.pdf",
+      "years": [
+        "years ended December 31, 2023 and 2022",
+        "year ended December 31, 2021"
+      ]
+    }
+  ]
+}
