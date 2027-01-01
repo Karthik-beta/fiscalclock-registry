@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "emerson-electric",
+  "name": "Emerson Electric",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 10,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://ir.emerson.com/_assets/_0e9bdb9dd1e23e4c710e0d99c762acc5/emerson/db/950/10263/annual_report/2026_Annual_Report_-_Emerson.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "0a068afd8244b74aad98f5948ee276774f978178a5d2833f3866e9365fdfaefb",
+      "quotes": [
+        {
+          "text": "years ended September 30, 2026, 2025 and 2024",
+          "where": "PDF p. 54"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://ir.emerson.com/_assets/_0e9bdb9dd1e23e4c710e0d99c762acc5/emerson/db/950/9600/annual_report/2024-annual-report-en-us-11357028.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "606deb166437088e865da492d6b1799822b74613ab09a714913a68b7fd5bca5a",
+      "quotes": [
+        {
+          "text": "years ended September 30, 2024, 2023 and 2022",
+          "where": "PDF p. 57"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-09-30",
+      "source": 0,
+      "where": "PDF p. 54"
+    },
+    {
+      "level": "year",
+      "end": "2025-09-30",
+      "source": 0,
+      "where": "PDF p. 54"
+    },
+    {
+      "level": "year",
+      "end": "2024-09-30",
+      "source": 0,
+      "where": "PDF p. 54"
+    },
+    {
+      "level": "year",
+      "end": "2023-09-30",
+      "source": 1,
+      "where": "PDF p. 57"
+    },
+    {
+      "level": "year",
+      "end": "2022-09-30",
+      "source": 1,
+      "where": "PDF p. 57"
+    }
+  ],
+  "validity": {
+    "from": "2022-09-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

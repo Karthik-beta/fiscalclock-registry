@@ -1,0 +1,122 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "dhanlaxmi-bank",
+  "name": "Dhanlaxmi Bank",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.dhan.bank.in/pdf/Annual-report-2025-26.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "383c67490aad0855a3f7a7803ec832bd32ced6317b08eac7daf3f9997fb232d0",
+      "quotes": [
+        {
+          "text": "year ended March 31, 2026",
+          "where": "PDF p. 11"
+        },
+        {
+          "text": "year ended March 31, 2025",
+          "where": "PDF p. 58"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.dhan.bank.in/pdf/Annual-report-2023-24.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "7dad861cbb80ff5bc7dd2162999eb2a9b2248b97df7075f779f7e86453a13806",
+      "quotes": [
+        {
+          "text": "year ended March 31, 2024",
+          "where": "PDF p. 11"
+        },
+        {
+          "text": "year ended March 31, 2023",
+          "where": "PDF p. 51"
+        },
+        {
+          "text": "Year ended March 31, 2022",
+          "where": "PDF p. 116"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-03-31",
+      "source": 0,
+      "where": "PDF p. 11"
+    },
+    {
+      "level": "year",
+      "end": "2025-03-31",
+      "source": 0,
+      "where": "PDF p. 58"
+    },
+    {
+      "level": "year",
+      "end": "2024-03-31",
+      "source": 1,
+      "where": "PDF p. 11"
+    },
+    {
+      "level": "year",
+      "end": "2023-03-31",
+      "source": 1,
+      "where": "PDF p. 51"
+    },
+    {
+      "level": "year",
+      "end": "2022-03-31",
+      "source": 1,
+      "where": "PDF p. 116"
+    }
+  ],
+  "validity": {
+    "from": "2022-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

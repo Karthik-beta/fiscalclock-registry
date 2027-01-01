@@ -1,0 +1,43 @@
+{
+  "id": "capricorn-metals",
+  "country": "AU",
+  "adapter": "document",
+  "key": "capricorn-metals",
+  "name": "CAPRICORN METALS LTD",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://capmetals.com.au/wp-content/uploads/2026/08/2026-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "077cdf2f16e8f1274261c5a70654e74d19cfa5da17c1e9323ed47e7009b947a3"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://capmetals.com.au/wp-content/uploads/2024/10/241018-2024-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "8754b796962206cb2fe94f60882ac3abded34b82a140d74fde4daf1a5a299a28"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2026",
+      "where": "PDF p. 2",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2025",
+      "where": "PDF p. 85",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "PDF p. 2",
+      "source": 1
+    },
+    {
+      "text": "year ended 30 June 2023",
+      "where": "PDF p. 50",
+      "source": 1
+    }
+  ]
+}

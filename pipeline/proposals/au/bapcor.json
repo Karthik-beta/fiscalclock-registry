@@ -1,0 +1,22 @@
+{
+  "name": "Bapcor",
+  "documents": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.bapcor.com.au/Reports/2026_Annual_Report.pdf",
+      "years": [
+        "year ended 30 June 2026",
+        "year ended 30 June 2025"
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.bapcor.com.au/Reports/2024_Annual_Report.pdf",
+      "years": [
+        "year ended 30 June 2024",
+        "year ended 30 June 2022",
+        "year ended 30 June 2023"
+      ]
+    }
+  ]
+}

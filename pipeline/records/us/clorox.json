@@ -1,0 +1,33 @@
+{
+  "id": "clorox",
+  "country": "US",
+  "adapter": "document",
+  "key": "clorox",
+  "name": "Clorox",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://s204.q4cdn.com/178752512/files/doc_financials/2026/ar/The-Clorox-Company-FY26-Integrated-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "0a46c01e9f1b3dd704bab578387fb10aaa265b1e5f862d3c9ab1a34b870fa453"
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://s204.q4cdn.com/178752512/files/doc_financials/2025/ar/The-Clorox-Company-2025-Integrated-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "87c0333c1a2243e7e7b56be82cf107b141974686a2d1f8653b2c689d12538b08"
+    }
+  ],
+  "years": [
+    {
+      "text": "Years ended June 30 2026 2025 2024",
+      "where": "PDF p. 22",
+      "source": 0
+    },
+    {
+      "text": "Years ended June 30 2025 2024 2023",
+      "where": "PDF p. 23",
+      "source": 1
+    }
+  ]
+}

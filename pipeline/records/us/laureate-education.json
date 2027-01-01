@@ -1,0 +1,38 @@
+{
+  "id": "laureate-education",
+  "country": "US",
+  "adapter": "document",
+  "key": "laureate-education",
+  "name": "Laureate Education",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s206.q4cdn.com/323177153/files/doc_financials/2025/ar/LAUR-2025-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "8dc707a8ec83792d0187f423f4f0adfcf7d80c593f3c1eedb6969c1e4398331f"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://s206.q4cdn.com/323177153/files/doc_financials/2024/ar/LAUR-2024-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "95367e789ee72d12a54e6e776dc939e22867d7f4363998db4f8d32db73a4cd96"
+    }
+  ],
+  "years": [
+    {
+      "text": "Years Ended December 31, 2025, 2024 and 2023",
+      "where": "PDF p. 41",
+      "source": 0
+    },
+    {
+      "text": "Years Ended December 31, 2026 2027 2028 2029 2030",
+      "where": "PDF p. 80",
+      "source": 0
+    },
+    {
+      "text": "Years Ended December 31, 2024, 2023 and 2022",
+      "where": "PDF p. 47",
+      "source": 1
+    }
+  ]
+}

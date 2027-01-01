@@ -1,0 +1,33 @@
+{
+  "id": "cigna-group",
+  "country": "US",
+  "adapter": "document",
+  "key": "cigna-group",
+  "name": "The Cigna Group",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s202.q4cdn.com/757723766/files/doc_financials/2025/ar/2025-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "2aed342f1700fa2dda3c557877db1988421a098f7123ac4b769a58619406dac0"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://s202.q4cdn.com/757723766/files/doc_financials/2023/ar/2023-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "265a9ae19718bae21811f328608e3ad37d708b5ee79c71efe22cb523653285df"
+    }
+  ],
+  "years": [
+    {
+      "text": "Years Ended December 31, 2025 2024 2023",
+      "where": "PDF p. 79",
+      "source": 0
+    },
+    {
+      "text": "Years Ended December 31, 2023 2022 2021",
+      "where": "PDF p. 83",
+      "source": 1
+    }
+  ]
+}

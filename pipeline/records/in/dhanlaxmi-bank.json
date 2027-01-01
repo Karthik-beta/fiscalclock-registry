@@ -1,0 +1,48 @@
+{
+  "id": "dhanlaxmi-bank",
+  "country": "IN",
+  "adapter": "document",
+  "key": "dhanlaxmi-bank",
+  "name": "Dhanlaxmi Bank",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.dhan.bank.in/pdf/Annual-report-2025-26.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "383c67490aad0855a3f7a7803ec832bd32ced6317b08eac7daf3f9997fb232d0"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.dhan.bank.in/pdf/Annual-report-2023-24.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "7dad861cbb80ff5bc7dd2162999eb2a9b2248b97df7075f779f7e86453a13806"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended March 31, 2026",
+      "where": "PDF p. 11",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2025",
+      "where": "PDF p. 58",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2024",
+      "where": "PDF p. 11",
+      "source": 1
+    },
+    {
+      "text": "year ended March 31, 2023",
+      "where": "PDF p. 51",
+      "source": 1
+    },
+    {
+      "text": "Year ended March 31, 2022",
+      "where": "PDF p. 116",
+      "source": 1
+    }
+  ]
+}

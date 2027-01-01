@@ -1,0 +1,114 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "okta",
+  "name": "Okta",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 2,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://s205.q4cdn.com/566291348/files/doc_financials/2026/ar/Okta-Proxy-Statement-and-Annual-Report-2026.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "460058378ee32af9e4a8a8ee9aa1c102b439aec7cda0caa1220feb3ea9e44cc1",
+      "quotes": [
+        {
+          "text": "Years Ended January 31, 2026 and 2025",
+          "where": "PDF p. 139"
+        },
+        {
+          "text": "year ended January 31, 2022",
+          "where": "PDF p. 58"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://s205.q4cdn.com/566291348/files/doc_financials/2024/ar/Okta-Inc-2024-Proxy-Statement-and-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "fe417c9d81818f5b772d902cf059f0ca2fadea8ce2015319cdc1c0f62f846e10",
+      "quotes": [
+        {
+          "text": "Years Ended January 31, 2024 and 2023",
+          "where": "PDF p. 139"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-01-31",
+      "source": 0,
+      "where": "PDF p. 139"
+    },
+    {
+      "level": "year",
+      "end": "2025-01-31",
+      "source": 0,
+      "where": "PDF p. 139"
+    },
+    {
+      "level": "year",
+      "end": "2024-01-31",
+      "source": 1,
+      "where": "PDF p. 139"
+    },
+    {
+      "level": "year",
+      "end": "2023-01-31",
+      "source": 1,
+      "where": "PDF p. 139"
+    },
+    {
+      "level": "year",
+      "end": "2022-01-31",
+      "source": 0,
+      "where": "PDF p. 58"
+    }
+  ],
+  "validity": {
+    "from": "2022-01-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

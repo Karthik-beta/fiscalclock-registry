@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "walmart-de-mexico-y-centroamerica",
+  "name": "Walmart de México y Centroamérica",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://files.walmex.mx/upload/files/2025/EN/Annual/Walmex_Annual_Report_MSE_2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "6bbb0ef17f385ca6783f08d1ae48579e18aea088e405aa991367a1b7130f1a90",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2025, 2024 and 2023",
+          "where": "PDF p. 127"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://files.walmex.mx/upload/files/2023/EN/Annual/Walmex_Annual_Report_2023_MSE.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "324e0d801cea7e5534866465fd924ef6a814794316a09e1fcffcaaa6283df96a",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2023, 2022 and 2021",
+          "where": "PDF p. 166"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 127"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 127"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 127"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 166"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 1,
+      "where": "PDF p. 166"
+    }
+  ],
+  "validity": {
+    "from": "2021-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

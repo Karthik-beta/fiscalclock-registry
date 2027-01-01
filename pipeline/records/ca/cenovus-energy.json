@@ -1,0 +1,27 @@
+{
+  "id": "cenovus-energy",
+  "country": "CA",
+  "adapter": "document",
+  "key": "cenovus-energy",
+  "name": "Cenovus Energy",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://mc-3405db07-6660-4b4e-8bc8-1763-cdn-endpoint.azureedge.net/-/media/Project/WWW/docs/investors/2026/2025-Annual-Report.pdf?rev=c9909424552348ada1acf17be4787f88&sc_lang=en&hash=A723804363BE4F69ACF703E4E266A008",
+      "retrieved": "2027-01-01",
+      "sha256": "3e9e3a2084e6094eab429427a29dfb1007bb2275f8beb7500df33d06aa6823d4"
+    }
+  ],
+  "years": [
+    {
+      "text": "Years Ended December 31, 2025 and 2024",
+      "where": "PDF p. 11",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2026",
+      "where": "PDF p. 100",
+      "source": 0
+    }
+  ]
+}

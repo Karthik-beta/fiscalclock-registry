@@ -1,0 +1,38 @@
+{
+  "id": "vertiv",
+  "country": "US",
+  "adapter": "document",
+  "key": "vertiv",
+  "name": "Vertiv",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s205.q4cdn.com/554782763/files/doc_financials/2025/ar/Vertiv-2025-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "3f070b698791ac4d81b6cd190b28d4a798745b4623fa50fd66d5dbb2e7c7c80e"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://s205.q4cdn.com/554782763/files/doc_financials/2023/ar/vertiv_2023-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "1988d527044b6389ea34d53af546ae457dfbb06706ddcece3dae27a5324cbe1c"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024, and 2023",
+      "where": "PDF p. 84",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2026",
+      "where": "PDF p. 102",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023 and 2022",
+      "where": "PDF p. 57",
+      "source": 1
+    }
+  ]
+}

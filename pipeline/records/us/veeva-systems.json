@@ -1,0 +1,33 @@
+{
+  "id": "veeva-systems",
+  "country": "US",
+  "adapter": "document",
+  "key": "veeva-systems",
+  "name": "Veeva Systems",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://s206.q4cdn.com/200001835/files/doc_financials/2025/ar/Veeva-2026-Annual-Report-and-Proxy-Statement.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "690fb98322bf054175618f2b00f1890934d27da93072e312611d8babdbd9d0c3"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://s206.q4cdn.com/200001835/files/doc_financials/2024/ar/veeva-2024-annual-report-and-proxy-statement.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "3d0a63ef8a207c47e8919f1fca75e307ae5cd0afab89f1aa29ac4aabd792a7b2"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended January 31, 2026, 2025, and 2024",
+      "where": "PDF p. 94",
+      "source": 0
+    },
+    {
+      "text": "years ended January 31, 2024, 2023, and 2022",
+      "where": "PDF p. 100",
+      "source": 1
+    }
+  ]
+}

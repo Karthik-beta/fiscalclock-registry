@@ -1,0 +1,33 @@
+{
+  "id": "eastman-chemical",
+  "country": "US",
+  "adapter": "document",
+  "key": "eastman-chemical",
+  "name": "Eastman Chemical Company",
+  "sources": [
+    {
+      "document": "Annual report 2024",
+      "url": "https://s29.q4cdn.com/397220757/files/doc_financials/2024/ar/2024-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "d6935d121cc687d15770504af8ea3f61f6ab1085af85e6666c3ad2cd172681df"
+    },
+    {
+      "document": "Annual report 2022",
+      "url": "https://s29.q4cdn.com/397220757/files/doc_financials/2022/ar/emn-2022-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "f6d31a68ac1a001eaa7f0f73160e183b7b94e50b8b11c6278ccccb3899b8644b"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2024 2023 2022",
+      "where": "PDF p. 43",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2022 2021 2020",
+      "where": "PDF p. 45",
+      "source": 1
+    }
+  ]
+}

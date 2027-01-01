@@ -1,0 +1,22 @@
+{
+  "name": "Genting Group",
+  "documents": [
+    {
+      "document": "Annual report 2021",
+      "url": "https://www.genting.com/wp-content/uploads/2022/04/GENT_AR2021.pdf",
+      "years": [
+        "year ended 31 December 2021",
+        "year ended 31 December 2020",
+        "year ended 31 December 2019"
+      ]
+    },
+    {
+      "document": "Annual report 2019",
+      "url": "https://www.genting.com/wp-content/uploads/2020/04/GENT-Annual-Report-2019.pdf",
+      "years": [
+        "year ended 31 December 2018",
+        "year ended 31 December 2017"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "telkom-indonesia",
+  "name": "Telkom Indonesia",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.telkom.co.id/minio/show/data/lampiran/1759481795528_original_telkom_ar2024_in_39-01_fullbook_compressed.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "021cd384b94f59232e78b5a48be6fdf9b396e8e63a7bdd0ebdce70e14308803a",
+      "quotes": [
+        {
+          "text": "Year Ended December 31, 2024",
+          "where": "PDF p. 562"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.telkom.co.id/minio/show/data/lampiran/1712044687408_original_AR-2023-FILED-PERUSAHAAN_PERSEROAN_PERSERO_PT_TELEKOMUNIKASI_INDONESIA_TBK_20240401_6-K_EDGAR.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "5c21f1e5adeb3eb2d95f49eca10978812e5d6a84748331d6c818515bacbfb487",
+      "quotes": [
+        {
+          "text": "Years ended December 31 2023 2022 2021",
+          "where": "PDF p. 145"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 562"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 145"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 145"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 1,
+      "where": "PDF p. 145"
+    }
+  ],
+  "validity": {
+    "from": "2021-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

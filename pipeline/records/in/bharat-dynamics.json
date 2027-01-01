@@ -1,0 +1,38 @@
+{
+  "id": "bharat-dynamics",
+  "country": "IN",
+  "adapter": "document",
+  "key": "bharat-dynamics",
+  "name": "Bharat Dynamics Limited",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://bdl-india.in/sites/default/files/Annual-Report-2025-26.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "6b91e54d97164491ee08693fb375a18e6716a40e20a9f380645207e39ce60f11"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://bdl-india.in/sites/default/files/AnnualReport2024-25_1.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "7f053199fdff95dc50c892551d8900d171d0b530ff3568d9341690e2b78784f5"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 March, 2026",
+      "where": "PDF p. 16",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 March, 2025",
+      "where": "PDF p. 111",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2024",
+      "where": "PDF p. 109",
+      "source": 1
+    }
+  ]
+}

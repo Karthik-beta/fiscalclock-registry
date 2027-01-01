@@ -1,0 +1,43 @@
+{
+  "id": "sp-setia",
+  "country": "MY",
+  "adapter": "document",
+  "key": "sp-setia",
+  "name": "SP Setia",
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://spsetia.com/wp-content/uploads/2025/04/Integrated-Report-2022.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "af456a782d6ad165351d51af1e291fd7ea5ea709db0f4742deda64cbcbfab95f"
+    },
+    {
+      "document": "Annual report 2020",
+      "url": "https://spsetia.com/wp-content/uploads/2025/04/Q4FY2020-Financial-Results.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "e2e468a2d545c9bc372d2c579c162a3e965aae5838d86472ae447a33d3db6d79"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2022",
+      "where": "PDF p. 6",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2021",
+      "where": "PDF p. 94",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2019",
+      "where": "PDF p. 3",
+      "source": 1
+    },
+    {
+      "text": "YEAR ENDED 31 DECEMBER 2020",
+      "where": "PDF p. 4",
+      "source": 1
+    }
+  ]
+}

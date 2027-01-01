@@ -1,0 +1,27 @@
+{
+  "id": "winbond",
+  "country": "TW",
+  "adapter": "document",
+  "key": "winbond",
+  "name": "Winbond",
+  "sources": [
+    {
+      "document": "Annual report 2020",
+      "url": "https://www.winbond.com/export/sites/winbond/about-winbond/investor/financial-information/annual-report/report/2020-Annual-Report-.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "d4f50ad9608de82c3949743051b591dd031a4d63af95d242ca84abf8707cb182"
+    }
+  ],
+  "years": [
+    {
+      "text": "Years Ended December 31, 2019 and 2018",
+      "where": "PDF p. 80",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2018 and 2017",
+      "where": "PDF p. 126",
+      "source": 0
+    }
+  ]
+}

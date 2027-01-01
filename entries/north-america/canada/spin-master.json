@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "spin-master",
+  "name": "Spin Master",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://assets.ctfassets.net/r3qu44etwf9a/7fyTP4oNOCD28tIWI9XWuU/2032dc24b28d4e355d073254eab61ab2/Spin_Master_2025_Annual_Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "145c1581e5fb1b87b4f2a925978361b5d74ae6f6dceb82929fcb8f39b13ff0d5",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2025, 2024 and 2023",
+          "where": "PDF p. 92"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://assets.ctfassets.net/r3qu44etwf9a/5IDnjWE9cU11UocYfYPkT/f5f1a62be5ae8a8f63c020f88d1e7e5c/Q2_2023_Management-s_Discussion___Analysis.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "74124c4cca338ba402bc748878d7115b34073b00a2a8aa45a9736bef94285872",
+      "quotes": [
+        {
+          "text": "year ended December 31, 2022",
+          "where": "PDF p. 3"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 92"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 92"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "PDF p. 92"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 3"
+    }
+  ],
+  "validity": {
+    "from": "2022-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

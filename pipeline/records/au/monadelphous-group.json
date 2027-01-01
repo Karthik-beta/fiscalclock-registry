@@ -1,0 +1,48 @@
+{
+  "id": "monadelphous-group",
+  "country": "AU",
+  "adapter": "document",
+  "key": "monadelphous-group",
+  "name": "Monadelphous Group Limited",
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://www.monadelphous.com.au/media/5840376/221017-2022-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "8e708f296fea7be7527cf4763e9b6c142367df278f6d991ab50979b5560f8e49"
+    },
+    {
+      "document": "Annual report 2021",
+      "url": "https://www.monadelphous.com.au/media/5822094/211018-2021-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "96d54d77735ef752224b10d117b430212219e1d53deb9ea0700c592bda4ef7fe"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2022",
+      "where": "PDF p. 54",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2021",
+      "where": "PDF p. 61",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2019",
+      "where": "PDF p. 63",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2018",
+      "where": "PDF p. 63",
+      "source": 0
+    },
+    {
+      "text": "years ending 30 June 2020",
+      "where": "PDF p. 14",
+      "source": 1
+    }
+  ]
+}

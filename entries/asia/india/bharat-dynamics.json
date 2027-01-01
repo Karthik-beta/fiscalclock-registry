@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "bharat-dynamics",
+  "name": "Bharat Dynamics Limited",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 4,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://bdl-india.in/sites/default/files/Annual-Report-2025-26.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "6b91e54d97164491ee08693fb375a18e6716a40e20a9f380645207e39ce60f11",
+      "quotes": [
+        {
+          "text": "year ended 31 March, 2026",
+          "where": "PDF p. 16"
+        },
+        {
+          "text": "year ended 31 March, 2025",
+          "where": "PDF p. 111"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://bdl-india.in/sites/default/files/AnnualReport2024-25_1.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "7f053199fdff95dc50c892551d8900d171d0b530ff3568d9341690e2b78784f5",
+      "quotes": [
+        {
+          "text": "year ended March 31, 2024",
+          "where": "PDF p. 109"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-03-31",
+      "source": 0,
+      "where": "PDF p. 16"
+    },
+    {
+      "level": "year",
+      "end": "2025-03-31",
+      "source": 0,
+      "where": "PDF p. 111"
+    },
+    {
+      "level": "year",
+      "end": "2024-03-31",
+      "source": 1,
+      "where": "PDF p. 109"
+    }
+  ],
+  "validity": {
+    "from": "2024-03-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

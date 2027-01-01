@@ -1,0 +1,19 @@
+{
+  "name": "Booking Holdings",
+  "documents": [
+    {
+      "document": "Annual report 2021",
+      "url": "https://s25.q4cdn.com/383369491/files/doc_financials/2021/ar/2021-Annual-Report-booking.pdf",
+      "years": [
+        "years ended December 31, 2021, 2020, and 2019"
+      ]
+    },
+    {
+      "document": "Annual report 2019",
+      "url": "https://s25.q4cdn.com/383369491/files/doc_financials/2019/ar/2019-annual-bh.pdf",
+      "years": [
+        "years ended December 31, 2019, 2018 and 2017"
+      ]
+    }
+  ]
+}

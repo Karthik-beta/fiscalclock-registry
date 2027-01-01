@@ -1,0 +1,38 @@
+{
+  "id": "padini",
+  "country": "MY",
+  "adapter": "document",
+  "key": "padini",
+  "name": "Padini",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://corporate.padini.com/wp-content/uploads/2026/10/Integrated-Annual-Report-2026.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "44c3a058de8c6dddc791b3deaa006646d3c64c9c38724e4e5d71966ef974ffa9"
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://corporate.padini.com/wp-content/uploads/2026/08/Integrated-Annual-Report-2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "8166ba40b69e094a577ad3a37a1e9102416bf4627f5aaf29e6e477760e232ec0"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2026",
+      "where": "PDF p. 2",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2025",
+      "where": "PDF p. 26",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "PDF p. 34",
+      "source": 1
+    }
+  ]
+}

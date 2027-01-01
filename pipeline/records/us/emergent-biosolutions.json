@@ -1,0 +1,33 @@
+{
+  "id": "emergent-biosolutions",
+  "country": "US",
+  "adapter": "document",
+  "key": "emergent-biosolutions",
+  "name": "Emergent BioSolutions",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://s25.q4cdn.com/932451066/files/doc_financials/2025/ar/2025-EBS-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "81ebf9d8686e6d902b20d6a53334b4963b011196ec7a5c5e419ec5cf631a5312"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://s25.q4cdn.com/932451066/files/doc_financials/2023/ar/Emergent-2023-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "d71f689b76dc90ab5aa21b01a8d4a52f27e6b3d64539edb1cc0706504676627b"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024 and 2023",
+      "where": "PDF p. 105",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023, 2022, and 2021",
+      "where": "PDF p. 135",
+      "source": 1
+    }
+  ]
+}

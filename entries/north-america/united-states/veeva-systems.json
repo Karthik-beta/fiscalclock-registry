@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "veeva-systems",
+  "name": "Veeva Systems",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 2,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://s206.q4cdn.com/200001835/files/doc_financials/2025/ar/Veeva-2026-Annual-Report-and-Proxy-Statement.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "690fb98322bf054175618f2b00f1890934d27da93072e312611d8babdbd9d0c3",
+      "quotes": [
+        {
+          "text": "years ended January 31, 2026, 2025, and 2024",
+          "where": "PDF p. 94"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://s206.q4cdn.com/200001835/files/doc_financials/2024/ar/veeva-2024-annual-report-and-proxy-statement.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "3d0a63ef8a207c47e8919f1fca75e307ae5cd0afab89f1aa29ac4aabd792a7b2",
+      "quotes": [
+        {
+          "text": "years ended January 31, 2024, 2023, and 2022",
+          "where": "PDF p. 100"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-01-31",
+      "source": 0,
+      "where": "PDF p. 94"
+    },
+    {
+      "level": "year",
+      "end": "2025-01-31",
+      "source": 0,
+      "where": "PDF p. 94"
+    },
+    {
+      "level": "year",
+      "end": "2024-01-31",
+      "source": 0,
+      "where": "PDF p. 94"
+    },
+    {
+      "level": "year",
+      "end": "2023-01-31",
+      "source": 1,
+      "where": "PDF p. 100"
+    },
+    {
+      "level": "year",
+      "end": "2022-01-31",
+      "source": 1,
+      "where": "PDF p. 100"
+    }
+  ],
+  "validity": {
+    "from": "2022-01-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

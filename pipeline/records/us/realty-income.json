@@ -1,0 +1,33 @@
+{
+  "id": "realty-income",
+  "country": "US",
+  "adapter": "document",
+  "key": "realty-income",
+  "name": "Realty Income Corporation",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.realtyincome.com/sites/realty-income/files/realty-income/investors/quartely-and-annual-result/2025-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "3669f20ce919eef667a7485e669ac9c76720fe245e22fdba5f59201296a5e0bc"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.realtyincome.com/sites/realty-income/files/realty-income/quartly-and-annual/2024/2023-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "b63a440faa1f0a66eb6349ed1f096c475a4f564e4d054ceb60d310208dba1bea"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024, and 2023",
+      "where": "PDF p. 40",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023, 2022 and 2021",
+      "where": "PDF p. 37",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "genting-group",
+  "country": "MY",
+  "adapter": "document",
+  "key": "genting-group",
+  "name": "Genting Group",
+  "sources": [
+    {
+      "document": "Annual report 2021",
+      "url": "https://www.genting.com/wp-content/uploads/2022/04/GENT_AR2021.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "2e6c297fbd3b278c7ae1cc6d60d7c046aa14bb5d4a76db4d359b9984444ccf07"
+    },
+    {
+      "document": "Annual report 2019",
+      "url": "https://www.genting.com/wp-content/uploads/2020/04/GENT-Annual-Report-2019.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "19d262c44e8aa656b2bbc68f5abe4cd575cbc2e5780f0ea7c8fee4d84598f988"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2021",
+      "where": "PDF p. 6",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2020",
+      "where": "PDF p. 29",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2019",
+      "where": "PDF p. 101",
+      "source": 0
+    },
+    {
+      "text": "year ended 31 December 2018",
+      "where": "PDF p. 27",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 December 2017",
+      "where": "PDF p. 90",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "padini",
+  "name": "Padini",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://corporate.padini.com/wp-content/uploads/2026/10/Integrated-Annual-Report-2026.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "44c3a058de8c6dddc791b3deaa006646d3c64c9c38724e4e5d71966ef974ffa9",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2026",
+          "where": "PDF p. 2"
+        },
+        {
+          "text": "year ended 30 June 2025",
+          "where": "PDF p. 26"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://corporate.padini.com/wp-content/uploads/2026/08/Integrated-Annual-Report-2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "8166ba40b69e094a577ad3a37a1e9102416bf4627f5aaf29e6e477760e232ec0",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2024",
+          "where": "PDF p. 34"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-06-30",
+      "source": 0,
+      "where": "PDF p. 2"
+    },
+    {
+      "level": "year",
+      "end": "2025-06-30",
+      "source": 0,
+      "where": "PDF p. 26"
+    },
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 1,
+      "where": "PDF p. 34"
+    }
+  ],
+  "validity": {
+    "from": "2024-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

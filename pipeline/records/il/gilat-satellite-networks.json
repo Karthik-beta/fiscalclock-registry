@@ -1,0 +1,33 @@
+{
+  "id": "gilat-satellite-networks",
+  "country": "IL",
+  "adapter": "document",
+  "key": "gilat-satellite-networks",
+  "name": "Gilat Satellite Networks Ltd.",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.gilat.com/wp-content/uploads/2025_12_31_20F.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "f76a2f4d025f3aa10109a53b2e4b9624bdb9722ea51390b490e391a5fbe9198f"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.gilat.com/wp-content/uploads/2023_12_31_20F1.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "4d27eddc50b74cb55e19c515ae63c79c3718923c31c3e7cfbf76a5763bbde01e"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024 and 2023",
+      "where": "PDF p. 9",
+      "source": 0
+    },
+    {
+      "text": "Years Ended December 31, 2023 2022 2021",
+      "where": "PDF p. 44",
+      "source": 1
+    }
+  ]
+}

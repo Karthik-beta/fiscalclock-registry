@@ -1,0 +1,33 @@
+{
+  "id": "acco-brands",
+  "country": "US",
+  "adapter": "document",
+  "key": "acco-brands",
+  "name": "ACCO Brands",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://s27.q4cdn.com/496738823/files/doc_financials/2025/ar/2026-ACCO-Brands-Proxy.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "b063958e84892545e011015e9c1bc6f9c0f494bf7b880a7352cc692b31f43197"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://s27.q4cdn.com/496738823/files/doc_financials/2023/ar/2024-proxy.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "95a09d9fa11ac2365ae6f153e90b51e0433783bf8ee71da40d7d2ed5a548a3ad"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024, and 2023",
+      "where": "PDF p. 61",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023, 2022, and 2021",
+      "where": "PDF p. 55",
+      "source": 1
+    }
+  ]
+}

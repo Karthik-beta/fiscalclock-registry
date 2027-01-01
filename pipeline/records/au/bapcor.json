@@ -1,0 +1,48 @@
+{
+  "id": "bapcor",
+  "country": "AU",
+  "adapter": "document",
+  "key": "bapcor",
+  "name": "Bapcor",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.bapcor.com.au/Reports/2026_Annual_Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "1bb8e681046c969ddb5feace8c0c065d36c780239c8d9781d5475113fad1be5a"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.bapcor.com.au/Reports/2024_Annual_Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "406ca39c78bb18f8b368ac037eb572b54d8e4a707f07f1405c681f17c310eff8"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2026",
+      "where": "PDF p. 22",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2025",
+      "where": "PDF p. 102",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "PDF p. 22",
+      "source": 1
+    },
+    {
+      "text": "year ended 30 June 2022",
+      "where": "PDF p. 54",
+      "source": 1
+    },
+    {
+      "text": "year ended 30 June 2023",
+      "where": "PDF p. 106",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "siantar-top",
+  "country": "ID",
+  "adapter": "document",
+  "key": "siantar-top",
+  "name": "Siantar Top",
+  "sources": [
+    {
+      "document": "Annual report 2018",
+      "url": "https://siantartop.co.id//wp-content/uploads/2020/04/STTP_Annual_Report_2018.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "e5744c2af11f316b9396ad023ced04b55aec629ff8c800648c738873717c07b6"
+    },
+    {
+      "document": "Annual report 2016",
+      "url": "https://siantartop.co.id//wp-content/uploads/2018/05/STTP_Annual_Report_2016.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "40682d228f9214424344e9a310c9b05b98cb590f21b4b0714146de9de380e3d0"
+    }
+  ],
+  "years": [
+    {
+      "text": "Years Ended December 31, 2018 and 2017",
+      "where": "PDF p. 57",
+      "source": 0
+    },
+    {
+      "text": "Years Ended on December 31, 2014",
+      "where": "PDF p. 33",
+      "source": 0
+    },
+    {
+      "text": "Years Ended December 31, 2016, 2015 2015",
+      "where": "PDF p. 57",
+      "source": 1
+    }
+  ]
+}

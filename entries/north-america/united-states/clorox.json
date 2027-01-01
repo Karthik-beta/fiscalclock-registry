@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "clorox",
+  "name": "Clorox",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://s204.q4cdn.com/178752512/files/doc_financials/2026/ar/The-Clorox-Company-FY26-Integrated-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "0a46c01e9f1b3dd704bab578387fb10aaa265b1e5f862d3c9ab1a34b870fa453",
+      "quotes": [
+        {
+          "text": "Years ended June 30 2026 2025 2024",
+          "where": "PDF p. 22"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://s204.q4cdn.com/178752512/files/doc_financials/2025/ar/The-Clorox-Company-2025-Integrated-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "87c0333c1a2243e7e7b56be82cf107b141974686a2d1f8653b2c689d12538b08",
+      "quotes": [
+        {
+          "text": "Years ended June 30 2025 2024 2023",
+          "where": "PDF p. 23"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-06-30",
+      "source": 0,
+      "where": "PDF p. 22"
+    },
+    {
+      "level": "year",
+      "end": "2025-06-30",
+      "source": 0,
+      "where": "PDF p. 22"
+    },
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 0,
+      "where": "PDF p. 22"
+    },
+    {
+      "level": "year",
+      "end": "2023-06-30",
+      "source": 1,
+      "where": "PDF p. 23"
+    }
+  ],
+  "validity": {
+    "from": "2023-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

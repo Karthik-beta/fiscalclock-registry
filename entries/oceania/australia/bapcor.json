@@ -1,0 +1,122 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "bapcor",
+  "name": "Bapcor",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.bapcor.com.au/Reports/2026_Annual_Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "1bb8e681046c969ddb5feace8c0c065d36c780239c8d9781d5475113fad1be5a",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2026",
+          "where": "PDF p. 22"
+        },
+        {
+          "text": "year ended 30 June 2025",
+          "where": "PDF p. 102"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.bapcor.com.au/Reports/2024_Annual_Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "406ca39c78bb18f8b368ac037eb572b54d8e4a707f07f1405c681f17c310eff8",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2024",
+          "where": "PDF p. 22"
+        },
+        {
+          "text": "year ended 30 June 2022",
+          "where": "PDF p. 54"
+        },
+        {
+          "text": "year ended 30 June 2023",
+          "where": "PDF p. 106"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-06-30",
+      "source": 0,
+      "where": "PDF p. 22"
+    },
+    {
+      "level": "year",
+      "end": "2025-06-30",
+      "source": 0,
+      "where": "PDF p. 102"
+    },
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 1,
+      "where": "PDF p. 22"
+    },
+    {
+      "level": "year",
+      "end": "2023-06-30",
+      "source": 1,
+      "where": "PDF p. 106"
+    },
+    {
+      "level": "year",
+      "end": "2022-06-30",
+      "source": 1,
+      "where": "PDF p. 54"
+    }
+  ],
+  "validity": {
+    "from": "2022-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

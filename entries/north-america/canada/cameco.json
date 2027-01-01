@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "cameco",
+  "name": "Cameco",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://www.cameco.com/sites/default/files/documents/cameco-2022-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "126d5e2e280f30bb09752ee2fb1b7f3069510f95a980dd1989b281ec7d1e31f2",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2022 and 2021",
+          "where": "PDF p. 116"
+        },
+        {
+          "text": "years ended December 31, 2019, 2020 and 2021",
+          "where": "PDF p. 95"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2021",
+      "url": "https://www.cameco.com/sites/default/files/2024-03/cameco-2021-annual-report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "c95c4d5e368fcd92697212dd5676a582a27bc09755ff8f77065b9bcaa336069e",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2021 and 2020",
+          "where": "PDF p. 102"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "PDF p. 116"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 0,
+      "where": "PDF p. 116"
+    },
+    {
+      "level": "year",
+      "end": "2020-12-31",
+      "source": 1,
+      "where": "PDF p. 102"
+    },
+    {
+      "level": "year",
+      "end": "2019-12-31",
+      "source": 0,
+      "where": "PDF p. 95"
+    }
+  ],
+  "validity": {
+    "from": "2019-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

@@ -1,0 +1,48 @@
+{
+  "id": "den-networks",
+  "country": "IN",
+  "adapter": "document",
+  "key": "den-networks",
+  "name": "DEN Networks",
+  "sources": [
+    {
+      "document": "Annual report 2021",
+      "url": "https://dennetworks.com/upload/annuallpdf/DEN_Annual_Report_2021-22.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "679493332da19dd07dc5e37d3e8fdf056c0b7344ea37b9a8e86b74a79518e4ef"
+    },
+    {
+      "document": "Annual report 2019",
+      "url": "https://dennetworks.com/upload/annuallpdf/DEN%20Annual%20Report%202019-20.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "96f3b3797c9f07e4ae9f9a822c0936962e8565745c5fdfa7c4aeeba6213372b8"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended March 31, 2022",
+      "where": "PDF p. 5",
+      "source": 0
+    },
+    {
+      "text": "year ended 31st March 2019",
+      "where": "PDF p. 57",
+      "source": 0
+    },
+    {
+      "text": "year ended 31st March, 2023",
+      "where": "PDF p. 91",
+      "source": 0
+    },
+    {
+      "text": "year ended 31st March, 2021",
+      "where": "PDF p. 92",
+      "source": 0
+    },
+    {
+      "text": "year ended March 31, 2020",
+      "where": "PDF p. 5",
+      "source": 1
+    }
+  ]
+}

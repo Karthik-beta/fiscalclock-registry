@@ -1,0 +1,33 @@
+{
+  "id": "emerson-electric",
+  "country": "US",
+  "adapter": "document",
+  "key": "emerson-electric",
+  "name": "Emerson Electric",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://ir.emerson.com/_assets/_0e9bdb9dd1e23e4c710e0d99c762acc5/emerson/db/950/10263/annual_report/2026_Annual_Report_-_Emerson.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "0a068afd8244b74aad98f5948ee276774f978178a5d2833f3866e9365fdfaefb"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://ir.emerson.com/_assets/_0e9bdb9dd1e23e4c710e0d99c762acc5/emerson/db/950/9600/annual_report/2024-annual-report-en-us-11357028.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "606deb166437088e865da492d6b1799822b74613ab09a714913a68b7fd5bca5a"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended September 30, 2026, 2025 and 2024",
+      "where": "PDF p. 54",
+      "source": 0
+    },
+    {
+      "text": "years ended September 30, 2024, 2023 and 2022",
+      "where": "PDF p. 57",
+      "source": 1
+    }
+  ]
+}

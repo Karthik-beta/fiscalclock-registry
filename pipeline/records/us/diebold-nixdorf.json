@@ -1,0 +1,38 @@
+{
+  "id": "diebold-nixdorf",
+  "country": "US",
+  "adapter": "document",
+  "key": "diebold-nixdorf",
+  "name": "Diebold Nixdorf",
+  "sources": [
+    {
+      "document": "Annual report 2019",
+      "url": "https://s27.q4cdn.com/808990265/files/doc_financials/2018/ar/2019-Proxy.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "7134cda2f3e56441529b38a6207416956037dca2b4b6202c2304a02f43b6f39e"
+    },
+    {
+      "document": "Annual report 2017",
+      "url": "https://s27.q4cdn.com/808990265/files/doc_financials/2017/ar/DIEBOLD-NIXDORF,-INCORPORATED-2017-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "a0b81297957aa53e6c96cf81516280cc74bca9902ede23f67eeef76a1434e5de"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2018, 2017 and 2016",
+      "where": "PDF p. 73",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2017, 2016 and 2015",
+      "where": "PDF p. 39",
+      "source": 1
+    },
+    {
+      "text": "year ended December 31, 2014",
+      "where": "PDF p. 135",
+      "source": 1
+    }
+  ]
+}

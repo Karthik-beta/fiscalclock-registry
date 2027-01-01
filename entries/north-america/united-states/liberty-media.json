@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "liberty-media",
+  "name": "Liberty Media",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2021",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_2fd995cd22e59b606982933c397c47d5/libertymedia/db/2054/18907/annual_report/Liberty_Media_-_2020_Annual_Report_-_2021_Proxy_Statement_Bookmarked.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "bfced149cd6d0fb2536cce2af36f873212b26f564c588e6ed53bca7a5303e0d8",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2020, 2019 and 2018",
+          "where": "PDF p. 65"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2019",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_2fd995cd22e59b606982933c397c47d5/libertymedia/db/2054/18906/annual_report/Liberty_Media_Corp._2020_Proxy_-_2019_Annual_Report_Bookmarked.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "8cc2b3398db559aeb122aa8e0a73ecc15bbdd184f59a1f8ea0229165d52457bf",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2019, 2018 and 2017",
+          "where": "PDF p. 63"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2020-12-31",
+      "source": 0,
+      "where": "PDF p. 65"
+    },
+    {
+      "level": "year",
+      "end": "2019-12-31",
+      "source": 0,
+      "where": "PDF p. 65"
+    },
+    {
+      "level": "year",
+      "end": "2018-12-31",
+      "source": 0,
+      "where": "PDF p. 65"
+    },
+    {
+      "level": "year",
+      "end": "2017-12-31",
+      "source": 1,
+      "where": "PDF p. 63"
+    }
+  ],
+  "validity": {
+    "from": "2017-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

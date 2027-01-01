@@ -1,0 +1,33 @@
+{
+  "id": "deckers-outdoor",
+  "country": "US",
+  "adapter": "document",
+  "key": "deckers-outdoor",
+  "name": "Deckers Outdoor Corporation",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://ir.deckers.com/_assets/_48d7c1abb2270e5baa84aa02739b41dd/deckers/db/3606/34491/annual_report/DECK-GLOSSY-ANNUAL-REPORT-WEB_BOOKMARKS_2025_V1_PWO-55191-FINAL-AH.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "4ade3f24a41aae645a579e937669400a2f0021c1d7aada8d6f5b09552a42447c"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://ir.deckers.com/_assets/_48d7c1abb2270e5baa84aa02739b41dd/deckers/db/3606/34489/annual_report/2023_annual_report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "16ee41c8ce9b347a2df0b44c40b28de8457474d142284e7c7da8616c0bee707e"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended March 31, 2025, 2024, and 2023",
+      "where": "PDF p. 8",
+      "source": 0
+    },
+    {
+      "text": "years ended March 31, 2023, 2022, and 2021",
+      "where": "PDF p. 7",
+      "source": 1
+    }
+  ]
+}
