@@ -29,7 +29,13 @@ jobs:
           git clone -q --depth 1 -b "$tag" https://github.com/firecrawl/firecrawl "$RUNNER_TEMP/firecrawl"
           cd "$RUNNER_TEMP/firecrawl"
           printf 'PORT=3002\nHOST=0.0.0.0\nUSE_DB_AUTHENTICATION=false\nBULL_AUTH_KEY=trial\n' > .env
-          docker compose up -d --build > compose.log 2>&1 || { tail -50 compose.log; exit 1; }
+          # The release does not build from source, so take Firecrawl's published images for what it would build.
+          docker compose config --format json | jq '{services: (.services | with_entries(select(.value.build)
+            | (.value.build.context) as $c | select($c | test("apps/(api|playwright)"))
+            | .value = {image: (if $c | test("apps/api") then "ghcr.io/firecrawl/firecrawl:latest" else "ghcr.io/firecrawl/playwright-service:latest" end), pull_policy: "always"}))}' > images.json
+          jq -c . images.json
+          docker compose -f docker-compose.yaml -f images.json up -d --no-build > compose.log 2>&1 ||
+            docker compose -f docker-compose.yaml -f images.json up -d > compose.log 2>&1 || { tail -50 compose.log; exit 1; }
           for i in $(seq 60); do curl -s -o /dev/null localhost:3002 && exit 0; sleep 10; done
           docker compose logs --tail 50; exit 1
       - name: Find report links
