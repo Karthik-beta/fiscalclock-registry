@@ -1,0 +1,38 @@
+{
+  "id": "aurelia-metals",
+  "country": "AU",
+  "adapter": "document",
+  "key": "aurelia-metals",
+  "name": "AURELIA METALS LIMITED",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://aureliametals.com/wp-content/uploads/2026/10/ANNUAL-REPORT-2026-WEB-FINAL-1.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "c50e9192c4cb186e5695ea11a3432b456cf2e353681b5ae72c6d75ec5c8244d9"
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://aureliametals.com/wp-content/uploads/2025/10/ANNUAL-REPORT-2025_WEB-NEW_OPTIMISED.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "e6f8715021b0f709427f03466c2a112ec921600dda145e2d321269d11ce9f882"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2026",
+      "where": "PDF p. 46",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2025",
+      "where": "PDF p. 74",
+      "source": 1
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "PDF p. 158",
+      "source": 1
+    }
+  ]
+}

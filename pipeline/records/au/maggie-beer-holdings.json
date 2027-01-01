@@ -1,0 +1,43 @@
+{
+  "id": "maggie-beer-holdings",
+  "country": "AU",
+  "adapter": "document",
+  "key": "maggie-beer-holdings",
+  "name": "Maggie Beer Holdings",
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://www.maggiebeerholdings.com.au/wp-content/uploads/2026/11/Maggie-Beer-Holdings-Annual-Report-2026.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "c196e5ef310c2444fb9349221c92c915c62429e64662f965975d517dba40b585"
+    },
+    {
+      "document": "Annual report 2024",
+      "url": "https://www.maggiebeerholdings.com.au/wp-content/uploads/2024/09/2024-Annual-Report-.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "c817aaa0a3d80e1bca1530bbc895154126b9792a3835a5adf2d799d2adda40c4"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 30 June 2026",
+      "where": "PDF p. 22",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2025",
+      "where": "PDF p. 33",
+      "source": 0
+    },
+    {
+      "text": "year ended 30 June 2024",
+      "where": "PDF p. 20",
+      "source": 1
+    },
+    {
+      "text": "year ended 30 June 2023",
+      "where": "PDF p. 29",
+      "source": 1
+    }
+  ]
+}

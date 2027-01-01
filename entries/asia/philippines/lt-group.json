@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "lt-group",
+  "name": "LT Group",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://ltg.com.ph/wp-content/uploads/bsk-pdf-manager/2023/05/2022-LTG-ANNUAL-REPORT.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "374ce288f84cc34c2d562b8a33b1b8eede80d3db9957b2cc9fa62f5526341531",
+      "quotes": [
+        {
+          "text": "Years Ended December 31 2022 2021 2020",
+          "where": "PDF p. 70"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2021",
+      "url": "https://ltg.com.ph/wp-content/uploads/bsk-pdf-manager/2022/05/LT-2021-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "5f4541d397af91f7a7d22de6341d43d90ccf979c320ded05b95dfd2374b391d6",
+      "quotes": [
+        {
+          "text": "YEARS ENDED DECEMBER 31, 2021, 2020 AND 2019",
+          "where": "PDF p. 38"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 0,
+      "where": "PDF p. 70"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 0,
+      "where": "PDF p. 70"
+    },
+    {
+      "level": "year",
+      "end": "2020-12-31",
+      "source": 0,
+      "where": "PDF p. 70"
+    },
+    {
+      "level": "year",
+      "end": "2019-12-31",
+      "source": 1,
+      "where": "PDF p. 38"
+    }
+  ],
+  "validity": {
+    "from": "2019-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

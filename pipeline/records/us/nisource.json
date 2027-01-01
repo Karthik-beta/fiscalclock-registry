@@ -1,0 +1,33 @@
+{
+  "id": "nisource",
+  "country": "US",
+  "adapter": "document",
+  "key": "nisource",
+  "name": "NiSource",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.nisource.com/docs/librariesprovider2/sustainability-archives/2025/nisource_2025_annual_report.pdf?sfvrsn=8eacf651_7",
+      "retrieved": "2027-01-01",
+      "sha256": "13e64f1ca53a8f0e519e03f9e5d96bfd7cbbdf0562787c603ca4888aeb231efe"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.nisource.com/docs/librariesprovider2/sustainability-archives/2023/nisource-2023-annual-report.pdf?sfvrsn=35e3e251_11",
+      "retrieved": "2027-01-01",
+      "sha256": "8d20919c164d0aec0c0c20a270235eb512d465811779484980b9821a95be6a77"
+    }
+  ],
+  "years": [
+    {
+      "text": "years ended December 31, 2025, 2024 and 2023",
+      "where": "PDF p. 57",
+      "source": 0
+    },
+    {
+      "text": "years ended December 31, 2023, 2022 and 2021",
+      "where": "PDF p. 49",
+      "source": 1
+    }
+  ]
+}

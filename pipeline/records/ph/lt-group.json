@@ -1,0 +1,33 @@
+{
+  "id": "lt-group",
+  "country": "PH",
+  "adapter": "document",
+  "key": "lt-group",
+  "name": "LT Group",
+  "sources": [
+    {
+      "document": "Annual report 2022",
+      "url": "https://ltg.com.ph/wp-content/uploads/bsk-pdf-manager/2023/05/2022-LTG-ANNUAL-REPORT.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "374ce288f84cc34c2d562b8a33b1b8eede80d3db9957b2cc9fa62f5526341531"
+    },
+    {
+      "document": "Annual report 2021",
+      "url": "https://ltg.com.ph/wp-content/uploads/bsk-pdf-manager/2022/05/LT-2021-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "5f4541d397af91f7a7d22de6341d43d90ccf979c320ded05b95dfd2374b391d6"
+    }
+  ],
+  "years": [
+    {
+      "text": "Years Ended December 31 2022 2021 2020",
+      "where": "PDF p. 70",
+      "source": 0
+    },
+    {
+      "text": "YEARS ENDED DECEMBER 31, 2021, 2020 AND 2019",
+      "where": "PDF p. 38",
+      "source": 1
+    }
+  ]
+}

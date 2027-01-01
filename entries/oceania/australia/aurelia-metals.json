@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "aurelia-metals",
+  "name": "AURELIA METALS LIMITED",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 7,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2026",
+      "url": "https://aureliametals.com/wp-content/uploads/2026/10/ANNUAL-REPORT-2026-WEB-FINAL-1.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "c50e9192c4cb186e5695ea11a3432b456cf2e353681b5ae72c6d75ec5c8244d9",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2026",
+          "where": "PDF p. 46"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2025",
+      "url": "https://aureliametals.com/wp-content/uploads/2025/10/ANNUAL-REPORT-2025_WEB-NEW_OPTIMISED.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "e6f8715021b0f709427f03466c2a112ec921600dda145e2d321269d11ce9f882",
+      "quotes": [
+        {
+          "text": "year ended 30 June 2025",
+          "where": "PDF p. 74"
+        },
+        {
+          "text": "year ended 30 June 2024",
+          "where": "PDF p. 158"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2026-06-30",
+      "source": 0,
+      "where": "PDF p. 46"
+    },
+    {
+      "level": "year",
+      "end": "2025-06-30",
+      "source": 1,
+      "where": "PDF p. 74"
+    },
+    {
+      "level": "year",
+      "end": "2024-06-30",
+      "source": 1,
+      "where": "PDF p. 158"
+    }
+  ],
+  "validity": {
+    "from": "2024-06-30",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

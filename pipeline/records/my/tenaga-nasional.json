@@ -1,0 +1,43 @@
+{
+  "id": "tenaga-nasional",
+  "country": "MY",
+  "adapter": "document",
+  "key": "tenaga-nasional",
+  "name": "Tenaga Nasional",
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.tnb.com.my/assets/annual_report/TNB_IAR_2025.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "cf18ea8dc92669617f01f0e4f88a2e9d754630c31c217f6c54bfff79f9d9e093"
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.tnb.com.my/assets/annual_report/TNB_IAR_2023.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "f3d5de52255d30526c4b004d951c09728023a83148154a43d26348564d7df999"
+    }
+  ],
+  "years": [
+    {
+      "text": "year ended 31 December 2025",
+      "where": "PDF p. 4",
+      "source": 0
+    },
+    {
+      "text": "Year ended 31 December 2024",
+      "where": "PDF p. 65",
+      "source": 0
+    },
+    {
+      "text": "year ending 31 December 2023",
+      "where": "PDF p. 4",
+      "source": 1
+    },
+    {
+      "text": "year ended 31 December 2022",
+      "where": "PDF p. 171",
+      "source": 1
+    }
+  ]
+}

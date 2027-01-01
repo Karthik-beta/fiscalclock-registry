@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "astra-agro-lestari",
+  "name": "Astra Agro Lestari",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.astra-agro.co.id/uploads/AR_2025_2adf35c713.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "228d276cfba629a3d7656a25b7125fbc6238b239fcfff5ff2a77a68fca9bcba8",
+      "quotes": [
+        {
+          "text": "year ended December 31, 2024",
+          "where": "PDF p. 153"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.astra-agro.co.id/uploads/AR_2023_95c6e43887.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "731d42a19db42a8ca6ba1c9b25c966d1d4cd621236a59bd24a219073d418e56b",
+      "quotes": [
+        {
+          "text": "YEARS ENDED 31 DECEMBER 2023 AND 2022",
+          "where": "PDF p. 184"
+        },
+        {
+          "text": "year ending on December 31, 2021",
+          "where": "PDF p. 122"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 153"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 184"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 184"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 1,
+      "where": "PDF p. 122"
+    }
+  ],
+  "validity": {
+    "from": "2021-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

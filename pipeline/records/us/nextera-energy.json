@@ -1,0 +1,32 @@
+{
+  "id": "nextera-energy",
+  "country": "US",
+  "adapter": "document",
+  "key": "nextera-energy",
+  "name": "NextEra Energy",
+  "sources": [
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/reports-and-fillings/annual-reports/2023/2023_Annual%20Report_NEE.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "5c21fa7c119b8f8c6a3f03581f43335b48ce13c449425cdd7386d2fdf245a1cd"
+    }
+  ],
+  "years": [
+    {
+      "text": "Years Ended December 31, 2023 2022 2021 2023 2022 2021",
+      "where": "PDF p. 38",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2020",
+      "where": "PDF p. 118",
+      "source": 0
+    },
+    {
+      "text": "year ended December 31, 2019",
+      "where": "PDF p. 125",
+      "source": 0
+    }
+  ]
+}

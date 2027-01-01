@@ -1,0 +1,114 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "teck-resources",
+  "name": "Teck Resources",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report 2025",
+      "url": "https://www.teck.com/media/2025-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "28b9163fc4c68593d1ed6f8c6ef0df8ce2aa4967c89d70ffdfe3b4fd09687965",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2025 and 2024",
+          "where": "PDF p. 44"
+        }
+      ]
+    },
+    {
+      "document": "Annual report 2023",
+      "url": "https://www.teck.com/media/2023-Annual-Report.pdf",
+      "retrieved": "2027-01-01",
+      "sha256": "aaed0bc7330565bc87c016b0e133945b50b5e85a61e073eeb36521d412dcdd02",
+      "quotes": [
+        {
+          "text": "years ended December 31, 2023 and 2022",
+          "where": "PDF p. 53"
+        },
+        {
+          "text": "year ended December 31, 2021",
+          "where": "PDF p. 32"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "end": "2025-12-31",
+      "source": 0,
+      "where": "PDF p. 44"
+    },
+    {
+      "level": "year",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "PDF p. 44"
+    },
+    {
+      "level": "year",
+      "end": "2023-12-31",
+      "source": 1,
+      "where": "PDF p. 53"
+    },
+    {
+      "level": "year",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "PDF p. 53"
+    },
+    {
+      "level": "year",
+      "end": "2021-12-31",
+      "source": 1,
+      "where": "PDF p. 32"
+    }
+  ],
+  "validity": {
+    "from": "2021-12-31",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}
