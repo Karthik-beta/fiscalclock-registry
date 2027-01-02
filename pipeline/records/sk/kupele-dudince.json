@@ -1,0 +1,43 @@
+{
+  "id": "kupele-dudince",
+  "country": "SK",
+  "adapter": "esef",
+  "key": "097900BHGO0000077750",
+  "name": "Kúpele Dudince, a.s.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 097900BHGO0000077750-2025-12-31-ESEF-SK-0",
+      "url": "https://filings.xbrl.org/097900BHGO0000077750/2025-12-31/ESEF/SK/0/kpeledudinceas-2025-12-31-0-en.json",
+      "retrieved": "2027-01-01",
+      "sha256": "c0dfaed84b9b398b23c5b2833daded95b8f9bc0757dff1c65c44fb6df343874a"
+    },
+    {
+      "document": "Annual report in ESEF format, 097900BHGO0000077750-2024-12-31-ESEF-SK-0",
+      "url": "https://filings.xbrl.org/097900BHGO0000077750/2024-12-31/ESEF/SK/0/kpeledudinceas-2024-12-31-0-en%20part%201.json",
+      "retrieved": "2027-01-01",
+      "sha256": "88fd2e3ac33de87cbb4a11474fad64752b0bed1120ca19052f4bf091fb37542c"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

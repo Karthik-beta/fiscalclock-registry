@@ -1,0 +1,43 @@
+{
+  "id": "amber-grid",
+  "country": "LT",
+  "adapter": "esef",
+  "key": "097900BGMP0000061061",
+  "name": "AB \"Amber Grid\"",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 097900BGMP0000061061-2025-12-31-ESEF-LT-0",
+      "url": "https://filings.xbrl.org/097900BGMP0000061061/2025-12-31/ESEF/LT/0/abambergrid-2025-12-31-en.json",
+      "retrieved": "2027-01-01",
+      "sha256": "09c213ccf1f66e2839d2a56b70dd9bc6ea115208c93b2c6695c1ce15171c585d"
+    },
+    {
+      "document": "Annual report in ESEF format, 097900BGMP0000061061-2024-12-31-ESEF-LT-0",
+      "url": "https://filings.xbrl.org/097900BGMP0000061061/2024-12-31/ESEF/LT/0/abambergrid-2024-12-31-en.json",
+      "retrieved": "2027-01-01",
+      "sha256": "3fbf324045f4fe6d9dd10ae6c9b17b7f39871553a93ecab7ef4505c31aad89e7"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

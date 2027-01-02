@@ -1,0 +1,43 @@
+{
+  "id": "tatry-mountain-resorts",
+  "country": "SK",
+  "adapter": "esef",
+  "key": "315700YHD1JR6VB1BA90",
+  "name": "Tatry mountain resorts, a.s.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 315700YHD1JR6VB1BA90-2025-10-31-ESEF-SK-0",
+      "url": "https://filings.xbrl.org/315700YHD1JR6VB1BA90/2025-10-31/ESEF/SK/0/315700YHD1JR6VB1BA90-2025-10-31-1-sk.json",
+      "retrieved": "2027-01-01",
+      "sha256": "541a8b687f9c369cb2afe3b7e0c047c1570b590c78787ca1dfa6ed9495300334"
+    },
+    {
+      "document": "Annual report in ESEF format, 315700YHD1JR6VB1BA90-2024-10-31-ESEF-SK-0",
+      "url": "https://filings.xbrl.org/315700YHD1JR6VB1BA90/2024-10-31/ESEF/SK/0/315700YHD1JR6VB1BA90-2024-10-31-0-sk.json",
+      "retrieved": "2027-01-01",
+      "sha256": "b963ef13d6bf0ca63c9887a40f70d00a8d25be8c78eeb6efde525e29444b34a5"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-11-01T00:00:00/2024-11-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-11-01T00:00:00/2025-11-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-11-01T00:00:00/2023-11-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-11-01T00:00:00/2024-11-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

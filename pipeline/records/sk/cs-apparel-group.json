@@ -1,0 +1,43 @@
+{
+  "id": "cs-apparel-group",
+  "country": "SK",
+  "adapter": "esef",
+  "key": "315700NDPAD8K45R1C44",
+  "name": "CS Apparel Group a.s.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 315700NDPAD8K45R1C44-2025-12-31-ESEF-SK-0",
+      "url": "https://filings.xbrl.org/315700NDPAD8K45R1C44/2025-12-31/ESEF/SK/0/315700NDPAD8K45R1C44-2026-04-29-1-sk.json",
+      "retrieved": "2027-01-01",
+      "sha256": "ff56284d0eb5875296a87ca8a8c40953fc671ed1c5599f3d47b92cffa181e1f3"
+    },
+    {
+      "document": "Annual report in ESEF format, 315700NDPAD8K45R1C44-2024-12-31-ESEF-SK-0",
+      "url": "https://filings.xbrl.org/315700NDPAD8K45R1C44/2024-12-31/ESEF/SK/0/315700NDPAD8K45R1C44-2024-12-31-en.json",
+      "retrieved": "2027-01-01",
+      "sha256": "b16a7f5b19413d1c34dc8eaaa184c1e781eaa0cbdc4e25d9fffa8b2fd4697724"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

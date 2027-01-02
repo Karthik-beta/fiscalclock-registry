@@ -1,0 +1,43 @@
+{
+  "id": "grigeo",
+  "country": "LT",
+  "adapter": "esef",
+  "key": "529900YXT3CDTZGS0R43",
+  "name": "AB \"Grigeo\"",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900YXT3CDTZGS0R43-2025-12-31-ESEF-LT-0",
+      "url": "https://filings.xbrl.org/529900YXT3CDTZGS0R43/2025-12-31/ESEF/LT/0/abgrigeogroup-2025-12-31-en.json",
+      "retrieved": "2027-01-01",
+      "sha256": "2bfcc1f7c92d36a2a231ab149d556f8743f547a9a2b2a758de367b96f10edaf6"
+    },
+    {
+      "document": "Annual report in ESEF format, 529900YXT3CDTZGS0R43-2024-12-31-ESEF-LT-0",
+      "url": "https://filings.xbrl.org/529900YXT3CDTZGS0R43/2024-12-31/ESEF/LT/0/abgrigeogroup-2024-12-31-en.json",
+      "retrieved": "2027-01-01",
+      "sha256": "70e2102148298e61e349d456791274e84d5cb53df8b604ca85580a4b6013d1c5"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

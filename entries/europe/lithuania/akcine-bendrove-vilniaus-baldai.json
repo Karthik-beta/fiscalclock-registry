@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "akcine-bendrove-vilniaus-baldai",
+  "name": "Akcinė bendrovė \"VILNIAUS BALDAI\"",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 9,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900MJDB8L13ZF6G26-2026-08-31-ESEF-LT-0",
+      "url": "https://filings.xbrl.org/529900MJDB8L13ZF6G26/2026-08-31/ESEF/LT/0/abvilniausbaldai-2026-08-31-en.json",
+      "retrieved": "2027-01-01",
+      "sha256": "f3ee241075b46bcbf021bcf1ad625acb00ada6ba954fd62fb6e1d40593621068",
+      "quotes": [
+        {
+          "text": "2024-09-01T00:00:00/2025-09-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2025-09-01T00:00:00/2026-09-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    },
+    {
+      "document": "Annual report in ESEF format, 529900MJDB8L13ZF6G26-2025-08-31-ESEF-LT-0",
+      "url": "https://filings.xbrl.org/529900MJDB8L13ZF6G26/2025-08-31/ESEF/LT/0/abvilniausbaldai-2025-08-31-en.json",
+      "retrieved": "2027-01-01",
+      "sha256": "41c413c8a618f0f4a8de171d2741a02d0e0ac75fcb187ba3d6dbfd91a3dbb473",
+      "quotes": [
+        {
+          "text": "2023-09-01T00:00:00/2024-09-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2024-09-01T00:00:00/2025-09-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2025-09-01",
+      "end": "2026-08-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2024-09-01",
+      "end": "2025-08-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2023-09-01",
+      "end": "2024-08-31",
+      "source": 1,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    }
+  ],
+  "validity": {
+    "from": "2023-09-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

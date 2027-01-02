@@ -1,0 +1,43 @@
+{
+  "id": "akola-group",
+  "country": "LT",
+  "adapter": "esef",
+  "key": "529900UB9QON717IL030",
+  "name": "AB Akola group",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900UB9QON717IL030-2026-06-30-ESEF-LT-0",
+      "url": "https://filings.xbrl.org/529900UB9QON717IL030/2026-06-30/ESEF/LT/0/abakolagroup-2026-06-30-lt.json",
+      "retrieved": "2027-01-01",
+      "sha256": "364e1fd81df8e9d5b5301d9ead40ec712797cd683903cb388ea4180a55c5513a"
+    },
+    {
+      "document": "Annual report in ESEF format, 529900UB9QON717IL030-2025-06-30-ESEF-LT-0",
+      "url": "https://filings.xbrl.org/529900UB9QON717IL030/2025-06-30/ESEF/LT/0/abakolagroup-2025-06-30-en.json",
+      "retrieved": "2027-01-01",
+      "sha256": "78edc20ce73446c825bbe5b7e50975f74b4f3a531de8bbe2ca24b83b1d3ac200"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-07-01T00:00:00/2025-07-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-07-01T00:00:00/2026-07-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-07-01T00:00:00/2024-07-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-07-01T00:00:00/2025-07-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

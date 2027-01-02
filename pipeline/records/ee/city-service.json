@@ -1,0 +1,43 @@
+{
+  "id": "city-service",
+  "country": "EE",
+  "adapter": "esef",
+  "key": "25940046BHY41BKNKJ92",
+  "name": "City Service SE",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 25940046BHY41BKNKJ92-2023-12-31-ESEF-EE-0",
+      "url": "https://filings.xbrl.org/25940046BHY41BKNKJ92/2023-12-31/ESEF/EE/0/cityservicese-2023-12-31-en.json",
+      "retrieved": "2027-01-01",
+      "sha256": "5a72b893ad3ee716240863d105e811101f7064f16dcd772d1113e000b4f42450"
+    },
+    {
+      "document": "Annual report in ESEF format, 25940046BHY41BKNKJ92-2022-12-31-ESEF-EE-0",
+      "url": "https://filings.xbrl.org/25940046BHY41BKNKJ92/2022-12-31/ESEF/EE/0/cityservicese-2022-12-31-en.json",
+      "retrieved": "2027-01-01",
+      "sha256": "2108b73443fc2bc08573b08df5c668152d82e3aa5f050915285ed862f662ae39"
+    }
+  ],
+  "years": [
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2021-01-01T00:00:00/2022-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}
