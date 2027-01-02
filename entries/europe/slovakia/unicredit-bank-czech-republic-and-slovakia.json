@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schema/entry.schema.json",
+  "entry_version": 1,
+  "id": "unicredit-bank-czech-republic-and-slovakia",
+  "name": "UniCredit Bank Czech Republic and Slovakia, a.s.",
+  "evidence": "observed",
+  "definition": {
+    "spec_version": 1,
+    "year": {
+      "type": "fixed_date",
+      "start": {
+        "month": 1,
+        "day": 1
+      }
+    },
+    "week": {
+      "starts_on": "monday",
+      "numbering": "contains_start"
+    },
+    "subdivision": {
+      "type": "calendar_months",
+      "month_start_day": 1,
+      "quarters": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "naming": {
+      "default": "fy",
+      "schemes": {
+        "fy": {
+          "year_number": "end",
+          "templates": {
+            "year": "FY{yyyy}"
+          }
+        }
+      }
+    }
+  },
+  "illustrative": {
+    "week": "No source describes weeks; the format requires the block.",
+    "subdivision": "No recorded source text gives quarters or periods; the format requires the block.",
+    "naming": "No recorded source text names a year; the format requires the block."
+  },
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, KR6LSKV3BTSJRD41IF75-2024-12-31-ESEF-SK-0",
+      "url": "https://filings.xbrl.org/KR6LSKV3BTSJRD41IF75/2024-12-31/ESEF/SK/0/KR6LSKV3BTSJRD41IF75-2024-12-31-0-sk.json",
+      "retrieved": "2027-01-01",
+      "sha256": "3cb5fc63c75ed3e892ef182aebcedb86be57a770109090da210fbae37ccc6c01",
+      "quotes": [
+        {
+          "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    },
+    {
+      "document": "Annual report in ESEF format, KR6LSKV3BTSJRD41IF75-2023-12-31-ESEF-SK-0",
+      "url": "https://filings.xbrl.org/KR6LSKV3BTSJRD41IF75/2023-12-31/ESEF/SK/0/KR6LSKV3BTSJRD41IF75-2023-12-31-sk.json",
+      "retrieved": "2027-01-01",
+      "sha256": "9cded03cde3d05d264f98c207fa584bac68d1cc6297d172047ba73d47dddcb7d",
+      "quotes": [
+        {
+          "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        },
+        {
+          "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+          "where": "period of the ifrs-full:ProfitLoss facts"
+        }
+      ]
+    }
+  ],
+  "reported": [
+    {
+      "level": "year",
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2023-01-01",
+      "end": "2023-12-31",
+      "source": 0,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    },
+    {
+      "level": "year",
+      "start": "2022-01-01",
+      "end": "2022-12-31",
+      "source": 1,
+      "where": "period of the ifrs-full:ProfitLoss facts"
+    }
+  ],
+  "validity": {
+    "from": "2022-01-01",
+    "to": null
+  },
+  "independently_reviewed_by": null
+}

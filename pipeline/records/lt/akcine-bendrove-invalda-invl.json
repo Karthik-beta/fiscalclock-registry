@@ -1,0 +1,43 @@
+{
+  "id": "akcine-bendrove-invalda-invl",
+  "country": "LT",
+  "adapter": "esef",
+  "key": "52990001IQUJ710GHH43",
+  "name": "Akcinė bendrovė \"Invalda INVL\"",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 52990001IQUJ710GHH43-2025-12-31-ESEF-LT-0",
+      "url": "https://filings.xbrl.org/52990001IQUJ710GHH43/2025-12-31/ESEF/LT/0/invaldainvl-2025-12-31-0-en.json",
+      "retrieved": "2027-01-01",
+      "sha256": "17cd4fc40f87ce64cb70749895ce1a7fdbaa76684887f793983b5447dff802ee"
+    },
+    {
+      "document": "Annual report in ESEF format, 52990001IQUJ710GHH43-2024-12-31-ESEF-LT-0",
+      "url": "https://filings.xbrl.org/52990001IQUJ710GHH43/2024-12-31/ESEF/LT/0/invaldainvl-2024-12-31-0-en.json",
+      "retrieved": "2027-01-01",
+      "sha256": "2baa896defde33d13ef2ff851378ae09575684b26fc6fb26fb24c4fec032d957"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

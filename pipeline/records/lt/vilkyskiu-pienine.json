@@ -1,0 +1,43 @@
+{
+  "id": "vilkyskiu-pienine",
+  "country": "LT",
+  "adapter": "esef",
+  "key": "5299005NNDRP09PFOY81",
+  "name": "AB \"VILKYŠKIŲ PIENINĖ\"",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5299005NNDRP09PFOY81-2025-12-31-ESEF-LT-0",
+      "url": "https://filings.xbrl.org/5299005NNDRP09PFOY81/2025-12-31/ESEF/LT/0/abvilkykipienin-2025-12-31-en.json",
+      "retrieved": "2027-01-01",
+      "sha256": "7f89d091f769cb89bad092a4eb1d9cbc90fc40bc16ed38bf9b4a9d0535a1b666"
+    },
+    {
+      "document": "Annual report in ESEF format, 5299005NNDRP09PFOY81-2024-12-31-ESEF-LT-0",
+      "url": "https://filings.xbrl.org/5299005NNDRP09PFOY81/2024-12-31/ESEF/LT/0/abvilkyskiupienine-2024-12-31-en.json",
+      "retrieved": "2027-01-01",
+      "sha256": "7d9f583656200bc1bf547b66ed0fbd84ea06360864bdc4221c4c0cec76164e40"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

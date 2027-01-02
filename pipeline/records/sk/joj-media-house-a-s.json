@@ -1,0 +1,43 @@
+{
+  "id": "joj-media-house-a-s",
+  "country": "SK",
+  "adapter": "esef",
+  "key": "315700XP27N8YWW3D584",
+  "name": "JOJ Media House, a. s.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 315700XP27N8YWW3D584-2025-12-31-ESEF-SK-0",
+      "url": "https://filings.xbrl.org/315700XP27N8YWW3D584/2025-12-31/ESEF/SK/0/JOJMe-2025-12-31-1-sk.json",
+      "retrieved": "2027-01-01",
+      "sha256": "84f7a217283783ac1580774f6cb5a769b89999a79928e1a24b453657ae508a0b"
+    },
+    {
+      "document": "Annual report in ESEF format, 315700XP27N8YWW3D584-2024-12-31-ESEF-SK-0",
+      "url": "https://filings.xbrl.org/315700XP27N8YWW3D584/2024-12-31/ESEF/SK/0/315700XP27N8YWW3D584-2024-12-31-0-sk.json",
+      "retrieved": "2027-01-01",
+      "sha256": "431c0753de138082cdb9e34b3d71a431e15ed8ce109894231aa52334a3f44266"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

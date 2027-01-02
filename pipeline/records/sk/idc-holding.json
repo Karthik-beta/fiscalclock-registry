@@ -1,0 +1,43 @@
+{
+  "id": "idc-holding",
+  "country": "SK",
+  "adapter": "esef",
+  "key": "31570020000000005512",
+  "name": "I.D.C. Holding, a.s.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 31570020000000005512-2024-12-31-ESEF-SK-0",
+      "url": "https://filings.xbrl.org/31570020000000005512/2024-12-31/ESEF/SK/0/31570020000000005512-2024-12-31-0-sk.json",
+      "retrieved": "2027-01-01",
+      "sha256": "37153c1b493535b0a341fdaef7fefa2a254891bacf8dfb6ead3fabda7485a640"
+    },
+    {
+      "document": "Annual report in ESEF format, 31570020000000005512-2023-12-31-ESEF-SK-0",
+      "url": "https://filings.xbrl.org/31570020000000005512/2023-12-31/ESEF/SK/0/31570020000000005512-2023-12-31-sk.json",
+      "retrieved": "2027-01-01",
+      "sha256": "3d786d2097dc2c08039d4db29dd1236d6b3f0ece0b834086a39cc7ca98250625"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

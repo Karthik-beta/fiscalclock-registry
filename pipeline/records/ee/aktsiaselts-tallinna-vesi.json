@@ -1,0 +1,43 @@
+{
+  "id": "aktsiaselts-tallinna-vesi",
+  "country": "EE",
+  "adapter": "esef",
+  "key": "5493000M6TVS2X0KWC97",
+  "name": "AKTSIASELTS TALLINNA VESI",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5493000M6TVS2X0KWC97-2024-12-31-ESEF-EE-0",
+      "url": "https://filings.xbrl.org/5493000M6TVS2X0KWC97/2024-12-31/ESEF/EE/0/5493000M6TVS2X0KWC97-2024-12-31-0-et.json",
+      "retrieved": "2027-01-01",
+      "sha256": "f42acb1210428714c787cc960fff7cc1f7289c5ca53a332815f882648fe24a2b"
+    },
+    {
+      "document": "Annual report in ESEF format, 5493000M6TVS2X0KWC97-2023-12-31-ESEF-EE-0",
+      "url": "https://filings.xbrl.org/5493000M6TVS2X0KWC97/2023-12-31/ESEF/EE/0/5493000M6TVS2X0KWC97-2023-12-31-et.json",
+      "retrieved": "2027-01-01",
+      "sha256": "d477d3cfe787ee7eac6451e0bbd38f4bb8cde61ffd393c98ffcd866ab70cfa6b"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

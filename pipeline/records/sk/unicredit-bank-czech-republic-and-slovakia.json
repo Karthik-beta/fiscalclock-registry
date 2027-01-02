@@ -1,0 +1,43 @@
+{
+  "id": "unicredit-bank-czech-republic-and-slovakia",
+  "country": "SK",
+  "adapter": "esef",
+  "key": "KR6LSKV3BTSJRD41IF75",
+  "name": "UniCredit Bank Czech Republic and Slovakia, a.s.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, KR6LSKV3BTSJRD41IF75-2024-12-31-ESEF-SK-0",
+      "url": "https://filings.xbrl.org/KR6LSKV3BTSJRD41IF75/2024-12-31/ESEF/SK/0/KR6LSKV3BTSJRD41IF75-2024-12-31-0-sk.json",
+      "retrieved": "2027-01-01",
+      "sha256": "3cb5fc63c75ed3e892ef182aebcedb86be57a770109090da210fbae37ccc6c01"
+    },
+    {
+      "document": "Annual report in ESEF format, KR6LSKV3BTSJRD41IF75-2023-12-31-ESEF-SK-0",
+      "url": "https://filings.xbrl.org/KR6LSKV3BTSJRD41IF75/2023-12-31/ESEF/SK/0/KR6LSKV3BTSJRD41IF75-2023-12-31-sk.json",
+      "retrieved": "2027-01-01",
+      "sha256": "9cded03cde3d05d264f98c207fa584bac68d1cc6297d172047ba73d47dddcb7d"
+    }
+  ],
+  "years": [
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2022-01-01T00:00:00/2023-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

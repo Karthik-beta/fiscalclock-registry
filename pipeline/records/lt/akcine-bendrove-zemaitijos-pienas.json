@@ -1,0 +1,43 @@
+{
+  "id": "akcine-bendrove-zemaitijos-pienas",
+  "country": "LT",
+  "adapter": "esef",
+  "key": "5299005U9E85Y55OHK45",
+  "name": "Akcinė bendrovė \"ŽEMAITIJOS PIENAS\"",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 5299005U9E85Y55OHK45-2025-12-31-ESEF-LT-0",
+      "url": "https://filings.xbrl.org/5299005U9E85Y55OHK45/2025-12-31/ESEF/LT/0/abzemaitijospienas-2025-12-31-en.json",
+      "retrieved": "2027-01-01",
+      "sha256": "0bb4ccf99c4ca99686526e314a2c16630f880443c1aa2bbbe9e11bf83de49623"
+    },
+    {
+      "document": "Annual report in ESEF format, 5299005U9E85Y55OHK45-2024-12-31-ESEF-LT-0",
+      "url": "https://filings.xbrl.org/5299005U9E85Y55OHK45/2024-12-31/ESEF/LT/0/abzemaitijospienas-2024-12-31-en.json",
+      "retrieved": "2027-01-01",
+      "sha256": "a78b0562a20b2a010ed8112ebc4868889228fe8a7e277e790f464e00ae57aa27"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "kn-energies",
+  "country": "LT",
+  "adapter": "esef",
+  "key": "529900MTLT34HRR1LT15",
+  "name": "AB \"KN Energies\"",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 529900MTLT34HRR1LT15-2025-12-31-ESEF-LT-0",
+      "url": "https://filings.xbrl.org/529900MTLT34HRR1LT15/2025-12-31/ESEF/LT/0/abknenergies-2025-12-31-en.json",
+      "retrieved": "2027-01-01",
+      "sha256": "12ae4987bcf1a0b15749d2ca541a93cedcd76c4a23699f797668d52f503bd152"
+    },
+    {
+      "document": "Annual report in ESEF format, 529900MTLT34HRR1LT15-2024-12-31-ESEF-LT-0",
+      "url": "https://filings.xbrl.org/529900MTLT34HRR1LT15/2024-12-31/ESEF/LT/0/abknenergies-2024-12-31-en.json",
+      "retrieved": "2027-01-01",
+      "sha256": "8c2f2de61324e9a6745b5863312c9d4072dc292bb997c519f4271119fc43d8e2"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "365bank-a-s",
+  "country": "SK",
+  "adapter": "esef",
+  "key": "315700PLTAXHBHZP5J02",
+  "name": "365.bank, a. s.",
+  "sources": [
+    {
+      "document": "Annual report in ESEF format, 315700PLTAXHBHZP5J02-2025-12-31-ESEF-SK-0",
+      "url": "https://filings.xbrl.org/315700PLTAXHBHZP5J02/2025-12-31/ESEF/SK/0/315700PLTAXHBHZP5J02-2025-12-31-1-sk.json",
+      "retrieved": "2027-01-01",
+      "sha256": "7e07db9515a745cee6d3580d9a368b45ea7080a40f15d57f5b88272770be8d2d"
+    },
+    {
+      "document": "Annual report in ESEF format, 315700PLTAXHBHZP5J02-2024-12-31-ESEF-SK-0",
+      "url": "https://filings.xbrl.org/315700PLTAXHBHZP5J02/2024-12-31/ESEF/SK/0/315700PLTAXHBHZP5J02-2024-12-31-0-en.json",
+      "retrieved": "2027-01-01",
+      "sha256": "cfda1e1e98d5d6c81b8729b8abd322b714b0b60f4d8e170e2df38583c3064700"
+    }
+  ],
+  "years": [
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2025-01-01T00:00:00/2026-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 0
+    },
+    {
+      "text": "2023-01-01T00:00:00/2024-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    },
+    {
+      "text": "2024-01-01T00:00:00/2025-01-01T00:00:00",
+      "where": "period of the ifrs-full:ProfitLoss facts",
+      "source": 1
+    }
+  ]
+}
